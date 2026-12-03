@@ -1,0 +1,181 @@
+{
+  "nodes": [
+    {
+      "id": "cp2b",
+      "acronym": "CP2b",
+      "name": "Centro Paulista de Estudos em Biogás e Bioprodutos",
+      "program": "CCD",
+      "host_institution": "Unicamp",
+      "host_unit": "NIPE",
+      "status": "active",
+      "confidence": "to_verify"
+    },
+    {
+      "id": "cep",
+      "acronym": "CEP",
+      "name": "Centro de Engenharia da Plasticultura",
+      "program": "CPE",
+      "host_institution": "Unicamp",
+      "host_unit": "NIPE",
+      "status": "active",
+      "confidence": "to_verify"
+    },
+    {
+      "id": "cepil",
+      "acronym": "CePIL",
+      "name": "Centro Paulista de Inovação em Iluminação Pública",
+      "program": "CCD",
+      "host_institution": "Unicamp",
+      "host_unit": "NIPE",
+      "status": "active",
+      "confidence": "to_verify"
+    },
+    {
+      "id": "cpplei",
+      "acronym": "CPPLEI",
+      "name": "Centro de planejamento energético integrado (nome oficial e modalidade a confirmar)",
+      "program": "other",
+      "host_institution": "Unicamp",
+      "host_unit": "NIPE",
+      "status": "planned",
+      "confidence": "to_verify"
+    }
+  ],
+  "potential": [
+    {
+      "source": "cep",
+      "target": "cepil",
+      "weight": 0.3,
+      "theme_jaccard": 0.0,
+      "territory_jaccard": 1.0,
+      "partner_jaccard": 0.0,
+      "shared_themes": "",
+      "shared_municipalities": 3509502,
+      "shared_partners": ""
+    },
+    {
+      "source": "cep",
+      "target": "cp2b",
+      "weight": 0.5707,
+      "theme_jaccard": 0.3415,
+      "territory_jaccard": 1.0,
+      "partner_jaccard": 0.5,
+      "shared_themes": "agricultura_sustentavel;economia_circular",
+      "shared_municipalities": 3509502,
+      "shared_partners": "saa"
+    },
+    {
+      "source": "cep",
+      "target": "cpplei",
+      "weight": 0.3,
+      "theme_jaccard": 0.0,
+      "territory_jaccard": 1.0,
+      "partner_jaccard": 0.0,
+      "shared_themes": "",
+      "shared_municipalities": 3509502,
+      "shared_partners": ""
+    },
+    {
+      "source": "cepil",
+      "target": "cp2b",
+      "weight": 0.5071,
+      "theme_jaccard": 0.2143,
+      "territory_jaccard": 1.0,
+      "partner_jaccard": 0.5,
+      "shared_themes": "energia_transicao;politicas_publicas_territorio",
+      "shared_municipalities": 3509502,
+      "shared_partners": "semil"
+    },
+    {
+      "source": "cepil",
+      "target": "cpplei",
+      "weight": 0.6848,
+      "theme_jaccard": 0.3696,
+      "territory_jaccard": 1.0,
+      "partner_jaccard": 1.0,
+      "shared_themes": "eficiencia_energetica;energia_transicao;politicas_publicas_territorio",
+      "shared_municipalities": 3509502,
+      "shared_partners": "semil"
+    },
+    {
+      "source": "cp2b",
+      "target": "cpplei",
+      "weight": 0.5091,
+      "theme_jaccard": 0.2182,
+      "territory_jaccard": 1.0,
+      "partner_jaccard": 0.5,
+      "shared_themes": "energia_transicao;politicas_publicas_territorio",
+      "shared_municipalities": 3509502,
+      "shared_partners": "semil"
+    }
+  ],
+  "real": [],
+  "gap": [
+    {
+      "source": "cepil",
+      "target": "cpplei",
+      "gap_score": 0.6848,
+      "potential_weight": 0.6848,
+      "real_weight": 0.0,
+      "is_priority_gap": true,
+      "shared_themes": "eficiencia_energetica;energia_transicao;politicas_publicas_territorio",
+      "shared_municipalities": 3509502,
+      "shared_partners": "semil"
+    },
+    {
+      "source": "cep",
+      "target": "cp2b",
+      "gap_score": 0.5707,
+      "potential_weight": 0.5707,
+      "real_weight": 0.0,
+      "is_priority_gap": true,
+      "shared_themes": "agricultura_sustentavel;economia_circular",
+      "shared_municipalities": 3509502,
+      "shared_partners": "saa"
+    },
+    {
+      "source": "cp2b",
+      "target": "cpplei",
+      "gap_score": 0.5091,
+      "potential_weight": 0.5091,
+      "real_weight": 0.0,
+      "is_priority_gap": true,
+      "shared_themes": "energia_transicao;politicas_publicas_territorio",
+      "shared_municipalities": 3509502,
+      "shared_partners": "semil"
+    },
+    {
+      "source": "cepil",
+      "target": "cp2b",
+      "gap_score": 0.5071,
+      "potential_weight": 0.5071,
+      "real_weight": 0.0,
+      "is_priority_gap": true,
+      "shared_themes": "energia_transicao;politicas_publicas_territorio",
+      "shared_municipalities": 3509502,
+      "shared_partners": "semil"
+    },
+    {
+      "source": "cep",
+      "target": "cepil",
+      "gap_score": 0.3,
+      "potential_weight": 0.3,
+      "real_weight": 0.0,
+      "is_priority_gap": true,
+      "shared_themes": "",
+      "shared_municipalities": 3509502,
+      "shared_partners": ""
+    },
+    {
+      "source": "cep",
+      "target": "cpplei",
+      "gap_score": 0.3,
+      "potential_weight": 0.3,
+      "real_weight": 0.0,
+      "is_priority_gap": true,
+      "shared_themes": "",
+      "shared_municipalities": 3509502,
+      "shared_partners": ""
+    }
+  ]
+}
