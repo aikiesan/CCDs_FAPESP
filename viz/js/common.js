@@ -65,7 +65,7 @@ export function renderUnverifiedBanner(bannerEl, summary) {
   if (!bannerEl || !summary || !summary.has_unverified_records) return;
   bannerEl.hidden = false;
   bannerEl.textContent =
-    "Conjunto semente inicial (NIPE/Unicamp): registros marcados como \"A verificar\" aguardam confirmação documental na BV FAPESP e nos editais oficiais.";
+    "Inventário em construção: registros marcados como \"A verificar\" ou \"Provável\" aguardam confirmação documental na BV FAPESP, nos editais e nas páginas oficiais dos centros.";
 }
 
 export function escapeHTML(value) {

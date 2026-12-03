@@ -1,26 +1,29 @@
 {
-  "generated_at": "2026-12-03T19:35:13Z",
+  "generated_at": "2026-12-03T22:51:32Z",
   "has_unverified_records": true,
   "counts": {
-    "centers": 4,
-    "public_partners": 2,
-    "public_problems": 4,
-    "themes": 8,
-    "municipalities": 1,
-    "people": 0,
+    "centers": 200,
+    "public_partners": 116,
+    "public_problems": 29,
+    "themes": 596,
+    "municipalities": 21,
+    "people": 5169,
     "outputs": 0,
     "joint_projects": 0,
-    "potential_edges": 6,
-    "real_edges": 0,
-    "gap_edges": 6,
-    "priority_gap_edges": 6
+    "potential_edges": 2383,
+    "real_edges": 761,
+    "gap_edges": 2383,
+    "priority_gap_edges": 135
   },
   "by_program": {
-    "CCD": 2,
-    "CPE": 1,
-    "other": 1
+    "CCD": 115,
+    "CEPID": 46,
+    "CPA": 37,
+    "other": 2
   },
   "by_confidence": {
-    "to_verify": 4
+    "confirmed": 192,
+    "to_verify": 5,
+    "probable": 3
   }
 }

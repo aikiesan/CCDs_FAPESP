@@ -67,6 +67,7 @@ def test_collect_openalex_parses_works_and_writes_manifest(tmp_path: Path) -> No
     ) as mock_client:
         summary = collect_openalex(
             paths=cfg,
+            center_filter="cp2b",
             email="coleta@instituicao.example",
             client=mock_client,
             min_delay_seconds=0.0,
@@ -88,5 +89,6 @@ def test_collect_openalex_parses_works_and_writes_manifest(tmp_path: Path) -> No
     assert links.iloc[0]["link_method"] == "award_id"
 
     manifest = pd.read_csv(tmp_data / "raw" / "MANIFEST.csv", dtype=str).fillna("")
+    manifest = manifest[manifest["path"].str.startswith("openalex/")]
     assert len(manifest) == 1
     assert (tmp_data / "raw" / manifest.iloc[0]["path"]).exists()

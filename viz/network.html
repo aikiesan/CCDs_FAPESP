@@ -40,8 +40,27 @@
           <button type="button" data-mode="real" aria-pressed="false">Real</button>
           <button type="button" data-mode="gap" aria-pressed="false">Lacunas</button>
         </div>
-        <div class="legend-row" id="program-legend" style="margin-bottom: 0"></div>
+        <div class="control-group">
+          <label for="network-focus">Recorte</label>
+          <select id="network-focus">
+            <option value="nipe">Caso NIPE / Unicamp (e vizinhos)</option>
+            <option value="all" selected>Todos os centros conectados</option>
+            <option value="CCD">Somente CCD</option>
+            <option value="CEPID">Somente CEPID</option>
+            <option value="CPA">Somente CPA / CPE</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="network-threshold">Peso mínimo</label>
+          <select id="network-threshold">
+            <option value="0">Todos (&gt; 0)</option>
+            <option value="0.1">≥ 0,10</option>
+            <option value="0.25" selected>≥ 0,25</option>
+            <option value="0.4">≥ 0,40</option>
+          </select>
+        </div>
       </div>
+      <div class="legend-row" id="program-legend"></div>
 
       <div class="figure-layout">
         <div class="figure-panel">

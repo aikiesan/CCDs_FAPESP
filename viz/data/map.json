@@ -6,43 +6,349 @@
       "properties": {
         "ibge_code": "3509502",
         "name": "Campinas",
-        "center_count": 4,
+        "center_count": 38,
         "centers": [
+          {
+            "center_id": "bios",
+            "acronym": "BIOS",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "brainn",
+            "acronym": "BRAINN",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_08371_2",
+            "acronym": "FAPESP 2024/08371-2",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_08934_7",
+            "acronym": "FAPESP 2024/08934-7",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "c_liga",
+            "acronym": "C-Liga",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cacau_360",
+            "acronym": "Cacau 360°",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cancerthera",
+            "acronym": "CANCERTHERA",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cancerthera_2021_10265_8",
+            "acronym": "CancerThera",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cbg",
+            "acronym": "CBG",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cbg_2024_00923_6",
+            "acronym": "CBG",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_biodiversidade_agricola",
+            "acronym": "CCD Biodiversidade Agrícola",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_circula",
+            "acronym": "CCD Circula",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_esporte_paralimpico",
+            "acronym": "CCD Esporte Paralímpico",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_etanol",
+            "acronym": "CCD Etanol",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_resiliencia_agricola",
+            "acronym": "CCD Resiliência Agrícola",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_sb100",
+            "acronym": "CCD-SB100",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_taal",
+            "acronym": "CCD-TAAL",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_taebs",
+            "acronym": "CCD-TAEBS",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cdt",
+            "acronym": "CDT",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cecc",
+            "acronym": "CECC",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cem2p",
+            "acronym": "CeM²P",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cemol",
+            "acronym": "CEMOL",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cemol_2024_00989_7",
+            "acronym": "CEMol",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
           {
             "center_id": "cep",
             "acronym": "CEP",
-            "program": "CPE",
+            "program": "CPA",
             "activity_types": [
-              "dados"
+              "sede"
             ],
-            "confidence": "to_verify"
+            "confidence": "confirmed"
           },
           {
             "center_id": "cepil",
-            "acronym": "CePIL",
+            "acronym": "CePIL/CePISIP",
             "program": "CCD",
             "activity_types": [
-              "dados"
+              "sede"
             ],
-            "confidence": "to_verify"
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cine",
+            "acronym": "CINE",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cmpo",
+            "acronym": "CMPO",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
           },
           {
             "center_id": "cp2b",
             "acronym": "CP2b",
             "program": "CCD",
             "activity_types": [
-              "dados"
+              "sede"
             ],
-            "confidence": "to_verify"
+            "confidence": "confirmed"
           },
           {
             "center_id": "cpplei",
             "acronym": "CPPLEI",
-            "program": "other",
+            "program": "CCD",
             "activity_types": [
-              "dados"
+              "sede"
             ],
-            "confidence": "to_verify"
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpten",
+            "acronym": "CPTEn",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crisquam",
+            "acronym": "CRISQUAM",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crisquam_2024_00998_6",
+            "acronym": "CRISQuaM",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crop",
+            "acronym": "CROP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "epic",
+            "acronym": "EPIC",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "gccrc",
+            "acronym": "GCCRC",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "smartness",
+            "acronym": "SMARTNESS",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
           }
         ],
         "confidence": "confirmed"
@@ -52,6 +358,1396 @@
         "coordinates": [
           -47.0608,
           -22.9056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3506508",
+        "name": "Birigui",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "cistem",
+            "acronym": "CISTEM",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.3432,
+          -21.291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3538709",
+        "name": "Piracicaba",
+        "center_count": 5,
+        "centers": [
+          {
+            "center_id": "bv_2025_20876_5",
+            "acronym": "FAPESP 2025/20876-5",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccarbon",
+            "acronym": "CCARBON",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccarbon_2021_10573_4",
+            "acronym": "CCARBON",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpa_citros",
+            "acronym": "CPA Citros",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "sparcbio",
+            "acronym": "SPARCBio",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.6492,
+          -22.7253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3539301",
+        "name": "Pirassununga",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "cehigera",
+            "acronym": "CEHIGERA",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.4257,
+          -21.996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3540002",
+        "name": "Pompéia",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "bfs",
+            "acronym": "BFS",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.176,
+          -22.107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3543907",
+        "name": "Rio Claro",
+        "center_count": 2,
+        "centers": [
+          {
+            "center_id": "bv_2021_10639_5",
+            "acronym": "FAPESP 2021/10639-5",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cbioclima",
+            "acronym": "CBIOCLIMA",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.5546,
+          -22.3984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3548906",
+        "name": "São Carlos",
+        "center_count": 12,
+        "centers": [
+          {
+            "center_id": "bv_2014_50249_8",
+            "acronym": "FAPESP 2014/50249-8",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_08485_8",
+            "acronym": "FAPESP 2024/08485-8",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_shqv",
+            "acronym": "CCD-SHQV",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cdii",
+            "acronym": "CDII",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cdmf",
+            "acronym": "CDMF",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cemeai",
+            "acronym": "CeMEAI",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cepiv",
+            "acronym": "CEPIV",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cepof",
+            "acronym": "CEPOF",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cibfar",
+            "acronym": "CIBFar",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cine_2017_11631_2",
+            "acronym": "CINE",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "iara",
+            "acronym": "IARA",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "integrasanca",
+            "acronym": "IntegraSanca",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.8911,
+          -22.0175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3550308",
+        "name": "São Paulo",
+        "center_count": 74,
+        "centers": [
+          {
+            "center_id": "aquaintegra",
+            "acronym": "AQUAINTEGRA",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "aro_hcfmusp",
+            "acronym": "ARO-HCFMUSP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "biota_sintese",
+            "acronym": "BIOTA Síntese",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2013_07699_0",
+            "acronym": "FAPESP 2013/07699-0",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2013_07923_7",
+            "acronym": "FAPESP 2013/07923-7",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2013_07937_8",
+            "acronym": "FAPESP 2013/07937-8",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2014_50282_5",
+            "acronym": "FAPESP 2014/50282-5",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2017_11937_4",
+            "acronym": "FAPESP 2017/11937-4",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2021_10577_0",
+            "acronym": "FAPESP 2021/10577-0",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2021_10599_3",
+            "acronym": "FAPESP 2021/10599-3",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2022_14558_2",
+            "acronym": "FAPESP 2022/14558-2",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2022_14561_3",
+            "acronym": "FAPESP 2022/14561-3",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_00949_5",
+            "acronym": "FAPESP 2024/00949-5",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_21006_1",
+            "acronym": "FAPESP 2024/21006-1",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2025_28129_4",
+            "acronym": "FAPESP 2025/28129-4",
+            "program": "other",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "c4ai",
+            "acronym": "C4AI",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccas_fgv",
+            "acronym": "CCAS-FGV",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_captura_de_co2",
+            "acronym": "CCD Captura de CO2",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_carbono_neutro",
+            "acronym": "CCD Carbono Neutro",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_cidades_resilientes",
+            "acronym": "CCD Cidades Resilientes",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_conhecimento_ao_vivo",
+            "acronym": "CCD Conhecimento ao Vivo",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_crescimento_urbano",
+            "acronym": "CCD Crescimento Urbano",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_cuidados_paliativos",
+            "acronym": "CCD Cuidados Paliativos",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_educacao_basica",
+            "acronym": "CCD Educação Básica",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_ercf",
+            "acronym": "CCD-ERCF",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_iamai",
+            "acronym": "CCD IAMAI",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_infraestrutura_rodoviaria",
+            "acronym": "CCD Infraestrutura Rodoviária",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_manejo_de_pragas",
+            "acronym": "CCD Manejo de Pragas",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_politicas_educacionais",
+            "acronym": "CCD Políticas Educacionais",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_radioligantes_psma",
+            "acronym": "CCD Radioligantes PSMA",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_sanidade_animal",
+            "acronym": "CCD Sanidade Animal",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_sanidade_na_piscicultura",
+            "acronym": "CCD Sanidade na Piscicultura",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_saude_mental_musica",
+            "acronym": "CCD Saúde Mental Música",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_seguranca_hidrica_e_alimentar",
+            "acronym": "CCD Segurança Hídrica e Alimentar",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_xenotransplante",
+            "acronym": "CCD Xenotransplante",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccdep",
+            "acronym": "CCDEP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cegh_cel",
+            "acronym": "CEGH-CEL",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cem",
+            "acronym": "CEM",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cenas_abertas",
+            "acronym": "Cenas Abertas",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "centd",
+            "acronym": "CENTD",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cepa",
+            "acronym": "CEPA",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cepi_raiva",
+            "acronym": "CePI-Raiva",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cerdi",
+            "acronym": "CeRDI",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cetics",
+            "acronym": "CeTICS",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cevivas",
+            "acronym": "CeVIVAS",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cia_gp",
+            "acronym": "CIA-GP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ciatec",
+            "acronym": "CIATec",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cid_sp_emergencias",
+            "acronym": "CID-SP Emergências",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cirue",
+            "acronym": "CIRUE",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cism",
+            "acronym": "CISM",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cistem",
+            "acronym": "CISTEM",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cmepp",
+            "acronym": "CMEPP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpapi",
+            "acronym": "CPAPI",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpodv",
+            "acronym": "CPODV",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crio",
+            "acronym": "CRIO",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ctaie",
+            "acronym": "CTAIE",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "dats",
+            "acronym": "DATS",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "fgv_cidades",
+            "acronym": "FGV Cidades",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "forc",
+            "acronym": "FoRC",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "gda_zika",
+            "acronym": "GDA-Zika",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "hidrosis",
+            "acronym": "HIDROSIS",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ia4gov",
+            "acronym": "IA4GOV",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "iasmin",
+            "acronym": "IASMIN",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "inovahc",
+            "acronym": "InovaHC",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "mam",
+            "acronym": "MAM",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "otic",
+            "acronym": "OTIC",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pescado_para_saude",
+            "acronym": "Pescado para Saúde",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pites",
+            "acronym": "PITES",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "prointe_sp",
+            "acronym": "PROINTE-SP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "rcgi",
+            "acronym": "RCGI",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "saneaclima",
+            "acronym": "SANEACLIMA",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "tecvida",
+            "acronym": "Tecvida",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "usp",
+            "acronym": "USP",
+            "program": "other",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.6333,
+          -23.5505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3555000",
+        "name": "Tupã",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "bfs",
+            "acronym": "BFS",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.5191,
+          -21.9335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3546702",
+        "name": "Santa Gertrudes",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "ccd_resiliencia_urbana",
+            "acronym": "CCD Resiliência Urbana",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.53,
+          -22.457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3547809",
+        "name": "Santo André",
+        "center_count": 2,
+        "centers": [
+          {
+            "center_id": "bv_2022_12259_8",
+            "acronym": "FAPESP 2022/12259-8",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cirue",
+            "acronym": "CIRUE",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.5317,
+          -23.6564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3507506",
+        "name": "Botucatu",
+        "center_count": 2,
+        "centers": [
+          {
+            "center_id": "ccd_biofarmacos",
+            "acronym": "CCD Biofármacos",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cempas",
+            "acronym": "CEMPAS",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.445,
+          -22.8858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3543402",
+        "name": "Ribeirão Preto",
+        "center_count": 4,
+        "centers": [
+          {
+            "center_id": "cemepi_pge",
+            "acronym": "CeMEPI-PGE",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpdi",
+            "acronym": "CPDI",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ctc",
+            "acronym": "CTC",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "nutera",
+            "acronym": "Nutera",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.8103,
+          -21.1775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3552205",
+        "name": "Sorocaba",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "ccd_his_sp",
+            "acronym": "CCD HIS SP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.4581,
+          -23.5017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3506003",
+        "name": "Bauru",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "cmdta",
+            "acronym": "CMDTA",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.0606,
+          -22.3147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3533403",
+        "name": "Nova Odessa",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "neutropec",
+            "acronym": "NeuTroPec",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.296,
+          -22.778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3508009",
+        "name": "Buri",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "ccd_ema",
+            "acronym": "CCD-EMA",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.5958,
+          -23.7977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3549904",
+        "name": "São José dos Campos",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "flymov",
+            "acronym": "Flymov",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.8872,
+          -23.1791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3526902",
+        "name": "Limeira",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "ceuci",
+            "acronym": "CEUCI",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.41,
+          -22.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3524303",
+        "name": "Jaboticabal",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "cepenfito",
+            "acronym": "Cepenfito",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.31,
+          -21.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3548807",
+        "name": "São Caetano do Sul",
+        "center_count": 1,
+        "centers": [
+          {
+            "center_id": "bv_2013_50238_3",
+            "acronym": "FAPESP 2013/50238-3",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.5721,
+          -23.6064
         ]
       }
     }

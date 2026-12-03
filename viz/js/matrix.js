@@ -10,6 +10,7 @@ const ROLE_COLORS = {
   demandante: "#D55E00",
   "co-financiador": "#0072B2",
   parceiro: "#009E73",
+  "a classificar": "#999999",
 };
 
 function renderLegend() {

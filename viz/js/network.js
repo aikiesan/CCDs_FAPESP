@@ -14,19 +14,23 @@ const SYMBOL_MAP = {
   diamond: d3.symbolDiamond,
 };
 
+const NIPE_IDS = new Set(["cp2b", "cep", "cepil", "cpplei", "cpten"]);
+
 let currentMode = "potential";
+let currentFocus = "all";
+let currentThreshold = 0.25;
 let networkData = null;
 
-function setModeCaption(mode, edges) {
+function setModeCaption(mode, nodes, edges) {
   const el = document.getElementById("network-caption");
   if (!el) return;
   if (mode === "potential") {
-    el.textContent = `${edges.length} conexões potenciais (temas, territórios e parceiros)`;
+    el.textContent = `${nodes.length} centros · ${edges.length} conexões potenciais visíveis`;
   } else if (mode === "real") {
-    el.textContent = `${edges.length} conexões reais registradas (coautorias, pessoas ou projetos)`;
+    el.textContent = `${nodes.length} centros · ${edges.length} conexões reais observadas`;
   } else {
     const priority = edges.filter((e) => String(e.is_priority_gap).toLowerCase() === "true").length;
-    el.textContent = `${edges.length} pares com lacuna (${priority} prioritários destacados em laranja)`;
+    el.textContent = `${nodes.length} centros · ${edges.length} pares com lacuna (${priority} prioritários)`;
   }
 }
 
@@ -68,25 +72,80 @@ function showNodeDetail(node) {
   `;
 }
 
-function renderGraph(mode) {
+function filterGraph(mode, focus, threshold) {
+  const allNodes = networkData.nodes || [];
+  const nodeById = new Map(allNodes.map((n) => [n.id, n]));
+  const rawEdges = networkData[mode] || [];
+  const scoreKey = mode === "gap" ? "gap_score" : "weight";
+
+  const effectiveThreshold = mode === "real" ? Math.min(threshold, 0.25) : threshold;
+
+  let filteredEdges = rawEdges.filter((e) => Number(e[scoreKey]) >= effectiveThreshold);
+
+  if (focus === "nipe") {
+    filteredEdges = filteredEdges.filter((e) => NIPE_IDS.has(e.source) || NIPE_IDS.has(e.target));
+    const involvedIds = new Set(NIPE_IDS);
+    for (const e of filteredEdges) {
+      involvedIds.add(e.source);
+      involvedIds.add(e.target);
+    }
+    const nodes = allNodes.filter((n) => involvedIds.has(n.id)).map((n) => ({ ...n }));
+    return { nodes, edges: filteredEdges.map((e) => ({ ...e })) };
+  }
+
+  if (focus !== "all") {
+    const allowedPrograms = focus === "CPA" ? new Set(["CPA", "CPE"]) : new Set([focus]);
+    filteredEdges = filteredEdges.filter((e) => {
+      const s = nodeById.get(e.source);
+      const t = nodeById.get(e.target);
+      return s && t && allowedPrograms.has(s.program) && allowedPrograms.has(t.program);
+    });
+  }
+
+  // Limita para manter a simulação interativa no navegador
+  if (filteredEdges.length > 350) {
+    filteredEdges = [...filteredEdges]
+      .sort((a, b) => Number(b[scoreKey]) - Number(a[scoreKey]))
+      .slice(0, 350);
+  }
+
+  const connectedIds = new Set();
+  for (const e of filteredEdges) {
+    connectedIds.add(e.source);
+    connectedIds.add(e.target);
+  }
+
+  const nodes = allNodes
+    .filter((n) => (connectedIds.size > 0 ? connectedIds.has(n.id) : true))
+    .map((n) => ({ ...n }));
+
+  return { nodes, edges: filteredEdges.map((e) => ({ ...e })) };
+}
+
+function renderGraph() {
   const container = document.getElementById("network-chart");
   container.innerHTML = "";
 
-  const nodes = (networkData.nodes || []).map((n) => ({ ...n }));
-  const rawEdges = networkData[mode] || [];
-  const edges = rawEdges.map((e) => ({ ...e }));
+  const { nodes, edges } = filterGraph(currentMode, currentFocus, currentThreshold);
+  setModeCaption(currentMode, nodes, edges);
 
-  setModeCaption(mode, edges);
-
-  const width = 680;
-  const height = 430;
+  const width = 720;
+  const height = 460;
   const svg = d3
     .select(container)
     .append("svg")
     .attr("viewBox", `0 0 ${width} ${height}`)
     .attr("width", "100%");
 
-  if (mode === "real" && edges.length === 0) {
+  const zoomLayer = svg.append("g");
+  svg.call(
+    d3
+      .zoom()
+      .scaleExtent([0.4, 4])
+      .on("zoom", (event) => zoomLayer.attr("transform", event.transform))
+  );
+
+  if (edges.length === 0) {
     svg
       .append("text")
       .attr("x", width / 2)
@@ -94,7 +153,7 @@ function renderGraph(mode) {
       .attr("text-anchor", "middle")
       .attr("font-size", 14)
       .attr("fill", "#5a5a56")
-      .text("Nenhuma colaboração real registrada ainda (colete publicações ou pessoas).");
+      .text("Nenhuma aresta para o recorte e limiar selecionados.");
   }
 
   const sim = d3
@@ -104,35 +163,35 @@ function renderGraph(mode) {
       d3
         .forceLink(edges)
         .id((d) => d.id)
-        .distance(170)
+        .distance(nodes.length > 30 ? 95 : 150)
     )
-    .force("charge", d3.forceManyBody().strength(-420))
-    .force("center", d3.forceCenter(width / 2, height / 2 + 12));
+    .force("charge", d3.forceManyBody().strength(nodes.length > 30 ? -180 : -360))
+    .force("center", d3.forceCenter(width / 2, height / 2));
 
-  const link = svg
+  const link = zoomLayer
     .append("g")
     .selectAll("line")
     .data(edges)
     .join("line")
     .attr("stroke", (d) => {
-      if (mode === "gap") {
+      if (currentMode === "gap") {
         return String(d.is_priority_gap).toLowerCase() === "true" ? "#D55E00" : "#b8b6ae";
       }
-      if (mode === "real") return "#009E73";
+      if (currentMode === "real") return "#009E73";
       return "#0072B2";
     })
     .attr("stroke-dasharray", (d) =>
-      mode === "gap" && String(d.is_priority_gap).toLowerCase() === "true" ? "6 4" : null
+      currentMode === "gap" && String(d.is_priority_gap).toLowerCase() === "true" ? "5 3" : null
     )
     .attr("stroke-width", (d) => {
-      const val = Number(mode === "gap" ? d.gap_score : d.weight) || 0.1;
-      return Math.max(1.5, val * 8);
+      const val = Number(currentMode === "gap" ? d.gap_score : d.weight) || 0.1;
+      return Math.max(1.2, Math.min(6, val * 7));
     })
-    .attr("stroke-opacity", 0.78)
+    .attr("stroke-opacity", 0.68)
     .style("cursor", "pointer")
-    .on("click", (_, d) => showEdgeDetail(d, mode));
+    .on("click", (_, d) => showEdgeDetail(d, currentMode));
 
-  const node = svg
+  const node = zoomLayer
     .append("g")
     .selectAll("g")
     .data(nodes)
@@ -162,18 +221,19 @@ function renderGraph(mode) {
     .append("path")
     .attr("d", (d) => {
       const style = getProgramStyle(d.program);
-      return d3.symbol().type(SYMBOL_MAP[style.shape] || d3.symbolCircle).size(340)();
+      const size = NIPE_IDS.has(d.id) ? 320 : nodes.length > 40 ? 150 : 260;
+      return d3.symbol().type(SYMBOL_MAP[style.shape] || d3.symbolCircle).size(size)();
     })
     .attr("fill", (d) => getProgramStyle(d.program).color)
-    .attr("stroke", "#ffffff")
-    .attr("stroke-width", 2);
+    .attr("stroke", (d) => (NIPE_IDS.has(d.id) ? "#1a1a1a" : "#ffffff"))
+    .attr("stroke-width", (d) => (NIPE_IDS.has(d.id) ? 2 : 1.5));
 
   node
     .append("text")
-    .attr("x", 16)
-    .attr("y", 5)
-    .attr("font-size", 14)
-    .attr("font-weight", 700)
+    .attr("x", 12)
+    .attr("y", 4)
+    .attr("font-size", nodes.length > 40 ? 11 : 13)
+    .attr("font-weight", (d) => (NIPE_IDS.has(d.id) ? 700 : 500))
     .attr("fill", "#1a1a1a")
     .text((d) => d.acronym);
 
@@ -202,11 +262,21 @@ async function init() {
       document.querySelectorAll(".segmented button").forEach((b) => {
         b.setAttribute("aria-pressed", String(b === btn));
       });
-      renderGraph(currentMode);
+      renderGraph();
     });
   });
 
-  renderGraph(currentMode);
+  document.getElementById("network-focus").addEventListener("change", (e) => {
+    currentFocus = e.target.value;
+    renderGraph();
+  });
+
+  document.getElementById("network-threshold").addEventListener("change", (e) => {
+    currentThreshold = Number(e.target.value);
+    renderGraph();
+  });
+
+  renderGraph();
 }
 
 init().catch((err) => {

@@ -37,7 +37,7 @@ CCDs_FAPESP/
 
 ## Modelo de dados e governança
 
-- **Fonte da verdade**: [`data/datapackage.json`](data/datapackage.json) descreve todas as 15 tabelas em `data/tables/`, seus tipos, chaves primárias, chaves estrangeiras e domínios controlados.
+- **Fonte da verdade**: [`data/datapackage.json`](data/datapackage.json) descreve todas as 16 tabelas em `data/tables/`, seus tipos, chaves primárias, chaves estrangeiras e domínios controlados.
 - **Rastreabilidade obrigatória**: toda linha de dados referencia um `source_id` válido em `sources.csv` e declara um nível de confiança (`confirmed`, `probable` ou `to_verify`).
 - **Dados públicos e privacidade**: apenas informações profissionais e já públicas sobre pesquisadores (nome, ORCID, Lattes, papel no centro). Sem e-mails pessoais, telefones ou CPF. O e-mail para o *polite pool* do OpenAlex deve ser fornecido pela variável de ambiente `OPENALEX_EMAIL`.
 - **Dados brutos (`data/raw/`)**: mantidos fora do controle de versão; apenas `data/raw/MANIFEST.csv` (URL, data de coleta, SHA-256 e caminho local) é versionado.
@@ -50,13 +50,21 @@ Requer Python `>=3.11` e [`uv`](https://docs.astral.sh/uv/).
 # 1. Instalar dependências
 uv sync
 
-# 2. Validar o datapackage, gerar data/nexus.duckdb, data/nexus.gpkg e viz/data/*.json
+# 2. (Opcional) Reimportar o lote de deep research de research/ para data/tables/
+uv run nexus import deep-research
+
+# 3. (Opcional) Reimportar o inventário oficial dos 115 CCDs de ccd.fapesp.br
+#    Requer a página salva em data/raw/ccd_portal/ccd_portal_AAAA-MM-DD.html
+#    (e, para o MANIFEST, ccd_sobre_AAAA-MM-DD.html); ver ADR 0004.
+uv run nexus import ccd-portal
+
+# 4. Validar o datapackage, gerar data/nexus.duckdb, data/nexus.gpkg e viz/data/*.json
 uv run nexus build
 
-# 3. Calcular rede potencial, rede real e lacunas (gera data/derived/*.csv e atualiza viz/data/)
+# 5. Calcular rede potencial, rede real e lacunas (gera data/derived/*.csv e atualiza viz/data/)
 uv run nexus networks
 
-# 4. Coletar publicações via OpenAlex (polite pool via variável de ambiente)
+# 6. Coletar publicações via OpenAlex (polite pool via variável de ambiente)
 # PowerShell: $env:OPENALEX_EMAIL="seu.email@instituicao.br"
 # Bash: export OPENALEX_EMAIL="seu.email@instituicao.br"
 uv run nexus collect openalex

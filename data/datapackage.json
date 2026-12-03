@@ -52,6 +52,17 @@
           { "name": "start_date", "type": "date" },
           { "name": "end_date", "type": "date" },
           {
+            "name": "start_year",
+            "type": "integer",
+            "description": "Ano de início; quando a data contratual não foi localizada, ano da chamada ou seleção."
+          },
+          { "name": "end_year", "type": "integer" },
+          {
+            "name": "call_year",
+            "type": "integer",
+            "description": "Ano da chamada CCD que selecionou o centro (portal ccd.fapesp.br); vazio para outros programas."
+          },
+          {
             "name": "status",
             "type": "string",
             "constraints": { "enum": ["active", "ended", "planned", "unknown"] }
@@ -60,6 +71,11 @@
           { "name": "url", "type": "string", "format": "uri" },
           { "name": "coordinator", "type": "string" },
           { "name": "summary", "type": "string" },
+          {
+            "name": "territorial_scope",
+            "type": "string",
+            "description": "Escopo territorial declarado em texto livre (estado, região, bacia); municípios identificáveis vão para center_territories."
+          },
           { "name": "source_id", "type": "string", "constraints": { "required": true } },
           {
             "name": "confidence",
@@ -92,13 +108,33 @@
             "type": "string",
             "constraints": {
               "required": true,
-              "enum": ["secretaria", "agência", "autarquia", "prefeitura", "empresa", "outro"]
+              "enum": [
+                "secretaria",
+                "ministério",
+                "agência",
+                "autarquia",
+                "fundação",
+                "instituto de pesquisa",
+                "universidade",
+                "prefeitura",
+                "empresa",
+                "organização da sociedade civil",
+                "outro"
+              ]
             }
           },
           {
             "name": "level",
             "type": "string",
-            "constraints": { "required": true, "enum": ["estadual", "municipal", "federal"] }
+            "constraints": {
+              "required": true,
+              "enum": ["estadual", "municipal", "federal", "privado", "sociedade civil"]
+            }
+          },
+          {
+            "name": "parent_id",
+            "type": "string",
+            "description": "Órgão a que o parceiro é vinculado (ex.: IAC → SAA); referência a public_partners.partner_id."
           },
           { "name": "current_name", "type": "string" },
           { "name": "former_names", "type": "string" },
@@ -114,7 +150,8 @@
           {
             "fields": ["source_id"],
             "reference": { "resource": "sources", "fields": ["source_id"] }
-          }
+          },
+          { "fields": ["parent_id"], "reference": { "resource": "", "fields": ["partner_id"] } }
         ]
       }
     },
@@ -131,7 +168,10 @@
           {
             "name": "role",
             "type": "string",
-            "constraints": { "required": true, "enum": ["demandante", "co-financiador", "parceiro"] }
+            "constraints": {
+              "required": true,
+              "enum": ["demandante", "co-financiador", "parceiro", "a classificar"]
+            }
           },
           { "name": "evidence", "type": "string" },
           { "name": "source_id", "type": "string", "constraints": { "required": true } },
@@ -259,7 +299,11 @@
         "fields": [
           { "name": "center_id", "type": "string", "constraints": { "required": true } },
           { "name": "theme_id", "type": "string", "constraints": { "required": true } },
-          { "name": "weight", "type": "number", "constraints": { "required": true, "minimum": 0, "maximum": 1 } },
+          {
+            "name": "weight",
+            "type": "number",
+            "constraints": { "required": true, "minimum": 0, "maximum": 1 }
+          },
           { "name": "source_id", "type": "string", "constraints": { "required": true } },
           {
             "name": "confidence",
@@ -273,10 +317,7 @@
             "fields": ["center_id"],
             "reference": { "resource": "centers", "fields": ["center_id"] }
           },
-          {
-            "fields": ["theme_id"],
-            "reference": { "resource": "themes", "fields": ["theme_id"] }
-          },
+          { "fields": ["theme_id"], "reference": { "resource": "themes", "fields": ["theme_id"] } },
           {
             "fields": ["source_id"],
             "reference": { "resource": "sources", "fields": ["source_id"] }
@@ -292,7 +333,11 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "ibge_code", "type": "string", "constraints": { "required": true, "pattern": "^[0-9]{7}$" } },
+          {
+            "name": "ibge_code",
+            "type": "string",
+            "constraints": { "required": true, "pattern": "^[0-9]{7}$" }
+          },
           { "name": "name", "type": "string", "constraints": { "required": true } },
           { "name": "source_id", "type": "string", "constraints": { "required": true } },
           {
@@ -319,11 +364,18 @@
       "schema": {
         "fields": [
           { "name": "center_id", "type": "string", "constraints": { "required": true } },
-          { "name": "ibge_code", "type": "string", "constraints": { "required": true, "pattern": "^[0-9]{7}$" } },
+          {
+            "name": "ibge_code",
+            "type": "string",
+            "constraints": { "required": true, "pattern": "^[0-9]{7}$" }
+          },
           {
             "name": "activity_type",
             "type": "string",
-            "constraints": { "required": true, "enum": ["campo", "piloto", "parceria", "dados"] }
+            "constraints": {
+              "required": true,
+              "enum": ["campo", "piloto", "parceria", "dados", "sede"]
+            }
           },
           { "name": "evidence", "type": "string" },
           { "name": "source_id", "type": "string", "constraints": { "required": true } },
@@ -508,6 +560,36 @@
           }
         ],
         "primaryKey": ["project_id"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "references",
+      "path": "tables/references.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "ref_id", "type": "string", "constraints": { "required": true } },
+          { "name": "author_year", "type": "string", "constraints": { "required": true } },
+          { "name": "citation_abnt", "type": "string", "constraints": { "required": true } },
+          { "name": "doi", "type": "string" },
+          { "name": "url", "type": "string", "format": "uri" },
+          { "name": "theme", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["ref_id"],
         "foreignKeys": [
           {
             "fields": ["source_id"],

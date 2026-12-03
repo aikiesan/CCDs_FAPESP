@@ -179,8 +179,25 @@ def export_all(paths: Paths | None = None) -> dict[str, Path]:
             }
         )
 
+    linked_cids = (
+        set(center_partners_df["center_id"].tolist()) if not center_partners_df.empty else set()
+    )
+    linked_pids = (
+        set(center_partners_df["partner_id"].tolist()) if not center_partners_df.empty else set()
+    )
+    matrix_partners_df = (
+        partners_df[partners_df["partner_id"].isin(linked_pids)]
+        if not partners_df.empty
+        else partners_df
+    )
+    matrix_centers_df = (
+        centers_df[centers_df["center_id"].isin(linked_cids)]
+        if not centers_df.empty
+        else centers_df
+    )
+
     matrix_payload = {
-        "partners": partners_df.to_dict("records"),
+        "partners": matrix_partners_df.to_dict("records"),
         "centers": [
             {
                 "center_id": r["center_id"],
@@ -190,16 +207,38 @@ def export_all(paths: Paths | None = None) -> dict[str, Path]:
                 "host_unit": r["host_unit"],
                 "confidence": r["confidence"],
             }
-            for _, r in centers_df.iterrows()
+            for _, r in matrix_centers_df.iterrows()
         ],
         "problems": problems_df.to_dict("records"),
         "cells": matrix_cells,
     }
 
-    # 3. network.json
+    # 3. network.json (mantém todas as arestas reais e filtra ruído mínimo em potencial/lacunas)
     edges_pot = _read_derived(cfg.derived_dir / "edges_potential.csv")
     edges_real = _read_derived(cfg.derived_dir / "edges_real.csv")
     edges_gap = _read_derived(cfg.derived_dir / "edges_gap.csv")
+
+    nipe_ids = {"cp2b", "cep", "cepil", "cpplei", "cpten"}
+
+    def _trim_edges(
+        df: pd.DataFrame,
+        score_col: str,
+        min_score: float = 0.05,
+        limit: int = 1500,
+    ) -> list[dict[str, Any]]:
+        if df.empty or score_col not in df.columns:
+            return []
+        work = df.copy()
+        work["_score"] = pd.to_numeric(work[score_col], errors="coerce").fillna(0.0)
+        is_nipe = work["source"].isin(nipe_ids) | work["target"].isin(nipe_ids)
+        filtered = work[(work["_score"] >= min_score) | is_nipe].sort_values(
+            "_score", ascending=False
+        )
+        if len(filtered) > limit:
+            top = filtered.head(limit)
+            nipe_extra = filtered[is_nipe]
+            filtered = pd.concat([top, nipe_extra]).drop_duplicates(subset=["source", "target"])
+        return filtered.drop(columns=["_score"]).to_dict("records")
 
     nodes_payload = [
         {
@@ -216,9 +255,9 @@ def export_all(paths: Paths | None = None) -> dict[str, Path]:
     ]
     network_payload = {
         "nodes": nodes_payload,
-        "potential": edges_pot.to_dict("records") if not edges_pot.empty else [],
+        "potential": _trim_edges(edges_pot, "weight"),
         "real": edges_real.to_dict("records") if not edges_real.empty else [],
-        "gap": edges_gap.to_dict("records") if not edges_gap.empty else [],
+        "gap": _trim_edges(edges_gap, "gap_score"),
     }
 
     # 4. map.json (GeoJSON WGS84)

@@ -3,3 +3,28 @@ prob_residuos_biogas,Aproveitamento energético de resíduos e cadeia de biogás
 prob_plasticultura_circular,Uso sustentável e logística reversa de plásticos na agricultura,Agropecuária e Economia Circular,12;15,,src_taxonomia_inicial,to_verify
 prob_iluminacao_publica,Eficiência energética e modernização da iluminação pública municipal,Infraestrutura Urbana e Energia,7;11,,src_taxonomia_inicial,to_verify
 prob_planejamento_energetico,Planejamento energético integrado e descarbonização estadual,Planejamento Energético e Clima,7;13,,src_taxonomia_inicial,to_verify
+prob_desenvolvimento_de_vacinas_e_anticorpos_monoclon,Desenvolvimento de vacinas e anticorpos monoclonais,,,,src_ccd_portal,confirmed
+prob_uso_de_dados_e_ia_para_seguranca_publica,Uso de dados e IA para segurança pública,,,,src_ccd_portal,confirmed
+prob_doencas_produtividade_e_sustentabilidade_agricol,"Doenças, produtividade e sustentabilidade agrícola",,,,src_ccd_portal,confirmed
+prob_politicas_socioambientais_agricultura_sustentave,"Políticas socioambientais, agricultura sustentável e restauração",,,,src_ccd_portal,confirmed
+prob_inclusao_digital_e_produtividade_sustentavel,Inclusão digital e produtividade sustentável,,,,src_ccd_portal,confirmed
+prob_restauracao_e_metas_climaticas_biodiversidade,Restauração e metas climáticas/biodiversidade,,,,src_ccd_portal,confirmed
+prob_gestao_publica_de_energia_e_transicao_energetica,Gestão pública de energia e transição energética,,,,src_ccd_portal,confirmed
+prob_avaliacao_de_politicas_sobre_cenas_abertas_de_us,Avaliação de políticas sobre cenas abertas de uso de drogas,,,,src_ccd_portal,confirmed
+prob_revalorizacao_do_transporte_hidroviario,Revalorização do transporte hidroviário,,,,src_ccd_portal,confirmed
+prob_transicao_energetica_municipal_e_resiliencia_cli,Transição energética municipal e resiliência climática,,,,src_ccd_portal,confirmed
+prob_deficiencia_de_selenio_e_doencas_cronicas,Deficiência de selênio e doenças crônicas,,,,src_ccd_portal,confirmed
+prob_contaminacao_de_agua_esgoto_e_vigilancia,Contaminação de água/esgoto e vigilância,,,,src_ccd_portal,confirmed
+prob_gestao_de_recursos_hidricos_e_ambientais,Gestão de recursos hídricos e ambientais,,,,src_ccd_portal,confirmed
+prob_efluentes_da_aquicultura_e_biofertilizantes,Efluentes da aquicultura e biofertilizantes,,,,src_ccd_portal,confirmed
+prob_monitoramento_e_decisao_para_desastres,Monitoramento e decisão para desastres,,,,src_ccd_portal,confirmed
+prob_gestao_intergovernamental_e_educacao_publica,Gestão intergovernamental e educação pública,,,,src_ccd_portal,confirmed
+prob_arboviroses,Arboviroses,,,,src_ccd_portal,confirmed
+prob_envelhecimento_saudavel,Envelhecimento saudável,,,,src_ccd_portal,confirmed
+prob_descarbonizacao_do_transporte_rodoviario,Descarbonização do transporte rodoviário,,,,src_ccd_portal,confirmed
+prob_sustentabilidade_de_bovinos,Sustentabilidade de bovinos,,,,src_ccd_portal,confirmed
+prob_gestao_do_sus,Gestão do SUS,,,,src_ccd_portal,confirmed
+prob_cuidado_de_pessoas_com_demencia,Cuidado de pessoas com demência,,,,src_ccd_portal,confirmed
+prob_inclusao_educacional_e_laboral,Inclusão educacional e laboral,,,,src_ccd_portal,confirmed
+prob_funcionalidade_e_reabilitacao,Funcionalidade e reabilitação,,,,src_ccd_portal,confirmed
+prob_doencas_infecciosas,Doenças infecciosas,,,,src_ccd_portal,confirmed

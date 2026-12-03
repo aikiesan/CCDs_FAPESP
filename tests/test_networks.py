@@ -18,13 +18,15 @@ def test_jaccard_helpers() -> None:
     assert weighted_jaccard({}, {}) == 0.0
 
 
-def test_seed_networks_have_potential_and_zero_real() -> None:
+def test_repo_networks_are_consistent() -> None:
     paths = Paths.from_root()
     tables = compute_networks(paths=paths, refresh_exports=False)
     assert not tables["edges_potential"].empty
-    assert tables["edges_real"].empty
+    assert not tables["edges_real"].empty
     assert not tables["edges_gap"].empty
-    assert (tables["edges_gap"]["real_weight"] == 0.0).all()
+    assert (
+        tables["edges_gap"]["gap_score"] <= tables["edges_gap"]["potential_weight"] + 1e-9
+    ).all()
 
 
 def test_real_collaboration_reduces_gap_score(tmp_path: Path) -> None:
@@ -34,6 +36,11 @@ def test_real_collaboration_reduces_gap_score(tmp_path: Path) -> None:
     shutil.copy2(src_data / "datapackage.json", tmp_data / "datapackage.json")
     (tmp_data / "raw").mkdir(parents=True, exist_ok=True)
     shutil.copy2(src_data / "raw" / "MANIFEST.csv", tmp_data / "raw" / "MANIFEST.csv")
+
+    # Isola a camada real para testar exatamente o efeito de 1 publicação conjunta
+    for name in ["center_people", "output_centers", "joint_projects"]:
+        df = pd.read_csv(tmp_data / "tables" / f"{name}.csv", dtype=str)
+        df.iloc[0:0].to_csv(tmp_data / "tables" / f"{name}.csv", index=False)
 
     pd.DataFrame(
         [
