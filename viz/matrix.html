@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CCDs_FAPESP — Matriz Secretaria × Centro</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-title">CCDs_FAPESP</span>
+          <span class="brand-sub">Centros FAPESP e recortes setoriais</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="index.html">Painel</a>
+          <a href="matrix.html" aria-current="page">Matriz</a>
+          <a href="network.html">Redes</a>
+          <a href="map.html">Mapa</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-intro">
+        <h1>Matriz secretaria × centro × problema público</h1>
+        <p>
+          Cada célula mostra o papel do órgão público estadual junto ao centro. Passe o cursor ou
+          clique em uma célula para inspecionar o problema público atacado e a evidência registrada.
+        </p>
+      </section>
+
+      <div id="seed-banner" class="notice-banner" hidden></div>
+
+      <div class="legend-row" id="matrix-legend"></div>
+
+      <div class="figure-layout">
+        <div class="figure-panel">
+          <div id="matrix-chart"></div>
+        </div>
+        <aside class="detail-panel" id="matrix-detail">
+          <h2>Detalhe do vínculo</h2>
+          <p class="detail-meta">Selecione uma célula preenchida na matriz para ver o problema público e a evidência.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Repositório CCDs_FAPESP — Camada 1: Recorte setorial</span>
+      <span>Cores por papel do órgão público</span>
+    </footer>
+
+    <script type="module" src="js/matrix.js"></script>
+  </body>
+</html>

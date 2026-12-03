@@ -1,0 +1,85 @@
+"""Configurações centrais de caminhos, pesos de rede e coordenadas de referência."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from pathlib import Path
+
+
+def find_repo_root(start: Path | None = None) -> Path:
+    """Localiza a raiz do repositório a partir de `data/datapackage.json` ou `pyproject.toml`."""
+    origin = (start or Path(__file__).resolve()).resolve()
+    for candidate in [origin, *origin.parents]:
+        if (candidate / "data" / "datapackage.json").exists():
+            return candidate
+        if (candidate / "pyproject.toml").exists():
+            return candidate
+    return Path.cwd()
+
+
+@dataclass(frozen=True)
+class Paths:
+    """Caminhos padrão derivados da raiz do repositório."""
+
+    root: Path
+    data_dir: Path
+    tables_dir: Path
+    raw_dir: Path
+    manifest_path: Path
+    derived_dir: Path
+    reference_dir: Path
+    datapackage_path: Path
+    duckdb_path: Path
+    gpkg_path: Path
+    viz_dir: Path
+    viz_data_dir: Path
+
+    @classmethod
+    def from_root(cls, root: Path | None = None) -> Paths:
+        repo = (root or find_repo_root()).resolve()
+        data_dir = repo / "data"
+        viz_dir = repo / "viz"
+        return cls(
+            root=repo,
+            data_dir=data_dir,
+            tables_dir=data_dir / "tables",
+            raw_dir=data_dir / "raw",
+            manifest_path=data_dir / "raw" / "MANIFEST.csv",
+            derived_dir=data_dir / "derived",
+            reference_dir=data_dir / "reference",
+            datapackage_path=data_dir / "datapackage.json",
+            duckdb_path=data_dir / "nexus.duckdb",
+            gpkg_path=data_dir / "nexus.gpkg",
+            viz_dir=viz_dir,
+            viz_data_dir=viz_dir / "data",
+        )
+
+
+DEFAULT_POTENTIAL_WEIGHTS = {
+    "theme": 0.50,
+    "territory": 0.30,
+    "partner": 0.20,
+}
+
+REAL_SATURATION_TAU = 3.0
+GAP_PRIORITY_MIN_POTENTIAL = 0.25
+GAP_PRIORITY_MAX_REAL = 0.25
+
+FAPESP_OPENALEX_FUNDER_ID = "F4320320997"
+REPO_URL = "https://github.com/aikiesan/CCDs_FAPESP"
+
+# Centróides de contingência (lon, lat em WGS84) para municípios paulistas sem polígono local.
+SP_MUNICIPALITY_COORDS: dict[str, tuple[float, float]] = {
+    "3509502": (-47.0608, -22.9056),  # Campinas
+    "3550308": (-46.6333, -23.5505),  # São Paulo
+    "3548906": (-47.8911, -22.0175),  # São Carlos
+    "3543402": (-47.8103, -21.1775),  # Ribeirão Preto
+    "3549904": (-45.8872, -23.1791),  # São José dos Campos
+    "3538709": (-47.6492, -22.7253),  # Piracicaba
+    "3506003": (-49.0606, -22.3147),  # Bauru
+    "3507506": (-48.4450, -22.8858),  # Botucatu
+    "3503208": (-48.1758, -21.7944),  # Araraquara
+    "3541406": (-51.3889, -22.1256),  # Presidente Prudente
+    "3549805": (-49.3794, -20.8197),  # São José do Rio Preto
+    "3552205": (-47.4581, -23.5017),  # Sorocaba
+}

@@ -1,0 +1,5 @@
+center_id,problem_id,evidence,source_id,confidence
+cp2b,prob_residuos_biogas,Foco declarado no aproveitamento de resíduos agroindustriais e urbanos para biogás e bioprodutos,src_nipe_portal,to_verify
+cep,prob_plasticultura_circular,Foco declarado em plasticultura sustentável e logística reversa no agronegócio,src_nipe_portal,to_verify
+cepil,prob_iluminacao_publica,Foco declarado em inovação e eficiência para serviços municipais de iluminação pública,src_nipe_portal,to_verify
+cpplei,prob_planejamento_energetico,Foco preliminar em planejamento energético integrado e políticas de transição no Estado de SP,src_project_brief,to_verify

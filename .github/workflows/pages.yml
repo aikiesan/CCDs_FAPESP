@@ -1,0 +1,50 @@
+name: Deploy Visualization to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: uv sync --frozen || uv sync
+
+      - name: Build data artifacts for visualization
+        run: |
+          uv run nexus build
+          uv run nexus networks
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload viz artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: viz
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

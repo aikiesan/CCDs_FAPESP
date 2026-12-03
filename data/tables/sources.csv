@@ -1,0 +1,5 @@
+source_id,url,title,publisher,retrieved_at,raw_path,notes
+src_project_brief,https://github.com/aikiesan/CCDs_FAPESP,Escopo inicial do projeto e semente NIPE/Unicamp,CCDs_FAPESP,2026-12-03,,Registro semente inicial; campos operacionais marcados como to_verify até validação documental
+src_nipe_portal,https://www.nipe.unicamp.br/,Portal institucional do NIPE/Unicamp,NIPE/Unicamp,2026-12-03,,"Portal institucional indicando os centros vinculados ao NIPE (CP2b, CEP e CePIL)"
+src_ibge_codigos,https://www.ibge.gov.br/explica/codigos-dos-municipios.php,Códigos dos Municípios do IBGE,IBGE,2026-12-03,,Código oficial IBGE do município de Campinas (3509502)
+src_taxonomia_inicial,https://github.com/aikiesan/CCDs_FAPESP/blob/main/data/reference/themes_taxonomy.csv,Taxonomia inicial de temas e problemas públicos,CCDs_FAPESP,2026-12-03,,Taxonomia preliminar para o caso NIPE/Unicamp sujeita a revisão na Issue #5

@@ -1,0 +1,273 @@
+[
+  {
+    "center_id": "cp2b",
+    "acronym": "CP2b",
+    "name": "Centro Paulista de Estudos em Biogás e Bioprodutos",
+    "program": "CCD",
+    "host_institution": "Unicamp",
+    "host_unit": "NIPE",
+    "city": "Campinas",
+    "start_date": "",
+    "end_date": "",
+    "status": "active",
+    "fapesp_process": "",
+    "url": "",
+    "coordinator": "",
+    "summary": "Centro sediado no NIPE/Unicamp voltado à cadeia de biogás e bioprodutos; processo, datas, coordenador e URL a confirmar na BV FAPESP",
+    "source_id": "src_nipe_portal",
+    "confidence": "to_verify",
+    "partners": [
+      {
+        "partner_id": "semil",
+        "acronym": "SEMIL",
+        "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+        "role": "demandante",
+        "evidence": "Vínculo preliminar com pauta estadual de energia renovável e saneamento/resíduos; confirmar no termo de outorga e chamadas CCD",
+        "confidence": "to_verify"
+      },
+      {
+        "partner_id": "saa",
+        "acronym": "SAA",
+        "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
+        "role": "parceiro",
+        "evidence": "Vínculo preliminar com aproveitamento de resíduos agroindustriais; confirmar parceiros formais do projeto",
+        "confidence": "to_verify"
+      }
+    ],
+    "problems": [
+      {
+        "problem_id": "prob_residuos_biogas",
+        "label": "Aproveitamento energético de resíduos e cadeia de biogás e bioprodutos",
+        "domain": "Energia e Saneamento",
+        "sdg": "7;12;13",
+        "evidence": "Foco declarado no aproveitamento de resíduos agroindustriais e urbanos para biogás e bioprodutos",
+        "confidence": "to_verify"
+      }
+    ],
+    "themes": [
+      {
+        "theme_id": "bioenergia_biogas",
+        "label": "Bioenergia, Biogás e Bioprodutos",
+        "weight": 1.0
+      },
+      {
+        "theme_id": "economia_circular",
+        "label": "Economia Circular e Gestão de Resíduos",
+        "weight": 0.8
+      },
+      {
+        "theme_id": "energia_transicao",
+        "label": "Transição Energética e Descarbonização",
+        "weight": 0.7
+      },
+      {
+        "theme_id": "agricultura_sustentavel",
+        "label": "Agricultura e Sistemas Agroindustriais Sustentáveis",
+        "weight": 0.6
+      },
+      {
+        "theme_id": "politicas_publicas_territorio",
+        "label": "Políticas Públicas e Governança Territorial",
+        "weight": 0.5
+      }
+    ],
+    "territories": [
+      {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "dados"
+      }
+    ]
+  },
+  {
+    "center_id": "cep",
+    "acronym": "CEP",
+    "name": "Centro de Engenharia da Plasticultura",
+    "program": "CPE",
+    "host_institution": "Unicamp",
+    "host_unit": "NIPE",
+    "city": "Campinas",
+    "start_date": "",
+    "end_date": "",
+    "status": "active",
+    "fapesp_process": "",
+    "url": "",
+    "coordinator": "",
+    "summary": "Centro multidisciplinar ligado ao NIPE/Unicamp voltado à plasticultura sustentável e economia circular; modalidade, processo e datas a confirmar",
+    "source_id": "src_nipe_portal",
+    "confidence": "to_verify",
+    "partners": [
+      {
+        "partner_id": "saa",
+        "acronym": "SAA",
+        "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
+        "role": "parceiro",
+        "evidence": "Vínculo preliminar temático com cadeias agrícolas e plasticultura; confirmar se há parceiro público formal além do parceiro empresarial",
+        "confidence": "to_verify"
+      }
+    ],
+    "problems": [
+      {
+        "problem_id": "prob_plasticultura_circular",
+        "label": "Uso sustentável e logística reversa de plásticos na agricultura",
+        "domain": "Agropecuária e Economia Circular",
+        "sdg": "12;15",
+        "evidence": "Foco declarado em plasticultura sustentável e logística reversa no agronegócio",
+        "confidence": "to_verify"
+      }
+    ],
+    "themes": [
+      {
+        "theme_id": "economia_circular",
+        "label": "Economia Circular e Gestão de Resíduos",
+        "weight": 1.0
+      },
+      {
+        "theme_id": "agricultura_sustentavel",
+        "label": "Agricultura e Sistemas Agroindustriais Sustentáveis",
+        "weight": 0.9
+      }
+    ],
+    "territories": [
+      {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "dados"
+      }
+    ]
+  },
+  {
+    "center_id": "cepil",
+    "acronym": "CePIL",
+    "name": "Centro Paulista de Inovação em Iluminação Pública",
+    "program": "CCD",
+    "host_institution": "Unicamp",
+    "host_unit": "NIPE",
+    "city": "Campinas",
+    "start_date": "",
+    "end_date": "",
+    "status": "active",
+    "fapesp_process": "",
+    "url": "",
+    "coordinator": "",
+    "summary": "Centro sediado no NIPE/Unicamp dedicado à inovação e eficiência energética em iluminação pública municipal; processo, datas e coordenador a confirmar",
+    "source_id": "src_nipe_portal",
+    "confidence": "to_verify",
+    "partners": [
+      {
+        "partner_id": "semil",
+        "acronym": "SEMIL",
+        "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+        "role": "demandante",
+        "evidence": "Vínculo preliminar com agenda estadual de transição e eficiência energética municipal; confirmar órgão demandante oficial",
+        "confidence": "to_verify"
+      }
+    ],
+    "problems": [
+      {
+        "problem_id": "prob_iluminacao_publica",
+        "label": "Eficiência energética e modernização da iluminação pública municipal",
+        "domain": "Infraestrutura Urbana e Energia",
+        "sdg": "7;11",
+        "evidence": "Foco declarado em inovação e eficiência para serviços municipais de iluminação pública",
+        "confidence": "to_verify"
+      }
+    ],
+    "themes": [
+      {
+        "theme_id": "eficiencia_energetica",
+        "label": "Eficiência Energética e Iluminação Pública",
+        "weight": 1.0
+      },
+      {
+        "theme_id": "cidades_inteligentes",
+        "label": "Cidades Sustentáveis e Infraestrutura Municipal",
+        "weight": 0.9
+      },
+      {
+        "theme_id": "energia_transicao",
+        "label": "Transição Energética e Descarbonização",
+        "weight": 0.7
+      },
+      {
+        "theme_id": "politicas_publicas_territorio",
+        "label": "Políticas Públicas e Governança Territorial",
+        "weight": 0.6
+      }
+    ],
+    "territories": [
+      {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "dados"
+      }
+    ]
+  },
+  {
+    "center_id": "cpplei",
+    "acronym": "CPPLEI",
+    "name": "Centro de planejamento energético integrado (nome oficial e modalidade a confirmar)",
+    "program": "other",
+    "host_institution": "Unicamp",
+    "host_unit": "NIPE",
+    "city": "Campinas",
+    "start_date": "",
+    "end_date": "",
+    "status": "planned",
+    "fapesp_process": "",
+    "url": "",
+    "coordinator": "",
+    "summary": "Iniciativa ligada ao planejamento energético integrado no NIPE/Unicamp com previsão inicial para 2027; nome oficial, sigla e modalidade a confirmar (Issue #8)",
+    "source_id": "src_project_brief",
+    "confidence": "to_verify",
+    "partners": [
+      {
+        "partner_id": "semil",
+        "acronym": "SEMIL",
+        "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+        "role": "demandante",
+        "evidence": "Vínculo preliminar com agenda estadual de planejamento energético; confirmar nome oficial, modalidade e parceiro público",
+        "confidence": "to_verify"
+      }
+    ],
+    "problems": [
+      {
+        "problem_id": "prob_planejamento_energetico",
+        "label": "Planejamento energético integrado e descarbonização estadual",
+        "domain": "Planejamento Energético e Clima",
+        "sdg": "7;13",
+        "evidence": "Foco preliminar em planejamento energético integrado e políticas de transição no Estado de SP",
+        "confidence": "to_verify"
+      }
+    ],
+    "themes": [
+      {
+        "theme_id": "planejamento_energetico",
+        "label": "Planejamento de Sistemas Energéticos",
+        "weight": 1.0
+      },
+      {
+        "theme_id": "energia_transicao",
+        "label": "Transição Energética e Descarbonização",
+        "weight": 0.9
+      },
+      {
+        "theme_id": "politicas_publicas_territorio",
+        "label": "Políticas Públicas e Governança Territorial",
+        "weight": 0.8
+      },
+      {
+        "theme_id": "eficiencia_energetica",
+        "label": "Eficiência Energética e Iluminação Pública",
+        "weight": 0.4
+      }
+    ],
+    "territories": [
+      {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "dados"
+      }
+    ]
+  }
+]

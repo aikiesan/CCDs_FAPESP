@@ -1,0 +1,205 @@
+{
+  "partners": [
+    {
+      "partner_id": "semil",
+      "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+      "acronym": "SEMIL",
+      "type": "secretaria",
+      "level": "estadual",
+      "current_name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+      "former_names": "Secretaria de Infraestrutura e Meio Ambiente (SIMA)",
+      "source_id": "src_project_brief",
+      "confidence": "to_verify"
+    },
+    {
+      "partner_id": "saa",
+      "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
+      "acronym": "SAA",
+      "type": "secretaria",
+      "level": "estadual",
+      "current_name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
+      "former_names": "",
+      "source_id": "src_project_brief",
+      "confidence": "to_verify"
+    }
+  ],
+  "centers": [
+    {
+      "center_id": "cp2b",
+      "acronym": "CP2b",
+      "name": "Centro Paulista de Estudos em Biogás e Bioprodutos",
+      "program": "CCD",
+      "host_unit": "NIPE",
+      "confidence": "to_verify"
+    },
+    {
+      "center_id": "cep",
+      "acronym": "CEP",
+      "name": "Centro de Engenharia da Plasticultura",
+      "program": "CPE",
+      "host_unit": "NIPE",
+      "confidence": "to_verify"
+    },
+    {
+      "center_id": "cepil",
+      "acronym": "CePIL",
+      "name": "Centro Paulista de Inovação em Iluminação Pública",
+      "program": "CCD",
+      "host_unit": "NIPE",
+      "confidence": "to_verify"
+    },
+    {
+      "center_id": "cpplei",
+      "acronym": "CPPLEI",
+      "name": "Centro de planejamento energético integrado (nome oficial e modalidade a confirmar)",
+      "program": "other",
+      "host_unit": "NIPE",
+      "confidence": "to_verify"
+    }
+  ],
+  "problems": [
+    {
+      "problem_id": "prob_residuos_biogas",
+      "label": "Aproveitamento energético de resíduos e cadeia de biogás e bioprodutos",
+      "domain": "Energia e Saneamento",
+      "sdg": "7;12;13",
+      "sp_ppa_program": "",
+      "source_id": "src_taxonomia_inicial",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_plasticultura_circular",
+      "label": "Uso sustentável e logística reversa de plásticos na agricultura",
+      "domain": "Agropecuária e Economia Circular",
+      "sdg": "12;15",
+      "sp_ppa_program": "",
+      "source_id": "src_taxonomia_inicial",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_iluminacao_publica",
+      "label": "Eficiência energética e modernização da iluminação pública municipal",
+      "domain": "Infraestrutura Urbana e Energia",
+      "sdg": "7;11",
+      "sp_ppa_program": "",
+      "source_id": "src_taxonomia_inicial",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_planejamento_energetico",
+      "label": "Planejamento energético integrado e descarbonização estadual",
+      "domain": "Planejamento Energético e Clima",
+      "sdg": "7;13",
+      "sp_ppa_program": "",
+      "source_id": "src_taxonomia_inicial",
+      "confidence": "to_verify"
+    }
+  ],
+  "cells": [
+    {
+      "center_id": "cp2b",
+      "center_acronym": "CP2b",
+      "center_name": "Centro Paulista de Estudos em Biogás e Bioprodutos",
+      "program": "CCD",
+      "partner_id": "semil",
+      "partner_acronym": "SEMIL",
+      "partner_name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+      "partner_type": "secretaria",
+      "role": "demandante",
+      "evidence": "Vínculo preliminar com pauta estadual de energia renovável e saneamento/resíduos; confirmar no termo de outorga e chamadas CCD",
+      "confidence": "to_verify",
+      "problems": [
+        {
+          "problem_id": "prob_residuos_biogas",
+          "label": "Aproveitamento energético de resíduos e cadeia de biogás e bioprodutos",
+          "domain": "Energia e Saneamento",
+          "sdg": "7;12;13"
+        }
+      ]
+    },
+    {
+      "center_id": "cp2b",
+      "center_acronym": "CP2b",
+      "center_name": "Centro Paulista de Estudos em Biogás e Bioprodutos",
+      "program": "CCD",
+      "partner_id": "saa",
+      "partner_acronym": "SAA",
+      "partner_name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
+      "partner_type": "secretaria",
+      "role": "parceiro",
+      "evidence": "Vínculo preliminar com aproveitamento de resíduos agroindustriais; confirmar parceiros formais do projeto",
+      "confidence": "to_verify",
+      "problems": [
+        {
+          "problem_id": "prob_residuos_biogas",
+          "label": "Aproveitamento energético de resíduos e cadeia de biogás e bioprodutos",
+          "domain": "Energia e Saneamento",
+          "sdg": "7;12;13"
+        }
+      ]
+    },
+    {
+      "center_id": "cepil",
+      "center_acronym": "CePIL",
+      "center_name": "Centro Paulista de Inovação em Iluminação Pública",
+      "program": "CCD",
+      "partner_id": "semil",
+      "partner_acronym": "SEMIL",
+      "partner_name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+      "partner_type": "secretaria",
+      "role": "demandante",
+      "evidence": "Vínculo preliminar com agenda estadual de transição e eficiência energética municipal; confirmar órgão demandante oficial",
+      "confidence": "to_verify",
+      "problems": [
+        {
+          "problem_id": "prob_iluminacao_publica",
+          "label": "Eficiência energética e modernização da iluminação pública municipal",
+          "domain": "Infraestrutura Urbana e Energia",
+          "sdg": "7;11"
+        }
+      ]
+    },
+    {
+      "center_id": "cpplei",
+      "center_acronym": "CPPLEI",
+      "center_name": "Centro de planejamento energético integrado (nome oficial e modalidade a confirmar)",
+      "program": "other",
+      "partner_id": "semil",
+      "partner_acronym": "SEMIL",
+      "partner_name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+      "partner_type": "secretaria",
+      "role": "demandante",
+      "evidence": "Vínculo preliminar com agenda estadual de planejamento energético; confirmar nome oficial, modalidade e parceiro público",
+      "confidence": "to_verify",
+      "problems": [
+        {
+          "problem_id": "prob_planejamento_energetico",
+          "label": "Planejamento energético integrado e descarbonização estadual",
+          "domain": "Planejamento Energético e Clima",
+          "sdg": "7;13"
+        }
+      ]
+    },
+    {
+      "center_id": "cep",
+      "center_acronym": "CEP",
+      "center_name": "Centro de Engenharia da Plasticultura",
+      "program": "CPE",
+      "partner_id": "saa",
+      "partner_acronym": "SAA",
+      "partner_name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
+      "partner_type": "secretaria",
+      "role": "parceiro",
+      "evidence": "Vínculo preliminar temático com cadeias agrícolas e plasticultura; confirmar se há parceiro público formal além do parceiro empresarial",
+      "confidence": "to_verify",
+      "problems": [
+        {
+          "problem_id": "prob_plasticultura_circular",
+          "label": "Uso sustentável e logística reversa de plásticos na agricultura",
+          "domain": "Agropecuária e Economia Circular",
+          "sdg": "12;15"
+        }
+      ]
+    }
+  ]
+}

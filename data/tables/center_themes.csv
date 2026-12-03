@@ -1,0 +1,16 @@
+center_id,theme_id,weight,source_id,confidence
+cp2b,bioenergia_biogas,1.0,src_taxonomia_inicial,to_verify
+cp2b,economia_circular,0.8,src_taxonomia_inicial,to_verify
+cp2b,energia_transicao,0.7,src_taxonomia_inicial,to_verify
+cp2b,agricultura_sustentavel,0.6,src_taxonomia_inicial,to_verify
+cp2b,politicas_publicas_territorio,0.5,src_taxonomia_inicial,to_verify
+cep,economia_circular,1.0,src_taxonomia_inicial,to_verify
+cep,agricultura_sustentavel,0.9,src_taxonomia_inicial,to_verify
+cepil,eficiencia_energetica,1.0,src_taxonomia_inicial,to_verify
+cepil,cidades_inteligentes,0.9,src_taxonomia_inicial,to_verify
+cepil,energia_transicao,0.7,src_taxonomia_inicial,to_verify
+cepil,politicas_publicas_territorio,0.6,src_taxonomia_inicial,to_verify
+cpplei,planejamento_energetico,1.0,src_taxonomia_inicial,to_verify
+cpplei,energia_transicao,0.9,src_taxonomia_inicial,to_verify
+cpplei,politicas_publicas_territorio,0.8,src_taxonomia_inicial,to_verify
+cpplei,eficiencia_energetica,0.4,src_taxonomia_inicial,to_verify

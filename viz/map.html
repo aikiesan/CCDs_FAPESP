@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CCDs_FAPESP — Mapa Territorial</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-title">CCDs_FAPESP</span>
+          <span class="brand-sub">Centros FAPESP e recortes setoriais</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="index.html">Painel</a>
+          <a href="matrix.html">Matriz</a>
+          <a href="network.html">Redes</a>
+          <a href="map.html" aria-current="page">Mapa</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-intro">
+        <h1>Sobreposição territorial nos municípios paulistas</h1>
+        <p>
+          Municípios de atuação coloridos e dimensionados pela quantidade de centros atuando no
+          território. Clique em um município para ver os centros e tipos de atividade.
+        </p>
+      </section>
+
+      <div id="seed-banner" class="notice-banner" hidden></div>
+
+      <div class="figure-layout">
+        <div class="figure-panel" style="padding: 0">
+          <div id="map-canvas"></div>
+        </div>
+        <aside class="detail-panel" id="map-detail">
+          <h2>Município selecionado</h2>
+          <p class="detail-meta">Selecione um ponto no mapa para listar os centros com atuação declarada.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Repositório CCDs_FAPESP — Sobreposição territorial (EPSG:4326 na web / EPSG:4674 no GPKG)</span>
+      <span id="map-count"></span>
+    </footer>
+
+    <script type="module" src="js/map.js"></script>
+  </body>
+</html>

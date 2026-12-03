@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CCDs_FAPESP — Painel de Centros</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-title">CCDs_FAPESP</span>
+          <span class="brand-sub">Centros FAPESP e recortes setoriais</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="index.html" aria-current="page">Painel</a>
+          <a href="matrix.html">Matriz</a>
+          <a href="network.html">Redes</a>
+          <a href="map.html">Mapa</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-intro">
+        <h1>Inventário e filtros dos centros FAPESP</h1>
+        <p>
+          Visão geral dos centros catalogados, sua vinculação institucional, órgãos públicos
+          parceiros e grau de verificação documental.
+        </p>
+      </section>
+
+      <div id="seed-banner" class="notice-banner" hidden></div>
+
+      <section class="kpi-strip" id="kpi-strip" aria-label="Indicadores gerais"></section>
+
+      <div class="legend-row" id="program-legend" aria-label="Legenda de modalidades"></div>
+
+      <section class="controls-bar" aria-label="Filtros do inventário">
+        <div class="control-group">
+          <label for="filter-program">Programa</label>
+          <select id="filter-program">
+            <option value="">Todos</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="filter-partner">Secretaria / Parceiro</label>
+          <select id="filter-partner">
+            <option value="">Todos</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="filter-host">Instituição sede</label>
+          <select id="filter-host">
+            <option value="">Todas</option>
+          </select>
+        </div>
+      </section>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Sigla e nome</th>
+            <th>Programa</th>
+            <th>Sede</th>
+            <th>Parceiros públicos</th>
+            <th>Problema público</th>
+            <th>Confiança</th>
+          </tr>
+        </thead>
+        <tbody id="centers-tbody"></tbody>
+      </table>
+    </main>
+
+    <footer class="site-footer">
+      <span>Repositório CCDs_FAPESP — NIPE/Unicamp (caso inicial)</span>
+      <span id="generated-at"></span>
+    </footer>
+
+    <script type="module" src="js/dashboard.js"></script>
+  </body>
+</html>

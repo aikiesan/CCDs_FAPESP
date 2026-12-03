@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se você utilizar este repositório ou os dados curados em pesquisas, cite conforme abaixo."
+title: "CCDs_FAPESP: Rede de Centros de Pesquisa FAPESP e Recortes Setoriais"
+type: software
+authors:
+  - family-names: Cerejo
+    given-names: Lucas Nakamura
+    affiliation: "NIPE/Unicamp — CP2b"
+repository-code: "https://github.com/aikiesan/CCDs_FAPESP"
+url: "https://github.com/aikiesan/CCDs_FAPESP"
+license: MIT
+keywords:
+  - FAPESP
+  - CCD
+  - CEPID
+  - CPE
+  - intersetorialidade
+  - redes científicas
+  - políticas públicas
+  - NIPE
+  - Unicamp
+version: "0.1.0"
+date-released: "2026-12-03"

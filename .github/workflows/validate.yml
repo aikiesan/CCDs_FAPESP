@@ -1,0 +1,41 @@
+name: Validate Data Package and Pipeline
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Guard against private directory commits
+        run: |
+          if git ls-files _privado/ | grep -q .; then
+            echo "Erro: arquivos em _privado/ não podem ser versionados."
+            exit 1
+          fi
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: uv sync --frozen || uv sync
+
+      - name: Run Frictionless validation, DuckDB build and GeoPackage export
+        run: uv run nexus build
+
+      - name: Compute derived networks
+        run: uv run nexus networks
+
+      - name: Run unit tests
+        run: uv run pytest
+
+      - name: Run linter
+        run: uv run ruff check src tests

@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "center_count": 4,
+        "centers": [
+          {
+            "center_id": "cep",
+            "acronym": "CEP",
+            "program": "CPE",
+            "activity_types": [
+              "dados"
+            ],
+            "confidence": "to_verify"
+          },
+          {
+            "center_id": "cepil",
+            "acronym": "CePIL",
+            "program": "CCD",
+            "activity_types": [
+              "dados"
+            ],
+            "confidence": "to_verify"
+          },
+          {
+            "center_id": "cp2b",
+            "acronym": "CP2b",
+            "program": "CCD",
+            "activity_types": [
+              "dados"
+            ],
+            "confidence": "to_verify"
+          },
+          {
+            "center_id": "cpplei",
+            "acronym": "CPPLEI",
+            "program": "other",
+            "activity_types": [
+              "dados"
+            ],
+            "confidence": "to_verify"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.0608,
+          -22.9056
+        ]
+      }
+    }
+  ]
+}

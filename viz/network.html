@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CCDs_FAPESP — Rede Potencial × Real × Lacunas</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-title">CCDs_FAPESP</span>
+          <span class="brand-sub">Centros FAPESP e recortes setoriais</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="index.html">Painel</a>
+          <a href="matrix.html">Matriz</a>
+          <a href="network.html" aria-current="page">Redes</a>
+          <a href="map.html">Mapa</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-intro">
+        <h1>Redes entre centros: potencial, real e lacunas</h1>
+        <p>
+          Alterne a camada exibida para comparar sinergia potencial (temas, municípios e parceiros
+          em comum), colaboração real observada e pares com lacuna prioritária.
+        </p>
+      </section>
+
+      <div id="seed-banner" class="notice-banner" hidden></div>
+
+      <div class="controls-bar">
+        <div class="segmented" role="group" aria-label="Modo da rede">
+          <button type="button" data-mode="potential" aria-pressed="true">Potencial</button>
+          <button type="button" data-mode="real" aria-pressed="false">Real</button>
+          <button type="button" data-mode="gap" aria-pressed="false">Lacunas</button>
+        </div>
+        <div class="legend-row" id="program-legend" style="margin-bottom: 0"></div>
+      </div>
+
+      <div class="figure-layout">
+        <div class="figure-panel">
+          <div id="network-chart"></div>
+        </div>
+        <aside class="detail-panel" id="network-detail">
+          <h2>Inspeção da rede</h2>
+          <p class="detail-meta">Clique em um nó ou aresta para ver temas, municípios e parceiros compartilhados.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Repositório CCDs_FAPESP — Camadas 2 e 3</span>
+      <span id="network-caption"></span>
+    </footer>
+
+    <script type="module" src="js/network.js"></script>
+  </body>
+</html>

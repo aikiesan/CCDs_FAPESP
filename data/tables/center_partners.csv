@@ -1,0 +1,6 @@
+center_id,partner_id,role,evidence,source_id,confidence
+cp2b,semil,demandante,Vínculo preliminar com pauta estadual de energia renovável e saneamento/resíduos; confirmar no termo de outorga e chamadas CCD,src_project_brief,to_verify
+cp2b,saa,parceiro,Vínculo preliminar com aproveitamento de resíduos agroindustriais; confirmar parceiros formais do projeto,src_project_brief,to_verify
+cepil,semil,demandante,Vínculo preliminar com agenda estadual de transição e eficiência energética municipal; confirmar órgão demandante oficial,src_project_brief,to_verify
+cpplei,semil,demandante,"Vínculo preliminar com agenda estadual de planejamento energético; confirmar nome oficial, modalidade e parceiro público",src_project_brief,to_verify
+cep,saa,parceiro,Vínculo preliminar temático com cadeias agrícolas e plasticultura; confirmar se há parceiro público formal além do parceiro empresarial,src_project_brief,to_verify

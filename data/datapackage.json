@@ -1,0 +1,520 @@
+{
+  "name": "ccds-fapesp",
+  "title": "Rede de Centros de Pesquisa FAPESP e Recortes Setoriais",
+  "description": "Conjunto de dados estruturado sobre centros de pesquisa financiados pela FAPESP (CCD, CEPID, CPE/CPA), parceiros públicos, problemas públicos, temas, territórios municipais e produções científicas.",
+  "version": "0.1.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "sources",
+      "path": "tables/sources.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          { "name": "url", "type": "string", "format": "uri" },
+          { "name": "title", "type": "string", "constraints": { "required": true } },
+          { "name": "publisher", "type": "string" },
+          { "name": "retrieved_at", "type": "date" },
+          { "name": "raw_path", "type": "string" },
+          { "name": "notes", "type": "string" }
+        ],
+        "primaryKey": ["source_id"]
+      }
+    },
+    {
+      "name": "centers",
+      "path": "tables/centers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "center_id", "type": "string", "constraints": { "required": true } },
+          { "name": "acronym", "type": "string", "constraints": { "required": true } },
+          { "name": "name", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "program",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["CCD", "CEPID", "CPE", "CPA", "other"] }
+          },
+          { "name": "host_institution", "type": "string" },
+          { "name": "host_unit", "type": "string" },
+          { "name": "city", "type": "string" },
+          { "name": "start_date", "type": "date" },
+          { "name": "end_date", "type": "date" },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": { "enum": ["active", "ended", "planned", "unknown"] }
+          },
+          { "name": "fapesp_process", "type": "string" },
+          { "name": "url", "type": "string", "format": "uri" },
+          { "name": "coordinator", "type": "string" },
+          { "name": "summary", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["center_id"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "public_partners",
+      "path": "tables/public_partners.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "partner_id", "type": "string", "constraints": { "required": true } },
+          { "name": "name", "type": "string", "constraints": { "required": true } },
+          { "name": "acronym", "type": "string" },
+          {
+            "name": "type",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": ["secretaria", "agência", "autarquia", "prefeitura", "empresa", "outro"]
+            }
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["estadual", "municipal", "federal"] }
+          },
+          { "name": "current_name", "type": "string" },
+          { "name": "former_names", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["partner_id"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "center_partners",
+      "path": "tables/center_partners.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "center_id", "type": "string", "constraints": { "required": true } },
+          { "name": "partner_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "role",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["demandante", "co-financiador", "parceiro"] }
+          },
+          { "name": "evidence", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["center_id", "partner_id", "role"],
+        "foreignKeys": [
+          {
+            "fields": ["center_id"],
+            "reference": { "resource": "centers", "fields": ["center_id"] }
+          },
+          {
+            "fields": ["partner_id"],
+            "reference": { "resource": "public_partners", "fields": ["partner_id"] }
+          },
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "public_problems",
+      "path": "tables/public_problems.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "problem_id", "type": "string", "constraints": { "required": true } },
+          { "name": "label", "type": "string", "constraints": { "required": true } },
+          { "name": "domain", "type": "string" },
+          { "name": "sdg", "type": "string" },
+          { "name": "sp_ppa_program", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["problem_id"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "center_problems",
+      "path": "tables/center_problems.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "center_id", "type": "string", "constraints": { "required": true } },
+          { "name": "problem_id", "type": "string", "constraints": { "required": true } },
+          { "name": "evidence", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["center_id", "problem_id"],
+        "foreignKeys": [
+          {
+            "fields": ["center_id"],
+            "reference": { "resource": "centers", "fields": ["center_id"] }
+          },
+          {
+            "fields": ["problem_id"],
+            "reference": { "resource": "public_problems", "fields": ["problem_id"] }
+          },
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "themes",
+      "path": "tables/themes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "theme_id", "type": "string", "constraints": { "required": true } },
+          { "name": "label", "type": "string", "constraints": { "required": true } },
+          { "name": "parent_id", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["theme_id"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "center_themes",
+      "path": "tables/center_themes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "center_id", "type": "string", "constraints": { "required": true } },
+          { "name": "theme_id", "type": "string", "constraints": { "required": true } },
+          { "name": "weight", "type": "number", "constraints": { "required": true, "minimum": 0, "maximum": 1 } },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["center_id", "theme_id"],
+        "foreignKeys": [
+          {
+            "fields": ["center_id"],
+            "reference": { "resource": "centers", "fields": ["center_id"] }
+          },
+          {
+            "fields": ["theme_id"],
+            "reference": { "resource": "themes", "fields": ["theme_id"] }
+          },
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "municipalities",
+      "path": "tables/municipalities.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "ibge_code", "type": "string", "constraints": { "required": true, "pattern": "^[0-9]{7}$" } },
+          { "name": "name", "type": "string", "constraints": { "required": true } },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["ibge_code"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "center_territories",
+      "path": "tables/center_territories.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "center_id", "type": "string", "constraints": { "required": true } },
+          { "name": "ibge_code", "type": "string", "constraints": { "required": true, "pattern": "^[0-9]{7}$" } },
+          {
+            "name": "activity_type",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["campo", "piloto", "parceria", "dados"] }
+          },
+          { "name": "evidence", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["center_id", "ibge_code", "activity_type"],
+        "foreignKeys": [
+          {
+            "fields": ["center_id"],
+            "reference": { "resource": "centers", "fields": ["center_id"] }
+          },
+          {
+            "fields": ["ibge_code"],
+            "reference": { "resource": "municipalities", "fields": ["ibge_code"] }
+          },
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "people",
+      "path": "tables/people.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "person_id", "type": "string", "constraints": { "required": true } },
+          { "name": "name", "type": "string", "constraints": { "required": true } },
+          { "name": "orcid", "type": "string" },
+          { "name": "lattes_id", "type": "string" },
+          { "name": "openalex_id", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["person_id"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "center_people",
+      "path": "tables/center_people.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "center_id", "type": "string", "constraints": { "required": true } },
+          { "name": "person_id", "type": "string", "constraints": { "required": true } },
+          { "name": "role", "type": "string", "constraints": { "required": true } },
+          { "name": "start", "type": "date" },
+          { "name": "end", "type": "date" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["center_id", "person_id", "role"],
+        "foreignKeys": [
+          {
+            "fields": ["center_id"],
+            "reference": { "resource": "centers", "fields": ["center_id"] }
+          },
+          {
+            "fields": ["person_id"],
+            "reference": { "resource": "people", "fields": ["person_id"] }
+          },
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "outputs",
+      "path": "tables/outputs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "output_id", "type": "string", "constraints": { "required": true } },
+          { "name": "doi", "type": "string" },
+          { "name": "openalex_id", "type": "string" },
+          { "name": "title", "type": "string", "constraints": { "required": true } },
+          { "name": "year", "type": "integer" },
+          { "name": "type", "type": "string" },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["output_id"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "output_centers",
+      "path": "tables/output_centers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "output_id", "type": "string", "constraints": { "required": true } },
+          { "name": "center_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "link_method",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": ["acknowledgement", "award_id", "author_affiliation"]
+            }
+          },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["output_id", "center_id", "link_method"],
+        "foreignKeys": [
+          {
+            "fields": ["output_id"],
+            "reference": { "resource": "outputs", "fields": ["output_id"] }
+          },
+          {
+            "fields": ["center_id"],
+            "reference": { "resource": "centers", "fields": ["center_id"] }
+          },
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    },
+    {
+      "name": "joint_projects",
+      "path": "tables/joint_projects.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "project_id", "type": "string", "constraints": { "required": true } },
+          { "name": "fapesp_process", "type": "string" },
+          { "name": "title", "type": "string", "constraints": { "required": true } },
+          { "name": "centers", "type": "string", "constraints": { "required": true } },
+          { "name": "source_id", "type": "string", "constraints": { "required": true } },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": { "required": true, "enum": ["confirmed", "probable", "to_verify"] }
+          }
+        ],
+        "primaryKey": ["project_id"],
+        "foreignKeys": [
+          {
+            "fields": ["source_id"],
+            "reference": { "resource": "sources", "fields": ["source_id"] }
+          }
+        ]
+      }
+    }
+  ]
+}

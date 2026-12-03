@@ -1,0 +1,5 @@
+center_id,ibge_code,activity_type,evidence,source_id,confidence
+cp2b,3509502,dados,Sede institucional no NIPE/Unicamp em Campinas; municípios adicionais de campo e parceria a mapear na Issue #7,src_nipe_portal,to_verify
+cep,3509502,dados,Sede institucional no NIPE/Unicamp em Campinas; municípios adicionais de campo e piloto a mapear na Issue #7,src_nipe_portal,to_verify
+cepil,3509502,dados,Sede institucional no NIPE/Unicamp em Campinas; municípios atendidos pelo projeto a mapear na Issue #7,src_nipe_portal,to_verify
+cpplei,3509502,dados,Sede institucional prevista no NIPE/Unicamp em Campinas; abrangência territorial a confirmar após definição oficial,src_project_brief,to_verify
