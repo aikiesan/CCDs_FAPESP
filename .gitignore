@@ -1,0 +1,29 @@
+# Ignorado pelo git: material interno da proposta (estratégia, orçamento, notas)
+_privado/
+
+# Dados brutos e derivados locais (apenas data/raw/MANIFEST.csv é versionado)
+data/raw/*
+!data/raw/MANIFEST.csv
+data/nexus.duckdb
+data/nexus.duckdb.wal
+data/*.gpkg
+data/derived/
+
+# Python e ambientes virtuais
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Variáveis de ambiente e sistema operacional
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
