@@ -1,0 +1,9 @@
+theme_id,label,parent_id,description
+energia_transicao,Transição Energética e Descarbonização,,Estratégias de descarbonização e mudança da matriz energética
+planejamento_energetico,Planejamento de Sistemas Energéticos,energia_transicao,Modelagem e planejamento integrado de oferta e demanda energética
+bioenergia_biogas,"Bioenergia, Biogás e Bioprodutos",energia_transicao,Aproveitamento energético de resíduos orgânicos e rotas de bioprodutos
+eficiencia_energetica,Eficiência Energética e Iluminação Pública,energia_transicao,Redução de consumo e modernização de infraestrutura energética urbana
+economia_circular,Economia Circular e Gestão de Resíduos,,"Valorização de resíduos urbanos, agrícolas e plásticos em cadeias produtivas"
+politicas_publicas_territorio,Políticas Públicas e Governança Territorial,,"Intersetorialidade, regulação e capacidade institucional estadual e municipal"
+cidades_inteligentes,Cidades Sustentáveis e Infraestrutura Municipal,politicas_publicas_territorio,Serviços públicos municipais inteligentes e gestão local
+agricultura_sustentavel,Agricultura e Sistemas Agroindustriais Sustentáveis,economia_circular,"Insumos, plasticultura e cadeias agroindustriais paulistas"

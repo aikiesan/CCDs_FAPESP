@@ -1,0 +1,5 @@
+problem_id,label,domain,sdg,sp_ppa_program,description
+prob_residuos_biogas,Aproveitamento energético de resíduos e cadeia de biogás e bioprodutos,Energia e Saneamento,7;12;13,,Integração de resíduos agroindustriais e urbanos para transição energética e economia circular
+prob_plasticultura_circular,Uso sustentável e logística reversa de plásticos na agricultura,Agropecuária e Economia Circular,12;15,,Redução de impacto ambiental e aumento de eficiência na plasticultura
+prob_iluminacao_publica,Eficiência energética e modernização da iluminação pública municipal,Infraestrutura Urbana e Energia,7;11,,Apoio técnico e inovação para redes municipais de iluminação pública
+prob_planejamento_energetico,Planejamento energético integrado e descarbonização estadual,Planejamento Energético e Clima,7;13,,"Articulação de cenários energéticos, metas climáticas e governança intersetorial"

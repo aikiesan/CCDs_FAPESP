@@ -1,0 +1,9 @@
+theme_id,label,parent_id,source_id,confidence
+energia_transicao,Transição Energética e Descarbonização,,src_taxonomia_inicial,to_verify
+planejamento_energetico,Planejamento de Sistemas Energéticos,energia_transicao,src_taxonomia_inicial,to_verify
+bioenergia_biogas,"Bioenergia, Biogás e Bioprodutos",energia_transicao,src_taxonomia_inicial,to_verify
+eficiencia_energetica,Eficiência Energética e Iluminação Pública,energia_transicao,src_taxonomia_inicial,to_verify
+economia_circular,Economia Circular e Gestão de Resíduos,,src_taxonomia_inicial,to_verify
+politicas_publicas_territorio,Políticas Públicas e Governança Territorial,,src_taxonomia_inicial,to_verify
+cidades_inteligentes,Cidades Sustentáveis e Infraestrutura Municipal,politicas_publicas_territorio,src_taxonomia_inicial,to_verify
+agricultura_sustentavel,Agricultura e Sistemas Agroindustriais Sustentáveis,economia_circular,src_taxonomia_inicial,to_verify

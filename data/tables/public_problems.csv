@@ -1,0 +1,5 @@
+problem_id,label,domain,sdg,sp_ppa_program,source_id,confidence
+prob_residuos_biogas,Aproveitamento energético de resíduos e cadeia de biogás e bioprodutos,Energia e Saneamento,7;12;13,,src_taxonomia_inicial,to_verify
+prob_plasticultura_circular,Uso sustentável e logística reversa de plásticos na agricultura,Agropecuária e Economia Circular,12;15,,src_taxonomia_inicial,to_verify
+prob_iluminacao_publica,Eficiência energética e modernização da iluminação pública municipal,Infraestrutura Urbana e Energia,7;11,,src_taxonomia_inicial,to_verify
+prob_planejamento_energetico,Planejamento energético integrado e descarbonização estadual,Planejamento Energético e Clima,7;13,,src_taxonomia_inicial,to_verify
