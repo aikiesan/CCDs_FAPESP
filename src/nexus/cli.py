@@ -18,6 +18,7 @@ from nexus.collect.sp_gov import collect_sp_gov
 from nexus.config import DEFAULT_POTENTIAL_WEIGHTS, Paths
 from nexus.export import export_all
 from nexus.networks import compute_networks
+from nexus.postgres import load_postgres
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -83,6 +84,13 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Inclui bolsistas e supervisores vinculados em people/center_people.",
     )
+    load_p = sub.add_parser("load", help="Carrega as tabelas num banco externo.")
+    load_sub = load_p.add_subparsers(dest="target", required=True)
+    pg_p = load_sub.add_parser(
+        "postgres", help="Recria os schemas nexus/derived no PostGIS (docker-compose.yml)."
+    )
+    pg_p.add_argument("--dsn", default=None, help="DSN (padrão: NEXUS_PG_DSN ou POSTGRES_*).")
+    pg_p.add_argument("--no-derived", action="store_true", help="Não carrega data/derived/.")
     return parser
 
 
@@ -147,6 +155,11 @@ def main(argv: Sequence[str] | None = None) -> int:
             raw_dir=Path(args.raw_dir) if args.raw_dir else None,
             include_fellows=args.include_fellows,
         )
+        print(json.dumps(counts, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.command == "load" and args.target == "postgres":
+        counts = load_postgres(paths=paths, dsn=args.dsn, include_derived=not args.no_derived)
         print(json.dumps(counts, ensure_ascii=False, indent=2))
         return 0
 

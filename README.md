@@ -70,6 +70,17 @@ uv run nexus networks
 uv run nexus collect openalex
 ```
 
+## Banco PostGIS local (opcional)
+
+Para consultar os dados com SQL ou SIG, há um PostGIS em Docker (`docker-compose.yml`), recriado a partir do datapackage:
+
+```bash
+docker compose up -d
+uv run --group postgres nexus load postgres
+```
+
+Detalhes, visões analíticas e exemplos em [`docs/postgis.md`](docs/postgis.md).
+
 ## Como visualizar o site localmente
 
 O diretório `viz/` é um site estático compatível com GitHub Pages (sem etapa de build):

@@ -24,6 +24,7 @@ build/
 # Variáveis de ambiente e sistema operacional
 .env
 .env.*
+!.env.example
 .DS_Store
 Thumbs.db
 
