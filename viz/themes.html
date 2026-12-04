@@ -65,7 +65,7 @@
       <div class="tools-bar" role="region" aria-label="Controles e filtros de temas">
         <div class="control-group">
           <span class="control-label">Taxonomia</span>
-          <div class="segmented" role="group" aria-label="Conjunto de temas">
+          <div class="segmented wb-modes" role="group" aria-label="Conjunto de temas">
             <button type="button" data-view="portal" aria-pressed="true">Eixos (11)</button>
             <button type="button" data-view="bv" aria-pressed="false">Assuntos BV (45)</button>
             <button type="button" data-view="all" aria-pressed="false">Todos (596)</button>
@@ -73,7 +73,7 @@
         </div>
         <div class="control-group">
           <label for="theme-search">Filtrar tema</label>
-          <input id="theme-search" type="search" placeholder="Ex.: energia, água, IA, resíduos" autocomplete="off" />
+          <input id="theme-search" type="search" placeholder="Ex.: energia, água, IA" autocomplete="off" />
         </div>
         <div class="control-group">
           <label for="theme-sort">Ordenar</label>
@@ -97,7 +97,7 @@
               <div class="legend-row" id="themes-legend"></div>
             </div>
           </div>
-          <div class="wb-figure wb-scroll themes-viewport" id="themes-chart" tabindex="0" aria-label="Lista de temas rolável">
+          <div class="wb-figure themes-viewport" id="themes-chart" tabindex="0" aria-label="Lista de temas">
             <p class="state-loading" role="status">Carregando temas.</p>
           </div>
           <figcaption>Fonte: taxonomia combinada do portal CCD, assuntos da BV FAPESP e fichas técnicas.</figcaption>

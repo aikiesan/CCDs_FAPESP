@@ -74,6 +74,41 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3501103",
+        "name": "Alto Alegre",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 57,
+        "fellowships_sum": 76,
+        "centers": [
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "name": "Centro de Ciência para o Desenvolvimento em Agricultura Digital (CCD-AD/SemeAr)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
+            "fapesp_process": "2022/09319-9",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.168,
+          -21.5811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3501608",
         "name": "Americana",
         "center_count": 1,
@@ -109,6 +144,41 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3503208",
+        "name": "Araraquara",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 45,
+        "fellowships_sum": 23,
+        "centers": [
+          {
+            "center_id": "ccd_manejo_de_pragas",
+            "acronym": "CCD Manejo de Pragas",
+            "name": "Centro de Manejo Sustentável de pragas, doenças e plantas daninhas",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Mário Eidi Sato",
+            "fapesp_process": "2021/11965-3",
+            "total_researchers": 45,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.178,
+          -21.7845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3503802",
         "name": "Artur Nogueira",
         "center_count": 1,
@@ -138,6 +208,76 @@
         "coordinates": [
           -47.1727,
           -22.5727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3504008",
+        "name": "Assis",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 20,
+        "fellowships_sum": 24,
+        "centers": [
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.4183,
+          -22.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3505500",
+        "name": "Barretos",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 17,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.5698,
+          -20.5531
         ]
       }
     },
@@ -181,11 +321,11 @@
       "properties": {
         "ibge_code": "3505906",
         "name": "Batatais",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 58,
-        "fellowships_sum": 15,
+        "atuacao_count": 2,
+        "researchers_sum": 78,
+        "fellowships_sum": 39,
         "centers": [
           {
             "center_id": "cp2b",
@@ -198,6 +338,19 @@
             "coordinator": "Bruna de Souza Moraes",
             "fapesp_process": "2024/01112-1",
             "total_researchers": 58,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
             "confidence": "confirmed"
           }
         ],
@@ -249,6 +402,43 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3506359",
+        "name": "Bertioga",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 72,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "ccd_circula",
+            "acronym": "CCD Circula",
+            "name": "Centro de Ciência para o Desenvolvimento de Soluções para os Resíduos Pós-Consumo: Embalagens e Produtos (CCD Circula)",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "parceria",
+              "piloto"
+            ],
+            "coordinator": "Eloísa Elena Corrêa Garcia",
+            "fapesp_process": "2021/11967-6",
+            "total_researchers": 72,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.1396,
+          -23.8486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3506508",
         "name": "Birigui",
         "center_count": 1,
@@ -287,11 +477,11 @@
       "properties": {
         "ibge_code": "3507506",
         "name": "Botucatu",
-        "center_count": 2,
+        "center_count": 3,
         "sede_count": 2,
-        "atuacao_count": 0,
-        "researchers_sum": 39,
-        "fellowships_sum": 38,
+        "atuacao_count": 1,
+        "researchers_sum": 84,
+        "fellowships_sum": 61,
         "centers": [
           {
             "center_id": "ccd_biofarmacos",
@@ -304,6 +494,19 @@
             "coordinator": "Benedito Barraviera",
             "fapesp_process": "2021/11936-3",
             "total_researchers": 31,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_manejo_de_pragas",
+            "acronym": "CCD Manejo de Pragas",
+            "name": "Centro de Manejo Sustentável de pragas, doenças e plantas daninhas",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Mário Eidi Sato",
+            "fapesp_process": "2021/11965-3",
+            "total_researchers": 45,
             "confidence": "confirmed"
           },
           {
@@ -438,6 +641,76 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3508702",
+        "name": "Caconde",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 57,
+        "fellowships_sum": 76,
+        "centers": [
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "name": "Centro de Ciência para o Desenvolvimento em Agricultura Digital (CCD-AD/SemeAr)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
+            "fapesp_process": "2022/09319-9",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.6437,
+          -21.528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3509205",
+        "name": "Cajamar",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 72,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "ccd_circula",
+            "acronym": "CCD Circula",
+            "name": "Centro de Ciência para o Desenvolvimento de Soluções para os Resíduos Pós-Consumo: Embalagens e Produtos (CCD Circula)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Eloísa Elena Corrêa Garcia",
+            "fapesp_process": "2021/11967-6",
+            "total_researchers": 72,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.8781,
+          -23.355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3509403",
         "name": "Cajuru",
         "center_count": 1,
@@ -475,11 +748,11 @@
       "properties": {
         "ibge_code": "3509502",
         "name": "Campinas",
-        "center_count": 39,
+        "center_count": 42,
         "sede_count": 38,
-        "atuacao_count": 4,
-        "researchers_sum": 1608,
-        "fellowships_sum": 1519,
+        "atuacao_count": 8,
+        "researchers_sum": 1708,
+        "fellowships_sum": 1602,
         "centers": [
           {
             "center_id": "bios",
@@ -690,6 +963,19 @@
             "confidence": "confirmed"
           },
           {
+            "center_id": "ccd_manejo_de_pragas",
+            "acronym": "CCD Manejo de Pragas",
+            "name": "Centro de Manejo Sustentável de pragas, doenças e plantas daninhas",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Mário Eidi Sato",
+            "fapesp_process": "2021/11965-3",
+            "total_researchers": 45,
+            "confidence": "confirmed"
+          },
+          {
             "center_id": "ccd_resiliencia_agricola",
             "acronym": "CCD Resiliência Agrícola",
             "name": "Centro de Inovação para Aumento da Resiliência Agrícola Frente aos Estresses do Clima",
@@ -734,6 +1020,7 @@
             "name": "Desenvolvimento de Tecnologia Assistiva para a Educação Bilíngue de Surdos (CCD-TAEBS)",
             "program": "CCD",
             "activity_types": [
+              "parceria",
               "sede"
             ],
             "coordinator": "Ivani Rodrigues Silva",
@@ -831,6 +1118,19 @@
             "coordinator": "Gilberto de Martino Jannuzzi",
             "fapesp_process": "2024/01110-9",
             "total_researchers": 35,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ceuci",
+            "acronym": "CEUCI",
+            "name": "Centro de Estudos sobre o Urbanismo para o Conhecimento e a Inovação (CEUCI)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Milena Pavan Serafim",
+            "fapesp_process": "2021/11962-4",
+            "total_researchers": 40,
             "confidence": "confirmed"
           },
           {
@@ -968,6 +1268,19 @@
             "confidence": "confirmed"
           },
           {
+            "center_id": "nutera",
+            "acronym": "Nutera",
+            "name": "Núcleo de Terapia Avançada (Nutera)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Rodrigo do Tocantins Calado de Saloma Rodrigues",
+            "fapesp_process": "2020/07055-9",
+            "total_researchers": 15,
+            "confidence": "confirmed"
+          },
+          {
             "center_id": "pbis",
             "acronym": "PBIS",
             "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
@@ -1042,6 +1355,41 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3510807",
+        "name": "Casa Branca",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 17,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.0852,
+          -21.7708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3510906",
         "name": "Cássia dos Coqueiros",
         "center_count": 1,
@@ -1077,6 +1425,41 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3511102",
+        "name": "Catanduva",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 20,
+        "fellowships_sum": 24,
+        "centers": [
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.977,
+          -21.1314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3511706",
         "name": "Charqueada",
         "center_count": 1,
@@ -1106,6 +1489,54 @@
         "coordinates": [
           -47.7755,
           -22.5096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3512001",
+        "name": "Colina",
+        "center_count": 2,
+        "sede_count": 0,
+        "atuacao_count": 2,
+        "researchers_sum": 52,
+        "fellowships_sum": 43,
+        "centers": [
+          {
+            "center_id": "neutropec",
+            "acronym": "NeuTroPec",
+            "name": "Pecuária de Corte em Regiões Tropicais (NeuTroPec)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Renata Helena Branco Arnandes",
+            "fapesp_process": "2021/11922-2",
+            "total_researchers": 32,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.5387,
+          -20.7114
         ]
       }
     },
@@ -1162,11 +1593,11 @@
       "properties": {
         "ibge_code": "3512407",
         "name": "Cordeirópolis",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 21,
-        "fellowships_sum": 5,
+        "atuacao_count": 2,
+        "researchers_sum": 57,
+        "fellowships_sum": 36,
         "centers": [
           {
             "center_id": "ccd_resiliencia_urbana",
@@ -1179,6 +1610,19 @@
             "coordinator": "Ana Paula Margarido Menegazzo",
             "fapesp_process": "2025/07159-2",
             "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crop",
+            "acronym": "CROP",
+            "name": "Estratégias biotecnológicas e genômicas para qualidade, produtividade e manejo sustentável de citros, café e cana-de-açúcar no Estado de São Paulo (CROP)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Mariângela Cristofani-Yaly",
+            "fapesp_process": "2020/07045-3",
+            "total_researchers": 36,
             "confidence": "confirmed"
           }
         ],
@@ -1301,13 +1745,49 @@
     {
       "type": "Feature",
       "properties": {
-        "ibge_code": "3514601",
-        "name": "Dumont",
+        "ibge_code": "3513801",
+        "name": "Diadema",
         "center_count": 1,
         "sede_count": 0,
         "atuacao_count": 1,
-        "researchers_sum": 58,
-        "fellowships_sum": 15,
+        "researchers_sum": 23,
+        "fellowships_sum": 34,
+        "centers": [
+          {
+            "center_id": "fgv_cidades",
+            "acronym": "FGV Cidades",
+            "name": "FGV Cidades: Centro de Inovação em Políticas Públicas Urbanas",
+            "program": "CCD",
+            "activity_types": [
+              "dados",
+              "piloto"
+            ],
+            "coordinator": "Ciro Biderman",
+            "fapesp_process": "2021/11959-3",
+            "total_researchers": 23,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.6205,
+          -23.6813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3514601",
+        "name": "Dumont",
+        "center_count": 2,
+        "sede_count": 0,
+        "atuacao_count": 2,
+        "researchers_sum": 78,
+        "fellowships_sum": 39,
         "centers": [
           {
             "center_id": "cp2b",
@@ -1320,6 +1800,19 @@
             "coordinator": "Bruna de Souza Moraes",
             "fapesp_process": "2024/01112-1",
             "total_researchers": 58,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
             "confidence": "confirmed"
           }
         ],
@@ -1373,11 +1866,11 @@
       "properties": {
         "ibge_code": "3518602",
         "name": "Guariba",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 58,
-        "fellowships_sum": 15,
+        "atuacao_count": 2,
+        "researchers_sum": 78,
+        "fellowships_sum": 39,
         "centers": [
           {
             "center_id": "cp2b",
@@ -1390,6 +1883,19 @@
             "coordinator": "Bruna de Souza Moraes",
             "fapesp_process": "2024/01112-1",
             "total_researchers": 58,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
             "confidence": "confirmed"
           }
         ],
@@ -1548,12 +2054,38 @@
       "properties": {
         "ibge_code": "3524303",
         "name": "Jaboticabal",
-        "center_count": 2,
+        "center_count": 5,
         "sede_count": 1,
-        "atuacao_count": 1,
-        "researchers_sum": 99,
-        "fellowships_sum": 38,
+        "atuacao_count": 4,
+        "researchers_sum": 181,
+        "fellowships_sum": 106,
         "centers": [
+          {
+            "center_id": "ccd_manejo_de_pragas",
+            "acronym": "CCD Manejo de Pragas",
+            "name": "Centro de Manejo Sustentável de pragas, doenças e plantas daninhas",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Mário Eidi Sato",
+            "fapesp_process": "2021/11965-3",
+            "total_researchers": 45,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_sanidade_na_piscicultura",
+            "acronym": "CCD Sanidade na Piscicultura",
+            "name": "Centro de Ciência para o Desenvolvimento em Sanidade na Piscicultura",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Maria José Tavares Ranzani de Paiva",
+            "fapesp_process": "2021/11955-8",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
           {
             "center_id": "cepenfito",
             "acronym": "Cepenfito",
@@ -1579,6 +2111,19 @@
             "fapesp_process": "2024/01112-1",
             "total_researchers": 58,
             "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
           }
         ],
         "confidence": "confirmed"
@@ -1588,6 +2133,41 @@
         "coordinates": [
           -48.3252,
           -21.252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3524600",
+        "name": "Jacupiranga",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 57,
+        "fellowships_sum": 76,
+        "centers": [
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "name": "Centro de Ciência para o Desenvolvimento em Agricultura Digital (CCD-AD/SemeAr)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
+            "fapesp_process": "2022/09319-9",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.0064,
+          -24.6963
         ]
       }
     },
@@ -1701,6 +2281,41 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3526308",
+        "name": "Lagoinha",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 57,
+        "fellowships_sum": 76,
+        "centers": [
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "name": "Centro de Ciência para o Desenvolvimento em Agricultura Digital (CCD-AD/SemeAr)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
+            "fapesp_process": "2022/09319-9",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.1944,
+          -23.0846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3526407",
         "name": "Laranjal Paulista",
         "center_count": 1,
@@ -1771,6 +2386,41 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3527207",
+        "name": "Lorena",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 20,
+        "fellowships_sum": 24,
+        "centers": [
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.1197,
+          -22.7334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3527603",
         "name": "Luís Antônio",
         "center_count": 1,
@@ -1808,11 +2458,11 @@
       "properties": {
         "ibge_code": "3529005",
         "name": "Marília",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 13,
-        "fellowships_sum": 11,
+        "atuacao_count": 2,
+        "researchers_sum": 33,
+        "fellowships_sum": 35,
         "centers": [
           {
             "center_id": "ccd_crescimento_urbano",
@@ -1826,6 +2476,19 @@
             "fapesp_process": "2024/01097-2",
             "total_researchers": 13,
             "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
           }
         ],
         "confidence": "confirmed"
@@ -1835,6 +2498,181 @@
         "coordinates": [
           -49.9501,
           -22.2171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3529401",
+        "name": "Mauá",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 23,
+        "fellowships_sum": 34,
+        "centers": [
+          {
+            "center_id": "fgv_cidades",
+            "acronym": "FGV Cidades",
+            "name": "FGV Cidades: Centro de Inovação em Políticas Públicas Urbanas",
+            "program": "CCD",
+            "activity_types": [
+              "dados"
+            ],
+            "coordinator": "Ciro Biderman",
+            "fapesp_process": "2021/11959-3",
+            "total_researchers": 23,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.4613,
+          -23.6677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3530300",
+        "name": "Mirassol",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 32,
+        "fellowships_sum": 19,
+        "centers": [
+          {
+            "center_id": "neutropec",
+            "acronym": "NeuTroPec",
+            "name": "Pecuária de Corte em Regiões Tropicais (NeuTroPec)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Renata Helena Branco Arnandes",
+            "fapesp_process": "2021/11922-2",
+            "total_researchers": 32,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.5206,
+          -20.8169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3530508",
+        "name": "Mococa",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 17,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.0024,
+          -21.4647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3530607",
+        "name": "Mogi das Cruzes",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 17,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.1854,
+          -23.5208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3530706",
+        "name": "Mogi Guaçu",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 17,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.9428,
+          -22.3675
         ]
       }
     },
@@ -1905,6 +2743,41 @@
         "coordinates": [
           -48.4971,
           -21.2655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3531407",
+        "name": "Monte Aprazível",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 20,
+        "fellowships_sum": 24,
+        "centers": [
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.7184,
+          -20.768
         ]
       }
     },
@@ -2031,12 +2904,25 @@
       "properties": {
         "ibge_code": "3536505",
         "name": "Paulínia",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 58,
-        "fellowships_sum": 15,
+        "atuacao_count": 2,
+        "researchers_sum": 130,
+        "fellowships_sum": 28,
         "centers": [
+          {
+            "center_id": "ccd_circula",
+            "acronym": "CCD Circula",
+            "name": "Centro de Ciência para o Desenvolvimento de Soluções para os Resíduos Pós-Consumo: Embalagens e Produtos (CCD Circula)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Eloísa Elena Corrêa Garcia",
+            "fapesp_process": "2021/11967-6",
+            "total_researchers": 72,
+            "confidence": "confirmed"
+          },
           {
             "center_id": "cp2b",
             "acronym": "CP2b",
@@ -2272,11 +3158,11 @@
       "properties": {
         "ibge_code": "3540002",
         "name": "Pompéia",
-        "center_count": 1,
+        "center_count": 3,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 34,
-        "fellowships_sum": 0,
+        "atuacao_count": 3,
+        "researchers_sum": 99,
+        "fellowships_sum": 47,
         "centers": [
           {
             "center_id": "bfs",
@@ -2289,6 +3175,32 @@
             "coordinator": "André Rodrigues dos Reis",
             "fapesp_process": "2025/07109-5",
             "total_researchers": 34,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_manejo_de_pragas",
+            "acronym": "CCD Manejo de Pragas",
+            "name": "Centro de Manejo Sustentável de pragas, doenças e plantas daninhas",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Mário Eidi Sato",
+            "fapesp_process": "2021/11965-3",
+            "total_researchers": 45,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
             "confidence": "confirmed"
           }
         ],
@@ -2342,11 +3254,11 @@
       "properties": {
         "ibge_code": "3540903",
         "name": "Pradópolis",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 58,
-        "fellowships_sum": 15,
+        "atuacao_count": 2,
+        "researchers_sum": 78,
+        "fellowships_sum": 39,
         "centers": [
           {
             "center_id": "cp2b",
@@ -2360,6 +3272,19 @@
             "fapesp_process": "2024/01112-1",
             "total_researchers": 58,
             "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
           }
         ],
         "confidence": "confirmed"
@@ -2369,6 +3294,76 @@
         "coordinates": [
           -48.0679,
           -21.3626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3541406",
+        "name": "Presidente Prudente",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 17,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.3925,
+          -22.1207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3541505",
+        "name": "Presidente Venceslau",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 17,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.8447,
+          -21.8732
         ]
       }
     },
@@ -2410,13 +3405,61 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3542602",
+        "name": "Registro",
+        "center_count": 2,
+        "sede_count": 0,
+        "atuacao_count": 2,
+        "researchers_sum": 74,
+        "fellowships_sum": 89,
+        "centers": [
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "name": "Centro de Ciência para o Desenvolvimento em Agricultura Digital (CCD-AD/SemeAr)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
+            "fapesp_process": "2022/09319-9",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.8449,
+          -24.4979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3543402",
         "name": "Ribeirão Preto",
-        "center_count": 6,
+        "center_count": 7,
         "sede_count": 4,
-        "atuacao_count": 2,
-        "researchers_sum": 190,
-        "fellowships_sum": 334,
+        "atuacao_count": 4,
+        "researchers_sum": 221,
+        "fellowships_sum": 352,
         "centers": [
           {
             "center_id": "ccd_crescimento_urbano",
@@ -2444,6 +3487,19 @@
             "coordinator": "Luciana Romano Morilas",
             "fapesp_process": "2024/01122-7",
             "total_researchers": 19,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cevivas",
+            "acronym": "CeVIVAS",
+            "name": "Centro para Vigilância Viral e Avaliação Sorológica (CeVIVAS)",
+            "program": "CCD",
+            "activity_types": [
+              "dados"
+            ],
+            "coordinator": "Sandra Coccuzzo Sampaio Vessoni",
+            "fapesp_process": "2021/11944-6",
+            "total_researchers": 31,
             "confidence": "confirmed"
           },
           {
@@ -2491,6 +3547,7 @@
             "name": "Núcleo de Terapia Avançada (Nutera)",
             "program": "CCD",
             "activity_types": [
+              "piloto",
               "sede"
             ],
             "coordinator": "Rodrigo do Tocantins Calado de Saloma Rodrigues",
@@ -2514,11 +3571,11 @@
       "properties": {
         "ibge_code": "3543907",
         "name": "Rio Claro",
-        "center_count": 3,
+        "center_count": 4,
         "sede_count": 2,
-        "atuacao_count": 1,
-        "researchers_sum": 147,
-        "fellowships_sum": 143,
+        "atuacao_count": 2,
+        "researchers_sum": 196,
+        "fellowships_sum": 199,
         "centers": [
           {
             "center_id": "bv_2021_10639_5",
@@ -2557,6 +3614,19 @@
             "coordinator": "Ana Paula Margarido Menegazzo",
             "fapesp_process": "2025/07159-2",
             "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cmdta",
+            "acronym": "CMDTA",
+            "name": "Centro Multidisciplinar para o Desenvolvimento de Tecnologia Assistiva (CMDTA)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Carlos Roberto Grandini",
+            "fapesp_process": "2024/01132-2",
+            "total_researchers": 49,
             "confidence": "confirmed"
           }
         ],
@@ -2856,11 +3926,11 @@
       "properties": {
         "ibge_code": "3547809",
         "name": "Santo André",
-        "center_count": 2,
+        "center_count": 3,
         "sede_count": 2,
-        "atuacao_count": 1,
-        "researchers_sum": 89,
-        "fellowships_sum": 57,
+        "atuacao_count": 2,
+        "researchers_sum": 112,
+        "fellowships_sum": 91,
         "centers": [
           {
             "center_id": "bv_2022_12259_8",
@@ -2888,6 +3958,19 @@
             "coordinator": "Alfeu Joãozinho Sguarezi Filho",
             "fapesp_process": "2025/07022-7",
             "total_researchers": 34,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "fgv_cidades",
+            "acronym": "FGV Cidades",
+            "name": "FGV Cidades: Centro de Inovação em Políticas Públicas Urbanas",
+            "program": "CCD",
+            "activity_types": [
+              "dados"
+            ],
+            "coordinator": "Ciro Biderman",
+            "fapesp_process": "2021/11959-3",
+            "total_researchers": 23,
             "confidence": "confirmed"
           }
         ],
@@ -3024,11 +4107,11 @@
       "properties": {
         "ibge_code": "3548807",
         "name": "São Caetano do Sul",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 1,
-        "atuacao_count": 0,
-        "researchers_sum": 6,
-        "fellowships_sum": 10,
+        "atuacao_count": 1,
+        "researchers_sum": 40,
+        "fellowships_sum": 29,
         "centers": [
           {
             "center_id": "bv_2013_50238_3",
@@ -3041,6 +4124,19 @@
             "coordinator": "Francisco Emílio Baccaro Nigro",
             "fapesp_process": "2013/50238-3",
             "total_researchers": 6,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cerdi",
+            "acronym": "CeRDI",
+            "name": "Centro de Pesquisa e Desenvolvimento em Imunobiológicos (CeRDI)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Ana Maria Moro",
+            "fapesp_process": "2020/07040-1",
+            "total_researchers": 34,
             "confidence": "confirmed"
           }
         ],
@@ -3059,11 +4155,11 @@
       "properties": {
         "ibge_code": "3548906",
         "name": "São Carlos",
-        "center_count": 13,
+        "center_count": 15,
         "sede_count": 12,
-        "atuacao_count": 2,
-        "researchers_sum": 668,
-        "fellowships_sum": 926,
+        "atuacao_count": 4,
+        "researchers_sum": 728,
+        "fellowships_sum": 997,
         "centers": [
           {
             "center_id": "bv_2014_50249_8",
@@ -3171,6 +4267,19 @@
             "confidence": "confirmed"
           },
           {
+            "center_id": "ceuci",
+            "acronym": "CEUCI",
+            "name": "Centro de Estudos sobre o Urbanismo para o Conhecimento e a Inovação (CEUCI)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Milena Pavan Serafim",
+            "fapesp_process": "2021/11962-4",
+            "total_researchers": 40,
+            "confidence": "confirmed"
+          },
+          {
             "center_id": "cibfar",
             "acronym": "CIBFar",
             "name": "CIBFar - Centro de Inovação em Biodiversidade e Fármacos",
@@ -3223,6 +4332,19 @@
             "confidence": "confirmed"
           },
           {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          },
+          {
             "center_id": "saneaclima",
             "acronym": "SANEACLIMA",
             "name": "Saneamento e Resiliência Climática (SANEACLIMA)",
@@ -3249,13 +4371,109 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3549102",
+        "name": "São João da Boa Vista",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 17,
+        "fellowships_sum": 13,
+        "centers": [
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.7944,
+          -21.9707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3549805",
+        "name": "São José do Rio Preto",
+        "center_count": 3,
+        "sede_count": 0,
+        "atuacao_count": 3,
+        "researchers_sum": 75,
+        "fellowships_sum": 58,
+        "centers": [
+          {
+            "center_id": "ccd_sanidade_na_piscicultura",
+            "acronym": "CCD Sanidade na Piscicultura",
+            "name": "Centro de Ciência para o Desenvolvimento em Sanidade na Piscicultura",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Maria José Tavares Ranzani de Paiva",
+            "fapesp_process": "2021/11955-8",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "neutropec",
+            "acronym": "NeuTroPec",
+            "name": "Pecuária de Corte em Regiões Tropicais (NeuTroPec)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Renata Helena Branco Arnandes",
+            "fapesp_process": "2021/11922-2",
+            "total_researchers": 32,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pescado_para_saude",
+            "acronym": "Pescado para Saúde",
+            "name": "Núcleo de Pesquisa Pescado para Saúde",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Daniel Eduardo Lavanholi de Lemos",
+            "fapesp_process": "2020/06830-9",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.3758,
+          -20.8113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3549904",
         "name": "São José dos Campos",
-        "center_count": 2,
+        "center_count": 3,
         "sede_count": 1,
-        "atuacao_count": 1,
-        "researchers_sum": 120,
-        "fellowships_sum": 64,
+        "atuacao_count": 2,
+        "researchers_sum": 138,
+        "fellowships_sum": 79,
         "centers": [
           {
             "center_id": "ccd_carbono_neutro",
@@ -3282,6 +4500,19 @@
             "fapesp_process": "2021/11258-5",
             "total_researchers": 23,
             "confidence": "confirmed"
+          },
+          {
+            "center_id": "tecvida",
+            "acronym": "Tecvida",
+            "name": "Centro de Tecnologias Assistivas para as Atividades da Vida Diária (Tecvida)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Arturo Forner Cordero",
+            "fapesp_process": "2024/01120-4",
+            "total_researchers": 18,
+            "confidence": "confirmed"
           }
         ],
         "confidence": "confirmed"
@@ -3297,13 +4528,48 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3550209",
+        "name": "São Miguel Arcanjo",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 57,
+        "fellowships_sum": 76,
+        "centers": [
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "name": "Centro de Ciência para o Desenvolvimento em Agricultura Digital (CCD-AD/SemeAr)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
+            "fapesp_process": "2022/09319-9",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.9935,
+          -23.8782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3550308",
         "name": "São Paulo",
-        "center_count": 75,
+        "center_count": 78,
         "sede_count": 75,
-        "atuacao_count": 4,
-        "researchers_sum": 2658,
-        "fellowships_sum": 2049,
+        "atuacao_count": 9,
+        "researchers_sum": 2762,
+        "fellowships_sum": 2092,
         "centers": [
           {
             "center_id": "aquaintegra",
@@ -3521,6 +4787,7 @@
             "name": "Centro de Estudos em Analytics e Políticas de Segurança - FGV Analytics",
             "program": "CCD",
             "activity_types": [
+              "piloto",
               "sede"
             ],
             "coordinator": "João Luiz Becker",
@@ -3566,6 +4833,19 @@
             "coordinator": "Filipe Antonio Marques Falcetta",
             "fapesp_process": "2025/07114-9",
             "total_researchers": 28,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_circula",
+            "acronym": "CCD Circula",
+            "name": "Centro de Ciência para o Desenvolvimento de Soluções para os Resíduos Pós-Consumo: Embalagens e Produtos (CCD Circula)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Eloísa Elena Corrêa Garcia",
+            "fapesp_process": "2021/11967-6",
+            "total_researchers": 72,
             "confidence": "confirmed"
           },
           {
@@ -3764,6 +5044,19 @@
             "confidence": "confirmed"
           },
           {
+            "center_id": "ccd_taebs",
+            "acronym": "CCD-TAEBS",
+            "name": "Desenvolvimento de Tecnologia Assistiva para a Educação Bilíngue de Surdos (CCD-TAEBS)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Ivani Rodrigues Silva",
+            "fapesp_process": "2024/01130-0",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
+          {
             "center_id": "ccd_xenotransplante",
             "acronym": "CCD Xenotransplante",
             "name": "Centro de Ciência para o Desenvolvimento em Xenotransplante",
@@ -3900,6 +5193,7 @@
             "name": "Centro para Vigilância Viral e Avaliação Sorológica (CeVIVAS)",
             "program": "CCD",
             "activity_types": [
+              "dados",
               "sede"
             ],
             "coordinator": "Sandra Coccuzzo Sampaio Vessoni",
@@ -4181,6 +5475,19 @@
             "confidence": "confirmed"
           },
           {
+            "center_id": "nutera",
+            "acronym": "Nutera",
+            "name": "Núcleo de Terapia Avançada (Nutera)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Rodrigo do Tocantins Calado de Saloma Rodrigues",
+            "fapesp_process": "2020/07055-9",
+            "total_researchers": 15,
+            "confidence": "confirmed"
+          },
+          {
             "center_id": "otic",
             "acronym": "OTIC",
             "name": "Centro de Inovação em Tecnologia Offshore",
@@ -4441,12 +5748,25 @@
       "properties": {
         "ibge_code": "3551504",
         "name": "Serrana",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 58,
-        "fellowships_sum": 15,
+        "atuacao_count": 2,
+        "researchers_sum": 89,
+        "fellowships_sum": 33,
         "centers": [
+          {
+            "center_id": "cevivas",
+            "acronym": "CeVIVAS",
+            "name": "Centro para Vigilância Viral e Avaliação Sorológica (CeVIVAS)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Sandra Coccuzzo Sampaio Vessoni",
+            "fapesp_process": "2021/11944-6",
+            "total_researchers": 31,
+            "confidence": "confirmed"
+          },
           {
             "center_id": "cp2b",
             "acronym": "CP2b",
@@ -4503,6 +5823,41 @@
         "coordinates": [
           -47.9875,
           -21.1316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3551801",
+        "name": "Sete Barras",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 57,
+        "fellowships_sum": 76,
+        "centers": [
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "name": "Centro de Ciência para o Desenvolvimento em Agricultura Digital (CCD-AD/SemeAr)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
+            "fapesp_process": "2022/09319-9",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.9279,
+          -24.382
         ]
       }
     },
@@ -4621,6 +5976,41 @@
         "coordinates": [
           -47.2728,
           -22.8204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3553708",
+        "name": "Taquaritinga",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 20,
+        "fellowships_sum": 24,
+        "centers": [
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.5103,
+          -21.4049
         ]
       }
     },

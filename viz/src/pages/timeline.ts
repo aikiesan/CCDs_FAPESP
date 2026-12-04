@@ -1,10 +1,9 @@
 /**
- * Linha do tempo: centros vigentes por ano (empilhados por programa) e o cronograma de cada
- * centro.
- *
- * Arrastar no gráfico anual recorta uma janela de anos: o cronograma mostra só os centros
- * vigentes na janela e aproxima o eixo nela. O eixo de anos do cronograma fica fixo no topo
- * enquanto as linhas rolam. Clicar numa barra abre o inspetor do centro.
+ * Linha do tempo editorial (estilo data_BEPE + Almanac, zero caixas com scroll interno):
+ *   1. Painel de 4 indicadores temporais (2026, pico simultâneo, vencimentos 2026–2027, horizonte 2030+);
+ *   2. Série anual de centros vigentes (2013–2035), clicável por ano;
+ *   3. Faixas agregadas por onda / chamada (CEPID, CPA/CPE e CCD 2019–2025), clicáveis por onda;
+ *   4. Calendário de encerramentos por ano lado a lado com o recorte NIPE/Unicamp (5 centros).
  */
 import * as d3 from "d3";
 import {
@@ -21,479 +20,814 @@ import {
   matchesProgram,
   renderUnverifiedBanner,
   stateHTML,
-  truncate,
 } from "../common";
 import { getState, setState } from "../state";
-import type { Summary, TimelineCenter, TimelineData, YearlyActive } from "../types";
-import { initWorkbench, observeSize, wireDossierButtons } from "../workbench";
+import type { Summary, TimelineCenter, TimelineData } from "../types";
+import { initWorkbench, wireDossierButtons } from "../workbench";
 
-interface Item extends TimelineCenter {
+interface TimedCenter extends TimelineCenter {
   startVal: number;
   endVal: number;
+  endYearNum: number;
 }
 
+interface CohortDef {
+  id: string;
+  label: string;
+  program: string;
+  centers: TimedCenter[];
+}
+
+const YEAR_MIN = 2013;
+const YEAR_MAX = 2035;
 const YEAR_MARKERS = [
-  { year: 2026, label: "2026, levantamento" },
-  { year: 2027, label: "2027, FICA-SP" },
+  { year: 2026, label: "2026" },
+  { year: 2027, label: "2027 (FICA-SP)" },
 ];
 const STACK_KEYS = ["CEPID", "CPA", "CCD", "other"] as const;
-const PROGRAM_LABELS: Record<string, string> = { CCD: "CCD", CEPID: "CEPID", CPA: "CPA e CPE", other: "Outro" };
+const PROGRAM_LABELS: Record<string, string> = {
+  CCD: "CCD",
+  CEPID: "CEPID",
+  CPA: "CPA e CPE",
+  other: "Outro",
+};
+const NIPE_ORDER = ["cp2b", "cepil", "cep", "cpplei", "cpten"];
 
 const wb = initWorkbench();
 const tip = getTooltip();
+const kpiEl = byId<HTMLDivElement>("tl-kpis");
 const yearlyEl = byId<HTMLDivElement>("chart-yearly");
-const ganttEl = byId<HTMLDivElement>("chart-gantt");
-const searchInput = byId<HTMLInputElement>("tl-search");
+const cohortsEl = byId<HTMLDivElement>("chart-cohorts");
+const endingsEl = byId<HTMLDivElement>("chart-endings");
+const nipeEl = byId<HTMLDivElement>("chart-nipe");
 const scopeSelect = byId<HTMLSelectElement>("tl-scope");
-const sortSelect = byId<HTMLSelectElement>("tl-sort");
-const windowLabel = byId<HTMLParagraphElement>("tl-window-label");
-const windowClear = byId<HTMLButtonElement>("tl-window-clear");
+const searchInput = byId<HTMLInputElement>("tl-search");
+const searchList = byId<HTMLDataListElement>("tl-centers-list");
 
-let data: TimelineData | null = null;
-let items: Item[] = [];
-let yearWindow: [number, number] | null = null;
-let selectedId = "";
-
-const hud = wb.hud({ fit: { label: "Todos os anos", onFit: () => setWindow(null) } });
+let rawData: TimelineData | null = null;
+let allTimed: TimedCenter[] = [];
+let selectedKey = "";
 
 function parseYearFrac(date: string, fallback: number | null, isEnd: boolean): number | null {
   const m = /^(\d{4})-(\d{2})-\d{2}$/.exec(date || "");
   if (m) return Number(m[1]) + (Number(m[2]) - 1) / 12;
-  if (fallback) return isEnd ? Number(fallback) + 0.99 : Number(fallback);
+  if (fallback) return isEnd ? Number(fallback) + 0.92 : Number(fallback);
   return null;
 }
 
-function renderLegends(): void {
-  const prog = document.getElementById("program-legend");
-  if (prog) {
-    prog.innerHTML = ["CCD", "CEPID", "CPA", "other"]
-      .map((k) => legendSwatch(getProgramStyle(k).color, PROGRAM_LABELS[k] ?? k, { bar: true }))
-      .join("");
-  }
-  const gantt = document.getElementById("gantt-legend");
-  if (gantt) {
-    gantt.innerHTML = [
-      legendSwatch(COLORS.markSoft, "Concluído, esmaecido", { bar: true }),
-      legendSwatch(COLORS.ink, "Caso NIPE", { outline: true }),
-      legendSwatch(COLORS.accent, "Selecionado", { bar: true }),
-    ].join("");
-  }
+function programBucket(p: string): (typeof STACK_KEYS)[number] {
+  if (p === "CCD") return "CCD";
+  if (p === "CEPID") return "CEPID";
+  if (p === "CPA" || p === "CPE") return "CPA";
+  return "other";
 }
 
-/* ---------- Gráfico anual com recorte por arraste ---------- */
+function isActiveInYear(c: TimedCenter, year: number): boolean {
+  const s = Math.floor(c.startVal);
+  const e = Math.floor(c.endVal);
+  return s <= year && e >= year;
+}
 
-function drawYearly(yearly: YearlyActive[]): void {
-  yearlyEl.innerHTML = "";
-  if (!yearly.length) {
-    yearlyEl.innerHTML = stateHTML("empty", "Sem contagem anual de vigências nos dados.");
-    return;
-  }
-  const width = Math.max(320, yearlyEl.clientWidth - 32);
-  const height = Math.max(150, Math.min(220, Math.round(window.innerHeight * 0.22)));
-  const margin = { top: 34, right: 16, bottom: 26, left: 40 };
+function periodText(c: TimelineCenter): string {
+  if (c.start_date || c.end_date) return `${c.start_date || "?"} a ${c.end_date || "?"}`;
+  if (c.start_year || c.end_year) return `${c.start_year || "?"} a ${c.end_year || "?"}`;
+  return "Vigência não informada";
+}
 
-  const svg = d3
-    .select(yearlyEl)
-    .append("svg")
-    .attr("viewBox", `0 0 ${width} ${height}`)
-    .attr("height", height)
-    .attr("role", "img")
-    .attr("aria-label", "Centros vigentes por ano, empilhados por modalidade. Arraste para recortar uma janela de anos.");
+function renderLegend(): void {
+  const el = document.getElementById("program-legend");
+  if (!el) return;
+  el.innerHTML = STACK_KEYS.map((k) => legendSwatch(getProgramStyle(k).color, PROGRAM_LABELS[k] ?? k, { bar: true })).join("");
+}
 
-  const years = yearly.map((d) => d.year);
-  const x = d3.scaleBand<number>().domain(years).range([margin.left, width - margin.right]).padding(0.18);
-  const y = d3
-    .scaleLinear()
-    .domain([0, d3.max(yearly, (d) => d.total) || 1])
-    .nice()
-    .range([height - margin.bottom, margin.top]);
-
-  svg
-    .append("g")
-    .attr("transform", `translate(${margin.left},0)`)
-    .call(d3.axisLeft(y).ticks(4).tickSize(-(width - margin.left - margin.right)))
-    .call((g) => g.select(".domain").remove())
-    .call((g) => g.selectAll(".tick line").attr("stroke", COLORS.rule));
-  const every = Math.max(1, Math.ceil((years.length * 34) / width));
-  svg
-    .append("g")
-    .attr("transform", `translate(0,${height - margin.bottom})`)
-    .call(d3.axisBottom(x).tickValues(years.filter((yr) => Math.abs(yr - 1) % Math.max(2, every) === 0)));
-
-  const stacked = d3.stack<YearlyActive>().keys(STACK_KEYS)(yearly);
-  for (const layer of stacked) {
-    svg
-      .append("g")
-      .selectAll("rect")
-      .data(layer)
-      .join("rect")
-      .attr("x", (d) => x(d.data.year) ?? 0)
-      .attr("y", (d) => y(d[1]))
-      .attr("width", x.bandwidth())
-      .attr("height", (d) => Math.max(0, y(d[0]) - y(d[1])))
-      .attr("fill", getProgramStyle(layer.key).color);
-  }
-
-  YEAR_MARKERS.forEach(({ year, label }, i) => {
-    const xPos = x(year);
-    if (xPos === undefined) return;
-    const cx = xPos + x.bandwidth() / 2;
-    const ly = i === 0 ? 12 : 26;
-    svg.append("line").attr("x1", cx).attr("x2", cx).attr("y1", ly + 4).attr("y2", height - margin.bottom)
-      .attr("stroke", COLORS.ink2).attr("stroke-dasharray", "3 3").attr("pointer-events", "none");
-    svg.append("text").attr("x", i === 0 ? cx - 6 : cx + 6).attr("y", ly).attr("text-anchor", i === 0 ? "end" : "start")
-      .attr("font-size", 11).attr("fill", COLORS.ink2).attr("pointer-events", "none").text(label);
+function openCenterListInspector(title: string, subtitle: string, centers: TimelineCenter[]): void {
+  const sorted = [...centers].sort((a, b) => {
+    const ea = Number(a.end_year || 9999);
+    const eb = Number(b.end_year || 9999);
+    if (ea !== eb) return ea - eb;
+    return a.acronym.localeCompare(b.acronym, "pt-BR");
   });
+  const byProg = new Map<string, number>();
+  for (const c of sorted) byProg.set(c.program, (byProg.get(c.program) ?? 0) + 1);
+  const progTags = [...byProg.entries()]
+    .map(([p, n]) => `<span class="tag">${escapeHTML(p)}&nbsp;<span class="mono">${formatInt(n)}</span></span>`)
+    .join("");
 
-  // Recorte de anos: a seleção encaixa nos limites das barras
-  const yearAt = (px: number): number => {
-    const step = x.step();
-    const idx = Math.max(0, Math.min(years.length - 1, Math.floor((px - margin.left + (step * x.paddingOuter())) / step)));
-    return years[idx] ?? years[0] ?? 0;
-  };
-  const edges = (w: [number, number]): [number, number] => [
-    (x(w[0]) ?? margin.left) - (x.step() - x.bandwidth()) / 2,
-    (x(w[1]) ?? width - margin.right) + x.bandwidth() + (x.step() - x.bandwidth()) / 2,
-  ];
-
-  const brush = d3
-    .brushX()
-    .extent([
-      [margin.left, margin.top - 6],
-      [width - margin.right, height - margin.bottom],
-    ])
-    .on("brush", (event: d3.D3BrushEvent<unknown>) => {
-      const sel = event.selection as [number, number] | null;
-      if (!sel || !event.sourceEvent) return;
-      const a = yearAt(sel[0]);
-      const b = yearAt(sel[1] - 1);
-      showTip(a, b, event.sourceEvent as MouseEvent);
+  const listHTML = sorted
+    .map((c) => {
+      const st = STATUS_LABELS[c.status] ?? (c.status || "n/d");
+      return `<li class="cm-inspector-item">
+        <div class="cm-inspector-item-head">
+          <button type="button" class="clickable-chip" data-dossier="${escapeHTML(c.center_id)}" title="${escapeHTML(c.name)}">
+            <strong>${escapeHTML(c.acronym)}</strong>
+          </button>
+          <span class="inline-list">
+            <span class="tag">${escapeHTML(c.program)}</span>
+            <span class="tag mono">${escapeHTML(String(c.start_year || "?"))}–${escapeHTML(String(c.end_year || "?"))}</span>
+          </span>
+        </div>
+        <p class="detail-meta">${escapeHTML(c.host_institution || "Sede n/d")} · ${escapeHTML(st)}</p>
+      </li>`;
     })
-    .on("end", (event: d3.D3BrushEvent<unknown>) => {
-      if (!event.sourceEvent) return;
-      tip.hide();
-      const sel = event.selection as [number, number] | null;
-      if (!sel) {
-        setWindow(null);
-        return;
-      }
-      const w: [number, number] = [yearAt(sel[0]), yearAt(sel[1] - 1)];
-      gBrush.transition().duration(150).call(brush.move, edges(w));
-      setWindow(w, false);
-    });
+    .join("");
 
-  const byYear = new Map(yearly.map((d) => [d.year, d]));
-  const showTip = (a: number, b: number, ev: MouseEvent) => {
-    if (a === b) {
-      const d = byYear.get(a);
-      if (!d) return;
-      tip.show(
-        `<strong>${a}: <span class="mono">${formatInt(d.total)}</span> vigentes</strong><br/>CCD <span class="mono">${formatInt(d.CCD)}</span>, CEPID <span class="mono">${formatInt(d.CEPID)}</span>, CPA <span class="mono">${formatInt(d.CPA)}</span>, outro <span class="mono">${formatInt(d.other)}</span>`,
-        ev
-      );
-    } else {
-      tip.show(`<strong>${a} a ${b}</strong><br/>Solte para recortar o cronograma`, ev);
-    }
-  };
-
-  const gBrush = svg.append("g").attr("class", "tl-brush").call(brush);
-  gBrush
-    .select(".overlay")
-    .on("mousemove.tip", (event: MouseEvent) => {
-      const [mx] = d3.pointer(event, svg.node());
-      const yr = yearAt(mx);
-      showTip(yr, yr, event);
-    })
-    .on("mouseleave.tip", () => tip.hide());
-  if (yearWindow) gBrush.call(brush.move, edges(yearWindow));
-}
-
-/* ---------- Cronograma ---------- */
-
-function visibleItems(): Item[] {
-  const q = searchInput.value.trim().toLowerCase();
-  const scope = scopeSelect.value;
-  let list = items;
-  if (scope === "nipe") list = list.filter((c) => NIPE_CENTER_IDS.has(c.center_id));
-  else if (scope !== "all") list = list.filter((c) => matchesProgram(c.program, scope));
-  if (q) {
-    list = list.filter((c) => `${c.acronym} ${c.name} ${c.fapesp_process} ${c.coordinator}`.toLowerCase().includes(q));
-  }
-  if (yearWindow) {
-    const [a, b] = yearWindow;
-    list = list.filter((c) => c.startVal < b + 1 && c.endVal >= a);
-  }
-  const sort = sortSelect.value;
-  return [...list].sort((a, b) => {
-    if (sort === "end") return a.endVal - b.endVal || a.acronym.localeCompare(b.acronym);
-    if (sort === "researchers") return (b.total_researchers || 0) - (a.total_researchers || 0);
-    if (sort === "program") return a.program.localeCompare(b.program) || a.startVal - b.startVal;
-    return a.startVal - b.startVal || a.acronym.localeCompare(b.acronym);
-  });
-}
-
-function showCenter(c: Item): void {
-  const span = `${c.start_date || c.start_year || c.call_year || "?"} a ${c.end_date || c.end_year || "?"}`;
   const body = wb.openInspector(`
-    <p class="detail-meta">${escapeHTML(getProgramStyle(c.program).label)}${c.call_year ? `, chamada ${escapeHTML(c.call_year)}` : ""}</p>
+    <p class="detail-meta">${escapeHTML(subtitle)}</p>
+    <h2>${escapeHTML(title)}</h2>
+    <dl class="kv">
+      <dt>Centros no grupo</dt><dd>${formatInt(sorted.length)}</dd>
+    </dl>
+    <div class="inline-list">${progTags}</div>
+    <h3>Centros (ordenados por término)</h3>
+    <ul class="cm-inspector-list">${listHTML}</ul>`);
+  wireDossierButtons(body);
+}
+
+function openSingleCenterInspector(c: TimelineCenter): void {
+  const body = wb.openInspector(`
+    <p class="detail-meta">${escapeHTML(c.program)}${c.call_year ? ` · Chamada ${escapeHTML(String(c.call_year))}` : ""}</p>
     <h2>${escapeHTML(c.acronym)}</h2>
     <p>${escapeHTML(c.name)}</p>
     <dl class="kv">
-      <dt>Vigência</dt><dd class="mono">${escapeHTML(span)}</dd>
-      <dt>Situação</dt><dd>${escapeHTML(STATUS_LABELS[c.status] ?? c.status)}</dd>
-      <dt>Pesquisadores na BV</dt><dd class="mono">${formatInt(c.total_researchers)}</dd>
-      <dt>Bolsas vinculadas</dt><dd class="mono">${formatInt(c.linked_fellowships)}</dd>
-      <dt>Processo FAPESP</dt><dd class="mono">${escapeHTML(c.fapesp_process || "Não localizado")}</dd>
+      <dt>Vigência</dt><dd>${escapeHTML(periodText(c))}</dd>
+      <dt>Status</dt><dd>${escapeHTML(STATUS_LABELS[c.status] ?? c.status)}</dd>
+      <dt>Sede</dt><dd>${escapeHTML(c.host_institution || "n/d")}</dd>
+      <dt>Processo FAPESP</dt><dd>${escapeHTML(c.fapesp_process || "n/d")}</dd>
+      <dt>Pesquisadores</dt><dd>${formatInt(c.total_researchers)}</dd>
+      <dt>Bolsas</dt><dd>${formatInt(c.linked_fellowships)}</dd>
     </dl>
-    <p class="detail-meta">${escapeHTML([c.host_institution, c.host_unit, c.city].filter(Boolean).join(", ") || "Sede não informada")}</p>
-    ${c.coordinator ? `<p class="detail-meta">Coordenação: ${escapeHTML(c.coordinator)}</p>` : ""}
     <div class="wb-actions">
-      <button type="button" class="btn-link" data-dossier="${escapeHTML(c.center_id)}">Abrir dossiê</button>
-      <a class="btn-secondary" href="network.html?center=${encodeURIComponent(c.center_id)}">Abrir a rede do centro</a>
+      <button type="button" class="btn-secondary" data-dossier="${escapeHTML(c.center_id)}">Abrir dossiê completo</button>
     </div>`);
   wireDossierButtons(body);
 }
 
-let paintSelection: () => void = () => {};
+function scopedTimed(): TimedCenter[] {
+  const scope = scopeSelect.value;
+  return allTimed.filter((c) => {
+    if (scope === "nipe") return NIPE_CENTER_IDS.has(c.center_id);
+    if (scope !== "all") return matchesProgram(c.program, scope);
+    return true;
+  });
+}
 
-function drawGantt(): void {
-  const keepTop = ganttEl.scrollTop;
-  const list = visibleItems();
-  byId("tl-count").textContent = formatInt(list.length);
-  wb.setCounter(
-    `${formatInt(list.length)} centros${yearWindow ? `, ${yearWindow[0]} a ${yearWindow[1]}` : ""}`
-  );
-  wb.setFilterBadge(
-    Number(Boolean(searchInput.value.trim())) + Number(scopeSelect.value !== "all") + Number(Boolean(yearWindow))
-  );
+function renderKPIs(items: TimedCenter[]): void {
+  const active2026 = items.filter((c) => isActiveInYear(c, 2026));
+  const ccd2026 = active2026.filter((c) => c.program === "CCD").length;
+  let peakYear = 2026;
+  let peakCount = 0;
+  for (let y = YEAR_MIN; y <= YEAR_MAX; y += 1) {
+    const n = items.filter((c) => isActiveInYear(c, y)).length;
+    if (n > peakCount) {
+      peakCount = n;
+      peakYear = y;
+    }
+  }
+  const ending2627 = items.filter((c) => c.endYearNum === 2026 || c.endYearNum === 2027).length;
+  const active2030 = items.filter((c) => c.endYearNum >= 2030).length;
+  const maxYear = d3.max(items, (d) => d.endYearNum) ?? 2030;
 
-  ganttEl.innerHTML = "";
-  if (!list.length) {
-    ganttEl.innerHTML = stateHTML("empty", "Nenhum centro vigente neste recorte. Amplie a janela de anos ou limpe a busca.");
-    paintSelection = () => {};
+  const cards = [
+    {
+      cls: "kpi-infra",
+      label: "Vigentes em 2026",
+      value: formatInt(active2026.length),
+      note: `${formatInt(ccd2026)} CCDs ativos neste ano`,
+    },
+    {
+      cls: "kpi-biomass",
+      label: `Pico simultâneo (${peakYear})`,
+      value: formatInt(peakCount),
+      note: "Máximo de centros operando no mesmo ano",
+    },
+    {
+      cls: "kpi-gap",
+      label: "Encerram em 2026–2027",
+      value: formatInt(ending2627),
+      note: "Janela crítica de transição e renovação",
+    },
+    {
+      cls: "",
+      label: "Com vigência até 2030+",
+      value: formatInt(active2030),
+      note: `Horizonte contratual vai até ${maxYear}`,
+    },
+  ];
+  kpiEl.innerHTML = cards
+    .map(
+      (c) => `
+      <div class="kpi-card ${c.cls}">
+        <div class="kpi-label">${escapeHTML(c.label)}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-note">${escapeHTML(c.note)}</div>
+      </div>`
+    )
+    .join("");
+}
+
+function drawYearly(items: TimedCenter[]): void {
+  yearlyEl.innerHTML = "";
+  if (!items.length) {
+    yearlyEl.innerHTML = stateHTML("empty", "Sem centros com vigência neste recorte.");
     return;
   }
 
-  const width = Math.max(320, ganttEl.clientWidth);
-  const rowH = 22;
-  const axisH = 26;
-  const margin = { right: 20, left: Math.min(196, Math.round(width * 0.3)) };
-  const height = list.length * rowH + 12;
-
-  const domain: [number, number] = yearWindow
-    ? [yearWindow[0], yearWindow[1] + 1]
-    : [Math.floor(d3.min(list, (d) => d.startVal) ?? 2000), Math.ceil(d3.max(list, (d) => d.endVal) ?? 2030)];
-  const x = d3.scaleLinear().domain(domain).range([margin.left, width - margin.right]);
-  const y = d3.scaleBand<string>().domain(list.map((d) => d.center_id)).range([6, 6 + list.length * rowH]).padding(0.24);
-  const ticks = Math.max(3, Math.min(domain[1] - domain[0], Math.round((width - margin.left) / 70)));
-
-  const axisSvg = d3.select(ganttEl).append("svg").attr("class", "gantt-axis").attr("width", width).attr("height", axisH);
-  axisSvg
-    .append("g")
-    .attr("transform", `translate(0,${axisH - 2})`)
-    .call(d3.axisTop(x).ticks(ticks).tickFormat(d3.format("d")));
-
-  const svg = d3
-    .select(ganttEl)
-    .append("svg")
-    .attr("width", width)
-    .attr("height", height)
-    .attr("role", "img")
-    .attr("aria-label", "Cronograma contratual de cada centro");
-
-  const clipId = "gantt-clip";
-  svg.append("clipPath").attr("id", clipId).append("rect")
-    .attr("x", margin.left).attr("y", 0).attr("width", width - margin.left - margin.right).attr("height", height);
-
-  const grid = svg.append("g").attr("pointer-events", "none");
-  for (const t of x.ticks(ticks)) {
-    grid.append("line").attr("x1", x(t)).attr("x2", x(t)).attr("y1", 0).attr("y2", height).attr("stroke", COLORS.rule);
-  }
-  for (const { year } of YEAR_MARKERS) {
-    if (year >= domain[0] && year <= domain[1]) {
-      grid.append("line").attr("x1", x(year)).attr("x2", x(year)).attr("y1", 0).attr("y2", height)
-        .attr("stroke", COLORS.ink2).attr("stroke-dasharray", "3 3");
+  const years = d3.range(YEAR_MIN, YEAR_MAX + 1);
+  const rows = years.map((year) => {
+    const active = items.filter((c) => isActiveInYear(c, year));
+    const rec: Record<string, number> = { year, total: active.length, CCD: 0, CEPID: 0, CPA: 0, other: 0 };
+    for (const c of active) {
+      const k = programBucket(c.program);
+      rec[k] = (rec[k] ?? 0) + 1;
     }
+    return { year, active, rec };
+  });
+
+  const width = 1120;
+  const height = 250;
+  const margin = { top: 26, right: 20, bottom: 32, left: 42 };
+  const svg = d3
+    .select(yearlyEl)
+    .append("svg")
+    .attr("viewBox", `0 0 ${width} ${height}`)
+    .attr("role", "img")
+    .attr("aria-label", "Centros vigentes por ano de 2013 a 2035");
+
+  const x = d3.scaleBand<number>().domain(years).range([margin.left, width - margin.right]).padding(0.2);
+  const maxY = Math.max(1, d3.max(rows, (r) => r.rec["total"] ?? 0) ?? 1);
+  const y = d3.scaleLinear().domain([0, maxY]).nice().range([height - margin.bottom, margin.top]);
+
+  // Grades horizontais
+  svg
+    .append("g")
+    .selectAll("line")
+    .data(y.ticks(4))
+    .join("line")
+    .attr("x1", margin.left)
+    .attr("x2", width - margin.right)
+    .attr("y1", (d) => y(d))
+    .attr("y2", (d) => y(d))
+    .attr("stroke", COLORS.rule);
+
+  const stack = d3.stack<Record<string, number>>().keys([...STACK_KEYS]);
+  const series = stack(rows.map((r) => r.rec));
+
+  svg
+    .append("g")
+    .selectAll("g")
+    .data(series)
+    .join("g")
+    .attr("fill", (d) => getProgramStyle(d.key).color)
+    .selectAll("rect")
+    .data((d) => d)
+    .join("rect")
+    .attr("x", (d) => x(d.data["year"] ?? YEAR_MIN) ?? 0)
+    .attr("y", (d) => y(d[1]))
+    .attr("width", x.bandwidth())
+    .attr("height", (d) => Math.max(0, y(d[0]) - y(d[1])));
+
+  // Marcos 2026 e 2027
+  for (const m of YEAR_MARKERS) {
+    const xm = (x(m.year) ?? 0) + x.bandwidth() / 2;
+    svg
+      .append("line")
+      .attr("x1", xm)
+      .attr("x2", xm)
+      .attr("y1", margin.top - 8)
+      .attr("y2", height - margin.bottom)
+      .attr("stroke", COLORS.ink)
+      .attr("stroke-dasharray", "3 3")
+      .attr("stroke-width", 1.2);
+    svg
+      .append("text")
+      .attr("x", m.year === 2026 ? xm - 4 : xm + 4)
+      .attr("y", margin.top - 12)
+      .attr("text-anchor", m.year === 2026 ? "end" : "start")
+      .attr("font-size", 11)
+      .style("fill", COLORS.ink)
+      .text(m.label);
   }
 
-  const isNipe = (d: Item) => NIPE_CENTER_IDS.has(d.center_id);
-  const barFill = (d: Item) => (d.center_id === selectedId ? COLORS.accent : getProgramStyle(d.program).color);
-  const barOpacity = (d: Item) => (d.center_id === selectedId ? 1 : d.status === "ended" ? 0.4 : 1);
-  const labelFill = (d: Item) => (d.center_id === selectedId ? COLORS.accent : isNipe(d) ? COLORS.ink : COLORS.ink2);
-
-  const select = (d: Item) => {
-    selectedId = d.center_id;
-    paintSelection();
-    setState({ center: d.center_id });
-    showCenter(d);
-  };
-
-  const rows = svg
+  // Totais acima das barras
+  svg
     .append("g")
-    .selectAll<SVGGElement, Item>("g")
-    .data(list)
-    .join("g")
-    .attr("class", "gantt-row")
-    .attr("tabindex", 0)
-    .attr("role", "button")
-    .attr("aria-label", (d) => `${d.acronym}, ${d.start_year ?? "?"} a ${d.end_year ?? "?"}`)
-    .on("click", (event: MouseEvent, d) => {
-      event.stopPropagation();
-      select(d);
-    })
-    .on("keydown", (event: KeyboardEvent, d) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        select(d);
-      }
-    })
-    .on("pointermove", (event: PointerEvent, d) => {
-      const span = `${d.start_date || d.start_year || d.call_year} a ${d.end_date || d.end_year || "?"}`;
+    .selectAll("text")
+    .data(rows.filter((r) => (r.rec["total"] ?? 0) > 0))
+    .join("text")
+    .attr("class", "value-label")
+    .attr("x", (d) => (x(d.year) ?? 0) + x.bandwidth() / 2)
+    .attr("y", (d) => y(d.rec["total"] ?? 0) - 5)
+    .attr("text-anchor", "middle")
+    .attr("font-size", 10.5)
+    .style("fill", (d) => (selectedKey === `year:${d.year}` ? COLORS.accent : COLORS.ink2))
+    .text((d) => formatInt(d.rec["total"] ?? 0));
+
+  // Camada clicável por ano
+  svg
+    .append("g")
+    .selectAll<SVGRectElement, (typeof rows)[number]>("rect")
+    .data(rows)
+    .join("rect")
+    .attr("class", "tl-bar")
+    .attr("x", (d) => x(d.year) ?? 0)
+    .attr("y", margin.top)
+    .attr("width", x.bandwidth())
+    .attr("height", height - margin.top - margin.bottom)
+    .attr("fill", (d) => (selectedKey === `year:${d.year}` ? COLORS.accent : "transparent"))
+    .attr("fill-opacity", (d) => (selectedKey === `year:${d.year}` ? 0.14 : 0))
+    .attr("stroke", (d) => (selectedKey === `year:${d.year}` ? COLORS.accent : "none"))
+    .attr("stroke-width", 1.5)
+    .on("pointermove", (e: PointerEvent, d) => {
       tip.show(
-        `<strong>${escapeHTML(d.acronym)}</strong> (${escapeHTML(d.program)})<br/><span class="mono">${escapeHTML(span)}</span>, ${escapeHTML(STATUS_LABELS[d.status] ?? d.status)}<br/><span class="mono">${formatInt(d.total_researchers)}</span> pesquisadores`,
-        event
+        `<strong>${d.year}</strong><br/><span class="mono">${formatInt(d.active.length)}</span> centros vigentes ` +
+          `(CCD: ${formatInt(d.rec["CCD"])}, CEPID: ${formatInt(d.rec["CEPID"])}, CPA: ${formatInt(d.rec["CPA"])})`,
+        e
       );
     })
-    .on("pointerleave", () => tip.hide());
+    .on("pointerleave", () => tip.hide())
+    .on("click", (_, d) => {
+      if (!d.active.length) return;
+      selectedKey = `year:${d.year}`;
+      drawYearly(items);
+      openCenterListInspector(`Vigentes em ${d.year}`, "Série anual de centros ativos", d.active);
+    });
 
-  rows
+  svg
+    .append("g")
+    .attr("transform", `translate(0,${height - margin.bottom})`)
+    .call(d3.axisBottom(x).tickValues(years.filter((y0) => y0 % 2 === 1 || y0 === 2026 || y0 === 2035)).tickFormat(String));
+  svg.append("g").attr("transform", `translate(${margin.left},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((d) => formatInt(d)));
+}
+
+function buildCohorts(items: TimedCenter[]): CohortDef[] {
+  const cohorts: CohortDef[] = [];
+  const cepids = items.filter((c) => c.program === "CEPID");
+  if (cepids.length) cohorts.push({ id: "CEPID", label: "CEPID", program: "CEPID", centers: cepids });
+
+  const cpas = items.filter((c) => c.program === "CPA" || c.program === "CPE");
+  if (cpas.length) cohorts.push({ id: "CPA", label: "CPA e CPE", program: "CPA", centers: cpas });
+
+  for (const yr of [2019, 2021, 2023, 2024, 2025]) {
+    const group = items.filter((c) => c.program === "CCD" && Number(c.call_year) === yr);
+    if (group.length) cohorts.push({ id: `CCD-${yr}`, label: `CCD · Chamada ${yr}`, program: "CCD", centers: group });
+  }
+  return cohorts;
+}
+
+function drawCohorts(items: TimedCenter[]): void {
+  cohortsEl.innerHTML = "";
+  const cohorts = buildCohorts(items);
+  if (!cohorts.length) {
+    cohortsEl.innerHTML = stateHTML("empty", "Sem ondas de contratação neste recorte.");
+    return;
+  }
+
+  const width = 1120;
+  const rowH = 38;
+  const margin = { top: 22, right: 170, bottom: 28, left: 156 };
+  const height = margin.top + margin.bottom + cohorts.length * rowH;
+
+  const svg = d3
+    .select(cohortsEl)
+    .append("svg")
+    .attr("viewBox", `0 0 ${width} ${height}`)
+    .attr("role", "img")
+    .attr("aria-label", "Janelas de vigência por modalidade e chamada CCD");
+
+  const x = d3.scaleLinear().domain([YEAR_MIN, YEAR_MAX + 1]).range([margin.left, width - margin.right]);
+  const y = d3.scaleBand<string>().domain(cohorts.map((c) => c.id)).range([margin.top, height - margin.bottom]).padding(0.26);
+
+  // Grades verticais de anos
+  for (let yr = YEAR_MIN; yr <= YEAR_MAX; yr += 2) {
+    svg
+      .append("line")
+      .attr("x1", x(yr))
+      .attr("x2", x(yr))
+      .attr("y1", margin.top)
+      .attr("y2", height - margin.bottom)
+      .attr("stroke", COLORS.rule);
+  }
+  for (const m of YEAR_MARKERS) {
+    svg
+      .append("line")
+      .attr("x1", x(m.year))
+      .attr("x2", x(m.year))
+      .attr("y1", margin.top - 6)
+      .attr("y2", height - margin.bottom)
+      .attr("stroke", COLORS.ink)
+      .attr("stroke-dasharray", "3 3")
+      .attr("stroke-width", 1.2);
+  }
+
+  const rowG = svg
+    .append("g")
+    .selectAll<SVGGElement, CohortDef>("g")
+    .data(cohorts)
+    .join("g")
+    .attr("class", "tl-cohort-row")
+    .attr("transform", (d) => `translate(0,${y(d.id) ?? 0})`);
+
+  const bw = y.bandwidth();
+
+  // Hit area
+  rowG
     .append("rect")
     .attr("x", 0)
-    .attr("y", (d) => (y(d.center_id) ?? 0) - (y.step() - y.bandwidth()) / 2)
+    .attr("y", -4)
     .attr("width", width)
-    .attr("height", y.step())
-    .attr("fill", "transparent");
+    .attr("height", bw + 8)
+    .attr("fill", (d) => (selectedKey === `cohort:${d.id}` ? COLORS.accentSoft : "transparent"));
 
-  const labels = rows
+  // Rótulo da onda
+  rowG
     .append("text")
-    .attr("x", margin.left - 8)
-    .attr("y", (d) => (y(d.center_id) ?? 0) + y.bandwidth() / 2)
+    .attr("x", margin.left - 12)
+    .attr("y", bw / 2)
     .attr("dy", "0.35em")
     .attr("text-anchor", "end")
-    .attr("font-size", 11.5)
-    .attr("font-weight", (d) => (isNipe(d) ? 500 : 400))
-    .text((d) => truncate(d.acronym, Math.max(10, Math.round(margin.left / 8))));
+    .style("fill", (d) => (selectedKey === `cohort:${d.id}` ? COLORS.accent : COLORS.ink))
+    .style("font-family", "var(--font-display)")
+    .style("font-weight", "500")
+    .text((d) => d.label);
 
-  const bars = rows
-    .append("rect")
-    .attr("clip-path", `url(#${clipId})`)
-    .attr("x", (d) => x(d.startVal))
-    .attr("y", (d) => y(d.center_id) ?? 0)
-    .attr("width", (d) => Math.max(4, x(d.endVal) - x(d.startVal)))
-    .attr("height", y.bandwidth())
-    .attr("rx", 2)
-    .attr("stroke", (d) => (isNipe(d) ? COLORS.ink : "none"))
-    .attr("stroke-width", 1.2);
+  rowG.each(function (d) {
+    const g = d3.select(this);
+    const starts = d.centers.map((c) => c.startVal).sort(d3.ascending);
+    const ends = d.centers.map((c) => c.endVal).sort(d3.ascending);
+    const minS = starts[0] ?? YEAR_MIN;
+    const maxE = ends[ends.length - 1] ?? YEAR_MAX;
+    const q1S = d3.quantile(starts, 0.25) ?? minS;
+    const q3E = d3.quantile(ends, 0.75) ?? maxE;
+    const color = selectedKey === `cohort:${d.id}` ? COLORS.accent : getProgramStyle(d.program).color;
 
-  paintSelection = () => {
-    bars.attr("fill", barFill).attr("fill-opacity", barOpacity);
-    labels.attr("fill", labelFill);
-  };
-  paintSelection();
+    // Faixa total (min a max)
+    g.append("line")
+      .attr("x1", x(minS))
+      .attr("x2", x(maxE))
+      .attr("y1", bw / 2)
+      .attr("y2", bw / 2)
+      .attr("stroke", color)
+      .attr("stroke-width", 2)
+      .attr("stroke-opacity", 0.45);
 
-  svg.on("click", () => {
-    if (selectedId) wb.closeInspector();
+    // Miolo interquartil (P25 início -> P75 fim)
+    g.append("rect")
+      .attr("x", x(q1S))
+      .attr("y", 3)
+      .attr("width", Math.max(6, x(q3E) - x(q1S)))
+      .attr("height", Math.max(8, bw - 6))
+      .attr("fill", color)
+      .attr("fill-opacity", 0.85);
+
+    // Marcas sutis de encerramento
+    g.selectAll("circle.end-dot")
+      .data(ends)
+      .join("circle")
+      .attr("class", "end-dot")
+      .attr("cx", (v) => x(v))
+      .attr("cy", bw / 2)
+      .attr("r", 2.2)
+      .attr("fill", COLORS.ink)
+      .attr("fill-opacity", 0.35);
+
+    // Resumo à direita
+    g.append("text")
+      .attr("class", "value-label")
+      .attr("x", width - margin.right + 12)
+      .attr("y", bw / 2)
+      .attr("dy", "0.35em")
+      .attr("font-size", 11)
+      .style("fill", COLORS.ink2)
+      .text(`${formatInt(d.centers.length)} · ${Math.floor(minS)}–${Math.floor(maxE)}`);
   });
-  ganttEl.scrollTop = keepTop;
+
+  rowG
+    .on("pointermove", (e: PointerEvent, d) => {
+      const minS = Math.floor(d3.min(d.centers, (c) => c.startVal) ?? YEAR_MIN);
+      const maxE = Math.floor(d3.max(d.centers, (c) => c.endVal) ?? YEAR_MAX);
+      tip.show(
+        `<strong>${escapeHTML(d.label)}</strong><br/><span class="mono">${formatInt(d.centers.length)}</span> centros · faixa <span class="mono">${minS}–${maxE}</span><br/>Clique para listar todos`,
+        e
+      );
+    })
+    .on("pointerleave", () => tip.hide())
+    .on("click", (_, d) => {
+      selectedKey = `cohort:${d.id}`;
+      drawCohorts(items);
+      openCenterListInspector(d.label, "Onda de contratação", d.centers);
+    });
+
+  svg
+    .append("g")
+    .attr("transform", `translate(0,${height - margin.bottom})`)
+    .call(d3.axisBottom(x).ticks(10).tickFormat((d) => String(Math.round(Number(d)))));
 }
 
-function scrollToSelected(): void {
-  const idx = visibleItems().findIndex((c) => c.center_id === selectedId);
-  if (idx >= 0) ganttEl.scrollTop = Math.max(0, idx * 22 - ganttEl.clientHeight / 3);
+function drawEndings(items: TimedCenter[]): void {
+  endingsEl.innerHTML = "";
+  const valid = items.filter((c) => c.endYearNum >= 2025 && c.endYearNum <= YEAR_MAX);
+  if (!valid.length) {
+    endingsEl.innerHTML = stateHTML("empty", "Sem encerramentos previstos a partir de 2025 neste recorte.");
+    return;
+  }
+
+  const maxY = Math.max(2031, d3.max(valid, (c) => c.endYearNum) ?? 2031);
+  const years = d3.range(2025, maxY + 1);
+  const rows = years.map((year) => {
+    const ending = valid.filter((c) => c.endYearNum === year);
+    const rec: Record<string, number> = { year, total: ending.length, CCD: 0, CEPID: 0, CPA: 0, other: 0 };
+    for (const c of ending) {
+      const k = programBucket(c.program);
+      rec[k] = (rec[k] ?? 0) + 1;
+    }
+    return { year, ending, rec };
+  });
+
+  const width = 560;
+  const height = 240;
+  const margin = { top: 24, right: 16, bottom: 30, left: 36 };
+  const svg = d3
+    .select(endingsEl)
+    .append("svg")
+    .attr("viewBox", `0 0 ${width} ${height}`)
+    .attr("role", "img")
+    .attr("aria-label", "Número de centros com término de vigência por ano");
+
+  const x = d3.scaleBand<number>().domain(years).range([margin.left, width - margin.right]).padding(0.24);
+  const maxVal = Math.max(1, d3.max(rows, (r) => r.rec["total"] ?? 0) ?? 1);
+  const y = d3.scaleLinear().domain([0, maxVal]).nice().range([height - margin.bottom, margin.top]);
+
+  svg
+    .append("g")
+    .selectAll("line")
+    .data(y.ticks(4))
+    .join("line")
+    .attr("x1", margin.left)
+    .attr("x2", width - margin.right)
+    .attr("y1", (d) => y(d))
+    .attr("y2", (d) => y(d))
+    .attr("stroke", COLORS.rule);
+
+  const stack = d3.stack<Record<string, number>>().keys([...STACK_KEYS]);
+  svg
+    .append("g")
+    .selectAll("g")
+    .data(stack(rows.map((r) => r.rec)))
+    .join("g")
+    .attr("fill", (d) => getProgramStyle(d.key).color)
+    .selectAll("rect")
+    .data((d) => d)
+    .join("rect")
+    .attr("x", (d) => x(d.data["year"] ?? 2025) ?? 0)
+    .attr("y", (d) => y(d[1]))
+    .attr("width", x.bandwidth())
+    .attr("height", (d) => Math.max(0, y(d[0]) - y(d[1])));
+
+  svg
+    .append("g")
+    .selectAll("text")
+    .data(rows.filter((r) => (r.rec["total"] ?? 0) > 0))
+    .join("text")
+    .attr("class", "value-label")
+    .attr("x", (d) => (x(d.year) ?? 0) + x.bandwidth() / 2)
+    .attr("y", (d) => y(d.rec["total"] ?? 0) - 5)
+    .attr("text-anchor", "middle")
+    .attr("font-size", 11)
+    .style("fill", (d) => (selectedKey === `end:${d.year}` ? COLORS.accent : COLORS.ink))
+    .text((d) => formatInt(d.rec["total"] ?? 0));
+
+  svg
+    .append("g")
+    .selectAll<SVGRectElement, (typeof rows)[number]>("rect")
+    .data(rows)
+    .join("rect")
+    .attr("class", "tl-bar")
+    .attr("x", (d) => x(d.year) ?? 0)
+    .attr("y", margin.top)
+    .attr("width", x.bandwidth())
+    .attr("height", height - margin.top - margin.bottom)
+    .attr("fill", (d) => (selectedKey === `end:${d.year}` ? COLORS.accent : "transparent"))
+    .attr("fill-opacity", (d) => (selectedKey === `end:${d.year}` ? 0.14 : 0))
+    .attr("stroke", (d) => (selectedKey === `end:${d.year}` ? COLORS.accent : "none"))
+    .attr("stroke-width", 1.5)
+    .on("pointermove", (e: PointerEvent, d) => {
+      tip.show(`<strong>Término em ${d.year}</strong><br/><span class="mono">${formatInt(d.ending.length)}</span> centros encerram`, e);
+    })
+    .on("pointerleave", () => tip.hide())
+    .on("click", (_, d) => {
+      if (!d.ending.length) return;
+      selectedKey = `end:${d.year}`;
+      drawEndings(items);
+      openCenterListInspector(`Encerram em ${d.year}`, "Calendário de vencimentos contratuais", d.ending);
+    });
+
+  svg.append("g").attr("transform", `translate(0,${height - margin.bottom})`).call(d3.axisBottom(x).tickFormat(String));
+  svg.append("g").attr("transform", `translate(${margin.left},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((d) => formatInt(d)));
 }
 
-function setWindow(w: [number, number] | null, redrawYearly = true): void {
-  yearWindow = w;
-  windowLabel.textContent = w
-    ? `De ${w[0]} a ${w[1]}. O cronograma mostra só os centros vigentes nesses anos.`
-    : "Todos os anos. Arraste no gráfico anual para recortar.";
-  windowClear.disabled = !w;
-  hud.setFitEnabled(Boolean(w));
-  if (redrawYearly && data) drawYearly(data.yearly_active);
-  drawGantt();
+function drawNipe(): void {
+  nipeEl.innerHTML = "";
+  const centers = rawData?.centers ?? [];
+  const nipe = NIPE_ORDER.flatMap((id) => centers.filter((c) => c.center_id === id));
+  if (!nipe.length) {
+    nipeEl.innerHTML = stateHTML("empty", "Centros do NIPE não encontrados nesta exportação.");
+    return;
+  }
+
+  const width = 560;
+  const height = 240;
+  const margin = { top: 24, right: 86, bottom: 30, left: 108 };
+  const svg = d3
+    .select(nipeEl)
+    .append("svg")
+    .attr("viewBox", `0 0 ${width} ${height}`)
+    .attr("role", "img")
+    .attr("aria-label", "Vigências dos cinco centros do caso NIPE Unicamp");
+
+  const x = d3.scaleLinear().domain([2021, 2032]).range([margin.left, width - margin.right]);
+  const y = d3.scaleBand<string>().domain(nipe.map((c) => c.center_id)).range([margin.top, height - margin.bottom]).padding(0.32);
+
+  for (let yr = 2021; yr <= 2032; yr += 2) {
+    svg.append("line").attr("x1", x(yr)).attr("x2", x(yr)).attr("y1", margin.top).attr("y2", height - margin.bottom).attr("stroke", COLORS.rule);
+  }
+  for (const m of YEAR_MARKERS) {
+    svg
+      .append("line")
+      .attr("x1", x(m.year))
+      .attr("x2", x(m.year))
+      .attr("y1", margin.top - 6)
+      .attr("y2", height - margin.bottom)
+      .attr("stroke", COLORS.ink)
+      .attr("stroke-dasharray", "3 3")
+      .attr("stroke-width", 1.2);
+  }
+
+  const g = svg
+    .append("g")
+    .selectAll<SVGGElement, TimelineCenter>("g")
+    .data(nipe)
+    .join("g")
+    .attr("class", "tl-nipe-row")
+    .attr("transform", (d) => `translate(0,${y(d.center_id) ?? 0})`);
+
+  const bw = y.bandwidth();
+  g.append("text")
+    .attr("x", margin.left - 10)
+    .attr("y", bw / 2)
+    .attr("dy", "0.35em")
+    .attr("text-anchor", "end")
+    .style("fill", (d) => (selectedKey === `center:${d.center_id}` ? COLORS.accent : COLORS.ink))
+    .style("font-family", "var(--font-display)")
+    .style("font-weight", "600")
+    .text((d) => d.acronym);
+
+  g.each(function (d) {
+    const row = d3.select(this);
+    const s = parseYearFrac(d.start_date, d.start_year, false);
+    const e = parseYearFrac(d.end_date, d.end_year, true);
+    const color = selectedKey === `center:${d.center_id}` ? COLORS.accent : getProgramStyle(d.program).color;
+    if (s !== null && e !== null) {
+      row
+        .append("rect")
+        .attr("x", x(Math.max(2021, s)))
+        .attr("y", 2)
+        .attr("width", Math.max(8, x(Math.min(2032, e)) - x(Math.max(2021, s))))
+        .attr("height", Math.max(10, bw - 4))
+        .attr("fill", color);
+      row
+        .append("text")
+        .attr("class", "value-label")
+        .attr("x", x(Math.min(2032, e)) + 8)
+        .attr("y", bw / 2)
+        .attr("dy", "0.35em")
+        .attr("font-size", 10.5)
+        .style("fill", COLORS.ink2)
+        .text(`${d.start_year || "?"}–${d.end_year || "?"}`);
+    } else if (s !== null) {
+      // Planejado (ex.: CPPLEI com início em 2026 sem data final definida)
+      row
+        .append("rect")
+        .attr("x", x(Math.max(2021, s)))
+        .attr("y", 2)
+        .attr("width", Math.max(24, x(Math.min(2032, s + 5)) - x(Math.max(2021, s))))
+        .attr("height", Math.max(10, bw - 4))
+        .attr("fill", "transparent")
+        .attr("stroke", color)
+        .attr("stroke-width", 1.8)
+        .attr("stroke-dasharray", "4 3");
+      row
+        .append("text")
+        .attr("class", "value-label")
+        .attr("x", x(Math.min(2032, s + 5)) + 8)
+        .attr("y", bw / 2)
+        .attr("dy", "0.35em")
+        .attr("font-size", 10.5)
+        .style("fill", COLORS.muted)
+        .text(`${d.start_year} (prev.)`);
+    }
+  });
+
+  g.on("pointermove", (e: PointerEvent, d) => {
+    tip.show(`<strong>${escapeHTML(d.acronym)}</strong><br/>${escapeHTML(periodText(d))}<br/>${escapeHTML(d.host_unit || d.host_institution)}`, e);
+  })
+    .on("pointerleave", () => tip.hide())
+    .on("click", (_, d) => {
+      selectedKey = `center:${d.center_id}`;
+      drawNipe();
+      openSingleCenterInspector(d);
+    });
+
+  svg
+    .append("g")
+    .attr("transform", `translate(0,${height - margin.bottom})`)
+    .call(d3.axisBottom(x).ticks(6).tickFormat((d) => String(Math.round(Number(d)))));
 }
 
-function syncScopeURL(): void {
-  const s = scopeSelect.value;
-  setState({ program: ["CCD", "CEPID", "CPA"].includes(s) ? s : "", focus: s === "nipe" ? "nipe" : "" });
+function render(): void {
+  const items = scopedTimed();
+  const scope = scopeSelect.value;
+  setState({
+    program: ["CCD", "CEPID", "CPA"].includes(scope) ? scope : "",
+    focus: scope === "nipe" ? "nipe" : "",
+  });
+  wb.setCounter(`${formatInt(items.length)} centros com vigência`);
+  renderKPIs(items);
+  drawYearly(items);
+  drawCohorts(items);
+  drawEndings(items);
+  drawNipe();
 }
 
 wb.onInspectorClose(() => {
-  selectedId = "";
-  paintSelection();
-  setState({ center: "" });
-});
-
-let lastWidth = 0;
-observeSize(wb.canvas, ({ width }) => {
-  if (!data || Math.abs(width - lastWidth) < 16) return;
-  lastWidth = width;
-  drawYearly(data.yearly_active);
-  drawGantt();
+  selectedKey = "";
+  render();
 });
 
 async function init(): Promise<void> {
-  renderLegends();
+  renderLegend();
   const [summary, tl] = await Promise.all([
     fetchJSON<Summary>("data/summary.json"),
     fetchJSON<TimelineData>("data/timeline.json"),
   ]);
-  data = tl;
+  rawData = tl;
   renderUnverifiedBanner(document.getElementById("seed-banner"), summary);
-  items = tl.centers.flatMap((c) => {
-    const startVal = parseYearFrac(c.start_date, c.start_year ?? c.call_year, false);
-    if (startVal === null) return [];
-    const endVal = parseYearFrac(c.end_date, c.end_year, true) ?? startVal + 5;
-    return [{ ...c, startVal, endVal }];
+
+  allTimed = tl.centers.flatMap((c) => {
+    const s = parseYearFrac(c.start_date, c.start_year, false);
+    const e = parseYearFrac(c.end_date, c.end_year, true);
+    if (s === null || e === null) return [];
+    const endYearNum = Number(c.end_year || Math.floor(e));
+    return [{ ...c, startVal: s, endVal: Math.max(s + 0.25, e), endYearNum }];
   });
+
+  const sortedForSearch = [...tl.centers].sort((a, b) => a.acronym.localeCompare(b.acronym, "pt-BR"));
+  searchList.innerHTML = sortedForSearch
+    .map((c) => `<option value="${escapeHTML(c.acronym)}">${escapeHTML(c.name)}</option>`)
+    .join("");
 
   const st = getState();
   if (st.focus === "nipe") scopeSelect.value = "nipe";
-  else if (st.program) scopeSelect.value = st.program;
+  else if (st.program && ["CCD", "CEPID", "CPA"].includes(st.program)) scopeSelect.value = st.program;
 
-  hud.setFitEnabled(false);
-  lastWidth = wb.canvas.clientWidth;
-  drawYearly(tl.yearly_active);
-  drawGantt();
-
-  const deep = st.center ? items.find((c) => c.center_id === st.center) : undefined;
-  if (deep) {
-    if (!visibleItems().some((c) => c.center_id === deep.center_id)) {
-      scopeSelect.value = "all";
-      drawGantt();
-    }
-    selectedId = deep.center_id;
-    paintSelection();
-    showCenter(deep);
-    requestAnimationFrame(scrollToSelected);
-  }
-
-  let timer = 0;
-  searchInput.addEventListener("input", () => {
-    window.clearTimeout(timer);
-    timer = window.setTimeout(drawGantt, 120);
-  });
   scopeSelect.addEventListener("change", () => {
-    syncScopeURL();
-    drawGantt();
+    selectedKey = "";
+    wb.closeInspector();
+    render();
   });
-  sortSelect.addEventListener("change", drawGantt);
-  windowClear.addEventListener("click", () => setWindow(null));
+
+  const openFromSearch = () => {
+    const q = searchInput.value.trim().toLowerCase();
+    if (!q || !rawData) return;
+    const match =
+      rawData.centers.find((c) => c.acronym.toLowerCase() === q || c.center_id.toLowerCase() === q) ??
+      rawData.centers.find((c) => c.acronym.toLowerCase().includes(q) || c.fapesp_process.toLowerCase().includes(q));
+    if (match) {
+      selectedKey = `center:${match.center_id}`;
+      openSingleCenterInspector(match);
+    }
+  };
+  searchInput.addEventListener("change", openFromSearch);
+
   byId("tl-reset").addEventListener("click", () => {
-    searchInput.value = "";
     scopeSelect.value = "all";
-    sortSelect.value = "start";
-    syncScopeURL();
-    setWindow(null);
+    searchInput.value = "";
+    selectedKey = "";
+    wb.closeInspector();
+    render();
   });
+
+  render();
+
+  if (st.center) {
+    const found = tl.centers.find((c) => c.center_id === st.center);
+    if (found) {
+      selectedKey = `center:${found.center_id}`;
+      openSingleCenterInspector(found);
+    }
+  }
 }
 
 init().catch((err: unknown) => {
-  console.error(err);
-  const msg = stateHTML(
-    "error",
-    `Não foi possível carregar a linha do tempo (${err instanceof Error ? err.message : String(err)}).`
-  );
-  yearlyEl.innerHTML = msg;
-  ganttEl.innerHTML = msg;
+  const msg = err instanceof Error ? err.message : String(err);
+  yearlyEl.innerHTML = stateHTML("error", `Não foi possível carregar a linha do tempo: ${msg}`);
 });

@@ -1,15 +1,11 @@
 /**
- * Matriz órgãos públicos por centros.
+ * Matriz condensada Almanac: secretarias-mãe × 11 eixos oficiais do portal CCD (ou × chamadas).
  *
- * Quatro SVGs numa grade CSS: canto, cabeçalho de colunas (fixo no topo), rótulos de linhas
- * (fixos à esquerda) e corpo. A rolagem acontece só dentro do quadro da matriz e os dois
- * cabeçalhos continuam visíveis. Passar o cursor sobre uma célula acende linha e coluna;
- * clicar abre o inspetor.
- *
- * Células: rampa de luminosidade do lago (medida declarada, do papel ao azul) pela força do
- * papel do órgão. Ipê (COLORS.person) marca só a célula selecionada.
+ * Projetada para caber inteira na viewport sem rolagem horizontal nem vertical no recorte
+ * padrão (Principais 14 secretarias × 11 eixos). Clicar em qualquer célula, secretaria ou
+ * eixo abre a gaveta deslizante do inspetor à direita com todos os centros da interseção,
+ * papéis institucionais, evidências e problemas públicos declarados.
  */
-import * as d3 from "d3";
 import {
   COLORS,
   CONFIDENCE_LABELS,
@@ -17,451 +13,528 @@ import {
   escapeHTML,
   fetchJSON,
   formatInt,
-  getProgramStyle,
   getTooltip,
   legendSwatch,
-  matchesProgram,
-  renderProgramLegend,
+  renderProgramGlyphSVG,
   renderUnverifiedBanner,
   stateHTML,
   truncate,
 } from "../common";
-import { openCenterDossier } from "../dossier";
-import { getState, setState } from "../state";
-import type { MatrixCell, MatrixCenter, MatrixData, Summary } from "../types";
-import { initWorkbench, observeSize, wireDossierButtons } from "../workbench";
+import { getState } from "../state";
+import type { MatrixCell, MatrixData, MatrixPartner, Summary, ThemesData } from "../types";
+import { initWorkbench, wireDossierButtons } from "../workbench";
 
-const SYMBOLS = {
-  circle: d3.symbolCircle,
-  square: d3.symbolSquare,
-  triangle: d3.symbolTriangle,
-  diamond: d3.symbolDiamond,
-} as const;
+type AxisMode = "axis" | "call";
 
-/** Posição de cada papel na rampa (1 = mais forte). */
-const ROLE_RAMP: Record<string, number> = {
-  demandante: 1,
-  "co-financiador": 0.72,
-  parceiro: 0.5,
-  "a classificar": 0.28,
-};
-const PROGRAM_ORDER: Record<string, number> = { CCD: 0, CEPID: 1, CPA: 2, CPE: 2 };
+interface ColumnDef {
+  id: string;
+  label: string;
+  shortLabel: string;
+}
 
-interface Row {
+interface RowDef {
   partner_id: string;
   acronym: string;
   name: string;
-  count: number;
+  level: string;
+  totalCenters: number;
 }
 
+const ROLE_ORDER: Record<string, number> = {
+  demandante: 0,
+  "co-financiador": 1,
+  parceiro: 2,
+  "a classificar": 3,
+};
+
+const LEVEL_SHORT: Record<string, string> = {
+  estadual: "SP",
+  federal: "FED",
+  municipal: "MUN",
+  privado: "PRIV",
+  "sociedade civil": "OSC",
+};
+
+const SHORT_AXIS_LABELS: Record<string, string> = {
+  ccd_saude: "Saúde",
+  ccd_gestao_publica: "Gestão pública",
+  ccd_meio_ambiente: "Meio ambiente",
+  ccd_cidades_sustentaveis: "Cidades",
+  ccd_agropecuaria: "Agro",
+  ccd_transicao_energetica: "Energia",
+  ccd_inclusao: "Inclusão",
+  ccd_educacao: "Educação",
+  ccd_seguranca_alimentar: "Alimentos",
+  ccd_seguranca_publica: "Segurança",
+  ccd_industria_4_0: "Indústria 4.0",
+};
+
+const CALL_COLUMNS: ColumnDef[] = [
+  { id: "2019", label: "Chamada 2019", shortLabel: "2019" },
+  { id: "2021", label: "Chamada 2021", shortLabel: "2021" },
+  { id: "2023", label: "Chamada 2023", shortLabel: "2023" },
+  { id: "2024", label: "Chamada 2024", shortLabel: "2024" },
+  { id: "2025", label: "Chamada 2025", shortLabel: "2025" },
+  { id: "other", label: "CEPID, CPA e outros", shortLabel: "CEPID / CPA" },
+];
+
 const wb = initWorkbench();
-wb.hud({});
 const tip = getTooltip();
 const chart = byId<HTMLDivElement>("matrix-chart");
+const roleSelect = byId<HTMLSelectElement>("matrix-role");
+const levelSelect = byId<HTMLSelectElement>("matrix-level");
+const limitSelect = byId<HTMLSelectElement>("matrix-limit");
 const searchInput = byId<HTMLInputElement>("matrix-search");
-const programSelect = byId<HTMLSelectElement>("matrix-program");
-const callSelect = byId<HTMLSelectElement>("matrix-call");
-const minSelect = byId<HTMLSelectElement>("matrix-min-centers");
-const sortSelect = byId<HTMLSelectElement>("matrix-sort");
 
-let data: MatrixData | null = null;
-let groupMode: "grouped" | "individual" = "grouped";
-let selectedKey = "";
-let clearSelection: () => void = () => {};
+let matrixData: MatrixData | null = null;
+let axisColumns: ColumnDef[] = [];
+let centerAxes = new Map<string, string[]>();
+let axisMode: AxisMode = "axis";
+let selected: { kind: "cell" | "row" | "col"; id: string } | null = null;
 
-const cellKey = (c: MatrixCell) => `${c.partner_id}|${c.center_id}`;
+function cleanAxisLabel(label: string): string {
+  return label.replace(/\s*\(eixo do portal CCD\)\s*$/i, "").trim();
+}
 
-function roleColor(role: string): string {
-  const t = ROLE_RAMP[role] ?? ROLE_RAMP["a classificar"] ?? 0.28;
-  // Os tokens são oklch: a mistura fica a cargo do CSS
-  return `color-mix(in oklab, ${COLORS.instrument} ${Math.round(t * 100)}%, ${COLORS.sheet})`;
+function heatClass(count: number): string {
+  if (count <= 0) return "cm-0";
+  if (count === 1) return "cm-1";
+  if (count <= 3) return "cm-2";
+  if (count <= 7) return "cm-3";
+  return "cm-4";
 }
 
 function renderLegend(): void {
   const el = document.getElementById("matrix-legend");
   if (!el) return;
+  const step = (pct: number) => `color-mix(in oklab, ${COLORS.instrument} ${pct}%, ${COLORS.sheet})`;
   el.innerHTML = [
-    ...Object.keys(ROLE_RAMP).map((role) => legendSwatch(roleColor(role), role, { bar: true })),
-    legendSwatch(COLORS.ink2, "Tracejado: a confirmar", { dashed: true }),
+    legendSwatch(step(14), "1 centro", { bar: true }),
+    legendSwatch(step(30), "2 a 3", { bar: true }),
+    legendSwatch(step(54), "4 a 7", { bar: true }),
+    legendSwatch(step(82), "8 ou mais", { bar: true }),
+    `<span class="legend-item"><span class="legend-swatch dot" style="background:${COLORS.person}"></span><span>Inclui demandante</span></span>`,
     legendSwatch(COLORS.accent, "Seleção atual", { outline: true }),
   ].join("");
 }
 
-function showCell(cell: MatrixCell): void {
-  const probs = (cell.problems ?? [])
-    .map(
-      (p) =>
-        `<li><strong>${escapeHTML(p.label)}</strong>${p.sdg ? ` <span class="detail-meta">(ODS ${escapeHTML(String(p.sdg).replace(/;/g, ", "))})</span>` : ""}</li>`
-    )
-    .join("");
-  const sub = cell.sub_partners?.length
-    ? `<h3>Órgãos vinculados</h3><p>${escapeHTML(cell.sub_partners.join(", "))}</p>`
-    : "";
+function matchesLevel(level: string, filter: string): boolean {
+  const norm = (level || "").toLowerCase();
+  if (!filter) return true;
+  if (filter === "publico") return norm === "estadual" || norm === "municipal" || norm === "federal";
+  return norm === filter;
+}
+
+function colKeysFor(cell: MatrixCell): string[] {
+  if (axisMode === "call") {
+    const yr = String(cell.call_year || "").trim();
+    return CALL_COLUMNS.some((c) => c.id === yr) ? [yr] : ["other"];
+  }
+  const axes = centerAxes.get(cell.center_id);
+  return axes && axes.length ? axes : ["non_ccd"];
+}
+
+function formatCellListHTML(items: MatrixCell[]): string {
+  const sorted = [...items].sort((a, b) => {
+    const ra = ROLE_ORDER[a.role] ?? 9;
+    const rb = ROLE_ORDER[b.role] ?? 9;
+    if (ra !== rb) return ra - rb;
+    return a.center_acronym.localeCompare(b.center_acronym, "pt-BR");
+  });
+  return `<ul class="cm-inspector-list">${sorted
+    .map((c) => {
+      const conf = CONFIDENCE_LABELS[c.confidence] ?? c.confidence;
+      const confCls = c.confidence === "confirmed" ? "tag tag-confirmed" : c.confidence === "to_verify" ? "tag tag-verify" : "tag";
+      const subs = c.sub_partners?.length ? `<p class="detail-meta">Via ${escapeHTML(c.sub_partners.join(", "))}</p>` : "";
+      const probs = c.problems?.length
+        ? `<p class="detail-meta">Problema: ${escapeHTML(c.problems.map((p) => p.label).join("; "))}</p>`
+        : "";
+      const ev = c.evidence ? `<p class="detail-meta">${escapeHTML(truncate(c.evidence, 150))}</p>` : "";
+      return `<li class="cm-inspector-item">
+        <div class="cm-inspector-item-head">
+          <button type="button" class="clickable-chip" data-dossier="${escapeHTML(c.center_id)}" title="${escapeHTML(c.center_name)}">
+            ${renderProgramGlyphSVG(c.program, 11)} <strong>${escapeHTML(c.center_acronym)}</strong>
+          </button>
+          <span class="inline-list">
+            <span class="tag">${escapeHTML(c.role)}</span>
+            <span class="${confCls}">${escapeHTML(conf)}</span>
+          </span>
+        </div>
+        ${subs}${probs}${ev}
+      </li>`;
+    })
+    .join("")}</ul>`;
+}
+
+function summarizeRoles(items: MatrixCell[]): string {
+  const counts = new Map<string, number>();
+  for (const it of items) counts.set(it.role, (counts.get(it.role) ?? 0) + 1);
+  return [...counts.entries()]
+    .sort((a, b) => (ROLE_ORDER[a[0]] ?? 9) - (ROLE_ORDER[b[0]] ?? 9))
+    .map(([role, n]) => `${formatInt(n)} ${role}`)
+    .join(", ");
+}
+
+function openCellInspector(row: RowDef, col: ColumnDef, items: MatrixCell[]): void {
   const body = wb.openInspector(`
-    <p class="detail-meta">${escapeHTML(cell.partner_name || cell.partner_acronym)}</p>
-    <h2>${escapeHTML(cell.partner_acronym)} e ${escapeHTML(cell.center_acronym)}</h2>
-    <p>${escapeHTML(cell.center_name)}</p>
+    <p class="detail-meta">${escapeHTML(row.name)}</p>
+    <h2>${escapeHTML(row.acronym)} · ${escapeHTML(col.label)}</h2>
     <dl class="kv">
-      <dt>Papel</dt><dd><span class="tag">${escapeHTML(cell.role)}</span></dd>
-      <dt>Programa</dt><dd>${escapeHTML(cell.program)}${cell.call_year ? `, chamada <span class="mono">${escapeHTML(cell.call_year)}</span>` : ""}</dd>
-      <dt>Confiança</dt><dd>${escapeHTML(CONFIDENCE_LABELS[cell.confidence] ?? cell.confidence)}</dd>
+      <dt>Centros distintos</dt><dd>${formatInt(items.length)}</dd>
+      <dt>Papéis</dt><dd>${escapeHTML(summarizeRoles(items))}</dd>
     </dl>
-    ${sub}
-    <h3>Problemas públicos declarados</h3>
-    <ul>${probs || "<li>Nenhum problema público associado separadamente.</li>"}</ul>
-    <h3>Evidência</h3>
-    <p class="detail-meta">${escapeHTML(cell.evidence || "Sem evidência registrada.")}</p>
-    <div class="wb-actions">
-      <button type="button" class="btn-link" data-dossier="${escapeHTML(cell.center_id)}">Abrir dossiê de ${escapeHTML(cell.center_acronym)}</button>
-    </div>`);
+    <h3>Centros nesta interseção</h3>
+    ${formatCellListHTML(items)}`);
   wireDossierButtons(body);
 }
 
-function activeFilters(): number {
-  return (
-    Number(Boolean(searchInput.value.trim())) +
-    Number(Boolean(programSelect.value)) +
-    Number(Boolean(callSelect.value)) +
-    Number(minSelect.value !== "2")
-  );
+function openRowInspector(row: RowDef, items: MatrixCell[]): void {
+  const unique = new Map<string, MatrixCell>();
+  for (const it of items) {
+    const prev = unique.get(it.center_id);
+    if (!prev || (ROLE_ORDER[it.role] ?? 9) < (ROLE_ORDER[prev.role] ?? 9)) unique.set(it.center_id, it);
+  }
+  const list = [...unique.values()];
+  const body = wb.openInspector(`
+    <p class="detail-meta">Esfera ${escapeHTML(row.level || "não informada")}</p>
+    <h2>${escapeHTML(row.acronym)}</h2>
+    <p>${escapeHTML(row.name)}</p>
+    <dl class="kv">
+      <dt>Centros vinculados</dt><dd>${formatInt(list.length)}</dd>
+      <dt>Papéis</dt><dd>${escapeHTML(summarizeRoles(list))}</dd>
+    </dl>
+    <h3>Todos os centros no recorte</h3>
+    ${formatCellListHTML(list)}`);
+  wireDossierButtons(body);
 }
 
-function draw(): void {
-  if (!data) return;
-  const keepScroll = { left: chart.scrollLeft, top: chart.scrollTop };
-  tip.hide();
-
-  const grouped = groupMode === "grouped" && data.secretariat_groups;
-  const rawCells = grouped ? (data.secretariat_groups?.grouped_cells ?? []) : data.cells;
-  const basePartners = grouped ? (data.secretariat_groups?.root_partners ?? []) : data.partners;
-  const partnerLookup = new Map(basePartners.map((p) => [p.partner_id, p]));
-  const centerLookup = new Map(data.centers.map((c) => [c.center_id, c]));
-
-  const program = programSelect.value;
-  const call = callSelect.value;
-  const minCenters = Number(minSelect.value || 1);
-  const q = searchInput.value.trim().toLowerCase();
-
-  let filtered = rawCells.filter(
-    (c) => matchesProgram(c.program, program) && (!call || String(c.call_year || "") === call)
-  );
-  if (q) {
-    filtered = filtered.filter((c) =>
-      [c.partner_acronym, c.partner_name, c.root_acronym ?? "", c.center_acronym, c.center_name]
-        .some((s) => s.toLowerCase().includes(q))
-    );
+function openColInspector(col: ColumnDef, rows: RowDef[], buckets: Map<string, MatrixCell[]>): void {
+  const unique = new Map<string, MatrixCell>();
+  const secCounts: { acronym: string; count: number }[] = [];
+  for (const r of rows) {
+    const items = buckets.get(`${r.partner_id}|${col.id}`) ?? [];
+    if (!items.length) continue;
+    secCounts.push({ acronym: r.acronym, count: items.length });
+    for (const it of items) {
+      const prev = unique.get(it.center_id);
+      if (!prev || (ROLE_ORDER[it.role] ?? 9) < (ROLE_ORDER[prev.role] ?? 9)) unique.set(it.center_id, it);
+    }
   }
+  secCounts.sort((a, b) => b.count - a.count);
+  const secTags = secCounts
+    .map((s) => `<span class="tag">${escapeHTML(s.acronym)}&nbsp;<span class="mono">${formatInt(s.count)}</span></span>`)
+    .join("");
+  const list = [...unique.values()];
+  const body = wb.openInspector(`
+    <p class="detail-meta">${axisMode === "axis" ? "Eixo temático do portal CCD" : "Chamada / modalidade"}</p>
+    <h2>${escapeHTML(col.label)}</h2>
+    <dl class="kv">
+      <dt>Centros distintos</dt><dd>${formatInt(list.length)}</dd>
+      <dt>Órgãos presentes</dt><dd>${formatInt(secCounts.length)}</dd>
+    </dl>
+    <h3>Órgãos nesta coluna</h3>
+    <div class="inline-list">${secTags}</div>
+    <h3>Centros vinculados</h3>
+    ${formatCellListHTML(list)}`);
+  wireDossierButtons(body);
+}
 
-  const partnerCenters = new Map<string, Set<string>>();
-  for (const c of filtered) {
-    const set = partnerCenters.get(c.partner_id) ?? new Set<string>();
-    set.add(c.center_id);
-    partnerCenters.set(c.partner_id, set);
+function paintSelection(): void {
+  chart.querySelectorAll(".is-selected").forEach((el) => el.classList.remove("is-selected"));
+  if (!selected) return;
+  if (selected.kind === "cell") {
+    chart.querySelector(`.cm-cell[data-key="${CSS.escape(selected.id)}"]`)?.classList.add("is-selected");
+  } else if (selected.kind === "row") {
+    chart.querySelector(`.cm-row-btn[data-row="${CSS.escape(selected.id)}"]`)?.classList.add("is-selected");
+  } else {
+    chart.querySelector(`.cm-col-btn[data-col="${CSS.escape(selected.id)}"]`)?.classList.add("is-selected");
   }
-  const rows: Row[] = [...partnerCenters.entries()]
-    .filter(([, set]) => set.size >= minCenters)
-    .sort((a, b) => b[1].size - a[1].size || a[0].localeCompare(b[0]))
-    .map(([pid, set]) => {
-      const info = partnerLookup.get(pid);
-      return { partner_id: pid, acronym: info?.acronym || info?.name || pid, name: info?.name || pid, count: set.size };
-    });
-  const rowIds = new Set(rows.map((r) => r.partner_id));
-  const cells = filtered.filter((c) => rowIds.has(c.partner_id));
+}
 
-  const perCenter = d3.rollup(cells, (v) => v.length, (c) => c.center_id);
-  const centers: MatrixCenter[] = [...perCenter.keys()].map(
-    (id) =>
-      centerLookup.get(id) ?? {
-        center_id: id,
-        acronym: id,
-        name: id,
-        program: "other",
-        call_year: "",
-        host_unit: "",
-        confidence: "to_verify",
-      }
-  );
-  const alpha = (a: MatrixCenter, b: MatrixCenter) => a.acronym.localeCompare(b.acronym, "pt-BR");
-  const sort = sortSelect.value;
-  centers.sort((a, b) => {
-    if (sort === "partners") return (perCenter.get(b.center_id) ?? 0) - (perCenter.get(a.center_id) ?? 0) || alpha(a, b);
-    if (sort === "alpha") return alpha(a, b);
-    return (PROGRAM_ORDER[a.program] ?? 9) - (PROGRAM_ORDER[b.program] ?? 9) || alpha(a, b);
+function render(): void {
+  if (!matrixData) return;
+  const roleFilter = roleSelect.value;
+  const levelFilter = levelSelect.value;
+  const limitVal = limitSelect.value;
+  const query = searchInput.value.trim().toLowerCase();
+
+  const grouped = matrixData.secretariat_groups;
+  const partnerList: MatrixPartner[] = grouped?.root_partners ?? matrixData.partners;
+  const partnerById = new Map(partnerList.map((p) => [p.partner_id, p]));
+  const rawCells: MatrixCell[] = grouped?.grouped_cells ?? matrixData.cells;
+
+  const filteredCells = rawCells.filter((cell) => {
+    const pid = cell.root_partner_id || cell.partner_id;
+    const p = partnerById.get(pid);
+    if (!p || !matchesLevel(p.level, levelFilter)) return false;
+    if (roleFilter && cell.role !== roleFilter) return false;
+    if (query) {
+      const hay = `${p.acronym} ${p.name} ${cell.center_acronym} ${cell.center_name} ${(cell.sub_partners ?? []).join(" ")}`.toLowerCase();
+      if (!hay.includes(query)) return false;
+    }
+    return true;
   });
 
-  wb.setCounter(`${formatInt(rows.length)} órgãos, ${formatInt(centers.length)} centros, ${formatInt(cells.length)} vínculos`);
-  wb.setFilterBadge(activeFilters());
-
-  if (!rows.length || !centers.length) {
-    chart.innerHTML = stateHTML(
-      "empty",
-      "Nenhum vínculo para estes filtros. Limpe a busca, troque a chamada ou inclua órgãos com 1 centro."
-    );
-    clearSelection = () => {};
+  if (!filteredCells.length) {
+    wb.setCounter("0 órgãos · 0 centros");
+    chart.innerHTML = stateHTML("empty", "Nenhum vínculo corresponde aos filtros atuais.");
+    wb.closeInspector();
     return;
   }
 
-  // Dimensões: as colunas ocupam a largura disponível, entre 22 e 40px
-  const leftW = 184;
-  const topH = 118;
-  const avail = Math.max(200, chart.clientWidth - leftW - 16);
-  const cellW = Math.max(22, Math.min(40, Math.floor(avail / centers.length)));
-  const cellH = 26;
-  const bodyW = centers.length * cellW + 12;
-  const bodyH = rows.length * cellH + 8;
+  // Constrói linhas (secretarias ordenadas por nº de centros distintos no recorte)
+  const cellsByRow = new Map<string, MatrixCell[]>();
+  const distinctByRow = new Map<string, Set<string>>();
+  for (const c of filteredCells) {
+    const pid = c.root_partner_id || c.partner_id;
+    const arr = cellsByRow.get(pid) ?? [];
+    arr.push(c);
+    cellsByRow.set(pid, arr);
+    const set = distinctByRow.get(pid) ?? new Set<string>();
+    set.add(c.center_id);
+    distinctByRow.set(pid, set);
+  }
 
-  const x = d3.scaleBand<string>().domain(centers.map((c) => c.center_id)).range([0, centers.length * cellW]).padding(0.1);
-  const y = d3.scaleBand<string>().domain(rows.map((r) => r.partner_id)).range([4, 4 + rows.length * cellH]).padding(0.14);
-  const C = {
-    ink: COLORS.ink,
-    ink2: COLORS.ink2,
-    muted: COLORS.muted,
-    accent: COLORS.accent,
-    paper: COLORS.paper,
-    sheet: COLORS.sheet,
-    hover: COLORS.markSoft,
-  };
+  let rows: RowDef[] = [...distinctByRow.entries()]
+    .map(([pid, set]) => {
+      const p = partnerById.get(pid);
+      return {
+        partner_id: pid,
+        acronym: p?.acronym || p?.name || pid,
+        name: p?.name || pid,
+        level: p?.level || "",
+        totalCenters: set.size,
+      };
+    })
+    .sort((a, b) => b.totalCenters - a.totalCenters || a.acronym.localeCompare(b.acronym, "pt-BR"));
 
-  chart.innerHTML = "";
-  const grid = d3
-    .select(chart)
-    .append("div")
-    .attr("class", "matrix-grid")
-    .style("grid-template-columns", `${leftW}px ${bodyW}px`)
-    .style("grid-template-rows", `${topH}px ${bodyH}px`)
-    .attr("role", "group")
-    .attr("aria-label", `Matriz de ${rows.length} órgãos por ${centers.length} centros`);
+  const totalMatchingRows = rows.length;
+  if (limitVal !== "all") {
+    const cap = Number(limitVal) || 14;
+    rows = rows.slice(0, cap);
+  }
+  const visibleRowIds = new Set(rows.map((r) => r.partner_id));
 
-  const corner = grid.append("svg").attr("class", "matrix-corner").attr("width", leftW).attr("height", topH);
-  corner
-    .append("text")
-    .attr("x", leftW - 12)
-    .attr("y", topH - 12)
-    .attr("text-anchor", "end")
-    .attr("fill", C.muted)
-    .text(grouped ? "Secretaria (centros)" : "Órgão (centros)");
+  // Constrói colunas e interseções
+  const buckets = new Map<string, Map<string, MatrixCell>>();
+  const colDistinct = new Map<string, Set<string>>();
+  const visibleDistinctCenters = new Set<string>();
 
-  const colsSvg = grid.append("svg").attr("class", "matrix-cols").attr("width", bodyW).attr("height", topH);
-  const rowsSvg = grid.append("svg").attr("class", "matrix-rows").attr("width", leftW).attr("height", bodyH);
-  const body = grid.append("svg").attr("class", "matrix-body").attr("width", bodyW).attr("height", bodyH);
-
-  // Faixas alternadas e cruz de destaque
-  body
-    .append("g")
-    .selectAll("rect")
-    .data(rows)
-    .join("rect")
-    .attr("x", 0)
-    .attr("y", (d) => (y(d.partner_id) ?? 0) - (y.step() - y.bandwidth()) / 2)
-    .attr("width", centers.length * cellW)
-    .attr("height", y.step())
-    .attr("fill", (_, i) => (i % 2 === 0 ? C.paper : C.sheet));
-  const crossRow = body.append("rect").attr("fill", C.hover).attr("opacity", 0).attr("pointer-events", "none");
-  const crossCol = body.append("rect").attr("fill", C.hover).attr("opacity", 0).attr("pointer-events", "none");
-
-  const colG = colsSvg
-    .selectAll<SVGGElement, MatrixCenter>("g")
-    .data(centers)
-    .join("g")
-    .attr("class", "matrix-col-label")
-    .attr("transform", (d) => `translate(${(x(d.center_id) ?? 0) + x.bandwidth() / 2},${topH - 12})`)
-    .attr("tabindex", 0)
-    .attr("role", "button")
-    .attr("aria-label", (d) => `Abrir dossiê de ${d.acronym}`)
-    .on("click", (_, d) => void openCenterDossier(d.center_id))
-    .on("keydown", (event: KeyboardEvent, d) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        void openCenterDossier(d.center_id);
+  for (const cell of filteredCells) {
+    const pid = cell.root_partner_id || cell.partner_id;
+    if (!visibleRowIds.has(pid)) continue;
+    visibleDistinctCenters.add(cell.center_id);
+    for (const colId of colKeysFor(cell)) {
+      const key = `${pid}|${colId}`;
+      const bucket = buckets.get(key) ?? new Map<string, MatrixCell>();
+      const prev = bucket.get(cell.center_id);
+      if (!prev || (ROLE_ORDER[cell.role] ?? 9) < (ROLE_ORDER[prev.role] ?? 9)) {
+        bucket.set(cell.center_id, cell);
       }
-    });
-  colG
-    .append("path")
-    .attr("transform", "translate(0,2)")
-    .attr("d", (d) => d3.symbol().type(SYMBOLS[getProgramStyle(d.program).shape]).size(36)() ?? "")
-    .attr("fill", (d) => getProgramStyle(d.program).color);
-  colG
-    .append("text")
-    .attr("transform", "translate(3,-7) rotate(-52)")
-    .attr("font-size", 11)
-    .attr("fill", C.ink2)
-    .text((d) => truncate(d.acronym, 18));
-  colG.append("title").text((d) => d.name);
-
-  const rowG = rowsSvg
-    .selectAll<SVGGElement, Row>("g")
-    .data(rows)
-    .join("g")
-    .attr("class", "matrix-row-label")
-    .attr("transform", (d) => `translate(${leftW - 12},${(y(d.partner_id) ?? 0) + y.bandwidth() / 2})`);
-  const rowText = rowG.append("text").attr("dy", "0.35em").attr("text-anchor", "end").attr("font-size", 12).attr("fill", C.ink2);
-  rowText.append("tspan").text((d) => truncate(d.acronym, 18));
-  rowText.append("tspan").attr("dx", 6).attr("fill", C.muted).attr("class", "mono").text((d) => d.count);
-  rowG.append("title").text((d) => d.name);
-
-  const restStroke = (d: MatrixCell) => (d.confidence === "confirmed" ? "none" : C.ink2);
-  const cellRects = body
-    .append("g")
-    .selectAll<SVGRectElement, MatrixCell>("rect")
-    .data(cells)
-    .join("rect")
-    .attr("class", "matrix-cell")
-    .attr("x", (d) => x(d.center_id) ?? 0)
-    .attr("y", (d) => y(d.partner_id) ?? 0)
-    .attr("width", x.bandwidth())
-    .attr("height", y.bandwidth())
-    .attr("rx", 2)
-    .style("fill", (d) => roleColor(d.role))
-    .attr("tabindex", 0)
-    .attr("role", "button")
-    .attr("aria-label", (d) => `${d.partner_acronym} e ${d.center_acronym}, papel ${d.role}`);
-
-  const paint = () => {
-    cellRects
-      .attr("stroke", (d) => (cellKey(d) === selectedKey ? C.accent : restStroke(d)))
-      .attr("stroke-width", (d) => (cellKey(d) === selectedKey ? 2.5 : 1))
-      .attr("stroke-dasharray", (d) => (cellKey(d) === selectedKey || d.confidence === "confirmed" ? null : "2 2"));
-    cellRects.filter((d) => cellKey(d) === selectedKey).raise();
-  };
-
-  const cross = (d: MatrixCell | null) => {
-    if (!d) {
-      crossRow.attr("opacity", 0);
-      crossCol.attr("opacity", 0);
-      rowG.classed("is-hot", false);
-      colG.classed("is-hot", false);
-      return;
+      buckets.set(key, bucket);
+      const cset = colDistinct.get(colId) ?? new Set<string>();
+      cset.add(cell.center_id);
+      colDistinct.set(colId, cset);
     }
-    crossRow
-      .attr("x", 0)
-      .attr("y", (y(d.partner_id) ?? 0) - (y.step() - y.bandwidth()) / 2)
-      .attr("width", centers.length * cellW)
-      .attr("height", y.step())
-      .attr("opacity", 0.55);
-    crossCol
-      .attr("x", (x(d.center_id) ?? 0) - (x.step() - x.bandwidth()) / 2)
-      .attr("y", 0)
-      .attr("width", x.step())
-      .attr("height", bodyH)
-      .attr("opacity", 0.55);
-    rowG.classed("is-hot", (r) => r.partner_id === d.partner_id);
-    colG.classed("is-hot", (c) => c.center_id === d.center_id);
-  };
+  }
 
-  const select = (d: MatrixCell) => {
-    selectedKey = cellKey(d);
-    paint();
-    showCell(d);
-  };
+  let cols: ColumnDef[];
+  if (axisMode === "call") {
+    cols = CALL_COLUMNS.filter((c) => c.id !== "other" || (colDistinct.get("other")?.size ?? 0) > 0);
+  } else {
+    cols = [...axisColumns];
+    if ((colDistinct.get("non_ccd")?.size ?? 0) > 0) {
+      cols.push({ id: "non_ccd", label: "CEPID, CPA e sem eixo CCD", shortLabel: "CEPID / CPA" });
+    }
+  }
 
-  cellRects
-    .on("pointerenter focus", (event: PointerEvent | FocusEvent, d) => {
-      cross(d);
-      if ("clientX" in event) {
-        tip.show(
-          `<strong>${escapeHTML(d.partner_acronym)} e ${escapeHTML(d.center_acronym)}</strong><br/>Papel: ${escapeHTML(d.role)}`,
-          event
-        );
-      }
+  const bucketArrays = new Map<string, MatrixCell[]>();
+  for (const [k, map] of buckets) bucketArrays.set(k, [...map.values()]);
+
+  const colWord = axisMode === "axis" ? "eixos" : "colunas";
+  const capNote = totalMatchingRows > rows.length ? ` (de ${formatInt(totalMatchingRows)})` : "";
+  wb.setCounter(`${formatInt(rows.length)} órgãos${capNote} × ${formatInt(cols.length)} ${colWord} · ${formatInt(visibleDistinctCenters.size)} centros`);
+
+  const headCols = cols
+    .map((c) => {
+      const n = colDistinct.get(c.id)?.size ?? 0;
+      return `<th><button type="button" class="cm-col-btn" data-col="${escapeHTML(c.id)}" title="${escapeHTML(c.label)}: ${formatInt(n)} centros"><span>${escapeHTML(c.shortLabel)}</span><span class="cm-col-n">${formatInt(n)}</span></button></th>`;
     })
-    .on("pointermove", (event: PointerEvent, d) =>
+    .join("");
+
+  const bodyRows = rows
+    .map((r) => {
+      const lvl = LEVEL_SHORT[r.level.toLowerCase()] ?? "";
+      const tds = cols
+        .map((c) => {
+          const key = `${r.partner_id}|${c.id}`;
+          const items = bucketArrays.get(key) ?? [];
+          const n = items.length;
+          if (!n) {
+            return `<td><span class="cm-cell cm-0" aria-hidden="true">·</span></td>`;
+          }
+          const hasDemand = items.some((it) => it.role === "demandante");
+          const dot = hasDemand ? `<span class="cm-demand-dot" aria-hidden="true"></span>` : "";
+          return `<td><button type="button" class="cm-cell ${heatClass(n)}" data-key="${escapeHTML(key)}" data-row="${escapeHTML(r.partner_id)}" data-col="${escapeHTML(c.id)}" aria-label="${escapeHTML(r.acronym)} em ${escapeHTML(c.label)}: ${formatInt(n)} centros">${formatInt(n)}${dot}</button></td>`;
+        })
+        .join("");
+      return `<tr data-row="${escapeHTML(r.partner_id)}">
+        <th><button type="button" class="cm-row-btn" data-row="${escapeHTML(r.partner_id)}" title="${escapeHTML(r.name)}"><span class="cm-row-label">${escapeHTML(truncate(r.acronym, 22))}</span>${lvl ? `<span class="cm-row-level">${escapeHTML(lvl)}</span>` : ""}</button></th>
+        ${tds}
+        <td class="cm-total-cell">${formatInt(r.totalCenters)}</td>
+      </tr>`;
+    })
+    .join("");
+
+  chart.innerHTML = `<div class="cmatrix-sheet">
+    <table class="cmatrix" role="grid" aria-label="Matriz condensada de secretarias por ${axisMode === "axis" ? "eixo temático" : "chamada"}">
+      <thead>
+        <tr>
+          <th class="cm-corner">Secretaria / órgão</th>
+          ${headCols}
+          <th class="cm-total-col">Total</th>
+        </tr>
+      </thead>
+      <tbody>${bodyRows}</tbody>
+    </table>
+  </div>`;
+
+  const rowMap = new Map(rows.map((r) => [r.partner_id, r]));
+  const colMap = new Map(cols.map((c) => [c.id, c]));
+
+  const setHot = (rowId: string | null, colId: string | null) => {
+    chart.querySelectorAll(".is-hot").forEach((el) => el.classList.remove("is-hot"));
+    if (rowId) chart.querySelector(`tr[data-row="${CSS.escape(rowId)}"]`)?.classList.add("is-hot");
+    if (colId) chart.querySelector(`.cm-col-btn[data-col="${CSS.escape(colId)}"]`)?.classList.add("is-hot");
+  };
+
+  chart.querySelectorAll<HTMLButtonElement>(".cm-cell[data-key]").forEach((btn) => {
+    const key = btn.dataset["key"] ?? "";
+    const rowId = btn.dataset["row"] ?? "";
+    const colId = btn.dataset["col"] ?? "";
+    const row = rowMap.get(rowId);
+    const col = colMap.get(colId);
+    const items = bucketArrays.get(key) ?? [];
+    if (!row || !col) return;
+
+    btn.addEventListener("pointerenter", () => setHot(rowId, colId));
+    btn.addEventListener("pointermove", (e) => {
       tip.show(
-        `<strong>${escapeHTML(d.partner_acronym)} e ${escapeHTML(d.center_acronym)}</strong><br/>Papel: ${escapeHTML(d.role)}`,
-        event
-      )
-    )
-    .on("pointerleave blur", () => {
-      tip.hide();
-      cross(null);
-    })
-    .on("click", (event: MouseEvent, d) => {
-      event.stopPropagation();
-      select(d);
-    })
-    .on("keydown", (event: KeyboardEvent, d) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        select(d);
-      }
+        `<strong>${escapeHTML(row.acronym)} · ${escapeHTML(col.label)}</strong><br/>` +
+          `<span class="mono">${formatInt(items.length)}</span> ${items.length === 1 ? "centro" : "centros"} (${escapeHTML(summarizeRoles(items))})`,
+        e
+      );
     });
-
-  body.on("click", () => {
-    if (selectedKey) wb.closeInspector();
+    btn.addEventListener("pointerleave", () => {
+      setHot(null, null);
+      tip.hide();
+    });
+    btn.addEventListener("click", () => {
+      selected = { kind: "cell", id: key };
+      paintSelection();
+      openCellInspector(row, col, items);
+    });
   });
 
-  clearSelection = () => {
-    selectedKey = "";
-    paint();
-  };
-  paint();
-  chart.scrollLeft = keepScroll.left;
-  chart.scrollTop = keepScroll.top;
+  chart.querySelectorAll<HTMLButtonElement>(".cm-row-btn").forEach((btn) => {
+    const rowId = btn.dataset["row"] ?? "";
+    const row = rowMap.get(rowId);
+    if (!row) return;
+    btn.addEventListener("pointerenter", () => setHot(rowId, null));
+    btn.addEventListener("pointerleave", () => setHot(null, null));
+    btn.addEventListener("click", () => {
+      selected = { kind: "row", id: rowId };
+      paintSelection();
+      openRowInspector(row, cellsByRow.get(rowId) ?? []);
+    });
+  });
+
+  chart.querySelectorAll<HTMLButtonElement>(".cm-col-btn").forEach((btn) => {
+    const colId = btn.dataset["col"] ?? "";
+    const col = colMap.get(colId);
+    if (!col) return;
+    btn.addEventListener("pointerenter", () => setHot(null, colId));
+    btn.addEventListener("pointerleave", () => setHot(null, null));
+    btn.addEventListener("click", () => {
+      selected = { kind: "col", id: colId };
+      paintSelection();
+      openColInspector(col, rows, bucketArrays);
+    });
+  });
+
+  paintSelection();
 }
 
-function syncURL(): void {
-  setState({ program: programSelect.value });
-}
-
-wb.onInspectorClose(() => clearSelection());
-
-let lastWidth = 0;
-observeSize(chart, ({ width }) => {
-  if (!data || Math.abs(width - lastWidth) < 24) return;
-  lastWidth = width;
-  draw();
+wb.onInspectorClose(() => {
+  selected = null;
+  paintSelection();
 });
 
 async function init(): Promise<void> {
   renderLegend();
-  renderProgramLegend(document.getElementById("program-legend"));
-  const [summary, matrix] = await Promise.all([
+  const [summary, mat, themes] = await Promise.all([
     fetchJSON<Summary>("data/summary.json"),
     fetchJSON<MatrixData>("data/matrix.json"),
+    fetchJSON<ThemesData>("data/themes.json"),
   ]);
-  data = matrix;
+  matrixData = mat;
   renderUnverifiedBanner(document.getElementById("seed-banner"), summary);
 
-  programSelect.value = getState().program;
+  axisColumns = (themes.portal_axes ?? []).map((ax) => ({
+    id: ax.theme_id,
+    label: cleanAxisLabel(ax.label),
+    shortLabel: SHORT_AXIS_LABELS[ax.theme_id] ?? cleanAxisLabel(ax.label),
+  }));
+  centerAxes = new Map<string, string[]>();
+  for (const ax of themes.portal_axes ?? []) {
+    for (const cid of ax.center_ids ?? []) {
+      const list = centerAxes.get(cid) ?? [];
+      list.push(ax.theme_id);
+      centerAxes.set(cid, list);
+    }
+  }
 
-  document.querySelectorAll<HTMLButtonElement>(".wb-modes button[data-group]").forEach((btn) => {
+  const st = getState();
+  if (st.center) searchInput.value = st.center;
+
+  document.querySelectorAll<HTMLButtonElement>("[data-axis]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      groupMode = btn.dataset["group"] === "individual" ? "individual" : "grouped";
-      document
-        .querySelectorAll<HTMLButtonElement>(".wb-modes button[data-group]")
-        .forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      axisMode = btn.dataset["axis"] === "call" ? "call" : "axis";
+      document.querySelectorAll<HTMLButtonElement>("[data-axis]").forEach((b) =>
+        b.setAttribute("aria-pressed", String(b === btn))
+      );
+      selected = null;
       wb.closeInspector();
-      draw();
+      render();
     });
   });
 
-  programSelect.addEventListener("change", () => {
-    syncURL();
-    draw();
-  });
-  for (const el of [callSelect, minSelect, sortSelect]) el.addEventListener("change", draw);
-  let timer = 0;
+  [roleSelect, levelSelect, limitSelect].forEach((el) =>
+    el.addEventListener("change", () => {
+      selected = null;
+      wb.closeInspector();
+      render();
+    })
+  );
   searchInput.addEventListener("input", () => {
-    window.clearTimeout(timer);
-    timer = window.setTimeout(draw, 120);
+    selected = null;
+    wb.closeInspector();
+    render();
   });
   byId("matrix-reset").addEventListener("click", () => {
+    roleSelect.value = "";
+    levelSelect.value = "publico";
+    limitSelect.value = "14";
     searchInput.value = "";
-    programSelect.value = "";
-    callSelect.value = "";
-    minSelect.value = "2";
-    sortSelect.value = "program";
-    syncURL();
-    draw();
+    selected = null;
+    wb.closeInspector();
+    render();
   });
 
-  lastWidth = chart.clientWidth;
-  draw();
+  render();
 }
 
 init().catch((err: unknown) => {
-  console.error(err);
-  chart.innerHTML = stateHTML(
-    "error",
-    `Não foi possível carregar a matriz (${err instanceof Error ? err.message : String(err)}). Recarregue a página ou confira se data/matrix.json foi gerado.`
-  );
+  const msg = err instanceof Error ? err.message : String(err);
+  chart.innerHTML = stateHTML("error", `Não foi possível carregar os dados da matriz: ${msg}`);
 });

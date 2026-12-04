@@ -2606,7 +2606,7 @@
       "problem_id": "prob_uso_de_dados_e_ia_para_seguranca_publica",
       "label": "Uso de dados e IA para segurança pública",
       "domain": "",
-      "sdg": "",
+      "sdg": "16",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
       "confidence": "confirmed"
@@ -2624,7 +2624,7 @@
       "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
       "label": "Políticas socioambientais, agricultura sustentável e restauração",
       "domain": "",
-      "sdg": "",
+      "sdg": "2;3;11;13;15",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
       "confidence": "confirmed"
@@ -2633,7 +2633,7 @@
       "problem_id": "prob_inclusao_digital_e_produtividade_sustentavel",
       "label": "Inclusão digital e produtividade sustentável",
       "domain": "",
-      "sdg": "",
+      "sdg": "2;8;9;12",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
       "confidence": "confirmed"
@@ -2642,7 +2642,7 @@
       "problem_id": "prob_restauracao_e_metas_climaticas_biodiversidade",
       "label": "Restauração e metas climáticas/biodiversidade",
       "domain": "",
-      "sdg": "",
+      "sdg": "13;15",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
       "confidence": "confirmed"
@@ -2651,7 +2651,7 @@
       "problem_id": "prob_gestao_publica_de_energia_e_transicao_energetica",
       "label": "Gestão pública de energia e transição energética",
       "domain": "",
-      "sdg": "",
+      "sdg": "7",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
       "confidence": "confirmed"
@@ -2678,7 +2678,7 @@
       "problem_id": "prob_transicao_energetica_municipal_e_resiliencia_cli",
       "label": "Transição energética municipal e resiliência climática",
       "domain": "",
-      "sdg": "",
+      "sdg": "7;9;11;13",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
       "confidence": "confirmed"
@@ -2696,7 +2696,7 @@
       "problem_id": "prob_contaminacao_de_agua_esgoto_e_vigilancia",
       "label": "Contaminação de água/esgoto e vigilância",
       "domain": "",
-      "sdg": "",
+      "sdg": "3;6;11",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
       "confidence": "confirmed"
@@ -2705,7 +2705,7 @@
       "problem_id": "prob_gestao_de_recursos_hidricos_e_ambientais",
       "label": "Gestão de recursos hídricos e ambientais",
       "domain": "",
-      "sdg": "",
+      "sdg": "6;11;12",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
       "confidence": "confirmed"
@@ -2816,6 +2816,375 @@
       "sdg": "",
       "sp_ppa_program": "",
       "source_id": "src_ccd_portal",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_conhecimento_ao_vivo",
+      "label": "Automatização inteligente do monitoramento de vídeo ao vivo para detecção e rastreamento de pessoas e veículos, planejamento de segurança pública, transporte inteligente e vigilância epidemiológica.",
+      "domain": "",
+      "sdg": "16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_biofarmacos",
+      "label": "Biofármacos, vacinas e lotes-piloto",
+      "domain": "",
+      "sdg": "3;9",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_circula",
+      "label": "Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",
+      "domain": "",
+      "sdg": "12",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_manejo_de_pragas",
+      "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+      "domain": "",
+      "sdg": "2;12;15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_sanidade_animal",
+      "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+      "domain": "",
+      "sdg": "2;3;15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_sanidade_na_piscicultura",
+      "label": "Doenças emergentes na criação de tilápia, especialmente Francisella orientalis e ISKNV, causando mortalidade e perdas econômicas e exigindo diagnósticos, vacinas e melhoramento genético.",
+      "domain": "",
+      "sdg": "2",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+      "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+      "domain": "",
+      "sdg": "2;6;11;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_xenotransplante",
+      "label": "Escassez de órgãos para transplante no Brasil, com mais de 70 mil pacientes na fila; desenvolvimento de porcos geneticamente modificados para fornecer órgãos com menor risco de rejeição.",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "probable"
+    },
+    {
+      "problem_id": "prob_ccdep",
+      "label": "Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",
+      "domain": "",
+      "sdg": "",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_cdt",
+      "label": "Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ceuci",
+      "label": "Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+      "domain": "",
+      "sdg": "9;11;13;15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_cevivas",
+      "label": "Vigilância genômica de influenza, SARS-CoV-2 e DENV, avaliação de vacinas e produção de dados para apoiar o sistema de saúde.",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_conecta_sp",
+      "label": "Controle do câncer em São Paulo",
+      "domain": "",
+      "sdg": "3;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_fgv_cidades",
+      "label": "Políticas públicas urbanas e acesso a oportunidades",
+      "domain": "",
+      "sdg": "10;11;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_inovahc",
+      "label": "Melhoria da jornada do paciente e da cadeia da saúde por tecnologias de IA em prevenção, diagnóstico, tratamento e gestão; não foi localizada formulação específica atribuída a órgão governamental.",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_neutropec",
+      "label": "Neutralidade de carbono na pecuária de corte tropical",
+      "domain": "",
+      "sdg": "2;12;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_pites",
+      "label": "Resposta a doenças virais emergentes e imunobiológicos",
+      "domain": "",
+      "sdg": "3;9",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_c_liga",
+      "label": "Lignina grafitizada para recuperação de solos e sequestro de carbono",
+      "domain": "",
+      "sdg": "2;12;13;15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_carbono_neutro",
+      "label": "Descarbonização e resiliência de infraestruturas urbanas",
+      "domain": "",
+      "sdg": "9;11;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_crescimento_urbano",
+      "label": "Acomodação sustentável do crescimento urbano, considerando população, empregos, acessibilidade, infraestrutura, efeitos ambientais, caminhabilidade e espraiamento para subsidiar planejamento até 2040.",
+      "domain": "",
+      "sdg": "11",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_cuidados_paliativos",
+      "label": "Rede e evidências para cuidados paliativos",
+      "domain": "",
+      "sdg": "3;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_educacao_basica",
+      "label": "Aprendizagem e convivência escolar",
+      "domain": "",
+      "sdg": "4;10;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_his_sp",
+      "label": "Habitação de interesse social e políticas habitacionais",
+      "domain": "",
+      "sdg": "10;11",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_politicas_educacionais",
+      "label": "Implementação de políticas educacionais",
+      "domain": "",
+      "sdg": "4;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_ercf",
+      "label": "Descarbonização industrial e transporte com hidrogênio de baixo carbono",
+      "domain": "",
+      "sdg": "7;9;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_sb100",
+      "label": "Plataforma digital para fertilidade do solo e insumos",
+      "domain": "",
+      "sdg": "2;9;12",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_taal",
+      "label": "Acessibilidade e tradução Libras-português",
+      "domain": "",
+      "sdg": "4;9;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_taebs",
+      "label": "Educação bilíngue de surdos",
+      "domain": "",
+      "sdg": "4;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cid_sp_emergencias",
+      "label": "Regulação de urgências e emergências com dados e IA",
+      "domain": "",
+      "sdg": "3;9;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cmdta",
+      "label": "Tecnologias assistivas e inclusão",
+      "domain": "",
+      "sdg": "3;9;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cemepi_pge",
+      "label": "Eficiência e inovação na PGE-SP",
+      "domain": "",
+      "sdg": "16;17",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cepi_raiva",
+      "label": "Produção de vacina da raiva para o SUS",
+      "domain": "",
+      "sdg": "3;9",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_gda_zika",
+      "label": "Necessidade de prevenção eficaz de novos surtos de Zika; desenvolvimento de vacina nacional ainda requer conclusão, ensaios pré-clínicos e lote em boas práticas de fabricação.",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_prointe_sp",
+      "label": "Gestão de processos judiciais e judicialização",
+      "domain": "",
+      "sdg": "16;17",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_tecvida",
+      "label": "Mobilidade e tecnologia assistiva",
+      "domain": "",
+      "sdg": "3;9;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_esporte_paralimpico",
+      "label": "Equidade e esporte paralímpico",
+      "domain": "",
+      "sdg": "3;4;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_etanol",
+      "label": "Etanol, emissões e desenvolvimento regional",
+      "domain": "",
+      "sdg": "7;8;9;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_resiliencia_urbana",
+      "label": "Emissões, resíduos e materiais resilientes",
+      "domain": "",
+      "sdg": "9;11;12;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cirue",
+      "label": "Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",
+      "domain": "",
+      "sdg": "7;11;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_integrasanca",
+      "label": "Integração de dados para gestão municipal",
+      "domain": "",
+      "sdg": "9;11;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_saneaclima",
+      "label": "Universalização do saneamento e resiliência climática",
+      "domain": "",
+      "sdg": "6;11;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_enrichment_49",
       "confidence": "confirmed"
     }
   ],
@@ -3230,7 +3599,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3254,7 +3623,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3278,7 +3647,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3302,7 +3671,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3326,7 +3695,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3350,7 +3719,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3374,7 +3743,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3398,7 +3767,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3422,7 +3791,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3446,7 +3815,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3470,7 +3839,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3494,7 +3863,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3518,7 +3887,7 @@
           "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
           "label": "Políticas socioambientais, agricultura sustentável e restauração",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;3;11;13;15"
         }
       ]
     },
@@ -3554,7 +3923,14 @@
       "role": "parceiro",
       "evidence": "solos e resiliência — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_c_liga",
+          "label": "Lignina grafitizada para recuperação de solos e sequestro de carbono",
+          "domain": "",
+          "sdg": "2;12;13;15"
+        }
+      ]
     },
     {
       "center_id": "c_liga",
@@ -3571,7 +3947,14 @@
       "role": "parceiro",
       "evidence": "solos e resiliência — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_c_liga",
+          "label": "Lignina grafitizada para recuperação de solos e sequestro de carbono",
+          "domain": "",
+          "sdg": "2;12;13;15"
+        }
+      ]
     },
     {
       "center_id": "cacau_360",
@@ -3687,15 +4070,15 @@
       "partner_type": "secretaria",
       "root_partner_id": "ssp",
       "root_acronym": "SSP",
-      "role": "a classificar",
-      "evidence": "Listado como 'Secretaria da Segurança Pública de São Paulo' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",
+      "role": "demandante",
+      "evidence": "A Agência FAPESP registra que as questões foram definidas em conjunto com os formuladores de políticas públicas (SSP-SP), identificando a Secretaria como formuladora do problema. A página do CCD também a lista entre as parceiras; essa relação não elimina o papel originário de demandante. FGV/EAESP é a instituição-sede, FAPESP a financiadora e USP/BID parceiros.",
       "confidence": "confirmed",
       "problems": [
         {
           "problem_id": "prob_uso_de_dados_e_ia_para_seguranca_publica",
           "label": "Uso de dados e IA para segurança pública",
           "domain": "",
-          "sdg": ""
+          "sdg": "16"
         }
       ]
     },
@@ -3719,7 +4102,7 @@
           "problem_id": "prob_inclusao_digital_e_produtividade_sustentavel",
           "label": "Inclusão digital e produtividade sustentável",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;8;9;12"
         }
       ]
     },
@@ -3743,7 +4126,7 @@
           "problem_id": "prob_inclusao_digital_e_produtividade_sustentavel",
           "label": "Inclusão digital e produtividade sustentável",
           "domain": "",
-          "sdg": ""
+          "sdg": "2;8;9;12"
         }
       ]
     },
@@ -3847,7 +4230,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Adolfo Lutz (IAL)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biofarmacos",
+          "label": "Biofármacos, vacinas e lotes-piloto",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "ccd_biofarmacos",
@@ -3864,7 +4254,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Biológico (IB)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biofarmacos",
+          "label": "Biofármacos, vacinas e lotes-piloto",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "ccd_biofarmacos",
@@ -3881,7 +4278,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Infectologia Emilio Ribas (IIER)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biofarmacos",
+          "label": "Biofármacos, vacinas e lotes-piloto",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "ccd_biofarmacos",
@@ -3898,7 +4302,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria de Agricultura e Abastecimento SP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biofarmacos",
+          "label": "Biofármacos, vacinas e lotes-piloto",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "ccd_biofarmacos",
@@ -3915,7 +4326,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria de Saúde SP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biofarmacos",
+          "label": "Biofármacos, vacinas e lotes-piloto",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "ccd_captura_de_co2",
@@ -3949,7 +4367,14 @@
       "role": "parceiro",
       "evidence": "cidades resilientes — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_carbono_neutro",
+          "label": "Descarbonização e resiliência de infraestruturas urbanas",
+          "domain": "",
+          "sdg": "9;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_carbono_neutro",
@@ -3966,7 +4391,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Ministério das Cidades\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_carbono_neutro",
+          "label": "Descarbonização e resiliência de infraestruturas urbanas",
+          "domain": "",
+          "sdg": "9;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_carbono_neutro",
@@ -3983,7 +4415,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Ministério da Integração e do Desenvolvimento Regional\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_carbono_neutro",
+          "label": "Descarbonização e resiliência de infraestruturas urbanas",
+          "domain": "",
+          "sdg": "9;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_carbono_neutro",
@@ -4000,7 +4439,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria de Meio Ambiente de Santos\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_carbono_neutro",
+          "label": "Descarbonização e resiliência de infraestruturas urbanas",
+          "domain": "",
+          "sdg": "9;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_carbono_neutro",
@@ -4017,7 +4463,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de São José dos Campos\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_carbono_neutro",
+          "label": "Descarbonização e resiliência de infraestruturas urbanas",
+          "domain": "",
+          "sdg": "9;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_carbono_neutro",
@@ -4034,7 +4487,14 @@
       "role": "parceiro",
       "evidence": "cidades resilientes — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_carbono_neutro",
+          "label": "Descarbonização e resiliência de infraestruturas urbanas",
+          "domain": "",
+          "sdg": "9;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4221,7 +4681,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Pesquisas Tecnológicas (IPT)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_circula",
+          "label": "Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",
+          "domain": "",
+          "sdg": "12"
+        }
+      ]
     },
     {
       "center_id": "ccd_circula",
@@ -4238,7 +4705,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Tecnologia de Alimentos (Ital)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_circula",
+          "label": "Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",
+          "domain": "",
+          "sdg": "12"
+        }
+      ]
     },
     {
       "center_id": "ccd_circula",
@@ -4252,10 +4726,17 @@
       "partner_type": "secretaria",
       "root_partner_id": "saa",
       "root_acronym": "SAA",
-      "role": "parceiro",
-      "evidence": "3 resíduos pós-consumo — catálogo/resultado identifica relação, sem prova de demanda original",
+      "role": "demandante",
+      "evidence": "O resumo oficial da BV FAPESP afirma que as pendências dos resíduos pós-consumo fizeram com que a SAA endereçasse a priorização do tema pelo Cetea do Ital. A SAA é, portanto, identificada como órgão que formulou/priorizou a demanda; ITAL é instituição-sede e FAPESP financiadora.",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_circula",
+          "label": "Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",
+          "domain": "",
+          "sdg": "12"
+        }
+      ]
     },
     {
       "center_id": "ccd_citsmart",
@@ -4306,7 +4787,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria da Segurança Pública do Estado de São Paulo\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_conhecimento_ao_vivo",
+          "label": "Automatização inteligente do monitoramento de vídeo ao vivo para detecção e rastreamento de pessoas e veículos, planejamento de segurança pública, transporte inteligente e vigilância epidemiológica.",
+          "domain": "",
+          "sdg": "16"
+        }
+      ]
     },
     {
       "center_id": "ccd_crescimento_urbano",
@@ -4320,10 +4808,17 @@
       "partner_type": "secretaria",
       "root_partner_id": "sduh",
       "root_acronym": "SDUH",
-      "role": "parceiro",
-      "evidence": "crescimento urbano — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
+      "role": "co-financiador",
+      "evidence": "A oportunidade oficial FAPESP afirma que o projeto é financiado pela FAPESP e pela Secretaria de Desenvolvimento Urbano do Estado de São Paulo. A SDUH é, portanto, co-financiadora/parceira institucional; nenhuma fonte consultada a identifica expressamente como órgão que originou a demanda. O processo 2024/01097-2 e a chamada 2023 foram confirmados na BV e no edital.",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_crescimento_urbano",
+          "label": "Acomodação sustentável do crescimento urbano, considerando população, empregos, acessibilidade, infraestrutura, efeitos ambientais, caminhabilidade e espraiamento para subsidiar planejamento até 2040.",
+          "domain": "",
+          "sdg": "11"
+        }
+      ]
     },
     {
       "center_id": "ccd_cuidados_paliativos",
@@ -4340,7 +4835,14 @@
       "role": "parceiro",
       "evidence": "observatório de saúde — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cuidados_paliativos",
+          "label": "Rede e evidências para cuidados paliativos",
+          "domain": "",
+          "sdg": "3;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_educacao_basica",
@@ -4357,7 +4859,14 @@
       "role": "parceiro",
       "evidence": "aprendizagem — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_educacao_basica",
+          "label": "Aprendizagem e convivência escolar",
+          "domain": "",
+          "sdg": "4;10;16"
+        }
+      ]
     },
     {
       "center_id": "ccd_ema",
@@ -4379,7 +4888,7 @@
           "problem_id": "prob_restauracao_e_metas_climaticas_biodiversidade",
           "label": "Restauração e metas climáticas/biodiversidade",
           "domain": "",
-          "sdg": ""
+          "sdg": "13;15"
         }
       ]
     },
@@ -4403,7 +4912,7 @@
           "problem_id": "prob_restauracao_e_metas_climaticas_biodiversidade",
           "label": "Restauração e metas climáticas/biodiversidade",
           "domain": "",
-          "sdg": ""
+          "sdg": "13;15"
         }
       ]
     },
@@ -4422,7 +4931,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Pesquisas Tecnológicas (IPT)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_ercf",
+          "label": "Descarbonização industrial e transporte com hidrogênio de baixo carbono",
+          "domain": "",
+          "sdg": "7;9;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_ercf",
@@ -4439,7 +4955,14 @@
       "role": "parceiro",
       "evidence": "energia renovável — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_ercf",
+          "label": "Descarbonização industrial e transporte com hidrogênio de baixo carbono",
+          "domain": "",
+          "sdg": "7;9;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_esporte_paralimpico",
@@ -4456,7 +4979,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Municipal de Educação de Campinas/SME/PMC\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_esporte_paralimpico",
+          "label": "Equidade e esporte paralímpico",
+          "domain": "",
+          "sdg": "3;4;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_esporte_paralimpico",
@@ -4473,7 +5003,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Esportes e Turismo de Itatiba/SCET/PMI\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_esporte_paralimpico",
+          "label": "Equidade e esporte paralímpico",
+          "domain": "",
+          "sdg": "3;4;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_esporte_paralimpico",
@@ -4490,7 +5027,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de Leme/PML\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_esporte_paralimpico",
+          "label": "Equidade e esporte paralímpico",
+          "domain": "",
+          "sdg": "3;4;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_esporte_paralimpico",
@@ -4507,7 +5051,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Municipal de Educação de Valinhos/SE/PMV\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_esporte_paralimpico",
+          "label": "Equidade e esporte paralímpico",
+          "domain": "",
+          "sdg": "3;4;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_esporte_paralimpico",
@@ -4524,7 +5075,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de Vinhedo/PMV\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_esporte_paralimpico",
+          "label": "Equidade e esporte paralímpico",
+          "domain": "",
+          "sdg": "3;4;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_etanol",
@@ -4541,7 +5099,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Agência Paulista de Tecnologia dos Agronegócios/APTA/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_etanol",
+          "label": "Etanol, emissões e desenvolvimento regional",
+          "domain": "",
+          "sdg": "7;8;9;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_etanol",
@@ -4558,7 +5123,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Empresa Brasileira de Pesquisa Agropecuária/EMBRAPA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_etanol",
+          "label": "Etanol, emissões e desenvolvimento regional",
+          "domain": "",
+          "sdg": "7;8;9;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_etanol",
@@ -4575,7 +5147,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Agronômico de Campinas/IAC/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_etanol",
+          "label": "Etanol, emissões e desenvolvimento regional",
+          "domain": "",
+          "sdg": "7;8;9;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_etanol",
@@ -4592,7 +5171,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Tecnologia de Alimentos/ITAL/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_etanol",
+          "label": "Etanol, emissões e desenvolvimento regional",
+          "domain": "",
+          "sdg": "7;8;9;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_etanol",
@@ -4609,7 +5195,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Zootecnia/IZ/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_etanol",
+          "label": "Etanol, emissões e desenvolvimento regional",
+          "domain": "",
+          "sdg": "7;8;9;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_genero_e_substancias_psicoativas",
@@ -4725,7 +5318,14 @@
       "role": "parceiro",
       "evidence": "habitação social — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_his_sp",
+          "label": "Habitação de interesse social e políticas habitacionais",
+          "domain": "",
+          "sdg": "10;11"
+        }
+      ]
     },
     {
       "center_id": "ccd_his_sp",
@@ -4742,7 +5342,14 @@
       "role": "parceiro",
       "evidence": "habitação social — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_his_sp",
+          "label": "Habitação de interesse social e políticas habitacionais",
+          "domain": "",
+          "sdg": "10;11"
+        }
+      ]
     },
     {
       "center_id": "ccd_his_sp",
@@ -4759,7 +5366,14 @@
       "role": "parceiro",
       "evidence": "habitação social — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_his_sp",
+          "label": "Habitação de interesse social e políticas habitacionais",
+          "domain": "",
+          "sdg": "10;11"
+        }
+      ]
     },
     {
       "center_id": "ccd_ia_generativa_na_avaliacao",
@@ -4912,7 +5526,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Departamento de Descentralização do Desenvolvimento (APTA Regional)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_manejo_de_pragas",
+          "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+          "domain": "",
+          "sdg": "2;12;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_manejo_de_pragas",
@@ -4929,7 +5550,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Fatec Pompeia Shunji Nishimura\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_manejo_de_pragas",
+          "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+          "domain": "",
+          "sdg": "2;12;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_manejo_de_pragas",
@@ -4946,7 +5574,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Embrapa Mandioca e Fruticultura\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_manejo_de_pragas",
+          "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+          "domain": "",
+          "sdg": "2;12;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_manejo_de_pragas",
@@ -4963,7 +5598,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Agronômico (IAC)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_manejo_de_pragas",
+          "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+          "domain": "",
+          "sdg": "2;12;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_manejo_de_pragas",
@@ -4980,7 +5622,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Biológico\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_manejo_de_pragas",
+          "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+          "domain": "",
+          "sdg": "2;12;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_manejo_de_pragas",
@@ -4997,7 +5646,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Economia Agrícola (IEA)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_manejo_de_pragas",
+          "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+          "domain": "",
+          "sdg": "2;12;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_manejo_de_pragas",
@@ -5014,7 +5670,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria de Agricultura e Abastecimento SP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_manejo_de_pragas",
+          "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+          "domain": "",
+          "sdg": "2;12;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_midem",
@@ -5089,7 +5752,14 @@
       "role": "parceiro",
       "evidence": "políticas educacionais — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_politicas_educacionais",
+          "label": "Implementação de políticas educacionais",
+          "domain": "",
+          "sdg": "4;16"
+        }
+      ]
     },
     {
       "center_id": "ccd_politicas_para_o_alcool",
@@ -5259,7 +5929,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de Cordeirópolis/PMC\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_urbana",
+          "label": "Emissões, resíduos e materiais resilientes",
+          "domain": "",
+          "sdg": "9;11;12;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_urbana",
@@ -5276,7 +5953,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de Rio Claro/PMRC\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_urbana",
+          "label": "Emissões, resíduos e materiais resilientes",
+          "domain": "",
+          "sdg": "9;11;12;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_urbana",
@@ -5293,7 +5977,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de Santa Gertrudes/PMSG\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_urbana",
+          "label": "Emissões, resíduos e materiais resilientes",
+          "domain": "",
+          "sdg": "9;11;12;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_urbana",
@@ -5310,7 +6001,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_urbana",
+          "label": "Emissões, resíduos e materiais resilientes",
+          "domain": "",
+          "sdg": "9;11;12;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_sanidade_animal",
@@ -5327,7 +6025,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"APTA Regional\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sanidade_animal",
+          "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+          "domain": "",
+          "sdg": "2;3;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_sanidade_animal",
@@ -5344,7 +6049,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Coordenadoria de Defesa Agropecuária (CDA-SAASP)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sanidade_animal",
+          "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+          "domain": "",
+          "sdg": "2;3;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_sanidade_animal",
@@ -5361,7 +6073,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Fatec Pompeia Shunji Nishimura\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sanidade_animal",
+          "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+          "domain": "",
+          "sdg": "2;3;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_sanidade_animal",
@@ -5378,7 +6097,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Biológico\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sanidade_animal",
+          "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+          "domain": "",
+          "sdg": "2;3;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_sanidade_animal",
@@ -5395,7 +6121,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Economia Agrícola (IEA)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sanidade_animal",
+          "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+          "domain": "",
+          "sdg": "2;3;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_sanidade_animal",
@@ -5412,7 +6145,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Laboratório Federal de Defesa Agropecuária em São Paulo (LFDA/SP-MAPA)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sanidade_animal",
+          "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+          "domain": "",
+          "sdg": "2;3;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_sanidade_animal",
@@ -5429,7 +6169,14 @@
       "role": "parceiro",
       "evidence": "6 biotecnologia — catálogo/resultado identifica relação, sem prova de demanda original",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sanidade_animal",
+          "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+          "domain": "",
+          "sdg": "2;3;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_sanidade_na_piscicultura",
@@ -5446,7 +6193,14 @@
       "role": "parceiro",
       "evidence": "sede/tutela do Instituto de Pesca — pesquisa especial: relação explicitamente descrita na fonte",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sanidade_na_piscicultura",
+          "label": "Doenças emergentes na criação de tilápia, especialmente Francisella orientalis e ISKNV, causando mortalidade e perdas econômicas e exigindo diagnósticos, vacinas e melhoramento genético.",
+          "domain": "",
+          "sdg": "2"
+        }
+      ]
     },
     {
       "center_id": "ccd_saude_mental_musica",
@@ -5497,7 +6251,14 @@
       "role": "parceiro",
       "evidence": "agricultura — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sb100",
+          "label": "Plataforma digital para fertilidade do solo e insumos",
+          "domain": "",
+          "sdg": "2;9;12"
+        }
+      ]
     },
     {
       "center_id": "ccd_seguranca_hidrica_e_alimentar",
@@ -5514,7 +6275,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Coordenadoria de Desenvolvimento Rural Sustentável de São Paulo (CDRS-CATI)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+          "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+          "domain": "",
+          "sdg": "2;6;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_seguranca_hidrica_e_alimentar",
@@ -5531,7 +6299,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Departamento de Águas e Energia Elétrica (DAEE)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+          "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+          "domain": "",
+          "sdg": "2;6;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_seguranca_hidrica_e_alimentar",
@@ -5548,7 +6323,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Embrapa Meio Ambiente, Jaguariúna\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+          "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+          "domain": "",
+          "sdg": "2;6;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_seguranca_hidrica_e_alimentar",
@@ -5565,7 +6347,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Agronômico (IAC)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+          "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+          "domain": "",
+          "sdg": "2;6;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_seguranca_hidrica_e_alimentar",
@@ -5582,7 +6371,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Nacional de Pesquisas Espaciais (Inpe)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+          "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+          "domain": "",
+          "sdg": "2;6;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_seguranca_hidrica_e_alimentar",
@@ -5599,7 +6395,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Pesquisas Tecnológicas (IPT)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+          "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+          "domain": "",
+          "sdg": "2;6;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_seguranca_hidrica_e_alimentar",
@@ -5616,7 +6419,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria do Meio Ambiente da Prefeitura de Extrema, MG\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+          "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+          "domain": "",
+          "sdg": "2;6;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_seguranca_hidrica_e_alimentar",
@@ -5633,7 +6443,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria do Verde e Meio Ambiente de São Paulo (SVMA)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+          "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+          "domain": "",
+          "sdg": "2;6;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_shqv",
@@ -5655,7 +6472,7 @@
           "problem_id": "prob_contaminacao_de_agua_esgoto_e_vigilancia",
           "label": "Contaminação de água/esgoto e vigilância",
           "domain": "",
-          "sdg": ""
+          "sdg": "3;6;11"
         }
       ]
     },
@@ -5679,7 +6496,7 @@
           "problem_id": "prob_contaminacao_de_agua_esgoto_e_vigilancia",
           "label": "Contaminação de água/esgoto e vigilância",
           "domain": "",
-          "sdg": ""
+          "sdg": "3;6;11"
         }
       ]
     },
@@ -5732,7 +6549,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Pesquisas Tecnológicas (IPT)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_taal",
+          "label": "Acessibilidade e tradução Libras-português",
+          "domain": "",
+          "sdg": "4;9;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_taal",
@@ -5749,7 +6573,14 @@
       "role": "parceiro",
       "evidence": "Libras e acessibilidade — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_taal",
+          "label": "Acessibilidade e tradução Libras-português",
+          "domain": "",
+          "sdg": "4;9;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_taebs",
@@ -5766,7 +6597,14 @@
       "role": "parceiro",
       "evidence": "educação bilíngue — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_taebs",
+          "label": "Educação bilíngue de surdos",
+          "domain": "",
+          "sdg": "4;10"
+        }
+      ]
     },
     {
       "center_id": "ccd_xenotransplante",
@@ -5783,7 +6621,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Núcleo de Tecnologias Avançadas para Bem-estar e Saúde Aplicados às Ciências da Vida (Nutabes) do Instituto de Pesquisas Tecnológicas (IPT)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_xenotransplante",
+          "label": "Escassez de órgãos para transplante no Brasil, com mais de 70 mil pacientes na fila; desenvolvimento de porcos geneticamente modificados para fornecer órgãos com menor risco de rejeição.",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "ccdep",
@@ -5800,7 +6645,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Fundação Sistema Estadual de Análise de Dados (Seade)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccdep",
+          "label": "Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",
+          "domain": "",
+          "sdg": ""
+        }
+      ]
     },
     {
       "center_id": "ccdep",
@@ -5817,7 +6669,14 @@
       "role": "parceiro",
       "evidence": "estatísticas públicas — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccdep",
+          "label": "Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",
+          "domain": "",
+          "sdg": ""
+        }
+      ]
     },
     {
       "center_id": "ccdiccs",
@@ -5885,7 +6744,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Hospital das Clínicas da Faculdade de Medicina da Universidade Estadual Paulista (Unesp) de Botucatu\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cdt",
+          "label": "Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "cdt",
@@ -5902,7 +6768,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo (USP) de Ribeirão Preto\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cdt",
+          "label": "Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "cdt",
@@ -5919,7 +6792,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Hospital das Clínicas da USP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cdt",
+          "label": "Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "cdt",
@@ -5936,7 +6816,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Hospital Municipal Dr. Moysés Deutsch - M’Boi Mirim\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cdt",
+          "label": "Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "ceeldia_sp",
@@ -6057,7 +6944,7 @@
           "problem_id": "prob_gestao_de_recursos_hidricos_e_ambientais",
           "label": "Gestão de recursos hídricos e ambientais",
           "domain": "",
-          "sdg": ""
+          "sdg": "6;11;12"
         }
       ]
     },
@@ -6076,7 +6963,14 @@
       "role": "parceiro",
       "evidence": "processos judiciais — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cemepi_pge",
+          "label": "Eficiência e inovação na PGE-SP",
+          "domain": "",
+          "sdg": "16;17"
+        }
+      ]
     },
     {
       "center_id": "cemol",
@@ -6452,7 +7346,14 @@
       "role": "parceiro",
       "evidence": "vacina da raiva — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cepi_raiva",
+          "label": "Produção de vacina da raiva para o SUS",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "cepil",
@@ -6815,7 +7716,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Embrapa Agricultura Digital\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ceuci",
+          "label": "Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+          "domain": "",
+          "sdg": "9;11;13;15"
+        }
+      ]
     },
     {
       "center_id": "ceuci",
@@ -6832,7 +7740,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de Campinas\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ceuci",
+          "label": "Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+          "domain": "",
+          "sdg": "9;11;13;15"
+        }
+      ]
     },
     {
       "center_id": "ceuci",
@@ -6849,7 +7764,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria de Desenvolvimento Econômico SP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ceuci",
+          "label": "Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+          "domain": "",
+          "sdg": "9;11;13;15"
+        }
+      ]
     },
     {
       "center_id": "cevivas",
@@ -6866,7 +7788,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Butantan\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cevivas",
+          "label": "Vigilância genômica de influenza, SARS-CoV-2 e DENV, avaliação de vacinas e produção de dados para apoiar o sistema de saúde.",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "cevivas",
@@ -6883,7 +7812,14 @@
       "role": "parceiro",
       "evidence": "1-2 saúde — catálogo/resultado identifica relação, sem prova de demanda original",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cevivas",
+          "label": "Vigilância genômica de influenza, SARS-CoV-2 e DENV, avaliação de vacinas e produção de dados para apoiar o sistema de saúde.",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "cf_med",
@@ -6968,7 +7904,14 @@
       "role": "parceiro",
       "evidence": "dados em saúde — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cid_sp_emergencias",
+          "label": "Regulação de urgências e emergências com dados e IA",
+          "domain": "",
+          "sdg": "3;9;16"
+        }
+      ]
     },
     {
       "center_id": "cift",
@@ -7026,7 +7969,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Municipal de Desenvolvimento Econômico e Trabalho de Santo André/SDET/PMSA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cirue",
+          "label": "Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",
+          "domain": "",
+          "sdg": "7;11;13"
+        }
+      ]
     },
     {
       "center_id": "cistem",
@@ -7048,7 +7998,7 @@
           "problem_id": "prob_transicao_energetica_municipal_e_resiliencia_cli",
           "label": "Transição energética municipal e resiliência climática",
           "domain": "",
-          "sdg": ""
+          "sdg": "7;9;11;13"
         }
       ]
     },
@@ -7072,7 +8022,7 @@
           "problem_id": "prob_transicao_energetica_municipal_e_resiliencia_cli",
           "label": "Transição energética municipal e resiliência climática",
           "domain": "",
-          "sdg": ""
+          "sdg": "7;9;11;13"
         }
       ]
     },
@@ -7096,7 +8046,7 @@
           "problem_id": "prob_transicao_energetica_municipal_e_resiliencia_cli",
           "label": "Transição energética municipal e resiliência climática",
           "domain": "",
-          "sdg": ""
+          "sdg": "7;9;11;13"
         }
       ]
     },
@@ -7149,7 +8099,14 @@
       "role": "parceiro",
       "evidence": "tecnologia assistiva — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cmdta",
+          "label": "Tecnologias assistivas e inclusão",
+          "domain": "",
+          "sdg": "3;9;10"
+        }
+      ]
     },
     {
       "center_id": "cmdta",
@@ -7166,7 +8123,14 @@
       "role": "parceiro",
       "evidence": "tecnologia assistiva — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cmdta",
+          "label": "Tecnologias assistivas e inclusão",
+          "domain": "",
+          "sdg": "3;9;10"
+        }
+      ]
     },
     {
       "center_id": "cmepp",
@@ -7200,7 +8164,14 @@
       "role": "parceiro",
       "evidence": "1-2 saúde e câncer — catálogo/resultado identifica relação, sem prova de demanda original",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_conecta_sp",
+          "label": "Controle do câncer em São Paulo",
+          "domain": "",
+          "sdg": "3;10"
+        }
+      ]
     },
     {
       "center_id": "converge",
@@ -7643,7 +8614,7 @@
           "problem_id": "prob_gestao_publica_de_energia_e_transicao_energetica",
           "label": "Gestão pública de energia e transição energética",
           "domain": "",
-          "sdg": ""
+          "sdg": "7"
         }
       ]
     },
@@ -7667,7 +8638,7 @@
           "problem_id": "prob_gestao_publica_de_energia_e_transicao_energetica",
           "label": "Gestão pública de energia e transição energética",
           "domain": "",
-          "sdg": ""
+          "sdg": "7"
         }
       ]
     },
@@ -7691,7 +8662,7 @@
           "problem_id": "prob_gestao_publica_de_energia_e_transicao_energetica",
           "label": "Gestão pública de energia e transição energética",
           "domain": "",
-          "sdg": ""
+          "sdg": "7"
         }
       ]
     },
@@ -7942,7 +8913,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Consórcio intermunicipal do ABC\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_fgv_cidades",
+          "label": "Políticas públicas urbanas e acesso a oportunidades",
+          "domain": "",
+          "sdg": "10;11;16"
+        }
+      ]
     },
     {
       "center_id": "fgv_cidades",
@@ -7959,7 +8937,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Governo do Estado do Rio Grande do Sul\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_fgv_cidades",
+          "label": "Políticas públicas urbanas e acesso a oportunidades",
+          "domain": "",
+          "sdg": "10;11;16"
+        }
+      ]
     },
     {
       "center_id": "fgv_cidades",
@@ -7976,7 +8961,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura de Porto Alegre\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_fgv_cidades",
+          "label": "Políticas públicas urbanas e acesso a oportunidades",
+          "domain": "",
+          "sdg": "10;11;16"
+        }
+      ]
     },
     {
       "center_id": "fgv_cidades",
@@ -7993,7 +8985,14 @@
       "role": "parceiro",
       "evidence": "9 cidades e mobilidade — catálogo/resultado identifica relação, sem prova de demanda original",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_fgv_cidades",
+          "label": "Políticas públicas urbanas e acesso a oportunidades",
+          "domain": "",
+          "sdg": "10;11;16"
+        }
+      ]
     },
     {
       "center_id": "fgv_cidades",
@@ -8010,7 +9009,14 @@
       "role": "parceiro",
       "evidence": "9 cidades e mobilidade — catálogo/resultado identifica relação, sem prova de demanda original",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_fgv_cidades",
+          "label": "Políticas públicas urbanas e acesso a oportunidades",
+          "domain": "",
+          "sdg": "10;11;16"
+        }
+      ]
     },
     {
       "center_id": "flymov",
@@ -8044,7 +9050,14 @@
       "role": "parceiro",
       "evidence": "vacina Zika — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_gda_zika",
+          "label": "Necessidade de prevenção eficaz de novos surtos de Zika; desenvolvimento de vacina nacional ainda requer conclusão, ensaios pré-clínicos e lote em boas práticas de fabricação.",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "hidrosis",
@@ -8119,7 +9132,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de São Carlos/PMSC\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_integrasanca",
+          "label": "Integração de dados para gestão municipal",
+          "domain": "",
+          "sdg": "9;11;16"
+        }
+      ]
     },
     {
       "center_id": "lappi_gove",
@@ -8204,7 +9224,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Agência Paulista de Tecnologia dos Agronegócios (APTA)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_neutropec",
+          "label": "Neutralidade de carbono na pecuária de corte tropical",
+          "domain": "",
+          "sdg": "2;12;13"
+        }
+      ]
     },
     {
       "center_id": "neutropec",
@@ -8221,7 +9248,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Zootecnia\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_neutropec",
+          "label": "Neutralidade de carbono na pecuária de corte tropical",
+          "domain": "",
+          "sdg": "2;12;13"
+        }
+      ]
     },
     {
       "center_id": "neutropec",
@@ -8238,7 +9272,14 @@
       "role": "parceiro",
       "evidence": "5 pecuária sustentável — catálogo/resultado identifica relação, sem prova de demanda original",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_neutropec",
+          "label": "Neutralidade de carbono na pecuária de corte tropical",
+          "domain": "",
+          "sdg": "2;12;13"
+        }
+      ]
     },
     {
       "center_id": "nutera",
@@ -8357,7 +9398,14 @@
       "role": "parceiro",
       "evidence": "sede inferida do diretório dinâmico — pesquisa especial: relação explicitamente descrita na fonte",
       "confidence": "to_verify",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_pites",
+          "label": "Resposta a doenças virais emergentes e imunobiológicos",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "pites",
@@ -8374,7 +9422,14 @@
       "role": "parceiro",
       "evidence": "1-2 saúde — catálogo/resultado identifica relação, sem prova de demanda original",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_pites",
+          "label": "Resposta a doenças virais emergentes e imunobiológicos",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "procarne_60",
@@ -8415,7 +9470,14 @@
       "role": "parceiro",
       "evidence": "procuradoria e tecnologia — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_prointe_sp",
+          "label": "Gestão de processos judiciais e judicialização",
+          "domain": "",
+          "sdg": "16;17"
+        }
+      ]
     },
     {
       "center_id": "rcgi",
@@ -8449,7 +9511,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Agência Reguladora de Serviços Públicos do Estado de São Paulo/ARSESP/SPISP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "saneaclima",
@@ -8466,7 +9535,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Companhia Ambiental do Estado de São Paulo/CETESB/SIMA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "saneaclima",
@@ -8483,7 +9559,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Departamento de Águas e Energia Elétrica/DAEE/SIMA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "saneaclima",
@@ -8500,7 +9583,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Serviço Autônomo de Água e Esgoto de São Carlos/SAAE/PMSC\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "saneaclima",
@@ -8517,7 +9607,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Prefeitura Municipal de São Vicente/PMSV\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "saneaclima",
@@ -8534,7 +9631,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Municipal do Verde e Meio Ambiente de São Paulo/SMVMA/PMSP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "saneaclima",
@@ -8551,7 +9655,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Companhia de Saneamento Básico do Estado de São Paulo/SABESP/SIMA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "saneaclima",
@@ -8568,7 +9679,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Estadual de Ciência Tecnologia e Inovação de São Paulo/SCTI\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "saneaclima",
@@ -8585,7 +9703,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_saneaclima",
+          "label": "Universalização do saneamento e resiliência climática",
+          "domain": "",
+          "sdg": "6;11;13"
+        }
+      ]
     },
     {
       "center_id": "smartness",
@@ -8636,7 +9761,14 @@
       "role": "parceiro",
       "evidence": "tecnologias assistivas — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_tecvida",
+          "label": "Mobilidade e tecnologia assistiva",
+          "domain": "",
+          "sdg": "3;9;10"
+        }
+      ]
     },
     {
       "center_id": "tecvida",
@@ -8653,7 +9785,14 @@
       "role": "parceiro",
       "evidence": "tecnologias assistivas — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_tecvida",
+          "label": "Mobilidade e tecnologia assistiva",
+          "domain": "",
+          "sdg": "3;9;10"
+        }
+      ]
     },
     {
       "center_id": "tecvida",
@@ -8670,7 +9809,14 @@
       "role": "parceiro",
       "evidence": "tecnologias assistivas — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_tecvida",
+          "label": "Mobilidade e tecnologia assistiva",
+          "domain": "",
+          "sdg": "3;9;10"
+        }
+      ]
     }
   ],
   "secretariat_groups": {
@@ -9702,7 +10848,7 @@
             "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
             "label": "Políticas socioambientais, agricultura sustentável e restauração",
             "domain": "",
-            "sdg": ""
+            "sdg": "2;3;11;13;15"
           }
         ],
         "sub_partners": [
@@ -9729,7 +10875,7 @@
             "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
             "label": "Políticas socioambientais, agricultura sustentável e restauração",
             "domain": "",
-            "sdg": ""
+            "sdg": "2;3;11;13;15"
           }
         ],
         "sub_partners": [
@@ -9756,7 +10902,7 @@
             "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
             "label": "Políticas socioambientais, agricultura sustentável e restauração",
             "domain": "",
-            "sdg": ""
+            "sdg": "2;3;11;13;15"
           }
         ],
         "sub_partners": [
@@ -9784,7 +10930,7 @@
             "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
             "label": "Políticas socioambientais, agricultura sustentável e restauração",
             "domain": "",
-            "sdg": ""
+            "sdg": "2;3;11;13;15"
           }
         ],
         "sub_partners": [
@@ -9809,7 +10955,7 @@
             "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
             "label": "Políticas socioambientais, agricultura sustentável e restauração",
             "domain": "",
-            "sdg": ""
+            "sdg": "2;3;11;13;15"
           }
         ],
         "sub_partners": [
@@ -9834,7 +10980,7 @@
             "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
             "label": "Políticas socioambientais, agricultura sustentável e restauração",
             "domain": "",
-            "sdg": ""
+            "sdg": "2;3;11;13;15"
           }
         ],
         "sub_partners": [
@@ -9872,7 +11018,14 @@
         "role": "parceiro",
         "evidence": "solos e resiliência — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_c_liga",
+            "label": "Lignina grafitizada para recuperação de solos e sequestro de carbono",
+            "domain": "",
+            "sdg": "2;12;13;15"
+          }
+        ],
         "sub_partners": [
           "IPA",
           "SEMIL"
@@ -9928,15 +11081,15 @@
         "partner_acronym": "SSP",
         "partner_name": "Secretaria da Segurança Pública do Estado de São Paulo",
         "partner_type": "secretaria",
-        "role": "a classificar",
-        "evidence": "Listado como 'Secretaria da Segurança Pública de São Paulo' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",
+        "role": "demandante",
+        "evidence": "A Agência FAPESP registra que as questões foram definidas em conjunto com os formuladores de políticas públicas (SSP-SP), identificando a Secretaria como formuladora do problema. A página do CCD também a lista entre as parceiras; essa relação não elimina o papel originário de demandante. FGV/EAESP é a instituição-sede, FAPESP a financiadora e USP/BID parceiros.",
         "confidence": "confirmed",
         "problems": [
           {
             "problem_id": "prob_uso_de_dados_e_ia_para_seguranca_publica",
             "label": "Uso de dados e IA para segurança pública",
             "domain": "",
-            "sdg": ""
+            "sdg": "16"
           }
         ],
         "sub_partners": [
@@ -9961,7 +11114,7 @@
             "problem_id": "prob_inclusao_digital_e_produtividade_sustentavel",
             "label": "Inclusão digital e produtividade sustentável",
             "domain": "",
-            "sdg": ""
+            "sdg": "2;8;9;12"
           }
         ],
         "sub_partners": [
@@ -9986,7 +11139,7 @@
             "problem_id": "prob_inclusao_digital_e_produtividade_sustentavel",
             "label": "Inclusão digital e produtividade sustentável",
             "domain": "",
-            "sdg": ""
+            "sdg": "2;8;9;12"
           }
         ],
         "sub_partners": [
@@ -10062,7 +11215,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto Adolfo Lutz (IAL)\" | Portal CCD: \"Instituto de Infectologia Emilio Ribas (IIER)\" | Portal CCD: \"Secretaria de Saúde SP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_biofarmacos",
+            "label": "Biofármacos, vacinas e lotes-piloto",
+            "domain": "",
+            "sdg": "3;9"
+          }
+        ],
         "sub_partners": [
           "IAL",
           "IIER",
@@ -10082,7 +11242,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto Biológico (IB)\" | Portal CCD: \"Secretaria de Agricultura e Abastecimento SP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_biofarmacos",
+            "label": "Biofármacos, vacinas e lotes-piloto",
+            "domain": "",
+            "sdg": "3;9"
+          }
+        ],
         "sub_partners": [
           "IB",
           "SAA"
@@ -10119,7 +11286,14 @@
         "role": "parceiro",
         "evidence": "cidades resilientes — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_carbono_neutro",
+            "label": "Descarbonização e resiliência de infraestruturas urbanas",
+            "domain": "",
+            "sdg": "9;11;13"
+          }
+        ],
         "sub_partners": [
           "CEMADEN"
         ]
@@ -10137,7 +11311,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Ministério das Cidades\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_carbono_neutro",
+            "label": "Descarbonização e resiliência de infraestruturas urbanas",
+            "domain": "",
+            "sdg": "9;11;13"
+          }
+        ],
         "sub_partners": [
           "MCID"
         ]
@@ -10155,7 +11336,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Ministério da Integração e do Desenvolvimento Regional\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_carbono_neutro",
+            "label": "Descarbonização e resiliência de infraestruturas urbanas",
+            "domain": "",
+            "sdg": "9;11;13"
+          }
+        ],
         "sub_partners": [
           "MIDR"
         ]
@@ -10173,7 +11361,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria de Meio Ambiente de Santos\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_carbono_neutro",
+            "label": "Descarbonização e resiliência de infraestruturas urbanas",
+            "domain": "",
+            "sdg": "9;11;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Santos"
         ]
@@ -10191,7 +11386,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de São José dos Campos\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_carbono_neutro",
+            "label": "Descarbonização e resiliência de infraestruturas urbanas",
+            "domain": "",
+            "sdg": "9;11;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de São José dos Campos"
         ]
@@ -10209,7 +11411,14 @@
         "role": "parceiro",
         "evidence": "cidades resilientes — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_carbono_neutro",
+            "label": "Descarbonização e resiliência de infraestruturas urbanas",
+            "domain": "",
+            "sdg": "9;11;13"
+          }
+        ],
         "sub_partners": [
           "SCTI"
         ]
@@ -10356,7 +11565,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto de Pesquisas Tecnológicas (IPT)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_circula",
+            "label": "Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",
+            "domain": "",
+            "sdg": "12"
+          }
+        ],
         "sub_partners": [
           "IPT"
         ]
@@ -10371,10 +11587,17 @@
         "partner_acronym": "SAA",
         "partner_name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
         "partner_type": "secretaria",
-        "role": "parceiro",
-        "evidence": "Portal CCD: \"Instituto de Tecnologia de Alimentos (Ital)\" | 3 resíduos pós-consumo — catálogo/resultado identifica relação, sem prova de demanda original",
+        "role": "demandante",
+        "evidence": "Portal CCD: \"Instituto de Tecnologia de Alimentos (Ital)\" | O resumo oficial da BV FAPESP afirma que as pendências dos resíduos pós-consumo fizeram com que a SAA endereçasse a priorização do tema pelo Cetea do Ital. A SAA é, portanto, identificada como órgão que formulou/priorizou a demanda; ITAL é instituição-sede e FAPESP financiadora.",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_circula",
+            "label": "Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",
+            "domain": "",
+            "sdg": "12"
+          }
+        ],
         "sub_partners": [
           "Ital",
           "SAA"
@@ -10429,7 +11652,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria da Segurança Pública do Estado de São Paulo\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_conhecimento_ao_vivo",
+            "label": "Automatização inteligente do monitoramento de vídeo ao vivo para detecção e rastreamento de pessoas e veículos, planejamento de segurança pública, transporte inteligente e vigilância epidemiológica.",
+            "domain": "",
+            "sdg": "16"
+          }
+        ],
         "sub_partners": [
           "SSP"
         ]
@@ -10444,10 +11674,17 @@
         "partner_acronym": "SDUH",
         "partner_name": "Secretaria de Desenvolvimento Urbano e Habitação do Estado de São Paulo",
         "partner_type": "secretaria",
-        "role": "parceiro",
-        "evidence": "crescimento urbano — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
+        "role": "co-financiador",
+        "evidence": "A oportunidade oficial FAPESP afirma que o projeto é financiado pela FAPESP e pela Secretaria de Desenvolvimento Urbano do Estado de São Paulo. A SDUH é, portanto, co-financiadora/parceira institucional; nenhuma fonte consultada a identifica expressamente como órgão que originou a demanda. O processo 2024/01097-2 e a chamada 2023 foram confirmados na BV e no edital.",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_crescimento_urbano",
+            "label": "Acomodação sustentável do crescimento urbano, considerando população, empregos, acessibilidade, infraestrutura, efeitos ambientais, caminhabilidade e espraiamento para subsidiar planejamento até 2040.",
+            "domain": "",
+            "sdg": "11"
+          }
+        ],
         "sub_partners": [
           "SDUH"
         ]
@@ -10465,7 +11702,14 @@
         "role": "parceiro",
         "evidence": "observatório de saúde — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_cuidados_paliativos",
+            "label": "Rede e evidências para cuidados paliativos",
+            "domain": "",
+            "sdg": "3;10"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -10483,7 +11727,14 @@
         "role": "parceiro",
         "evidence": "aprendizagem — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_educacao_basica",
+            "label": "Aprendizagem e convivência escolar",
+            "domain": "",
+            "sdg": "4;10;16"
+          }
+        ],
         "sub_partners": [
           "SEDUC"
         ]
@@ -10506,7 +11757,7 @@
             "problem_id": "prob_restauracao_e_metas_climaticas_biodiversidade",
             "label": "Restauração e metas climáticas/biodiversidade",
             "domain": "",
-            "sdg": ""
+            "sdg": "13;15"
           }
         ],
         "sub_partners": [
@@ -10531,7 +11782,7 @@
             "problem_id": "prob_restauracao_e_metas_climaticas_biodiversidade",
             "label": "Restauração e metas climáticas/biodiversidade",
             "domain": "",
-            "sdg": ""
+            "sdg": "13;15"
           }
         ],
         "sub_partners": [
@@ -10551,7 +11802,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto de Pesquisas Tecnológicas (IPT)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_ercf",
+            "label": "Descarbonização industrial e transporte com hidrogênio de baixo carbono",
+            "domain": "",
+            "sdg": "7;9;13"
+          }
+        ],
         "sub_partners": [
           "IPT"
         ]
@@ -10569,7 +11827,14 @@
         "role": "parceiro",
         "evidence": "energia renovável — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_ercf",
+            "label": "Descarbonização industrial e transporte com hidrogênio de baixo carbono",
+            "domain": "",
+            "sdg": "7;9;13"
+          }
+        ],
         "sub_partners": [
           "SEMIL"
         ]
@@ -10587,7 +11852,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria Municipal de Educação de Campinas/SME/PMC\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_esporte_paralimpico",
+            "label": "Equidade e esporte paralímpico",
+            "domain": "",
+            "sdg": "3;4;10"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Campinas"
         ]
@@ -10605,7 +11877,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Esportes e Turismo de Itatiba/SCET/PMI\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_esporte_paralimpico",
+            "label": "Equidade e esporte paralímpico",
+            "domain": "",
+            "sdg": "3;4;10"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Itatiba"
         ]
@@ -10623,7 +11902,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de Leme/PML\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_esporte_paralimpico",
+            "label": "Equidade e esporte paralímpico",
+            "domain": "",
+            "sdg": "3;4;10"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Leme"
         ]
@@ -10641,7 +11927,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria Municipal de Educação de Valinhos/SE/PMV\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_esporte_paralimpico",
+            "label": "Equidade e esporte paralímpico",
+            "domain": "",
+            "sdg": "3;4;10"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Valinhos"
         ]
@@ -10659,7 +11952,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de Vinhedo/PMV\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_esporte_paralimpico",
+            "label": "Equidade e esporte paralímpico",
+            "domain": "",
+            "sdg": "3;4;10"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Vinhedo"
         ]
@@ -10677,7 +11977,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Agência Paulista de Tecnologia dos Agronegócios/APTA/SAASP\" | Portal CCD: \"Instituto Agronômico de Campinas/IAC/SAASP\" | Portal CCD: \"Instituto de Tecnologia de Alimentos/ITAL/SAASP\" | Portal CCD: \"Instituto de Zootecnia/IZ/SAASP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_etanol",
+            "label": "Etanol, emissões e desenvolvimento regional",
+            "domain": "",
+            "sdg": "7;8;9;13"
+          }
+        ],
         "sub_partners": [
           "APTA",
           "IAC",
@@ -10698,7 +12005,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Empresa Brasileira de Pesquisa Agropecuária/EMBRAPA\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_etanol",
+            "label": "Etanol, emissões e desenvolvimento regional",
+            "domain": "",
+            "sdg": "7;8;9;13"
+          }
+        ],
         "sub_partners": [
           "Embrapa"
         ]
@@ -10820,7 +12134,14 @@
         "role": "parceiro",
         "evidence": "habitação social — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_his_sp",
+            "label": "Habitação de interesse social e políticas habitacionais",
+            "domain": "",
+            "sdg": "10;11"
+          }
+        ],
         "sub_partners": [
           "Agem Sorocaba"
         ]
@@ -10838,7 +12159,14 @@
         "role": "parceiro",
         "evidence": "habitação social — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_his_sp",
+            "label": "Habitação de interesse social e políticas habitacionais",
+            "domain": "",
+            "sdg": "10;11"
+          }
+        ],
         "sub_partners": [
           "Agemcamp"
         ]
@@ -10856,7 +12184,14 @@
         "role": "parceiro",
         "evidence": "habitação social — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_his_sp",
+            "label": "Habitação de interesse social e políticas habitacionais",
+            "domain": "",
+            "sdg": "10;11"
+          }
+        ],
         "sub_partners": [
           "SDUH"
         ]
@@ -11018,7 +12353,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Departamento de Descentralização do Desenvolvimento (APTA Regional)\" | Portal CCD: \"Instituto Agronômico (IAC)\" | Portal CCD: \"Instituto Biológico\" | Portal CCD: \"Instituto de Economia Agrícola (IEA)\" | Portal CCD: \"Secretaria de Agricultura e Abastecimento SP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_manejo_de_pragas",
+            "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+            "domain": "",
+            "sdg": "2;12;15"
+          }
+        ],
         "sub_partners": [
           "APTA",
           "IAC",
@@ -11040,7 +12382,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Fatec Pompeia Shunji Nishimura\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_manejo_de_pragas",
+            "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+            "domain": "",
+            "sdg": "2;12;15"
+          }
+        ],
         "sub_partners": [
           "CEETPS"
         ]
@@ -11058,7 +12407,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Embrapa Mandioca e Fruticultura\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_manejo_de_pragas",
+            "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+            "domain": "",
+            "sdg": "2;12;15"
+          }
+        ],
         "sub_partners": [
           "Embrapa"
         ]
@@ -11137,7 +12493,14 @@
         "role": "parceiro",
         "evidence": "políticas educacionais — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_politicas_educacionais",
+            "label": "Implementação de políticas educacionais",
+            "domain": "",
+            "sdg": "4;16"
+          }
+        ],
         "sub_partners": [
           "SEDUC"
         ]
@@ -11266,7 +12629,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de Cordeirópolis/PMC\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_resiliencia_urbana",
+            "label": "Emissões, resíduos e materiais resilientes",
+            "domain": "",
+            "sdg": "9;11;12;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Cordeirópolis"
         ]
@@ -11284,7 +12654,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de Rio Claro/PMRC\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_resiliencia_urbana",
+            "label": "Emissões, resíduos e materiais resilientes",
+            "domain": "",
+            "sdg": "9;11;12;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Rio Claro"
         ]
@@ -11302,7 +12679,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de Santa Gertrudes/PMSG\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_resiliencia_urbana",
+            "label": "Emissões, resíduos e materiais resilientes",
+            "domain": "",
+            "sdg": "9;11;12;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Santa Gertrudes"
         ]
@@ -11320,7 +12704,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_resiliencia_urbana",
+            "label": "Emissões, resíduos e materiais resilientes",
+            "domain": "",
+            "sdg": "9;11;12;13"
+          }
+        ],
         "sub_partners": [
           "SEMIL"
         ]
@@ -11338,7 +12729,14 @@
         "role": "parceiro",
         "evidence": "Portal CCD: \"APTA Regional\" | Portal CCD: \"Coordenadoria de Defesa Agropecuária (CDA-SAASP)\" | Portal CCD: \"Instituto Biológico\" | Portal CCD: \"Instituto de Economia Agrícola (IEA)\" | 6 biotecnologia — catálogo/resultado identifica relação, sem prova de demanda original",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_sanidade_animal",
+            "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+            "domain": "",
+            "sdg": "2;3;15"
+          }
+        ],
         "sub_partners": [
           "APTA",
           "CDA",
@@ -11360,7 +12758,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Fatec Pompeia Shunji Nishimura\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_sanidade_animal",
+            "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+            "domain": "",
+            "sdg": "2;3;15"
+          }
+        ],
         "sub_partners": [
           "CEETPS"
         ]
@@ -11378,7 +12783,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Laboratório Federal de Defesa Agropecuária em São Paulo (LFDA/SP-MAPA)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_sanidade_animal",
+            "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+            "domain": "",
+            "sdg": "2;3;15"
+          }
+        ],
         "sub_partners": [
           "MAPA"
         ]
@@ -11396,7 +12808,14 @@
         "role": "parceiro",
         "evidence": "sede/tutela do Instituto de Pesca — pesquisa especial: relação explicitamente descrita na fonte",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_sanidade_na_piscicultura",
+            "label": "Doenças emergentes na criação de tilápia, especialmente Francisella orientalis e ISKNV, causando mortalidade e perdas econômicas e exigindo diagnósticos, vacinas e melhoramento genético.",
+            "domain": "",
+            "sdg": "2"
+          }
+        ],
         "sub_partners": [
           "SAA"
         ]
@@ -11450,7 +12869,14 @@
         "role": "parceiro",
         "evidence": "agricultura — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_sb100",
+            "label": "Plataforma digital para fertilidade do solo e insumos",
+            "domain": "",
+            "sdg": "2;9;12"
+          }
+        ],
         "sub_partners": [
           "IAC"
         ]
@@ -11468,7 +12894,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Coordenadoria de Desenvolvimento Rural Sustentável de São Paulo (CDRS-CATI)\" | Portal CCD: \"Instituto Agronômico (IAC)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+            "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+            "domain": "",
+            "sdg": "2;6;11;13"
+          }
+        ],
         "sub_partners": [
           "CDRS/CATI",
           "IAC"
@@ -11487,7 +12920,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Departamento de Águas e Energia Elétrica (DAEE)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+            "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+            "domain": "",
+            "sdg": "2;6;11;13"
+          }
+        ],
         "sub_partners": [
           "DAEE"
         ]
@@ -11505,7 +12945,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Embrapa Meio Ambiente, Jaguariúna\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+            "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+            "domain": "",
+            "sdg": "2;6;11;13"
+          }
+        ],
         "sub_partners": [
           "Embrapa"
         ]
@@ -11523,7 +12970,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto Nacional de Pesquisas Espaciais (Inpe)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+            "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+            "domain": "",
+            "sdg": "2;6;11;13"
+          }
+        ],
         "sub_partners": [
           "INPE"
         ]
@@ -11541,7 +12995,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto de Pesquisas Tecnológicas (IPT)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+            "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+            "domain": "",
+            "sdg": "2;6;11;13"
+          }
+        ],
         "sub_partners": [
           "IPT"
         ]
@@ -11559,7 +13020,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria do Meio Ambiente da Prefeitura de Extrema, MG\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+            "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+            "domain": "",
+            "sdg": "2;6;11;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Extrema (MG)"
         ]
@@ -11577,7 +13045,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria do Verde e Meio Ambiente de São Paulo (SVMA)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+            "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+            "domain": "",
+            "sdg": "2;6;11;13"
+          }
+        ],
         "sub_partners": [
           "PMSP"
         ]
@@ -11600,7 +13075,7 @@
             "problem_id": "prob_contaminacao_de_agua_esgoto_e_vigilancia",
             "label": "Contaminação de água/esgoto e vigilância",
             "domain": "",
-            "sdg": ""
+            "sdg": "3;6;11"
           }
         ],
         "sub_partners": [
@@ -11625,7 +13100,7 @@
             "problem_id": "prob_contaminacao_de_agua_esgoto_e_vigilancia",
             "label": "Contaminação de água/esgoto e vigilância",
             "domain": "",
-            "sdg": ""
+            "sdg": "3;6;11"
           }
         ],
         "sub_partners": [
@@ -11681,7 +13156,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto de Pesquisas Tecnológicas (IPT)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_taal",
+            "label": "Acessibilidade e tradução Libras-português",
+            "domain": "",
+            "sdg": "4;9;10"
+          }
+        ],
         "sub_partners": [
           "IPT"
         ]
@@ -11699,7 +13181,14 @@
         "role": "parceiro",
         "evidence": "Libras e acessibilidade — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_taal",
+            "label": "Acessibilidade e tradução Libras-português",
+            "domain": "",
+            "sdg": "4;9;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -11717,7 +13206,14 @@
         "role": "parceiro",
         "evidence": "educação bilíngue — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_taebs",
+            "label": "Educação bilíngue de surdos",
+            "domain": "",
+            "sdg": "4;10"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Campinas"
         ]
@@ -11735,7 +13231,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Núcleo de Tecnologias Avançadas para Bem-estar e Saúde Aplicados às Ciências da Vida (Nutabes) do Instituto de Pesquisas Tecnológicas (IPT)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_xenotransplante",
+            "label": "Escassez de órgãos para transplante no Brasil, com mais de 70 mil pacientes na fila; desenvolvimento de porcos geneticamente modificados para fornecer órgãos com menor risco de rejeição.",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "IPT"
         ]
@@ -11753,7 +13256,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Fundação Sistema Estadual de Análise de Dados (Seade)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccdep",
+            "label": "Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",
+            "domain": "",
+            "sdg": ""
+          }
+        ],
         "sub_partners": [
           "Seade"
         ]
@@ -11771,7 +13281,14 @@
         "role": "parceiro",
         "evidence": "estatísticas públicas — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccdep",
+            "label": "Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",
+            "domain": "",
+            "sdg": ""
+          }
+        ],
         "sub_partners": [
           "SEFAZ"
         ]
@@ -11843,7 +13360,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Hospital das Clínicas da Faculdade de Medicina da Universidade Estadual Paulista (Unesp) de Botucatu\" | Portal CCD: \"Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo (USP) de Ribeirão Preto\" | Portal CCD: \"Hospital das Clínicas da USP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cdt",
+            "label": "Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "HCFMB",
           "HCFMRP",
@@ -11863,7 +13387,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Hospital Municipal Dr. Moysés Deutsch - M’Boi Mirim\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cdt",
+            "label": "Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "PMSP"
         ]
@@ -11990,7 +13521,7 @@
             "problem_id": "prob_gestao_de_recursos_hidricos_e_ambientais",
             "label": "Gestão de recursos hídricos e ambientais",
             "domain": "",
-            "sdg": ""
+            "sdg": "6;11;12"
           }
         ],
         "sub_partners": [
@@ -12010,7 +13541,14 @@
         "role": "parceiro",
         "evidence": "processos judiciais — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cemepi_pge",
+            "label": "Eficiência e inovação na PGE-SP",
+            "domain": "",
+            "sdg": "16;17"
+          }
+        ],
         "sub_partners": [
           "PGE"
         ]
@@ -12387,7 +13925,14 @@
         "role": "parceiro",
         "evidence": "vacina da raiva — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cepi_raiva",
+            "label": "Produção de vacina da raiva para o SUS",
+            "domain": "",
+            "sdg": "3;9"
+          }
+        ],
         "sub_partners": [
           "Butantan"
         ]
@@ -12718,7 +14263,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Embrapa Agricultura Digital\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ceuci",
+            "label": "Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+            "domain": "",
+            "sdg": "9;11;13;15"
+          }
+        ],
         "sub_partners": [
           "Embrapa"
         ]
@@ -12736,7 +14288,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de Campinas\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ceuci",
+            "label": "Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+            "domain": "",
+            "sdg": "9;11;13;15"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Campinas"
         ]
@@ -12754,7 +14313,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria de Desenvolvimento Econômico SP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ceuci",
+            "label": "Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+            "domain": "",
+            "sdg": "9;11;13;15"
+          }
+        ],
         "sub_partners": [
           "SDE"
         ]
@@ -12772,7 +14338,14 @@
         "role": "parceiro",
         "evidence": "Portal CCD: \"Instituto Butantan\" | 1-2 saúde — catálogo/resultado identifica relação, sem prova de demanda original",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cevivas",
+            "label": "Vigilância genômica de influenza, SARS-CoV-2 e DENV, avaliação de vacinas e produção de dados para apoiar o sistema de saúde.",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "Butantan",
           "SES"
@@ -12863,7 +14436,14 @@
         "role": "parceiro",
         "evidence": "dados em saúde — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cid_sp_emergencias",
+            "label": "Regulação de urgências e emergências com dados e IA",
+            "domain": "",
+            "sdg": "3;9;16"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -12924,7 +14504,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria Municipal de Desenvolvimento Econômico e Trabalho de Santo André/SDET/PMSA\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cirue",
+            "label": "Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",
+            "domain": "",
+            "sdg": "7;11;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Santo André"
         ]
@@ -12947,7 +14534,7 @@
             "problem_id": "prob_transicao_energetica_municipal_e_resiliencia_cli",
             "label": "Transição energética municipal e resiliência climática",
             "domain": "",
-            "sdg": ""
+            "sdg": "7;9;11;13"
           }
         ],
         "sub_partners": [
@@ -12972,7 +14559,7 @@
             "problem_id": "prob_transicao_energetica_municipal_e_resiliencia_cli",
             "label": "Transição energética municipal e resiliência climática",
             "domain": "",
-            "sdg": ""
+            "sdg": "7;9;11;13"
           }
         ],
         "sub_partners": [
@@ -12997,7 +14584,7 @@
             "problem_id": "prob_transicao_energetica_municipal_e_resiliencia_cli",
             "label": "Transição energética municipal e resiliência climática",
             "domain": "",
-            "sdg": ""
+            "sdg": "7;9;11;13"
           }
         ],
         "sub_partners": [
@@ -13036,7 +14623,14 @@
         "role": "parceiro",
         "evidence": "tecnologia assistiva — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cmdta",
+            "label": "Tecnologias assistivas e inclusão",
+            "domain": "",
+            "sdg": "3;9;10"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Rio Claro"
         ]
@@ -13054,7 +14648,14 @@
         "role": "parceiro",
         "evidence": "tecnologia assistiva — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cmdta",
+            "label": "Tecnologias assistivas e inclusão",
+            "domain": "",
+            "sdg": "3;9;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -13090,7 +14691,14 @@
         "role": "parceiro",
         "evidence": "1-2 saúde e câncer — catálogo/resultado identifica relação, sem prova de demanda original",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_conecta_sp",
+            "label": "Controle do câncer em São Paulo",
+            "domain": "",
+            "sdg": "3;10"
+          }
+        ],
         "sub_partners": [
           "FOSP"
         ]
@@ -13553,7 +15161,7 @@
             "problem_id": "prob_gestao_publica_de_energia_e_transicao_energetica",
             "label": "Gestão pública de energia e transição energética",
             "domain": "",
-            "sdg": ""
+            "sdg": "7"
           }
         ],
         "sub_partners": [
@@ -13578,7 +15186,7 @@
             "problem_id": "prob_gestao_publica_de_energia_e_transicao_energetica",
             "label": "Gestão pública de energia e transição energética",
             "domain": "",
-            "sdg": ""
+            "sdg": "7"
           }
         ],
         "sub_partners": [
@@ -13603,7 +15211,7 @@
             "problem_id": "prob_gestao_publica_de_energia_e_transicao_energetica",
             "label": "Gestão pública de energia e transição energética",
             "domain": "",
-            "sdg": ""
+            "sdg": "7"
           }
         ],
         "sub_partners": [
@@ -13819,7 +15427,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Consórcio intermunicipal do ABC\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_fgv_cidades",
+            "label": "Políticas públicas urbanas e acesso a oportunidades",
+            "domain": "",
+            "sdg": "10;11;16"
+          }
+        ],
         "sub_partners": [
           "Consórcio ABC"
         ]
@@ -13837,7 +15452,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Governo do Estado do Rio Grande do Sul\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_fgv_cidades",
+            "label": "Políticas públicas urbanas e acesso a oportunidades",
+            "domain": "",
+            "sdg": "10;11;16"
+          }
+        ],
         "sub_partners": [
           "RS"
         ]
@@ -13855,7 +15477,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura de Porto Alegre\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_fgv_cidades",
+            "label": "Políticas públicas urbanas e acesso a oportunidades",
+            "domain": "",
+            "sdg": "10;11;16"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de Porto Alegre (RS)"
         ]
@@ -13873,7 +15502,14 @@
         "role": "parceiro",
         "evidence": "9 cidades e mobilidade — catálogo/resultado identifica relação, sem prova de demanda original",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_fgv_cidades",
+            "label": "Políticas públicas urbanas e acesso a oportunidades",
+            "domain": "",
+            "sdg": "10;11;16"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de São José dos Campos"
         ]
@@ -13891,7 +15527,14 @@
         "role": "parceiro",
         "evidence": "9 cidades e mobilidade — catálogo/resultado identifica relação, sem prova de demanda original",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_fgv_cidades",
+            "label": "Políticas públicas urbanas e acesso a oportunidades",
+            "domain": "",
+            "sdg": "10;11;16"
+          }
+        ],
         "sub_partners": [
           "SP Parcerias"
         ]
@@ -13927,7 +15570,14 @@
         "role": "parceiro",
         "evidence": "vacina Zika — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_gda_zika",
+            "label": "Necessidade de prevenção eficaz de novos surtos de Zika; desenvolvimento de vacina nacional ainda requer conclusão, ensaios pré-clínicos e lote em boas práticas de fabricação.",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "Butantan"
         ]
@@ -14006,7 +15656,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de São Carlos/PMSC\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_integrasanca",
+            "label": "Integração de dados para gestão municipal",
+            "domain": "",
+            "sdg": "9;11;16"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de São Carlos"
         ]
@@ -14096,7 +15753,14 @@
         "role": "parceiro",
         "evidence": "Portal CCD: \"Agência Paulista de Tecnologia dos Agronegócios (APTA)\" | Portal CCD: \"Instituto de Zootecnia\" | 5 pecuária sustentável — catálogo/resultado identifica relação, sem prova de demanda original",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_neutropec",
+            "label": "Neutralidade de carbono na pecuária de corte tropical",
+            "domain": "",
+            "sdg": "2;12;13"
+          }
+        ],
         "sub_partners": [
           "APTA",
           "IZ",
@@ -14207,7 +15871,14 @@
         "role": "parceiro",
         "evidence": "sede inferida do diretório dinâmico — pesquisa especial: relação explicitamente descrita na fonte | 1-2 saúde — catálogo/resultado identifica relação, sem prova de demanda original",
         "confidence": "to_verify",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_pites",
+            "label": "Resposta a doenças virais emergentes e imunobiológicos",
+            "domain": "",
+            "sdg": "3;9"
+          }
+        ],
         "sub_partners": [
           "Butantan",
           "SES"
@@ -14251,7 +15922,14 @@
         "role": "parceiro",
         "evidence": "procuradoria e tecnologia — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_prointe_sp",
+            "label": "Gestão de processos judiciais e judicialização",
+            "domain": "",
+            "sdg": "16;17"
+          }
+        ],
         "sub_partners": [
           "PGE"
         ]
@@ -14287,7 +15965,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Agência Reguladora de Serviços Públicos do Estado de São Paulo/ARSESP/SPISP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_saneaclima",
+            "label": "Universalização do saneamento e resiliência climática",
+            "domain": "",
+            "sdg": "6;11;13"
+          }
+        ],
         "sub_partners": [
           "ARSESP"
         ]
@@ -14305,7 +15990,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Companhia Ambiental do Estado de São Paulo/CETESB/SIMA\" | Portal CCD: \"Departamento de Águas e Energia Elétrica/DAEE/SIMA\" | Portal CCD: \"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_saneaclima",
+            "label": "Universalização do saneamento e resiliência climática",
+            "domain": "",
+            "sdg": "6;11;13"
+          }
+        ],
         "sub_partners": [
           "CETESB",
           "DAEE",
@@ -14325,7 +16017,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Serviço Autônomo de Água e Esgoto de São Carlos/SAAE/PMSC\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_saneaclima",
+            "label": "Universalização do saneamento e resiliência climática",
+            "domain": "",
+            "sdg": "6;11;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de São Carlos"
         ]
@@ -14343,7 +16042,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Prefeitura Municipal de São Vicente/PMSV\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_saneaclima",
+            "label": "Universalização do saneamento e resiliência climática",
+            "domain": "",
+            "sdg": "6;11;13"
+          }
+        ],
         "sub_partners": [
           "Prefeitura Municipal de São Vicente"
         ]
@@ -14361,7 +16067,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria Municipal do Verde e Meio Ambiente de São Paulo/SMVMA/PMSP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_saneaclima",
+            "label": "Universalização do saneamento e resiliência climática",
+            "domain": "",
+            "sdg": "6;11;13"
+          }
+        ],
         "sub_partners": [
           "PMSP"
         ]
@@ -14379,7 +16092,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Companhia de Saneamento Básico do Estado de São Paulo/SABESP/SIMA\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_saneaclima",
+            "label": "Universalização do saneamento e resiliência climática",
+            "domain": "",
+            "sdg": "6;11;13"
+          }
+        ],
         "sub_partners": [
           "SABESP"
         ]
@@ -14397,7 +16117,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria Estadual de Ciência Tecnologia e Inovação de São Paulo/SCTI\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_saneaclima",
+            "label": "Universalização do saneamento e resiliência climática",
+            "domain": "",
+            "sdg": "6;11;13"
+          }
+        ],
         "sub_partners": [
           "SCTI"
         ]
@@ -14451,7 +16178,14 @@
         "role": "parceiro",
         "evidence": "tecnologias assistivas — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_tecvida",
+            "label": "Mobilidade e tecnologia assistiva",
+            "domain": "",
+            "sdg": "3;9;10"
+          }
+        ],
         "sub_partners": [
           "IPT"
         ]
@@ -14469,7 +16203,14 @@
         "role": "parceiro",
         "evidence": "tecnologias assistivas — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_tecvida",
+            "label": "Mobilidade e tecnologia assistiva",
+            "domain": "",
+            "sdg": "3;9;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -14487,7 +16228,14 @@
         "role": "parceiro",
         "evidence": "tecnologias assistivas — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_tecvida",
+            "label": "Mobilidade e tecnologia assistiva",
+            "domain": "",
+            "sdg": "3;9;10"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]

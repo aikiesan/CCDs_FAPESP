@@ -232,136 +232,271 @@
   stroke: var(--color-rule);
 }
 
-/* ---------- Matriz: cabeçalhos fixos em folha impressa ---------- */
+/* ---------- Matriz condensada Almanac (zero scroll horizontal/vertical no recorte padrão) ---------- */
 
-.matrix-viewport {
-  max-height: 76vh;
+.cmatrix-stage {
+  padding: var(--space-sm) var(--space-md) var(--space-md);
+  background: var(--color-paper);
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+.cmatrix-sheet {
+  flex: 1;
+  min-height: 0;
   background: var(--color-sheet);
   border: var(--rule-hair) solid var(--color-rule);
+  border-top: var(--rule-bar) solid var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-sm) var(--space-md);
 }
 
-.matrix-grid {
+.cmatrix {
+  width: 100%;
+  height: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: var(--text-sm);
+}
+
+.cmatrix thead th {
+  padding: var(--space-2xs) 4px var(--space-xs);
+  border-bottom: var(--rule-bar) solid var(--color-rule-2);
+  vertical-align: bottom;
+  text-align: center;
+  font-weight: 500;
+}
+
+.cmatrix thead th.cm-corner {
+  width: 176px;
+  text-align: left;
+  padding-left: 0;
+  font: 500 var(--text-xs)/1.25 var(--font-body);
+  color: var(--color-muted);
+}
+
+.cmatrix thead th.cm-total-col {
+  width: 56px;
+  font: 500 var(--text-xs)/1.2 var(--font-body);
+  color: var(--color-muted);
+}
+
+.cm-col-btn {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 2px;
   display: grid;
-  width: max-content;
-  min-width: 100%;
-}
-
-.matrix-body {
-  display: block;
-}
-
-.matrix-corner {
-  position: sticky;
-  top: 0;
-  left: 0;
-  z-index: 3;
-  background: var(--color-sheet);
-  border-right: var(--rule-hair) solid var(--color-rule);
-  border-bottom: var(--rule-bar) solid var(--color-rule-2);
-}
-
-.matrix-cols {
-  position: sticky;
-  top: 0;
-  z-index: 2;
-  background: var(--color-sheet);
-  border-bottom: var(--rule-bar) solid var(--color-rule-2);
-}
-
-.matrix-rows {
-  position: sticky;
-  left: 0;
-  z-index: 2;
-  background: var(--color-sheet);
-  border-right: var(--rule-hair) solid var(--color-rule);
-}
-
-.matrix-corner text {
-  font-size: 11px;
-}
-
-.matrix-col-label,
-.matrix-row-label {
+  gap: 2px;
+  justify-items: center;
+  color: var(--color-ink-2);
+  font: 500 11.5px/1.15 var(--font-display);
+  text-align: center;
+  overflow-wrap: break-word;
   cursor: pointer;
 }
 
-.matrix-col-label.is-hot text,
-.matrix-row-label.is-hot text {
-  fill: var(--color-ink);
-  font-weight: 600;
+.cm-col-btn:hover,
+.cm-col-btn.is-hot,
+.cm-col-btn.is-selected {
+  color: var(--color-ink);
 }
 
-.matrix-cell {
-  cursor: pointer;
+.cm-col-btn.is-selected {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
 }
 
-.matrix-cell:focus-visible {
-  outline: 2px solid var(--color-focus);
+.cm-col-n {
+  font: 500 11px/1 var(--font-outlier);
+  color: var(--color-muted);
 }
 
-/* ---------- Linha do tempo ---------- */
-
-.tl-yearly {
-  padding-bottom: var(--space-sm);
+.cmatrix tbody tr {
   border-bottom: var(--rule-hair) solid var(--color-rule);
 }
 
-.tl-yearly svg {
-  display: block;
+.cmatrix tbody tr.is-hot {
+  background: var(--color-paper);
+}
+
+.cmatrix tbody th {
+  padding: 2px var(--space-xs) 2px 0;
+  text-align: left;
+  font-weight: 400;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cm-row-btn {
   width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 2px 4px 2px 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  color: var(--color-ink);
+  font: 500 var(--text-sm)/1.2 var(--font-display);
+  text-align: left;
+  cursor: pointer;
 }
 
-.tl-yearly .selection {
-  fill: var(--color-accent);
-  fill-opacity: 0.14;
-  stroke: var(--color-accent);
-  stroke-width: 1;
+.cm-row-btn:hover,
+.cm-row-btn.is-selected {
+  color: var(--color-accent);
 }
 
-.tl-yearly .handle {
-  fill: var(--color-accent);
-  fill-opacity: 0.7;
+.cm-row-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.tl-gantt {
+.cm-row-level {
+  font: 400 10px/1 var(--font-outlier);
+  color: var(--color-muted);
+  flex: none;
+}
+
+.cmatrix tbody td {
+  padding: 2px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.cmatrix tbody td.cm-total-cell {
+  font: 500 var(--text-xs)/1 var(--font-outlier);
+  color: var(--color-ink-2);
+  border-left: var(--rule-hair) solid var(--color-rule);
+}
+
+.cm-cell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 26px;
+  border: var(--rule-hair) solid transparent;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font: 500 var(--text-xs)/1 var(--font-outlier);
+  color: var(--color-ink);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+  transition: outline-color var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+}
+
+.cm-cell.cm-0 {
+  color: var(--color-rule);
+  cursor: default;
+  font-weight: 400;
+}
+
+.cm-cell.cm-1 {
+  background: color-mix(in oklab, var(--data-potential) 14%, var(--color-sheet));
+}
+
+.cm-cell.cm-2 {
+  background: color-mix(in oklab, var(--data-potential) 30%, var(--color-sheet));
+}
+
+.cm-cell.cm-3 {
+  background: color-mix(in oklab, var(--data-potential) 54%, var(--color-sheet));
+  color: var(--color-sheet);
+}
+
+.cm-cell.cm-4 {
+  background: color-mix(in oklab, var(--data-potential) 82%, var(--color-sheet));
+  color: var(--color-sheet);
+}
+
+.cm-cell:not(.cm-0):hover {
+  outline: 2px solid var(--color-ink);
+  outline-offset: -2px;
+}
+
+.cm-cell.is-selected {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
+
+.cm-demand-dot {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--data-real);
+  box-shadow: 0 0 0 1px var(--color-sheet);
+}
+
+.cm-inspector-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 !important;
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.cm-inspector-item {
+  padding: var(--space-xs) 0;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  display: grid;
+  gap: 4px;
+}
+
+.cm-inspector-item-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+}
+
+/* ---------- Linha do tempo (estilo editorial data_BEPE, zero caixas com scroll interno) ---------- */
+
+.tl-ledger {
+  margin-bottom: var(--space-lg);
+}
+
+.tl-panels {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.tl-chart {
   margin-top: var(--space-md);
 }
 
-.tl-gantt-head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: var(--space-sm);
-  padding-bottom: var(--space-xs);
+.tl-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-.tl-gantt-title {
-  font-size: var(--text-md);
-  max-width: none;
+.tl-bottom-pair {
+  margin-top: 0;
 }
 
-.gantt-viewport {
-  max-height: 66vh;
-  border-top: var(--rule-hair) solid var(--color-rule);
-}
-
-.gantt-axis {
-  position: sticky;
-  top: 0;
-  z-index: 2;
-  background: var(--color-sheet);
-  border-bottom: var(--rule-hair) solid var(--color-rule);
-}
-
-.gantt-row {
+.tl-bar,
+.tl-cohort-row,
+.tl-nipe-row {
   cursor: pointer;
 }
 
-/* ---------- Temas ---------- */
+/* ---------- Temas (fluxo natural da página, sem caixa rolável interna) ---------- */
 
 .themes-viewport {
-  max-height: 76vh;
+  max-height: none;
+  overflow: visible;
 }
 
 .themes-viewport svg {

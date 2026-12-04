@@ -1305,6 +1305,16 @@
         "shared_partners": "semil"
       },
       {
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
+        "program": "CCD",
+        "gap_score": 0.1222,
+        "potential_weight": 0.1222,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "pm_campinas"
+      },
+      {
         "center_id": "biota_sintese",
         "acronym": "BIOTA Síntese",
         "program": "CCD",
@@ -1323,6 +1333,16 @@
         "real_weight": 0.0,
         "shared_themes": "bv_politicas_publicas;ccd_cidades_sustentaveis;ccd_transicao_energetica",
         "shared_partners": "semil"
+      },
+      {
+        "center_id": "ceuci",
+        "acronym": "CEUCI",
+        "program": "CCD",
+        "gap_score": 0.1033,
+        "potential_weight": 0.1442,
+        "real_weight": 0.2835,
+        "shared_themes": "ccd_cidades_sustentaveis",
+        "shared_partners": "pm_campinas"
       },
       {
         "center_id": "hidrosis",
@@ -1353,26 +1373,6 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_cidades_sustentaveis;ccd_transicao_energetica",
         "shared_partners": ""
-      },
-      {
-        "center_id": "lappi_gove",
-        "acronym": "LAPPI-GOVE",
-        "program": "CCD",
-        "gap_score": 0.0646,
-        "potential_weight": 0.0646,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_transicao_energetica",
-        "shared_partners": "semil"
-      },
-      {
-        "center_id": "ccd_hidrovias_urbanas",
-        "acronym": "CCD Hidrovias Urbanas",
-        "program": "CCD",
-        "gap_score": 0.061,
-        "potential_weight": 0.061,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis",
-        "shared_partners": "semil"
       }
     ]
   },
@@ -1676,6 +1676,11 @@
     ],
     "territories": [
       {
+        "ibge_code": "3548807",
+        "name": "São Caetano do Sul",
+        "activity_type": "parceria"
+      },
+      {
         "ibge_code": "3550308",
         "name": "São Paulo",
         "activity_type": "sede"
@@ -1874,8 +1879,8 @@
         "root_acronym": "SSP",
         "acronym": "SSP",
         "name": "Secretaria da Segurança Pública do Estado de São Paulo",
-        "role": "a classificar",
-        "evidence": "Listado como 'Secretaria da Segurança Pública de São Paulo' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",
+        "role": "demandante",
+        "evidence": "A Agência FAPESP registra que as questões foram definidas em conjunto com os formuladores de políticas públicas (SSP-SP), identificando a Secretaria como formuladora do problema. A página do CCD também a lista entre as parceiras; essa relação não elimina o papel originário de demandante. FGV/EAESP é a instituição-sede, FAPESP a financiadora e USP/BID parceiros.",
         "confidence": "confirmed"
       }
     ],
@@ -1891,7 +1896,7 @@
         "problem_id": "prob_uso_de_dados_e_ia_para_seguranca_publica",
         "label": "Uso de dados e IA para segurança pública",
         "domain": "",
-        "sdg": "",
+        "sdg": "16",
         "evidence": "Problema declarado no deep research 2026-12: Uso de dados e IA para segurança pública",
         "confidence": "confirmed"
       }
@@ -1929,6 +1934,11 @@
       }
     ],
     "territories": [
+      {
+        "ibge_code": "3550308",
+        "name": "São Paulo",
+        "activity_type": "piloto"
+      },
       {
         "ibge_code": "3550308",
         "name": "São Paulo",
@@ -2019,6 +2029,26 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "cenas_abertas",
+        "acronym": "Cenas Abertas",
+        "program": "CCD",
+        "gap_score": 0.3788,
+        "potential_weight": 0.3788,
+        "real_weight": 0.0,
+        "shared_themes": "bv_seguranca_publica",
+        "shared_partners": "ssp"
+      },
+      {
+        "center_id": "ccd_cidades_resilientes",
+        "acronym": "CCD Cidades Resilientes",
+        "program": "CCD",
+        "gap_score": 0.3,
+        "potential_weight": 0.3,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "fgv_analytics_2",
         "acronym": "FGV Analytics 2",
         "program": "CCD",
@@ -2039,63 +2069,43 @@
         "shared_partners": "ssp"
       },
       {
-        "center_id": "cenas_abertas",
-        "acronym": "Cenas Abertas",
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
         "program": "CCD",
-        "gap_score": 0.0788,
-        "potential_weight": 0.0788,
+        "gap_score": 0.15,
+        "potential_weight": 0.15,
         "real_weight": 0.0,
-        "shared_themes": "bv_seguranca_publica",
-        "shared_partners": "ssp"
+        "shared_themes": "",
+        "shared_partners": ""
       },
       {
-        "center_id": "cia_gp",
-        "acronym": "CIA-GP",
+        "center_id": "biota_sintese",
+        "acronym": "BIOTA Síntese",
         "program": "CCD",
-        "gap_score": 0.0625,
-        "potential_weight": 0.0625,
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
         "real_weight": 0.0,
-        "shared_themes": "bv_inteligencia_artificial",
+        "shared_themes": "",
         "shared_partners": ""
       },
       {
-        "center_id": "c4ai",
-        "acronym": "C4AI",
-        "program": "CPA",
-        "gap_score": 0.0556,
-        "potential_weight": 0.0556,
-        "real_weight": 0.0,
-        "shared_themes": "bv_inteligencia_artificial",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_iamai",
-        "acronym": "CCD IAMAI",
+        "center_id": "cevivas",
+        "acronym": "CeVIVAS",
         "program": "CCD",
-        "gap_score": 0.0556,
-        "potential_weight": 0.0556,
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
         "real_weight": 0.0,
-        "shared_themes": "bv_inteligencia_artificial",
+        "shared_themes": "",
         "shared_partners": ""
       },
       {
-        "center_id": "cdii",
-        "acronym": "CDII",
-        "program": "CPA",
-        "gap_score": 0.0556,
-        "potential_weight": 0.0556,
+        "center_id": "nutera",
+        "acronym": "Nutera",
+        "program": "CCD",
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
         "real_weight": 0.0,
-        "shared_themes": "bv_inteligencia_artificial",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "cpa_ia",
-        "acronym": "CPA-IA",
-        "program": "CPA",
-        "gap_score": 0.0556,
-        "potential_weight": 0.0556,
-        "real_weight": 0.0,
-        "shared_themes": "bv_inteligencia_artificial",
+        "shared_themes": "",
         "shared_partners": ""
       }
     ]
@@ -2252,6 +2262,11 @@
         "ibge_code": "3509502",
         "name": "Campinas",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3512407",
+        "name": "Cordeirópolis",
+        "activity_type": "campo"
       }
     ],
     "portfolio": {
@@ -2348,6 +2363,16 @@
         "shared_partners": "embrapa;iac;saa"
       },
       {
+        "center_id": "ccd_resiliencia_urbana",
+        "acronym": "CCD Resiliência Urbana",
+        "program": "CCD",
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "adapta",
         "acronym": "Adapta",
         "program": "CCD",
@@ -2406,16 +2431,6 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_agropecuaria",
         "shared_partners": "iea_sp;saa"
-      },
-      {
-        "center_id": "biota_sintese",
-        "acronym": "BIOTA Síntese",
-        "program": "CCD",
-        "gap_score": 0.0625,
-        "potential_weight": 0.0625,
-        "real_weight": 0.0,
-        "shared_themes": "bv_agricultura_sustentavel;ccd_agropecuaria",
-        "shared_partners": "saa"
       }
     ]
   },
@@ -2609,7 +2624,7 @@
         "problem_id": "prob_politicas_socioambientais_agricultura_sustentave",
         "label": "Políticas socioambientais, agricultura sustentável e restauração",
         "domain": "",
-        "sdg": "",
+        "sdg": "2;3;11;13;15",
         "evidence": "Problema declarado no deep research 2026-12: Políticas socioambientais, agricultura sustentável e restauração",
         "confidence": "confirmed"
       }
@@ -2787,6 +2802,26 @@
         "shared_partners": "pmsp;ses"
       },
       {
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
+        "program": "CCD",
+        "gap_score": 0.2154,
+        "potential_weight": 0.2154,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "pm_campinas"
+      },
+      {
+        "center_id": "nutera",
+        "acronym": "Nutera",
+        "program": "CCD",
+        "gap_score": 0.1955,
+        "potential_weight": 0.1955,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_saude",
+        "shared_partners": "ses"
+      },
+      {
         "center_id": "ccd_cidades_resilientes",
         "acronym": "CCD Cidades Resilientes",
         "program": "CCD",
@@ -2817,6 +2852,16 @@
         "shared_partners": "pm_campinas;semil"
       },
       {
+        "center_id": "ceuci",
+        "acronym": "CEUCI",
+        "program": "CCD",
+        "gap_score": 0.1161,
+        "potential_weight": 0.1161,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
+        "shared_partners": "pm_campinas"
+      },
+      {
         "center_id": "ccd_resiliencia_agricola",
         "acronym": "CCD Resiliência Agrícola",
         "program": "CCD",
@@ -2825,36 +2870,6 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_agropecuaria;ccd_meio_ambiente",
         "shared_partners": "ipa;iz;saa"
-      },
-      {
-        "center_id": "ccd_shqv",
-        "acronym": "CCD-SHQV",
-        "program": "CCD",
-        "gap_score": 0.1071,
-        "potential_weight": 0.1071,
-        "real_weight": 0.0,
-        "shared_themes": "bv_politicas_publicas;ccd_gestao_publica;ccd_saude",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "c_liga",
-        "acronym": "C-Liga",
-        "program": "CCD",
-        "gap_score": 0.0974,
-        "potential_weight": 0.0974,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_agropecuaria;ccd_meio_ambiente",
-        "shared_partners": "ipa;semil"
-      },
-      {
-        "center_id": "cepa",
-        "acronym": "CEPA",
-        "program": "CCD",
-        "gap_score": 0.0974,
-        "potential_weight": 0.0974,
-        "real_weight": 0.0,
-        "shared_themes": "bv_politicas_publicas;ccd_meio_ambiente",
-        "shared_partners": "ib_sp;saa"
       }
     ]
   },
@@ -2873,7 +2888,7 @@
     "call_year": "2021",
     "status": "active",
     "fapesp_process": "2022/09319-9",
-    "url": "",
+    "url": "https://ccd.fapesp.br/semear",
     "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
     "summary": "Temas: agricultura digital; IoT; IA; conectividade. Problema público declarado: Inclusão digital e produtividade sustentável. Duração prevista: 5 anos.",
     "territorial_scope": "Brasil; cinco pilotos em São Paulo",
@@ -2918,7 +2933,7 @@
         "problem_id": "prob_inclusao_digital_e_produtividade_sustentavel",
         "label": "Inclusão digital e produtividade sustentável",
         "domain": "",
-        "sdg": "",
+        "sdg": "2;8;9;12",
         "evidence": "Problema declarado no deep research 2026-12: Inclusão digital e produtividade sustentável",
         "confidence": "confirmed"
       }
@@ -2987,9 +3002,44 @@
     ],
     "territories": [
       {
+        "ibge_code": "3501103",
+        "name": "Alto Alegre",
+        "activity_type": "piloto"
+      },
+      {
+        "ibge_code": "3508702",
+        "name": "Caconde",
+        "activity_type": "piloto"
+      },
+      {
         "ibge_code": "3509502",
         "name": "Campinas",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3524600",
+        "name": "Jacupiranga",
+        "activity_type": "campo"
+      },
+      {
+        "ibge_code": "3526308",
+        "name": "Lagoinha",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3542602",
+        "name": "Registro",
+        "activity_type": "campo"
+      },
+      {
+        "ibge_code": "3550209",
+        "name": "São Miguel Arcanjo",
+        "activity_type": "piloto"
+      },
+      {
+        "ibge_code": "3551801",
+        "name": "Sete Barras",
+        "activity_type": "campo"
       }
     ],
     "portfolio": {
@@ -3217,7 +3267,7 @@
         "problem_id": "prob_restauracao_e_metas_climaticas_biodiversidade",
         "label": "Restauração e metas climáticas/biodiversidade",
         "domain": "",
-        "sdg": "",
+        "sdg": "13;15",
         "evidence": "Problema declarado no deep research 2026-12: Restauração e metas climáticas/biodiversidade",
         "confidence": "confirmed"
       }
@@ -3502,7 +3552,7 @@
         "problem_id": "prob_gestao_publica_de_energia_e_transicao_energetica",
         "label": "Gestão pública de energia e transição energética",
         "domain": "",
-        "sdg": "",
+        "sdg": "7",
         "evidence": "Problema declarado no deep research 2026-12: Gestão pública de energia e transição energética",
         "confidence": "confirmed"
       }
@@ -3715,6 +3765,16 @@
         "shared_partners": "semil"
       },
       {
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
+        "program": "CCD",
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "ccd_captura_de_co2",
         "acronym": "CCD Captura de CO2",
         "program": "CCD",
@@ -3752,16 +3812,6 @@
         "potential_weight": 0.0938,
         "real_weight": 0.0,
         "shared_themes": "bv_ciencia_de_dados;bv_inteligencia_artificial;ccd_gestao_publica",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "integrasanca",
-        "acronym": "IntegraSanca",
-        "program": "CCD",
-        "gap_score": 0.0938,
-        "potential_weight": 0.0938,
-        "real_weight": 0.0,
-        "shared_themes": "bv_cidades_inteligentes;bv_inteligencia_artificial;ccd_gestao_publica",
         "shared_partners": ""
       }
     ]
@@ -3946,6 +3996,16 @@
     "top_real_neighbors": [],
     "top_gap_neighbors": [
       {
+        "center_id": "ccas_fgv",
+        "acronym": "CCAS-FGV",
+        "program": "CCD",
+        "gap_score": 0.3788,
+        "potential_weight": 0.3788,
+        "real_weight": 0.0,
+        "shared_themes": "bv_seguranca_publica",
+        "shared_partners": "ssp"
+      },
+      {
         "center_id": "ccd_cidades_resilientes",
         "acronym": "CCD Cidades Resilientes",
         "program": "CCD",
@@ -3976,6 +4036,26 @@
         "shared_partners": "pmsp"
       },
       {
+        "center_id": "nutera",
+        "acronym": "Nutera",
+        "program": "CCD",
+        "gap_score": 0.1702,
+        "potential_weight": 0.1702,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_saude",
+        "shared_partners": "ses"
+      },
+      {
+        "center_id": "cevivas",
+        "acronym": "CeVIVAS",
+        "program": "CCD",
+        "gap_score": 0.1643,
+        "potential_weight": 0.1643,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_saude",
+        "shared_partners": "ses"
+      },
+      {
         "center_id": "ccd_shqv",
         "acronym": "CCD-SHQV",
         "program": "CCD",
@@ -3986,44 +4066,14 @@
         "shared_partners": ""
       },
       {
-        "center_id": "ccdep",
-        "acronym": "CCDEP",
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
         "program": "CCD",
         "gap_score": 0.15,
         "potential_weight": 0.15,
         "real_weight": 0.0,
-        "shared_themes": "bv_politicas_publicas;bv_seguranca_publica;ccd_gestao_publica",
+        "shared_themes": "",
         "shared_partners": ""
-      },
-      {
-        "center_id": "aro_hcfmusp",
-        "acronym": "ARO-HCFMUSP",
-        "program": "CCD",
-        "gap_score": 0.1444,
-        "potential_weight": 0.1444,
-        "real_weight": 0.0,
-        "shared_themes": "bv_politicas_publicas;ccd_saude",
-        "shared_partners": "ses"
-      },
-      {
-        "center_id": "ccd_genero_e_substancias_psicoativas",
-        "acronym": "CCD Gênero e Substâncias Psicoativas",
-        "program": "CCD",
-        "gap_score": 0.1167,
-        "potential_weight": 0.1167,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_saude",
-        "shared_partners": "vice_gov_sp"
-      },
-      {
-        "center_id": "ccd_politicas_para_o_alcool",
-        "acronym": "CCD Políticas para o Álcool",
-        "program": "CCD",
-        "gap_score": 0.1167,
-        "potential_weight": 0.1167,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_saude",
-        "shared_partners": "vice_gov_sp"
       }
     ]
   },
@@ -4302,7 +4352,7 @@
         "problem_id": "prob_transicao_energetica_municipal_e_resiliencia_cli",
         "label": "Transição energética municipal e resiliência climática",
         "domain": "",
-        "sdg": "",
+        "sdg": "7;9;11;13",
         "evidence": "Problema declarado no deep research 2026-12: Transição energética municipal e resiliência climática",
         "confidence": "confirmed"
       }
@@ -4718,6 +4768,16 @@
         "shared_partners": "saa"
       },
       {
+        "center_id": "ccd_manejo_de_pragas",
+        "acronym": "CCD Manejo de Pragas",
+        "program": "CCD",
+        "gap_score": 0.11,
+        "potential_weight": 0.11,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "ceetps;embrapa;saa"
+      },
+      {
         "center_id": "ccd_genero_e_substancias_psicoativas",
         "acronym": "CCD Gênero e Substâncias Psicoativas",
         "program": "CCD",
@@ -4760,16 +4820,6 @@
       {
         "center_id": "ccif_sus",
         "acronym": "CCIF-SUS",
-        "program": "CCD",
-        "gap_score": 0.0833,
-        "potential_weight": 0.0833,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_saude",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "cf_med",
-        "acronym": "CF-MED",
         "program": "CCD",
         "gap_score": 0.0833,
         "potential_weight": 0.0833,
@@ -4839,7 +4889,7 @@
         "problem_id": "prob_contaminacao_de_agua_esgoto_e_vigilancia",
         "label": "Contaminação de água/esgoto e vigilância",
         "domain": "",
-        "sdg": "",
+        "sdg": "3;6;11",
         "evidence": "Problema declarado no deep research 2026-12: Contaminação de água/esgoto e vigilância",
         "confidence": "confirmed"
       }
@@ -4959,6 +5009,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "ceuci",
+        "acronym": "CEUCI",
+        "program": "CCD",
+        "gap_score": 0.2333,
+        "potential_weight": 0.2333,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
+        "shared_partners": "embrapa"
+      },
+      {
         "center_id": "saneaclima",
         "acronym": "SANEACLIMA",
         "program": "CCD",
@@ -5027,16 +5087,6 @@
         "real_weight": 0.0,
         "shared_themes": "bv_politicas_publicas;ccd_saude",
         "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_ad_semear",
-        "acronym": "CCD-AD/SemeAr",
-        "program": "CCD",
-        "gap_score": 0.0944,
-        "potential_weight": 0.0944,
-        "real_weight": 0.0,
-        "shared_themes": "bv_inteligencia_artificial",
-        "shared_partners": "embrapa"
       }
     ]
   },
@@ -5085,7 +5135,7 @@
         "problem_id": "prob_gestao_de_recursos_hidricos_e_ambientais",
         "label": "Gestão de recursos hídricos e ambientais",
         "domain": "",
-        "sdg": "",
+        "sdg": "6;11;12",
         "evidence": "Problema declarado no deep research 2026-12: Gestão de recursos hídricos e ambientais",
         "confidence": "confirmed"
       }
@@ -13780,7 +13830,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_sb100",
+        "label": "Plataforma digital para fertilidade do solo e insumos",
+        "domain": "",
+        "sdg": "2;9;12",
+        "evidence": "Problema público consolidado (lote 2): Plataforma digital para fertilidade do solo e insumos",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -14801,7 +14860,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_manejo_de_pragas",
+        "label": "Manejo sustentável de pragas, doenças e plantas daninhas",
+        "domain": "",
+        "sdg": "2;12;15",
+        "evidence": "Problema público consolidado (lote 2): Manejo sustentável de pragas, doenças e plantas daninhas",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -14845,6 +14913,31 @@
       }
     ],
     "territories": [
+      {
+        "ibge_code": "3503208",
+        "name": "Araraquara",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3507506",
+        "name": "Botucatu",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "campo"
+      },
+      {
+        "ibge_code": "3524303",
+        "name": "Jaboticabal",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3540002",
+        "name": "Pompéia",
+        "activity_type": "parceria"
+      },
       {
         "ibge_code": "3550308",
         "name": "São Paulo",
@@ -14935,6 +15028,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "bfs",
+        "acronym": "BFS",
+        "program": "CCD",
+        "gap_score": 0.11,
+        "potential_weight": 0.11,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "ceetps;embrapa;saa"
+      },
+      {
         "center_id": "aquaintegra",
         "acronym": "AQUAINTEGRA",
         "program": "CCD",
@@ -14943,6 +15046,16 @@
         "real_weight": 0.2835,
         "shared_themes": "ccd_agropecuaria",
         "shared_partners": "embrapa;iac;ib_sp;saa"
+      },
+      {
+        "center_id": "biota_sintese",
+        "acronym": "BIOTA Síntese",
+        "program": "CCD",
+        "gap_score": 0.0945,
+        "potential_weight": 0.0945,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_agropecuaria",
+        "shared_partners": "ib_sp;saa"
       },
       {
         "center_id": "adapta",
@@ -14993,26 +15106,6 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_agropecuaria",
         "shared_partners": "embrapa;saa"
-      },
-      {
-        "center_id": "ccd_sanidade_animal",
-        "acronym": "CCD Sanidade Animal",
-        "program": "CCD",
-        "gap_score": 0.0754,
-        "potential_weight": 0.1468,
-        "real_weight": 0.4866,
-        "shared_themes": "ccd_agropecuaria",
-        "shared_partners": "apta;ceetps;ib_sp;iea_sp;saa"
-      },
-      {
-        "center_id": "ccd_etanol",
-        "acronym": "CCD Etanol",
-        "program": "CCD",
-        "gap_score": 0.0667,
-        "potential_weight": 0.0667,
-        "real_weight": 0.0,
-        "shared_themes": "",
-        "shared_partners": "apta;embrapa;iac"
       }
     ]
   },
@@ -15126,7 +15219,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_sanidade_animal",
+        "label": "Sanidade animal, zoonoses, diagnóstico e prevenção",
+        "domain": "",
+        "sdg": "2;3;15",
+        "evidence": "Problema público consolidado (lote 2): Sanidade animal, zoonoses, diagnóstico e prevenção",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -15341,7 +15443,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_c_liga",
+        "label": "Lignina grafitizada para recuperação de solos e sequestro de carbono",
+        "domain": "",
+        "sdg": "2;12;13;15",
+        "evidence": "Problema público consolidado (lote 2): Lignina grafitizada para recuperação de solos e sequestro de carbono",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -15743,7 +15854,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_neutropec",
+        "label": "Neutralidade de carbono na pecuária de corte tropical",
+        "domain": "",
+        "sdg": "2;12;13",
+        "evidence": "Problema público consolidado (lote 2): Neutralidade de carbono na pecuária de corte tropical",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -15783,9 +15903,24 @@
     ],
     "territories": [
       {
+        "ibge_code": "3512001",
+        "name": "Colina",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3530300",
+        "name": "Mirassol",
+        "activity_type": "piloto"
+      },
+      {
         "ibge_code": "3533403",
         "name": "Nova Odessa",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3549805",
+        "name": "São José do Rio Preto",
+        "activity_type": "piloto"
       }
     ],
     "portfolio": {
@@ -15826,6 +15961,26 @@
       }
     ],
     "top_gap_neighbors": [
+      {
+        "center_id": "pescado_para_saude",
+        "acronym": "Pescado para Saúde",
+        "program": "CCD",
+        "gap_score": 0.1667,
+        "potential_weight": 0.1667,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "saa"
+      },
+      {
+        "center_id": "ccd_sanidade_na_piscicultura",
+        "acronym": "CCD Sanidade na Piscicultura",
+        "program": "CCD",
+        "gap_score": 0.1417,
+        "potential_weight": 0.1417,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "saa"
+      },
       {
         "center_id": "adapta",
         "acronym": "Adapta",
@@ -15885,26 +16040,6 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_agropecuaria",
         "shared_partners": "apta;saa"
-      },
-      {
-        "center_id": "ccd_manejo_de_pragas",
-        "acronym": "CCD Manejo de Pragas",
-        "program": "CCD",
-        "gap_score": 0.0857,
-        "potential_weight": 0.0857,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_agropecuaria",
-        "shared_partners": "apta;saa"
-      },
-      {
-        "center_id": "ccd_ad_semear",
-        "acronym": "CCD-AD/SemeAr",
-        "program": "CCD",
-        "gap_score": 0.0778,
-        "potential_weight": 0.0778,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_agropecuaria",
-        "shared_partners": "saa"
       }
     ]
   },
@@ -15923,7 +16058,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01097-2",
-    "url": "",
+    "url": "https://ccd.fapesp.br/crescimento-urbano",
     "coordinator": "Miguel Luiz Bucalem",
     "summary": "O Centro tem como objetivo avaliar os condicionantes de crescimento das cidades paulistas, discutir oportunidades de induzir o crescimento sustentável e desenvolver metodologia que permita simular e avaliar políticas públicas para induzir padrões desejados de acomodação do crescimento para o planejamento futuro de cidades sustentáveis.",
     "territorial_scope": "",
@@ -15936,8 +16071,8 @@
         "root_acronym": "SDUH",
         "acronym": "SDUH",
         "name": "Secretaria de Desenvolvimento Urbano e Habitação do Estado de São Paulo",
-        "role": "parceiro",
-        "evidence": "crescimento urbano — notícia/portal CCD lista instituição parceira; não presume cofinanciamento",
+        "role": "co-financiador",
+        "evidence": "A oportunidade oficial FAPESP afirma que o projeto é financiado pela FAPESP e pela Secretaria de Desenvolvimento Urbano do Estado de São Paulo. A SDUH é, portanto, co-financiadora/parceira institucional; nenhuma fonte consultada a identifica expressamente como órgão que originou a demanda. O processo 2024/01097-2 e a chamada 2023 foram confirmados na BV e no edital.",
         "confidence": "confirmed"
       }
     ],
@@ -15948,7 +16083,16 @@
         "name": "Secretaria de Desenvolvimento Urbano e Habitação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_crescimento_urbano",
+        "label": "Acomodação sustentável do crescimento urbano, considerando população, empregos, acessibilidade, infraestrutura, efeitos ambientais, caminhabilidade e espraiamento para subsidiar planejamento até 2040.",
+        "domain": "",
+        "sdg": "11",
+        "evidence": "Problema público consolidado (lote 2): Acomodação sustentável do crescimento urbano, considerando população, empregos, acessibilidade, infraestrutura, efeitos ambientais, caminhabilidade e espraiamento para subsidiar planejamento até 2040.",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -17037,6 +17181,16 @@
         "shared_partners": "ses"
       },
       {
+        "center_id": "ccas_fgv",
+        "acronym": "CCAS-FGV",
+        "program": "CCD",
+        "gap_score": 0.3,
+        "potential_weight": 0.3,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "ccd_citsmart",
         "acronym": "CCD-CITSmart",
         "program": "CCD",
@@ -17085,16 +17239,6 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_cidades_sustentaveis",
         "shared_partners": "cetesb;daee;scti;semil"
-      },
-      {
-        "center_id": "biota_sintese",
-        "acronym": "BIOTA Síntese",
-        "program": "CCD",
-        "gap_score": 0.1645,
-        "potential_weight": 0.1645,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_meio_ambiente",
-        "shared_partners": "semil;ses"
       }
     ]
   },
@@ -17113,7 +17257,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01128-5",
-    "url": "",
+    "url": "https://www.habitacao.sp.gov.br/habitacao/institucional/subsecretaria%20de%20desenvolvimento%20urbano/subsecretaria-projetos/estudos-pesquisas/titulo_com_descricao",
     "coordinator": "José Arnaldo Frutuoso Roveda",
     "summary": "O objetivo do CCD HIS SP é criar uma plataforma digital sobre Habitação de Interesse Social (HIS) das regiões metropolitanas de São Paulo, em parceria com autarquias estaduais, instituições de ensino, ONGs e outras entidades. Utilizando metodologia Fuzzy, o CCD HIS SP irá avaliar os resultados dos fomentos públicos do programa Casa Paulista em quatro modalidades. A metodologia será aplicada em diferentes regiões metropolitanas ao longo de vários anos, culminando na divulgação dos resultados e impactos na qualidade de vida da população HIS, com ênfase na transparência e em conformidade com a …",
     "territorial_scope": "",
@@ -17168,7 +17312,16 @@
         "name": "Secretaria de Desenvolvimento Urbano e Habitação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_his_sp",
+        "label": "Habitação de interesse social e políticas habitacionais",
+        "domain": "",
+        "sdg": "10;11",
+        "evidence": "Problema público consolidado (lote 2): Habitação de interesse social e políticas habitacionais",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -17386,8 +17539,8 @@
         "root_acronym": "SAA",
         "acronym": "SAA",
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
-        "role": "parceiro",
-        "evidence": "3 resíduos pós-consumo — catálogo/resultado identifica relação, sem prova de demanda original",
+        "role": "demandante",
+        "evidence": "O resumo oficial da BV FAPESP afirma que as pendências dos resíduos pós-consumo fizeram com que a SAA endereçasse a priorização do tema pelo Cetea do Ital. A SAA é, portanto, identificada como órgão que formulou/priorizou a demanda; ITAL é instituição-sede e FAPESP financiadora.",
         "confidence": "confirmed"
       }
     ],
@@ -17403,7 +17556,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_circula",
+        "label": "Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",
+        "domain": "",
+        "sdg": "12",
+        "evidence": "Problema público consolidado (lote 2): Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -17478,9 +17640,39 @@
     ],
     "territories": [
       {
+        "ibge_code": "3506359",
+        "name": "Bertioga",
+        "activity_type": "campo"
+      },
+      {
+        "ibge_code": "3506359",
+        "name": "Bertioga",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3506359",
+        "name": "Bertioga",
+        "activity_type": "piloto"
+      },
+      {
+        "ibge_code": "3509205",
+        "name": "Cajamar",
+        "activity_type": "campo"
+      },
+      {
         "ibge_code": "3509502",
         "name": "Campinas",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3536505",
+        "name": "Paulínia",
+        "activity_type": "campo"
+      },
+      {
+        "ibge_code": "3550308",
+        "name": "São Paulo",
+        "activity_type": "campo"
       }
     ],
     "portfolio": {
@@ -17567,6 +17759,26 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "ccd_cidades_resilientes",
+        "acronym": "CCD Cidades Resilientes",
+        "program": "CCD",
+        "gap_score": 0.1464,
+        "potential_weight": 0.1464,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_cidades_sustentaveis;ccd_meio_ambiente",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "biota_sintese",
+        "acronym": "BIOTA Síntese",
+        "program": "CCD",
+        "gap_score": 0.1088,
+        "potential_weight": 0.1088,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica;ccd_meio_ambiente",
+        "shared_partners": "saa"
+      },
+      {
         "center_id": "otic",
         "acronym": "OTIC",
         "program": "CPA",
@@ -17575,6 +17787,26 @@
         "real_weight": 0.0,
         "shared_themes": "bv_desenvolvimento_de_novos_materiais;bv_economia_circular",
         "shared_partners": "ipt"
+      },
+      {
+        "center_id": "cenas_abertas",
+        "acronym": "Cenas Abertas",
+        "program": "CCD",
+        "gap_score": 0.1013,
+        "potential_weight": 0.1013,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "saneaclima",
+        "acronym": "SANEACLIMA",
+        "program": "CCD",
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_cidades_sustentaveis;ccd_gestao_publica",
+        "shared_partners": ""
       },
       {
         "center_id": "ccd_infraestrutura_rodoviaria",
@@ -17597,54 +17829,14 @@
         "shared_partners": ""
       },
       {
-        "center_id": "cepa",
-        "acronym": "CEPA",
+        "center_id": "ccas_fgv",
+        "acronym": "CCAS-FGV",
         "program": "CCD",
         "gap_score": 0.075,
         "potential_weight": 0.075,
         "real_weight": 0.0,
-        "shared_themes": "ccd_meio_ambiente",
-        "shared_partners": "saa"
-      },
-      {
-        "center_id": "ccd_cidades_resilientes",
-        "acronym": "CCD Cidades Resilientes",
-        "program": "CCD",
-        "gap_score": 0.0714,
-        "potential_weight": 0.0714,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis;ccd_meio_ambiente",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_hidrovias_urbanas",
-        "acronym": "CCD Hidrovias Urbanas",
-        "program": "CCD",
-        "gap_score": 0.0714,
-        "potential_weight": 0.0714,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis;ccd_meio_ambiente",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "adapta",
-        "acronym": "Adapta",
-        "program": "CCD",
-        "gap_score": 0.0667,
-        "potential_weight": 0.0667,
-        "real_weight": 0.0,
         "shared_themes": "",
-        "shared_partners": "saa"
-      },
-      {
-        "center_id": "ccd_agricultura_tropical",
-        "acronym": "CCD Agricultura Tropical",
-        "program": "CCD",
-        "gap_score": 0.0667,
-        "potential_weight": 0.0667,
-        "real_weight": 0.0,
-        "shared_themes": "",
-        "shared_partners": "saa"
+        "shared_partners": ""
       }
     ]
   },
@@ -17895,7 +18087,16 @@
         "name": "Secretaria de Desenvolvimento Econômico do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ceuci",
+        "label": "Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+        "domain": "",
+        "sdg": "9;11;13;15",
+        "evidence": "Problema público consolidado (lote 2): Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -17945,9 +18146,19 @@
     ],
     "territories": [
       {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "piloto"
+      },
+      {
         "ibge_code": "3526902",
         "name": "Limeira",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3548906",
+        "name": "São Carlos",
+        "activity_type": "campo"
       }
     ],
     "portfolio": {
@@ -18025,6 +18236,56 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "ccd_shqv",
+        "acronym": "CCD-SHQV",
+        "program": "CCD",
+        "gap_score": 0.2333,
+        "potential_weight": 0.2333,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
+        "shared_partners": "embrapa"
+      },
+      {
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
+        "program": "CCD",
+        "gap_score": 0.1667,
+        "potential_weight": 0.1667,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "pm_campinas"
+      },
+      {
+        "center_id": "saneaclima",
+        "acronym": "SANEACLIMA",
+        "program": "CCD",
+        "gap_score": 0.1417,
+        "potential_weight": 0.1417,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_cidades_sustentaveis;ccd_gestao_publica",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "biota_sintese",
+        "acronym": "BIOTA Síntese",
+        "program": "CCD",
+        "gap_score": 0.1161,
+        "potential_weight": 0.1161,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
+        "shared_partners": "pm_campinas"
+      },
+      {
+        "center_id": "cepil",
+        "acronym": "CePIL/CePISIP",
+        "program": "CCD",
+        "gap_score": 0.1033,
+        "potential_weight": 0.1442,
+        "real_weight": 0.2835,
+        "shared_themes": "ccd_cidades_sustentaveis",
+        "shared_partners": "pm_campinas"
+      },
+      {
         "center_id": "fgv_cidades",
         "acronym": "FGV Cidades",
         "program": "CCD",
@@ -18035,74 +18296,24 @@
         "shared_partners": ""
       },
       {
-        "center_id": "ccd_shqv",
-        "acronym": "CCD-SHQV",
+        "center_id": "nutera",
+        "acronym": "Nutera",
         "program": "CCD",
-        "gap_score": 0.0833,
-        "potential_weight": 0.0833,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_gestao_publica",
-        "shared_partners": "embrapa"
-      },
-      {
-        "center_id": "ccd_crescimento_urbano",
-        "acronym": "CCD Crescimento Urbano",
-        "program": "CCD",
-        "gap_score": 0.0714,
-        "potential_weight": 0.0714,
-        "real_weight": 0.0,
-        "shared_themes": "bv_planejamento_territorial_urbano;ccd_cidades_sustentaveis",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_his_sp",
-        "acronym": "CCD HIS SP",
-        "program": "CCD",
-        "gap_score": 0.0667,
-        "potential_weight": 0.0667,
-        "real_weight": 0.0,
-        "shared_themes": "bv_desenvolvimento_urbano;ccd_cidades_sustentaveis",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_taebs",
-        "acronym": "CCD-TAEBS",
-        "program": "CCD",
-        "gap_score": 0.0667,
-        "potential_weight": 0.0667,
+        "gap_score": 0.075,
+        "potential_weight": 0.075,
         "real_weight": 0.0,
         "shared_themes": "",
-        "shared_partners": "pm_campinas"
-      },
-      {
-        "center_id": "saneaclima",
-        "acronym": "SANEACLIMA",
-        "program": "CCD",
-        "gap_score": 0.0667,
-        "potential_weight": 0.0667,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis;ccd_gestao_publica",
         "shared_partners": ""
       },
       {
-        "center_id": "ccd_comunicacao_publica",
-        "acronym": "CCD Comunicação Pública",
+        "center_id": "ccd_manejo_de_pragas",
+        "acronym": "CCD Manejo de Pragas",
         "program": "CCD",
-        "gap_score": 0.0556,
-        "potential_weight": 0.0556,
+        "gap_score": 0.0722,
+        "potential_weight": 0.0722,
         "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_nf_e",
-        "acronym": "CCD NF-e",
-        "program": "CCD",
-        "gap_score": 0.0556,
-        "potential_weight": 0.0556,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_gestao_publica",
-        "shared_partners": ""
+        "shared_themes": "",
+        "shared_partners": "embrapa"
       }
     ]
   },
@@ -18121,7 +18332,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07022-7",
-    "url": "",
+    "url": "https://propes.ufabc.edu.br/a-propes/nucleos-estrategicos/cirue",
     "coordinator": "Alfeu Joãozinho Sguarezi Filho",
     "summary": "O CIRUE, em parceria com a Prefeitura de Santo André, desenvolverá soluções inovadoras para fortalecer a segurança energética e aumentar a resiliência urbana do município. A iniciativa integrará tecnologias avançadas como Digital Twins e a gestão inteligente de infraestruturas urbanas. O projeto integrará dados dos repositórios e centros de controle e gestão da Prefeitura relacionados à infraestrutura energética, bem como informações das quatro fazendas solares de Santo André e da rede de iluminação pública. O Centro fornecerá diretrizes baseadas em evidências para a formulação de políticas …",
     "territorial_scope": "",
@@ -18146,7 +18357,16 @@
         "name": "Prefeitura Municipal de Santo André"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cirue",
+        "label": "Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",
+        "domain": "",
+        "sdg": "7;11;13",
+        "evidence": "Problema público consolidado (lote 2): Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -18267,6 +18487,16 @@
         "shared_partners": ""
       },
       {
+        "center_id": "fgv_cidades",
+        "acronym": "FGV Cidades",
+        "program": "CCD",
+        "gap_score": 0.1385,
+        "potential_weight": 0.1385,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_cidades_sustentaveis",
+        "shared_partners": ""
+      },
+      {
         "center_id": "ccd_comunicacao_publica",
         "acronym": "CCD Comunicação Pública",
         "program": "CCD",
@@ -18322,16 +18552,6 @@
         "program": "CCD",
         "gap_score": 0.1,
         "potential_weight": 0.1,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis;ccd_transicao_energetica",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "cepil",
-        "acronym": "CePIL/CePISIP",
-        "program": "CCD",
-        "gap_score": 0.0758,
-        "potential_weight": 0.0758,
         "real_weight": 0.0,
         "shared_themes": "ccd_cidades_sustentaveis;ccd_transicao_energetica",
         "shared_partners": ""
@@ -18423,7 +18643,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_resiliencia_urbana",
+        "label": "Emissões, resíduos e materiais resilientes",
+        "domain": "",
+        "sdg": "9;11;12;13",
+        "evidence": "Problema público consolidado (lote 2): Emissões, resíduos e materiais resilientes",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -18543,6 +18772,16 @@
         "shared_partners": "semil"
       },
       {
+        "center_id": "cmdta",
+        "acronym": "CMDTA",
+        "program": "CCD",
+        "gap_score": 0.14,
+        "potential_weight": 0.14,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "pm_rio_claro"
+      },
+      {
         "center_id": "ccd_infraestrutura_rodoviaria",
         "acronym": "CCD Infraestrutura Rodoviária",
         "program": "CCD",
@@ -18563,6 +18802,16 @@
         "shared_partners": "semil"
       },
       {
+        "center_id": "crop",
+        "acronym": "CROP",
+        "program": "CCD",
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "cempas",
         "acronym": "CEMPAS",
         "program": "CCD",
@@ -18571,26 +18820,6 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_meio_ambiente",
         "shared_partners": "semil"
-      },
-      {
-        "center_id": "aquaintegra",
-        "acronym": "AQUAINTEGRA",
-        "program": "CCD",
-        "gap_score": 0.0833,
-        "potential_weight": 0.0833,
-        "real_weight": 0.0,
-        "shared_themes": "bv_sustentabilidade;ccd_meio_ambiente",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_circula",
-        "acronym": "CCD Circula",
-        "program": "CCD",
-        "gap_score": 0.0833,
-        "potential_weight": 0.0833,
-        "real_weight": 0.0,
-        "shared_themes": "bv_economia_circular;ccd_cidades_sustentaveis;ccd_meio_ambiente",
-        "shared_partners": ""
       }
     ]
   },
@@ -18694,7 +18923,16 @@
         "name": "Companhia Paulista de Parcerias"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_fgv_cidades",
+        "label": "Políticas públicas urbanas e acesso a oportunidades",
+        "domain": "",
+        "sdg": "10;11;16",
+        "evidence": "Problema público consolidado (lote 2): Políticas públicas urbanas e acesso a oportunidades",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -18748,6 +18986,26 @@
       }
     ],
     "territories": [
+      {
+        "ibge_code": "3513801",
+        "name": "Diadema",
+        "activity_type": "dados"
+      },
+      {
+        "ibge_code": "3513801",
+        "name": "Diadema",
+        "activity_type": "piloto"
+      },
+      {
+        "ibge_code": "3529401",
+        "name": "Mauá",
+        "activity_type": "dados"
+      },
+      {
+        "ibge_code": "3547809",
+        "name": "Santo André",
+        "activity_type": "dados"
+      },
       {
         "ibge_code": "3550308",
         "name": "São Paulo",
@@ -18838,6 +19096,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "cirue",
+        "acronym": "CIRUE",
+        "program": "CCD",
+        "gap_score": 0.1385,
+        "potential_weight": 0.1385,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_cidades_sustentaveis",
+        "shared_partners": ""
+      },
+      {
         "center_id": "saneaclima",
         "acronym": "SANEACLIMA",
         "program": "CCD",
@@ -18905,16 +19173,6 @@
         "potential_weight": 0.0521,
         "real_weight": 0.0,
         "shared_themes": "bv_politicas_publicas;ccd_cidades_sustentaveis",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_comunicacao_publica",
-        "acronym": "CCD Comunicação Pública",
-        "program": "CCD",
-        "gap_score": 0.05,
-        "potential_weight": 0.05,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis",
         "shared_partners": ""
       }
     ]
@@ -19069,7 +19327,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_saneaclima",
+        "label": "Universalização do saneamento e resiliência climática",
+        "domain": "",
+        "sdg": "6;11;13",
+        "evidence": "Problema público consolidado (lote 2): Universalização do saneamento e resiliência climática",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -19248,6 +19515,16 @@
         "shared_partners": "pm_sao_carlos"
       },
       {
+        "center_id": "ceuci",
+        "acronym": "CEUCI",
+        "program": "CCD",
+        "gap_score": 0.1417,
+        "potential_weight": 0.1417,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_cidades_sustentaveis;ccd_gestao_publica",
+        "shared_partners": ""
+      },
+      {
         "center_id": "hidrosis",
         "acronym": "HIDROSIS",
         "program": "CCD",
@@ -19278,23 +19555,13 @@
         "shared_partners": "semil"
       },
       {
-        "center_id": "ccd_hidrovias_urbanas",
-        "acronym": "CCD Hidrovias Urbanas",
+        "center_id": "ccas_fgv",
+        "acronym": "CCAS-FGV",
         "program": "CCD",
         "gap_score": 0.1,
         "potential_weight": 0.1,
         "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis",
-        "shared_partners": "pmsp;semil"
-      },
-      {
-        "center_id": "cirue",
-        "acronym": "CIRUE",
-        "program": "CCD",
-        "gap_score": 0.1,
-        "potential_weight": 0.1,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis;ccd_transicao_energetica",
+        "shared_themes": "",
         "shared_partners": ""
       }
     ]
@@ -19314,7 +19581,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01116-7",
-    "url": "",
+    "url": "https://sites.google.com/usp.br/ccdeb/sobre/ccds-fapesp",
     "coordinator": "Marilene Proença Rebello de Souza",
     "summary": "O Centro vai articular pesquisadores de 20 instituições de pesquisa de cinco regiões do Brasil, de seis países (Angola, Argentina, Cuba, França, México e Portugal) e de duas organizações não governamentais para desenvolver, em parceria com a Secretaria de Estado da Educação de São Paulo, ações interdisciplinares, intersetoriais, interculturais e interseccionais para a implementação de políticas públicas e melhoria da qualidade da Educação Básica. O objetivo final é a constituição do Observatório Internacional para a Educação da Infância e da Adolescência \"Alain Goussot\", que pretende se …",
     "territorial_scope": "",
@@ -19339,7 +19606,16 @@
         "name": "Secretaria da Educação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_educacao_basica",
+        "label": "Aprendizagem e convivência escolar",
+        "domain": "",
+        "sdg": "4;10;16",
+        "evidence": "Problema público consolidado (lote 2): Aprendizagem e convivência escolar",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -20156,7 +20432,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01101-0",
-    "url": "",
+    "url": "https://eaesp.fgv.br/centros/centro-estudos-implementacao-politicas-educacionais",
     "coordinator": "Gabriela Spanghero Lotta",
     "summary": "O Centro de Estudos em Implementação de Políticas Educacionais investigará os processos de implementação de políticas educacionais do Estado de São Paulo, com foco nas políticas curriculares. O processo compreenderá desde as questões de desenho da política passando por elementos pedagógicos e curriculares, pela gestão escolar, formação docente e pela experiência dos alunos dentro das escolas.",
     "territorial_scope": "",
@@ -20181,7 +20457,16 @@
         "name": "Secretaria da Educação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_politicas_educacionais",
+        "label": "Implementação de políticas educacionais",
+        "domain": "",
+        "sdg": "4;16",
+        "evidence": "Problema público consolidado (lote 2): Implementação de políticas educacionais",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -21081,7 +21366,16 @@
         "name": "Prefeitura Municipal de Campinas"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_taebs",
+        "label": "Educação bilíngue de surdos",
+        "domain": "",
+        "sdg": "4;10",
+        "evidence": "Problema público consolidado (lote 2): Educação bilíngue de surdos",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -21128,7 +21422,17 @@
       {
         "ibge_code": "3509502",
         "name": "Campinas",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3509502",
+        "name": "Campinas",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3550308",
+        "name": "São Paulo",
+        "activity_type": "campo"
       }
     ],
     "portfolio": {
@@ -21179,6 +21483,26 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "biota_sintese",
+        "acronym": "BIOTA Síntese",
+        "program": "CCD",
+        "gap_score": 0.2154,
+        "potential_weight": 0.2154,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "pm_campinas"
+      },
+      {
+        "center_id": "nutera",
+        "acronym": "Nutera",
+        "program": "CCD",
+        "gap_score": 0.2,
+        "potential_weight": 0.2,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "ctaie",
         "acronym": "CTAIE",
         "program": "CCD",
@@ -21189,74 +21513,54 @@
         "shared_partners": ""
       },
       {
-        "center_id": "cpodv",
-        "acronym": "CPODV",
-        "program": "CCD",
-        "gap_score": 0.1075,
-        "potential_weight": 0.15,
-        "real_weight": 0.2835,
-        "shared_themes": "bv_tecnologia_assistiva;ccd_educacao;ccd_inclusao",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_taal",
-        "acronym": "CCD-TAAL",
-        "program": "CCD",
-        "gap_score": 0.1071,
-        "potential_weight": 0.1071,
-        "real_weight": 0.0,
-        "shared_themes": "bv_pessoas_com_deficiencia_auditiva;bv_tecnologia_assistiva;ccd_inclusao",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "tecvida",
-        "acronym": "Tecvida",
-        "program": "CCD",
-        "gap_score": 0.0833,
-        "potential_weight": 0.0833,
-        "real_weight": 0.0,
-        "shared_themes": "bv_tecnologia_assistiva;ccd_inclusao",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_esporte_paralimpico",
-        "acronym": "CCD Esporte Paralímpico",
-        "program": "CCD",
-        "gap_score": 0.0785,
-        "potential_weight": 0.0785,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_inclusao",
-        "shared_partners": "pm_campinas"
-      },
-      {
-        "center_id": "cmdta",
-        "acronym": "CMDTA",
-        "program": "CCD",
-        "gap_score": 0.0769,
-        "potential_weight": 0.0769,
-        "real_weight": 0.0,
-        "shared_themes": "bv_tecnologia_assistiva;ccd_inclusao",
-        "shared_partners": ""
-      },
-      {
         "center_id": "ceuci",
         "acronym": "CEUCI",
         "program": "CCD",
-        "gap_score": 0.0667,
-        "potential_weight": 0.0667,
+        "gap_score": 0.1667,
+        "potential_weight": 0.1667,
         "real_weight": 0.0,
         "shared_themes": "",
         "shared_partners": "pm_campinas"
       },
       {
-        "center_id": "ciatec",
-        "acronym": "CIATec",
+        "center_id": "ccas_fgv",
+        "acronym": "CCAS-FGV",
         "program": "CCD",
-        "gap_score": 0.0651,
-        "potential_weight": 0.0909,
-        "real_weight": 0.2835,
-        "shared_themes": "ccd_educacao;ccd_inclusao",
+        "gap_score": 0.15,
+        "potential_weight": 0.15,
+        "real_weight": 0.0,
+        "shared_themes": "",
         "shared_partners": ""
+      },
+      {
+        "center_id": "ccd_cidades_resilientes",
+        "acronym": "CCD Cidades Resilientes",
+        "program": "CCD",
+        "gap_score": 0.15,
+        "potential_weight": 0.15,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "cenas_abertas",
+        "acronym": "Cenas Abertas",
+        "program": "CCD",
+        "gap_score": 0.15,
+        "potential_weight": 0.15,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "cepil",
+        "acronym": "CePIL/CePISIP",
+        "program": "CCD",
+        "gap_score": 0.1222,
+        "potential_weight": 0.1222,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "pm_campinas"
       }
     ]
   },
@@ -21275,7 +21579,7 @@
     "call_year": "2021",
     "status": "active",
     "fapesp_process": "2023/18026-8",
-    "url": "",
+    "url": "https://ccdep.seade.gov.br/",
     "coordinator": "Carlos Eduardo Torres Freire",
     "summary": "Instituições-sede: Fundação Sistema Estadual de Análise de Dados (Seade) e Secretaria da Fazenda e Planejamento O Centro utilizará dados de alta frequência para produzir indicadores de políticas públicas. O projeto está organizado em linhas de pesquisa com as seguintes características: produção de conhecimento novo para uma área de política pública específica; utilização de dados de alta frequência, em grande volume e estruturados ou não estruturados; parcerias com órgãos públicos, entidades não governamentais, empresas públicas e privadas para obtenção e análise de dados e disseminação de …",
     "territorial_scope": "",
@@ -21315,7 +21619,16 @@
         "name": "Fundação Sistema Estadual de Análise de Dados"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccdep",
+        "label": "Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",
+        "domain": "",
+        "sdg": "",
+        "evidence": "Problema público consolidado (lote 2): Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -21565,7 +21878,16 @@
         "name": "Procuradoria Geral do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_prointe_sp",
+        "label": "Gestão de processos judiciais e judicialização",
+        "domain": "",
+        "sdg": "16;17",
+        "evidence": "Problema público consolidado (lote 2): Gestão de processos judiciais e judicialização",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -22752,7 +23074,16 @@
         "name": "Procuradoria Geral do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cemepi_pge",
+        "label": "Eficiência e inovação na PGE-SP",
+        "domain": "",
+        "sdg": "16;17",
+        "evidence": "Problema público consolidado (lote 2): Eficiência e inovação na PGE-SP",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -22970,7 +23301,16 @@
         "name": "Prefeitura Municipal de São Carlos"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_integrasanca",
+        "label": "Integração de dados para gestão municipal",
+        "domain": "",
+        "sdg": "9;11;16",
+        "evidence": "Problema público consolidado (lote 2): Integração de dados para gestão municipal",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -23512,7 +23852,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cid_sp_emergencias",
+        "label": "Regulação de urgências e emergências com dados e IA",
+        "domain": "",
+        "sdg": "3;9;16",
+        "evidence": "Problema público consolidado (lote 2): Regulação de urgências e emergências com dados e IA",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -23769,7 +24118,16 @@
         "name": "Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_taal",
+        "label": "Acessibilidade e tradução Libras-português",
+        "domain": "",
+        "sdg": "4;9;10",
+        "evidence": "Problema público consolidado (lote 2): Acessibilidade e tradução Libras-português",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -24071,7 +24429,16 @@
         "name": "Prefeitura Municipal de Vinhedo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_esporte_paralimpico",
+        "label": "Equidade e esporte paralímpico",
+        "domain": "",
+        "sdg": "3;4;10",
+        "evidence": "Problema público consolidado (lote 2): Equidade e esporte paralímpico",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -24301,7 +24668,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_tecvida",
+        "label": "Mobilidade e tecnologia assistiva",
+        "domain": "",
+        "sdg": "3;9;10",
+        "evidence": "Problema público consolidado (lote 2): Mobilidade e tecnologia assistiva",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -24335,6 +24711,11 @@
       }
     ],
     "territories": [
+      {
+        "ibge_code": "3549904",
+        "name": "São José dos Campos",
+        "activity_type": "parceria"
+      },
       {
         "ibge_code": "3550308",
         "name": "São Paulo",
@@ -24521,7 +24902,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01132-2",
-    "url": "",
+    "url": "https://ccd.fapesp.br/cmdta",
     "coordinator": "Carlos Roberto Grandini",
     "summary": "O CMDTA é uma rede de pesquisa dedicada ao desenvolvimento de soluções para promover a autonomia, a qualidade de vida e a inclusão social de pessoas com transtornos, deficiências ou mobilidade reduzida. O Centro atua no desenvolvimento de novas tecnologias e materiais com o objetivo de reduzir custos e democratizar o acesso a dispositivos médicos, órteses e próteses e outras tecnologias assistivas que facilitem a leitura, a escrita e a locomoção. Também busca inovar em processos envolvendo inteligência artificial e comunicação alternativa, visando contribuir para a comunicação de pessoas com …",
     "territorial_scope": "",
@@ -24561,7 +24942,16 @@
         "name": "Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cmdta",
+        "label": "Tecnologias assistivas e inclusão",
+        "domain": "",
+        "sdg": "3;9;10",
+        "evidence": "Problema público consolidado (lote 2): Tecnologias assistivas e inclusão",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -24604,6 +24994,11 @@
         "ibge_code": "3506003",
         "name": "Bauru",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3543907",
+        "name": "Rio Claro",
+        "activity_type": "parceria"
       }
     ],
     "portfolio": {
@@ -24730,6 +25125,16 @@
         "shared_partners": "sedpcd"
       },
       {
+        "center_id": "ccd_resiliencia_urbana",
+        "acronym": "CCD Resiliência Urbana",
+        "program": "CCD",
+        "gap_score": 0.14,
+        "potential_weight": 0.14,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "pm_rio_claro"
+      },
+      {
         "center_id": "ccd_taal",
         "acronym": "CCD-TAAL",
         "program": "CCD",
@@ -24757,16 +25162,6 @@
         "potential_weight": 0.1,
         "real_weight": 0.0,
         "shared_themes": "",
-        "shared_partners": "sedpcd"
-      },
-      {
-        "center_id": "ciatec",
-        "acronym": "CIATec",
-        "program": "CCD",
-        "gap_score": 0.0803,
-        "potential_weight": 0.1121,
-        "real_weight": 0.2835,
-        "shared_themes": "ccd_inclusao",
         "shared_partners": "sedpcd"
       }
     ]
@@ -25473,7 +25868,16 @@
         "name": "Secretaria de Ciência, Tecnologia e Inovação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_carbono_neutro",
+        "label": "Descarbonização e resiliência de infraestruturas urbanas",
+        "domain": "",
+        "sdg": "9;11;13",
+        "evidence": "Problema público consolidado (lote 2): Descarbonização e resiliência de infraestruturas urbanas",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_meio_ambiente",
@@ -26276,7 +26680,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_seguranca_hidrica_e_alimentar",
+        "label": "Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+        "domain": "",
+        "sdg": "2;6;11;13",
+        "evidence": "Problema público consolidado (lote 2): Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_meio_ambiente",
@@ -27041,7 +27454,16 @@
         "name": "Instituto de Pesquisas Tecnológicas do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_xenotransplante",
+        "label": "Escassez de órgãos para transplante no Brasil, com mais de 70 mil pacientes na fila; desenvolvimento de porcos geneticamente modificados para fornecer órgãos com menor risco de rejeição.",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 2): Escassez de órgãos para transplante no Brasil, com mais de 70 mil pacientes na fila; desenvolvimento de porcos geneticamente modificados para fornecer órgãos com menor risco de rejeição.",
+        "confidence": "probable"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -27450,7 +27872,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_biofarmacos",
+        "label": "Biofármacos, vacinas e lotes-piloto",
+        "domain": "",
+        "sdg": "3;9",
+        "evidence": "Problema público consolidado (lote 2): Biofármacos, vacinas e lotes-piloto",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -27640,7 +28071,16 @@
     "confidence": "confirmed",
     "partners": [],
     "root_secretariats": [],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_inovahc",
+        "label": "Melhoria da jornada do paciente e da cadeia da saúde por tecnologias de IA em prevenção, diagnóstico, tratamento e gestão; não foi localizada formulação específica atribuída a órgão governamental.",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 2): Melhoria da jornada do paciente e da cadeia da saúde por tecnologias de IA em prevenção, diagnóstico, tratamento e gestão; não foi localizada formulação específica atribuída a órgão governamental.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -27955,7 +28395,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cdt",
+        "label": "Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 2): Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -28192,7 +28641,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cepi_raiva",
+        "label": "Produção de vacina da raiva para o SUS",
+        "domain": "",
+        "sdg": "3;9",
+        "evidence": "Problema público consolidado (lote 2): Produção de vacina da raiva para o SUS",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -28730,7 +29188,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cevivas",
+        "label": "Vigilância genômica de influenza, SARS-CoV-2 e DENV, avaliação de vacinas e produção de dados para apoiar o sistema de saúde.",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 2): Vigilância genômica de influenza, SARS-CoV-2 e DENV, avaliação de vacinas e produção de dados para apoiar o sistema de saúde.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -28780,9 +29247,24 @@
     ],
     "territories": [
       {
+        "ibge_code": "3543402",
+        "name": "Ribeirão Preto",
+        "activity_type": "dados"
+      },
+      {
+        "ibge_code": "3550308",
+        "name": "São Paulo",
+        "activity_type": "dados"
+      },
+      {
         "ibge_code": "3550308",
         "name": "São Paulo",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3551504",
+        "name": "Serrana",
+        "activity_type": "piloto"
       }
     ],
     "portfolio": {
@@ -28869,6 +29351,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "nutera",
+        "acronym": "Nutera",
+        "program": "CCD",
+        "gap_score": 0.2747,
+        "potential_weight": 0.3833,
+        "real_weight": 0.2835,
+        "shared_themes": "ccd_saude",
+        "shared_partners": "butantan;ses"
+      },
+      {
         "center_id": "ceta",
         "acronym": "CeTA",
         "program": "CCD",
@@ -28909,14 +29401,14 @@
         "shared_partners": "butantan"
       },
       {
-        "center_id": "nutera",
-        "acronym": "Nutera",
+        "center_id": "cenas_abertas",
+        "acronym": "Cenas Abertas",
         "program": "CCD",
-        "gap_score": 0.1672,
-        "potential_weight": 0.2333,
-        "real_weight": 0.2835,
+        "gap_score": 0.1643,
+        "potential_weight": 0.1643,
+        "real_weight": 0.0,
         "shared_themes": "ccd_saude",
-        "shared_partners": "butantan;ses"
+        "shared_partners": "ses"
       },
       {
         "center_id": "ccd_sustenta_saude",
@@ -28931,16 +29423,6 @@
       {
         "center_id": "ccd_midem",
         "acronym": "CCD-MIDEM",
-        "program": "CCD",
-        "gap_score": 0.1556,
-        "potential_weight": 0.1556,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_saude",
-        "shared_partners": "ses"
-      },
-      {
-        "center_id": "ccif_sus",
-        "acronym": "CCIF-SUS",
         "program": "CCD",
         "gap_score": 0.1556,
         "potential_weight": 0.1556,
@@ -29106,7 +29588,7 @@
     "call_year": "2021",
     "status": "active",
     "fapesp_process": "2021/11794-4",
-    "url": "",
+    "url": "https://ccd.fapesp.br/conecta",
     "coordinator": "Victor Wünsch Filho",
     "summary": "O CCD ConeCta-SP tem como missão projetar estratégias que contribuam, em curto espaço de tempo, para o controle do câncer no Estado de São Paulo. Suas ações estão organizadas em dois eixos: Eixo 1: Diagnóstico precoce e prevenção do câncer do colo do útero e câncer de mama, com a implementação de programas organizados de rastreamento destes tumores e, assim, promover melhorias na saúde e na qualidade de vida da população feminina de São Paulo. Eixo 2: Análise de dados para o gerenciamento do câncer, subsidiando informações para o controle do câncer no Estado de São Paulo, por meio de …",
     "territorial_scope": "",
@@ -29131,7 +29613,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_conecta_sp",
+        "label": "Controle do câncer em São Paulo",
+        "domain": "",
+        "sdg": "3;10",
+        "evidence": "Problema público consolidado (lote 2): Controle do câncer em São Paulo",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -29175,6 +29666,51 @@
       }
     ],
     "territories": [
+      {
+        "ibge_code": "3505500",
+        "name": "Barretos",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3510807",
+        "name": "Casa Branca",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3530508",
+        "name": "Mococa",
+        "activity_type": "piloto"
+      },
+      {
+        "ibge_code": "3530607",
+        "name": "Mogi das Cruzes",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3530706",
+        "name": "Mogi Guaçu",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3541406",
+        "name": "Presidente Prudente",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3541505",
+        "name": "Presidente Venceslau",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3542602",
+        "name": "Registro",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3549102",
+        "name": "São João da Boa Vista",
+        "activity_type": "parceria"
+      },
       {
         "ibge_code": "3550308",
         "name": "São Paulo",
@@ -29298,7 +29834,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/00880-5",
-    "url": "",
+    "url": "https://clusters.fapesp.br/programs/scd/gda-zika",
     "coordinator": "Renato Mancini Astray",
     "summary": "O Instituto Butantan busca desenvolver uma vacina contra a zika com tecnologia nacional. Muitos passos de pesquisa básica já foram executados para a produção de vírus zika, sua inativação e apresentação na forma de um protótipo vacinal. Essa preparação demonstrou ser imunogênica, gerando anticorpos neutralizantes em animais de laboratório. Atualmente, o protótipo vacinal requer a finalização de seu desenvolvimento em escala de bancada e piloto, realização de ensaios pré-clínicos e produção de lote em condições de boas práticas de fabricação (BPF) para estar acessível para o combate da doença. …",
     "territorial_scope": "",
@@ -29323,7 +29859,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_gda_zika",
+        "label": "Necessidade de prevenção eficaz de novos surtos de Zika; desenvolvimento de vacina nacional ainda requer conclusão, ensaios pré-clínicos e lote em boas práticas de fabricação.",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 2): Necessidade de prevenção eficaz de novos surtos de Zika; desenvolvimento de vacina nacional ainda requer conclusão, ensaios pré-clínicos e lote em boas práticas de fabricação.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -29732,9 +30277,24 @@
     ],
     "territories": [
       {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3543402",
+        "name": "Ribeirão Preto",
+        "activity_type": "piloto"
+      },
+      {
         "ibge_code": "3543402",
         "name": "Ribeirão Preto",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3550308",
+        "name": "São Paulo",
+        "activity_type": "parceria"
       }
     ],
     "portfolio": {
@@ -29812,6 +30372,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "cevivas",
+        "acronym": "CeVIVAS",
+        "program": "CCD",
+        "gap_score": 0.2747,
+        "potential_weight": 0.3833,
+        "real_weight": 0.2835,
+        "shared_themes": "ccd_saude",
+        "shared_partners": "butantan;ses"
+      },
+      {
         "center_id": "ceta",
         "acronym": "CeTA",
         "program": "CCD",
@@ -29820,6 +30390,26 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_saude",
         "shared_partners": "butantan;ses"
+      },
+      {
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
+        "program": "CCD",
+        "gap_score": 0.2,
+        "potential_weight": 0.2,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "biota_sintese",
+        "acronym": "BIOTA Síntese",
+        "program": "CCD",
+        "gap_score": 0.1955,
+        "potential_weight": 0.1955,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_saude",
+        "shared_partners": "ses"
       },
       {
         "center_id": "ccd_sustenta_saude",
@@ -29854,36 +30444,6 @@
       {
         "center_id": "cf_med",
         "acronym": "CF-MED",
-        "program": "CCD",
-        "gap_score": 0.1714,
-        "potential_weight": 0.1714,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_saude",
-        "shared_partners": "ses"
-      },
-      {
-        "center_id": "core_hi",
-        "acronym": "CORE-HI",
-        "program": "CCD",
-        "gap_score": 0.1714,
-        "potential_weight": 0.1714,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_saude",
-        "shared_partners": "ses"
-      },
-      {
-        "center_id": "cpdvi_sp",
-        "acronym": "CPDVI-SP",
-        "program": "CCD",
-        "gap_score": 0.1714,
-        "potential_weight": 0.1714,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_saude",
-        "shared_partners": "ses"
-      },
-      {
-        "center_id": "integra_cd",
-        "acronym": "INTEGRA-CD",
         "program": "CCD",
         "gap_score": 0.1714,
         "potential_weight": 0.1714,
@@ -29933,7 +30493,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_cuidados_paliativos",
+        "label": "Rede e evidências para cuidados paliativos",
+        "domain": "",
+        "sdg": "3;10",
+        "evidence": "Problema público consolidado (lote 2): Rede e evidências para cuidados paliativos",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -30108,7 +30677,7 @@
     "call_year": "2021",
     "status": "active",
     "fapesp_process": "2021/11946-9",
-    "url": "",
+    "url": "https://bv.fapesp.br/pt/auxilios/110577/plataforma-de-inovacao-tecnologica-para-emergencias-em-saude/",
     "coordinator": "Durvanei Augusto Maria",
     "summary": "Instagram: https://www.instagram.com/butantanoficial/reel/C8XJFKnNX5G/ O Centro tem como objetivo fortalecer e acelerar plataformas de inovação tecnológica do Instituto Butantan, preparadas para desenvolver tecnologias competitivas para o desenvolvimento de imunobiológicos e testes de imunodiagnóstico e dar respostas rápidas para doenças virais emergentes, utilizando o SARS-CoV-2 como modelo. Também está prevista a implementação de modelos in vitro e in vivo para a realização dos ensaios de desafio, a descoberta e modulação de alvos celulares, a partir de modelos robustos que permitam a sua …",
     "territorial_scope": "",
@@ -30143,7 +30712,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_pites",
+        "label": "Resposta a doenças virais emergentes e imunobiológicos",
+        "domain": "",
+        "sdg": "3;9",
+        "evidence": "Problema público consolidado (lote 2): Resposta a doenças virais emergentes e imunobiológicos",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -30968,7 +31546,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_sanidade_na_piscicultura",
+        "label": "Doenças emergentes na criação de tilápia, especialmente Francisella orientalis e ISKNV, causando mortalidade e perdas econômicas e exigindo diagnósticos, vacinas e melhoramento genético.",
+        "domain": "",
+        "sdg": "2",
+        "evidence": "Problema público consolidado (lote 2): Doenças emergentes na criação de tilápia, especialmente Francisella orientalis e ISKNV, causando mortalidade e perdas econômicas e exigindo diagnósticos, vacinas e melhoramento genético.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_seguranca_alimentar",
@@ -31023,6 +31610,16 @@
     ],
     "territories": [
       {
+        "ibge_code": "3524303",
+        "name": "Jaboticabal",
+        "activity_type": "campo"
+      },
+      {
+        "ibge_code": "3549805",
+        "name": "São José do Rio Preto",
+        "activity_type": "campo"
+      },
+      {
         "ibge_code": "3550308",
         "name": "São Paulo",
         "activity_type": "sede"
@@ -31076,6 +31673,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "pbis",
+        "acronym": "PBIS",
+        "program": "CCD",
+        "gap_score": 0.2513,
+        "potential_weight": 0.2513,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_seguranca_alimentar",
+        "shared_partners": "saa"
+      },
+      {
         "center_id": "ccd_agricultura_tropical",
         "acronym": "CCD Agricultura Tropical",
         "program": "CCD",
@@ -31091,16 +31698,6 @@
         "program": "CCD",
         "gap_score": 0.25,
         "potential_weight": 0.25,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_seguranca_alimentar",
-        "shared_partners": "saa"
-      },
-      {
-        "center_id": "pbis",
-        "acronym": "PBIS",
-        "program": "CCD",
-        "gap_score": 0.2313,
-        "potential_weight": 0.2313,
         "real_weight": 0.0,
         "shared_themes": "ccd_seguranca_alimentar",
         "shared_partners": "saa"
@@ -31126,6 +31723,26 @@
         "shared_partners": "saa"
       },
       {
+        "center_id": "neutropec",
+        "acronym": "NeuTroPec",
+        "program": "CCD",
+        "gap_score": 0.1417,
+        "potential_weight": 0.1417,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "saa"
+      },
+      {
+        "center_id": "pescado_para_saude",
+        "acronym": "Pescado para Saúde",
+        "program": "CCD",
+        "gap_score": 0.1111,
+        "potential_weight": 0.4214,
+        "real_weight": 0.7364,
+        "shared_themes": "bv_tilapicultura;ccd_seguranca_alimentar",
+        "shared_partners": "saa"
+      },
+      {
         "center_id": "ccd_ad_semear",
         "acronym": "CCD-AD/SemeAr",
         "program": "CCD",
@@ -31133,26 +31750,6 @@
         "potential_weight": 0.1,
         "real_weight": 0.0,
         "shared_themes": "",
-        "shared_partners": "saa"
-      },
-      {
-        "center_id": "cepa",
-        "acronym": "CEPA",
-        "program": "CCD",
-        "gap_score": 0.1,
-        "potential_weight": 0.1,
-        "real_weight": 0.0,
-        "shared_themes": "",
-        "shared_partners": "saa"
-      },
-      {
-        "center_id": "crop",
-        "acronym": "CROP",
-        "program": "CCD",
-        "gap_score": 0.0738,
-        "potential_weight": 0.0738,
-        "real_weight": 0.0,
-        "shared_themes": "bv_melhoramento_genetico",
         "shared_partners": "saa"
       }
     ]
@@ -31231,6 +31828,11 @@
       }
     ],
     "territories": [
+      {
+        "ibge_code": "3549805",
+        "name": "São José do Rio Preto",
+        "activity_type": "campo"
+      },
       {
         "ibge_code": "3550308",
         "name": "São Paulo",
@@ -31353,6 +31955,26 @@
         "shared_partners": "saa"
       },
       {
+        "center_id": "neutropec",
+        "acronym": "NeuTroPec",
+        "program": "CCD",
+        "gap_score": 0.1667,
+        "potential_weight": 0.1667,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "saa"
+      },
+      {
+        "center_id": "ccd_sanidade_na_piscicultura",
+        "acronym": "CCD Sanidade na Piscicultura",
+        "program": "CCD",
+        "gap_score": 0.1111,
+        "potential_weight": 0.4214,
+        "real_weight": 0.7364,
+        "shared_themes": "bv_tilapicultura;ccd_seguranca_alimentar",
+        "shared_partners": "saa"
+      },
+      {
         "center_id": "ccd_ad_semear",
         "acronym": "CCD-AD/SemeAr",
         "program": "CCD",
@@ -31360,26 +31982,6 @@
         "potential_weight": 0.1,
         "real_weight": 0.0,
         "shared_themes": "",
-        "shared_partners": "saa"
-      },
-      {
-        "center_id": "cepa",
-        "acronym": "CEPA",
-        "program": "CCD",
-        "gap_score": 0.1,
-        "potential_weight": 0.1,
-        "real_weight": 0.0,
-        "shared_themes": "",
-        "shared_partners": "saa"
-      },
-      {
-        "center_id": "bfs",
-        "acronym": "BFS",
-        "program": "CCD",
-        "gap_score": 0.0788,
-        "potential_weight": 0.0788,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_seguranca_alimentar",
         "shared_partners": "saa"
       }
     ]
@@ -31464,9 +32066,79 @@
     ],
     "territories": [
       {
+        "ibge_code": "3504008",
+        "name": "Assis",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3505906",
+        "name": "Batatais",
+        "activity_type": "parceria"
+      },
+      {
         "ibge_code": "3509502",
         "name": "Campinas",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3511102",
+        "name": "Catanduva",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3512001",
+        "name": "Colina",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3514601",
+        "name": "Dumont",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3518602",
+        "name": "Guariba",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3524303",
+        "name": "Jaboticabal",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3527207",
+        "name": "Lorena",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3529005",
+        "name": "Marília",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3531407",
+        "name": "Monte Aprazível",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3540002",
+        "name": "Pompéia",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3540903",
+        "name": "Pradópolis",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3548906",
+        "name": "São Carlos",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3553708",
+        "name": "Taquaritinga",
+        "activity_type": "parceria"
       }
     ],
     "portfolio": {
@@ -31573,21 +32245,21 @@
         "shared_partners": "saa"
       },
       {
-        "center_id": "pescado_para_saude",
-        "acronym": "Pescado para Saúde",
+        "center_id": "ccd_sanidade_na_piscicultura",
+        "acronym": "CCD Sanidade na Piscicultura",
         "program": "CCD",
-        "gap_score": 0.2417,
-        "potential_weight": 0.2417,
+        "gap_score": 0.2513,
+        "potential_weight": 0.2513,
         "real_weight": 0.0,
         "shared_themes": "ccd_seguranca_alimentar",
         "shared_partners": "saa"
       },
       {
-        "center_id": "ccd_sanidade_na_piscicultura",
-        "acronym": "CCD Sanidade na Piscicultura",
+        "center_id": "pescado_para_saude",
+        "acronym": "Pescado para Saúde",
         "program": "CCD",
-        "gap_score": 0.2313,
-        "potential_weight": 0.2313,
+        "gap_score": 0.2417,
+        "potential_weight": 0.2417,
         "real_weight": 0.0,
         "shared_themes": "ccd_seguranca_alimentar",
         "shared_partners": "saa"
@@ -31740,7 +32412,7 @@
     "call_year": "2019",
     "status": "ended",
     "fapesp_process": "2020/06950-4",
-    "url": "",
+    "url": "https://clusters.fapesp.br/programs/scd/live-knowledge",
     "coordinator": "João Eduardo Ferreira",
     "summary": "O Centro é responsável pela implementação do projeto Automated Intelligent Monitoring System (AIMS), que tem por objetivo desenvolver pesquisas, tecnologias eficazes e capacitação de recursos humanos para o monitoramento em tempo real de vídeo ao vivo, pautado pela premissa de Aquisição de Conhecimento Baseada em Evidências. O projeto AIMS contribuirá na detecção e rastreamento de objetos, como pessoas e veículos, e análise de eventos de interesse a fim de fornecer subsídios para um planejamento operacional eficiente da segurança pública, do transporte inteligente e também da vigilância …",
     "territorial_scope": "",
@@ -31765,7 +32437,16 @@
         "name": "Secretaria da Segurança Pública do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_conhecimento_ao_vivo",
+        "label": "Automatização inteligente do monitoramento de vídeo ao vivo para detecção e rastreamento de pessoas e veículos, planejamento de segurança pública, transporte inteligente e vigilância epidemiológica.",
+        "domain": "",
+        "sdg": "16",
+        "evidence": "Problema público consolidado (lote 2): Automatização inteligente do monitoramento de vídeo ao vivo para detecção e rastreamento de pessoas e veículos, planejamento de segurança pública, transporte inteligente e vigilância epidemiológica.",
+        "confidence": "to_verify"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_seguranca_publica",
@@ -32254,7 +32935,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_etanol",
+        "label": "Etanol, emissões e desenvolvimento regional",
+        "domain": "",
+        "sdg": "7;8;9;13",
+        "evidence": "Problema público consolidado (lote 2): Etanol, emissões e desenvolvimento regional",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_transicao_energetica",
@@ -32514,7 +33204,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_ercf",
+        "label": "Descarbonização industrial e transporte com hidrogênio de baixo carbono",
+        "domain": "",
+        "sdg": "7;9;13",
+        "evidence": "Problema público consolidado (lote 2): Descarbonização industrial e transporte com hidrogênio de baixo carbono",
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_transicao_energetica",

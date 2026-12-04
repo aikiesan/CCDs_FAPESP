@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04T20:45:26Z",
+  "generated_at": "2026-12-04T22:43:08Z",
   "has_unverified_records": true,
   "counts": {
     "centers": 200,
     "public_partners": 116,
     "root_secretariats": 89,
-    "public_problems": 29,
+    "public_problems": 70,
     "themes": 596,
-    "municipalities": 81,
+    "municipalities": 109,
     "people": 5177,
-    "outputs": 0,
+    "outputs": 16,
     "joint_projects": 0,
-    "potential_edges": 2495,
+    "potential_edges": 2530,
     "real_edges": 766,
-    "gap_edges": 2495,
-    "priority_gap_edges": 145
+    "gap_edges": 2530,
+    "priority_gap_edges": 148
   },
   "portfolio_totals": {
     "researchers": 5177,

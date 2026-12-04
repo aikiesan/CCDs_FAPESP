@@ -6,7 +6,7 @@
     <title>Linha do tempo | Atlas CCDs FAPESP</title>
     <meta
       name="description"
-      content="Vigências dos centros FAPESP (CCD, CEPID e CPA) de 2013 a 2035: centros ativos por ano e o cronograma contratual individual."
+      content="Vigências dos centros FAPESP (CCD, CEPID e CPA) de 2013 a 2035: ritmo anual, ondas de chamadas, calendário de encerramentos e caso NIPE."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -53,71 +53,90 @@
 
     <main class="container wb-shell" id="wb-shell" data-wb-mode="flow">
       <div class="screen-head">
-        <h1 id="wb-title">Sobreposição de vigências (2013 a 2035)</h1>
+        <h1 id="wb-title">Ritmo e sobreposição de vigências (2013 a 2035)</h1>
         <p class="lead">
-          Contagem anual de centros ativos por modalidade e cronograma contratual individual.
+          Quando cada onda de chamadas começa, quantos centros operam juntos a cada ano e quando os contratos encerram.
         </p>
-        <p class="screen-source">Arraste sobre o gráfico anual para recortar uma janela de anos; os marcos tracejados apontam 2026 (levantamento) e 2027 (FICA-SP). Atalho <kbd>F</kbd> reexibe todos os anos.</p>
+        <p class="screen-source">Marcos tracejados em 2026 (levantamento) e 2027 (FICA-SP). Clique em qualquer ano, onda ou centro para abrir a lista completa no painel lateral.</p>
       </div>
 
       <div id="seed-banner" class="notice-banner" hidden></div>
 
-      <div class="tools-bar" role="region" aria-label="Controles e filtros da linha do tempo">
-        <div class="control-group">
-          <label for="tl-search">Buscar</label>
-          <input id="tl-search" type="search" placeholder="Sigla, nome ou processo" autocomplete="off" />
-        </div>
+      <section class="tl-ledger" aria-label="Indicadores temporais">
+        <div class="kpi-grid" id="tl-kpis"></div>
+      </section>
+
+      <div class="tools-bar" role="region" aria-label="Filtros da linha do tempo">
         <div class="control-group">
           <label for="tl-scope">Recorte</label>
           <select id="tl-scope">
             <option value="all">Todos com vigência</option>
-            <option value="nipe">Caso NIPE, Unicamp</option>
             <option value="CCD">Somente CCD</option>
             <option value="CEPID">Somente CEPID</option>
             <option value="CPA">Somente CPA e CPE</option>
+            <option value="nipe">Caso NIPE, Unicamp</option>
           </select>
         </div>
         <div class="control-group">
-          <label for="tl-sort">Ordenar por</label>
-          <select id="tl-sort">
-            <option value="start">Início, mais antigos primeiro</option>
-            <option value="end">Término, encerramento próximo</option>
-            <option value="researchers">Pesquisadores, maior equipe</option>
-            <option value="program">Programa e sigla</option>
-          </select>
+          <label for="tl-search">Localizar centro</label>
+          <input id="tl-search" type="search" list="tl-centers-list" placeholder="Sigla ou processo (ex.: CP2b)" autocomplete="off" />
+          <datalist id="tl-centers-list"></datalist>
         </div>
-        <button type="button" class="btn-secondary" id="tl-window-clear" disabled>Mostrar todos os anos</button>
         <button type="button" class="btn-secondary" id="tl-reset">Limpar</button>
         <div class="tools-bar-end">
-          <span class="detail-meta" id="tl-window-label">Todos os anos</span>
+          <div class="legend-row" id="program-legend"></div>
           <span class="wb-counter" aria-live="polite"></span>
         </div>
       </div>
 
       <div class="wb-stage" id="wb-stage">
-        <section class="sheet stage-sheet wb-canvas" id="wb-canvas" aria-label="Vigências por ano e cronograma dos centros">
-          <div class="sheet-head">
-            <h2 class="sheet-title">Vigências anuais e cronograma</h2>
-            <div class="sheet-legend">
-              <div class="legend-row" id="program-legend"></div>
-              <div class="legend-row" id="gantt-legend"></div>
+        <div class="wb-canvas tl-panels" id="wb-canvas">
+          <figure class="sheet">
+            <div class="sheet-head">
+              <h2 class="sheet-title">1. Centros vigentes simultaneamente por ano (2013 a 2035)</h2>
+              <span class="tag">clique em um ano</span>
             </div>
+            <p class="sheet-sub">Empilhamento anual por modalidade. Clique em qualquer coluna para inspecionar os centros ativos naquele ano.</p>
+            <div class="wb-figure tl-chart" id="chart-yearly"><p class="state-loading" role="status">Carregando série anual.</p></div>
+            <figcaption>Fonte: datas contratuais da Biblioteca Virtual da FAPESP e portal CCD.</figcaption>
+          </figure>
+
+          <figure class="sheet">
+            <div class="sheet-head">
+              <h2 class="sheet-title">2. Sobreposição das ondas de contratação</h2>
+              <span class="tag">faixa completa + miolo interquartil</span>
+            </div>
+            <p class="sheet-sub">Cada linha resume uma modalidade ou chamada CCD (do 1º início ao último término, com a faixa central P25–P75 em destaque). Clique em uma faixa para listar todos os centros da onda.</p>
+            <div class="wb-figure tl-chart" id="chart-cohorts"><p class="state-loading" role="status">Carregando ondas.</p></div>
+            <figcaption>Permite enxergar a sobreposição entre chamadas (ex.: encerramento da chamada 2019 enquanto entram 2024 e 2025) sem listas roláveis internas.</figcaption>
+          </figure>
+
+          <div class="grid-two tl-bottom-pair">
+            <figure class="sheet">
+              <div class="sheet-head">
+                <h2 class="sheet-title">3. Calendário de encerramentos por ano</h2>
+                <span class="tag">janela de transição</span>
+              </div>
+              <p class="sheet-sub">Quantos contratos encerram em cada ano. Clique em uma barra para ver quais centros vencem naquele ano.</p>
+              <div class="wb-figure tl-chart" id="chart-endings"><p class="state-loading" role="status">Carregando encerramentos.</p></div>
+              <figcaption>Centros sem data final registrada na BV FAPESP ficam fora desta contagem.</figcaption>
+            </figure>
+
+            <figure class="sheet">
+              <div class="sheet-head">
+                <h2 class="sheet-title">4. Caso NIPE / Unicamp (5 centros)</h2>
+                <span class="tag">recorte aplicado</span>
+              </div>
+              <p class="sheet-sub">Vigência individual dos cinco centros ligados ao ecossistema NIPE e FEEC/Unicamp. Clique para abrir o dossiê.</p>
+              <div class="wb-figure tl-chart" id="chart-nipe"><p class="state-loading" role="status">Carregando recorte NIPE.</p></div>
+              <figcaption>CP2b, CePIL/CePISIP, CEP, CPPLEI e CPTEn na mesma escala temporal.</figcaption>
+            </figure>
           </div>
-          <div class="tl-yearly" id="chart-yearly"><p class="state-loading" role="status">Carregando vigências.</p></div>
-          <div class="tl-gantt">
-            <div class="tl-gantt-head">
-              <h3 class="tl-gantt-title">Cronograma de cada centro (<span id="tl-count" class="mono">0</span>)</h3>
-            </div>
-            <div class="wb-figure wb-scroll gantt-viewport" id="chart-gantt" tabindex="0" aria-label="Cronograma rolável">
-              <p class="state-loading" role="status">Carregando cronograma.</p>
-            </div>
-          </div>
-          <figcaption>Fonte: datas de vigência da Biblioteca Virtual da FAPESP e chamadas oficiais do portal CCD. Clique em qualquer barra para abrir o painel de detalhes.</figcaption>
-        </section>
+        </div>
 
         <aside class="wb-inspector" id="wb-inspector" aria-label="Inspetor da seleção">
           <div class="wb-drawer-head">
-            <h2>Centro selecionado</h2>
+            <h2>Detalhe temporal</h2>
             <button type="button" class="wb-close" data-wb-close="inspector" aria-label="Fechar inspetor (Esc)">Fechar</button>
           </div>
           <div class="wb-inspector-body" aria-live="polite"></div>
