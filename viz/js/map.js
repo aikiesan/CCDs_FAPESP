@@ -15,7 +15,7 @@ let selectedCode = "";
 let map = null;
 let mapLoaded = false;
 
-const DARK_BASEMAP = "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json";
+const BASEMAP = "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json";
 
 /** Converte um token CSS (oklch) para rgb() lido de um pixel, já que o maplibre não interpreta oklch. */
 let colorCtx = null;
@@ -196,7 +196,7 @@ async function init() {
 
   map = new maplibregl.Map({
     container: "map-canvas",
-    style: DARK_BASEMAP,
+    style: BASEMAP,
     center: [-48.2, -22.5],
     zoom: 6.1,
   });

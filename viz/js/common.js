@@ -12,6 +12,8 @@ export function cssVar(name, fallback = "currentColor") {
 /** Cores de dados, resolvidas dos tokens em css/style.css. */
 export const COLORS = {
   get person() { return cssVar("--color-person"); },
+  /** Mesmo matiz de pessoa, escuro o bastante para texto sobre o papel claro. */
+  get personText() { return cssVar("--color-accent-text"); },
   get instrument() { return cssVar("--color-instrument"); },
   get ink() { return cssVar("--color-ink"); },
   get ink2() { return cssVar("--color-ink-2"); },

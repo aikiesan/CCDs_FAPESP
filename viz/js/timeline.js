@@ -266,7 +266,7 @@ function drawGantt() {
   const isNipe = (d) => NIPE_CENTER_IDS.has(d.center_id);
   const barFill = (d) => (d.center_id === selectedCenterId ? COLORS.person : getProgramStyle(d.program).color);
   const barOpacity = (d) => (d.center_id === selectedCenterId ? 1 : d.status === "ended" ? 0.4 : 1);
-  const labelFill = (d) => (d.center_id === selectedCenterId ? COLORS.person : isNipe(d) ? COLORS.ink : COLORS.ink2);
+  const labelFill = (d) => (d.center_id === selectedCenterId ? COLORS.personText : isNipe(d) ? COLORS.ink : COLORS.ink2);
 
   const select = (d) => {
     selectedCenterId = d.center_id;
