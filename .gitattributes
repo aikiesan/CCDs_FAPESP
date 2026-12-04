@@ -1,0 +1,5 @@
+# O bundle em viz/js é gerado a partir de viz/src e conferido no CI: as quebras de linha
+# precisam ser iguais em qualquer sistema para que a saída do esbuild seja idêntica.
+viz/src/** text eol=lf
+viz/js/** text eol=lf
+viz/build.mjs text eol=lf

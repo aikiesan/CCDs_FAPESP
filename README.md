@@ -83,7 +83,19 @@ Detalhes, visões analíticas e exemplos em [`docs/postgis.md`](docs/postgis.md)
 
 ## Como visualizar o site localmente
 
-O diretório `viz/` é um site estático compatível com GitHub Pages (sem etapa de build).
+O diretório `viz/` é um site estático compatível com GitHub Pages. O código das páginas é TypeScript em `viz/src/` (modo estrito), empacotado com esbuild em `viz/js/`, que fica versionado: o site abre sem nenhuma etapa de build, e o CI confere que `viz/js/` corresponde ao código-fonte.
+
+Ao alterar `viz/src/`, recompile e versione `viz/js/` junto (Node.js 22 ou mais recente):
+
+```bash
+cd viz
+npm ci
+npm run typecheck   # tsc --noEmit, sem erros
+npm run build       # gera viz/js/
+npm run watch       # opcional: recompila a cada alteração, com sourcemaps
+```
+
+As cinco vistas analíticas (matriz, redes, linha do tempo, mapa e temas) são bancadas de exploração: a partir de 960 px de largura a página não rola e a roda do mouse só aproxima o gráfico; filtros e inspetor são gavetas laterais; Esc fecha o inspetor, F reenquadra e `/` busca um centro. Em telas menores tudo empilha, a página rola normalmente e o zoom pede Ctrl + roda ou dois dedos.
 
 Com Docker Desktop, o serviço `viz` serve o diretório com nginx em <http://localhost:8080> (porta em `VIZ_PORT`); edições em `viz/` aparecem ao recarregar a página:
 
@@ -97,7 +109,7 @@ Sem Docker:
 uv run python -m http.server 8000 -d viz
 ```
 
-Acesse `http://localhost:8000` no navegador para explorar o painel (`index.html`), a matriz secretaria × centro (`matrix.html`), o grafo de redes (`network.html`) e o mapa territorial (`map.html`).
+Acesse `http://localhost:8000` no navegador para explorar o painel (`index.html`), a matriz secretaria × centro (`matrix.html`), o grafo de redes (`network.html`), a linha do tempo (`timeline.html`), o mapa territorial (`map.html`) e os temas (`themes.html`).
 
 ## Licenças
 

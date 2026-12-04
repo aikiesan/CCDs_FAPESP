@@ -12,97 +12,126 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <link rel="stylesheet" href="css/workbench.css" />
   </head>
-  <body>
+  <body class="wb-page">
+    <a class="skip-link" href="#wb-canvas">Ir para a visualização</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="index.html">
+        <a class="brand" href="index.html" data-carry-state>
           <span class="brand-title">CCDs_FAPESP</span>
           <span class="brand-sub">Atlas de centros e recortes setoriais</span>
         </a>
         <nav class="site-nav" aria-label="Navegação principal">
-          <a href="index.html">Visão geral</a>
-          <a href="matrix.html" aria-current="page">Matriz</a>
-          <a href="network.html">Redes</a>
-          <a href="timeline.html">Linha do tempo</a>
-          <a href="map.html">Mapa</a>
-          <a href="themes.html">Temas</a>
+          <a href="index.html" data-carry-state>Visão geral</a>
+          <a href="matrix.html" data-carry-state aria-current="page">Matriz</a>
+          <a href="network.html" data-carry-state>Redes</a>
+          <a href="timeline.html" data-carry-state>Linha do tempo</a>
+          <a href="map.html" data-carry-state>Mapa</a>
+          <a href="themes.html" data-carry-state>Temas</a>
         </nav>
+        <form class="global-search" role="search">
+          <label class="visually-hidden" for="global-search">Buscar centro e abrir o dossiê</label>
+          <input id="global-search" type="search" list="global-search-list" placeholder="Buscar centro" autocomplete="off" />
+          <kbd aria-hidden="true">/</kbd>
+          <datalist id="global-search-list"></datalist>
+        </form>
       </div>
     </header>
 
-    <main class="container">
-      <section class="page-intro">
-        <h1 id="matrix-headline">Secretarias, centros e problemas públicos</h1>
-        <p>
-          Cada linha é um órgão público, ou a secretaria-mãe que agrupa seus institutos; cada coluna,
-          um centro ligado a ele. Clique em uma célula para ver o problema público declarado, ou em
-          uma sigla de centro para abrir o dossiê.
-        </p>
-      </section>
-
-      <div id="seed-banner" class="notice-banner" hidden></div>
-
-      <div class="controls-bar">
-        <div class="segmented" role="group" aria-label="Agrupamento da matriz">
+    <div class="wb-shell">
+      <div class="wb-command">
+        <div class="wb-heading">
+          <h1 class="wb-title" id="wb-title">Matriz de vínculos</h1>
+          <div class="wb-info-wrap">
+            <button type="button" class="wb-icon-btn" data-wb-toggle="info" aria-controls="wb-info" aria-expanded="false" aria-label="Sobre esta vista: método e fontes">?</button>
+            <div class="wb-info" id="wb-info" hidden>
+              <h2>Secretarias, centros e problemas públicos</h2>
+              <p>Cada linha é um órgão público, ou a secretaria-mãe que agrupa seus institutos; cada coluna, um centro ligado a ele. A cor da célula indica o papel do órgão; o tracejado marca vínculos ainda a confirmar.</p>
+              <p class="detail-meta">Passe o cursor para cruzar linha e coluna; clique numa célula para ver o problema público declarado, ou numa sigla para abrir o dossiê.</p>
+              <p id="seed-banner" class="notice-banner" hidden></p>
+              <p class="wb-source">Camada 1: herança setorial (portal CCD, BV FAPESP e levantamento documental)</p>
+            </div>
+          </div>
+        </div>
+        <div class="segmented wb-modes" role="group" aria-label="Agrupamento das linhas">
           <button type="button" data-group="grouped" aria-pressed="true">Por secretaria</button>
           <button type="button" data-group="individual" aria-pressed="false">Por órgão</button>
         </div>
-        <div class="control-group">
-          <label for="matrix-program">Programa</label>
-          <select id="matrix-program">
-            <option value="">Todos</option>
-            <option value="CCD">CCD</option>
-            <option value="CEPID">CEPID</option>
-            <option value="CPA">CPA e CPE</option>
-          </select>
-        </div>
-        <div class="control-group">
-          <label for="matrix-call">Chamada CCD</label>
-          <select id="matrix-call">
-            <option value="">Todas</option>
-            <option value="2019">2019</option>
-            <option value="2021">2021</option>
-            <option value="2023">2023</option>
-            <option value="2024">2024</option>
-            <option value="2025">2025</option>
-          </select>
-        </div>
-        <div class="control-group">
-          <label for="matrix-min-centers">Órgãos com</label>
-          <select id="matrix-min-centers">
-            <option value="2" selected>≥ 2 centros</option>
-            <option value="1">≥ 1 centro (todos)</option>
-          </select>
+        <div class="wb-command-end">
+          <button type="button" class="wb-chip" data-wb-toggle="filters" aria-controls="wb-filters" aria-expanded="false">Filtros <span class="wb-filter-badge" hidden>0</span></button>
+          <button type="button" class="wb-chip" data-wb-toggle="legend" aria-controls="wb-legend" aria-expanded="true">Legenda</button>
+          <span class="wb-counter" aria-live="polite"></span>
         </div>
       </div>
 
-      <div class="figure-layout">
-        <section class="figure-panel" aria-labelledby="matrix-figure-title">
-          <div class="figure-header">
-            <h2 class="figure-title" id="matrix-figure-title">Vínculos por papel do órgão</h2>
+      <div class="wb-stage" id="wb-stage">
+        <aside class="wb-drawer wb-filters" id="wb-filters" aria-label="Filtros">
+          <div class="wb-drawer-head">
+            <h2>Filtros</h2>
+            <button type="button" class="wb-close" data-wb-close="filters" aria-label="Fechar filtros">Fechar</button>
+          </div>
+          <div class="wb-drawer-body">
+            <div class="control-group">
+              <label for="matrix-search">Buscar centro ou secretaria</label>
+              <input id="matrix-search" type="search" placeholder="Ex.: SES, CP2b, saúde" autocomplete="off" />
+            </div>
+            <div class="control-group">
+              <label for="matrix-program">Programa</label>
+              <select id="matrix-program">
+                <option value="">Todos</option>
+                <option value="CCD">CCD</option>
+                <option value="CEPID">CEPID</option>
+                <option value="CPA">CPA e CPE</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="matrix-call">Chamada CCD</label>
+              <select id="matrix-call">
+                <option value="">Todas</option>
+                <option value="2019">2019</option>
+                <option value="2021">2021</option>
+                <option value="2023">2023</option>
+                <option value="2024">2024</option>
+                <option value="2025">2025</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="matrix-min-centers">Órgãos com</label>
+              <select id="matrix-min-centers">
+                <option value="2" selected>≥ 2 centros</option>
+                <option value="1">≥ 1 centro (todos)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="matrix-sort">Ordenar colunas</label>
+              <select id="matrix-sort">
+                <option value="program">Por programa</option>
+                <option value="partners">Por nº de órgãos</option>
+                <option value="alpha">Alfabética</option>
+              </select>
+            </div>
+            <button type="button" class="btn-secondary" id="matrix-reset">Limpar filtros</button>
+          </div>
+        </aside>
+
+        <section class="wb-canvas" id="wb-canvas" aria-label="Matriz órgãos por centros">
+          <div class="wb-legend" id="wb-legend">
+            <div class="legend-row" id="matrix-legend"></div>
             <div class="legend-row" id="program-legend"></div>
           </div>
-          <div class="legend-row" id="matrix-legend"></div>
-          <div class="matrix-scroll">
-            <div id="matrix-chart"><p class="state-loading" role="status">Carregando a matriz.</p></div>
-          </div>
+          <div class="wb-figure wb-scroll matrix-viewport" id="matrix-chart" tabindex="0" aria-label="Matriz rolável: use as setas ou a roda do mouse"><p class="state-loading" role="status">Carregando a matriz.</p></div>
         </section>
-        <aside class="detail-panel" id="matrix-detail">
-          <h2>Detalhe do vínculo</h2>
-          <p class="detail-meta">
-            Clique em uma célula preenchida para ver o problema público declarado, os sub-órgãos e a
-            evidência.
-          </p>
+
+        <aside class="wb-drawer wb-inspector" id="wb-inspector" aria-label="Inspetor da seleção">
+          <div class="wb-drawer-head">
+            <h2>Vínculo selecionado</h2>
+            <button type="button" class="wb-close" data-wb-close="inspector" aria-label="Fechar inspetor (Esc)">Fechar</button>
+          </div>
+          <div class="wb-inspector-body" aria-live="polite"></div>
         </aside>
       </div>
-    </main>
-
-    <footer class="site-footer">
-      <span>Camada 1: Herança setorial</span>
-      <span id="matrix-caption"></span>
-    </footer>
+    </div>
 
     <script type="module" src="js/matrix.js"></script>
   </body>

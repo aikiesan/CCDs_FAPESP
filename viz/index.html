@@ -15,23 +15,28 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
   </head>
   <body>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="index.html">
+        <a class="brand" href="index.html" data-carry-state>
           <span class="brand-title">CCDs_FAPESP</span>
           <span class="brand-sub">Atlas de centros e recortes setoriais</span>
         </a>
         <nav class="site-nav" aria-label="Navegação principal">
-          <a href="index.html" aria-current="page">Visão geral</a>
-          <a href="matrix.html">Matriz</a>
-          <a href="network.html">Redes</a>
-          <a href="timeline.html">Linha do tempo</a>
-          <a href="map.html">Mapa</a>
-          <a href="themes.html">Temas</a>
+          <a href="index.html" data-carry-state aria-current="page">Visão geral</a>
+          <a href="matrix.html" data-carry-state>Matriz</a>
+          <a href="network.html" data-carry-state>Redes</a>
+          <a href="timeline.html" data-carry-state>Linha do tempo</a>
+          <a href="map.html" data-carry-state>Mapa</a>
+          <a href="themes.html" data-carry-state>Temas</a>
         </nav>
+        <form class="global-search" role="search">
+          <label class="visually-hidden" for="global-search">Buscar centro e abrir o dossiê</label>
+          <input id="global-search" type="search" list="global-search-list" placeholder="Buscar centro" autocomplete="off" />
+          <kbd aria-hidden="true">/</kbd>
+          <datalist id="global-search-list"></datalist>
+        </form>
       </div>
     </header>
 

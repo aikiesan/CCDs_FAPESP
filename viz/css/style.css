@@ -51,11 +51,10 @@ a:hover { color: var(--color-accent-text); text-decoration-color: var(--color-ac
   max-width: var(--container);
   margin-inline: auto;
   padding: 0 var(--gutter);
-  min-height: 56px;
+  min-height: 48px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-lg);
+  gap: var(--space-md);
 }
 
 .brand {
@@ -70,11 +69,11 @@ a:hover { color: var(--color-accent-text); text-decoration-color: var(--color-ac
 .brand-title { font-weight: 500; letter-spacing: -0.01em; }
 .brand-sub { color: var(--color-muted); font-size: var(--text-sm); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-.site-nav { display: flex; gap: var(--space-2xs); overflow-x: auto; scrollbar-width: none; }
+.site-nav { display: flex; gap: var(--space-2xs); overflow-x: auto; scrollbar-width: none; margin-left: auto; }
 .site-nav a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
+  min-height: 36px;
   padding: 0 var(--space-sm);
   border-radius: var(--radius-pill);
   color: var(--color-muted);
@@ -87,6 +86,16 @@ a:hover { color: var(--color-accent-text); text-decoration-color: var(--color-ac
 .site-nav a:hover { color: var(--color-ink); background: var(--color-paper-2); }
 .site-nav a:active { background: var(--color-paper-3); }
 .site-nav a[aria-current="page"] { color: var(--color-ink); background: var(--color-paper-2); box-shadow: inset 0 -2px 0 var(--color-accent); }
+
+/* Busca global de centros (atalho "/"): abre o dossiê de qualquer página */
+.global-search { position: relative; display: flex; align-items: center; flex: none; }
+.global-search input[type="search"] { min-width: 0; width: 13rem; min-height: 32px; padding-right: 30px; background: var(--color-paper-2); }
+.global-search kbd { position: absolute; right: 8px; pointer-events: none; }
+
+.skip-link { position: absolute; left: var(--space-sm); top: -48px; z-index: calc(var(--z-sticky-nav) + 1); padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-paper-2); font-size: var(--text-sm); }
+.skip-link:focus { top: var(--space-xs); }
+
+.dossier-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); }
 
 main.container { padding-block: var(--space-xl) var(--space-3xl); display: grid; gap: var(--space-xl); }
 main.container > * { min-width: 0; }
@@ -284,7 +293,7 @@ button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2p
 
 .detail-panel {
   position: sticky;
-  top: calc(56px + var(--space-md));
+  top: calc(48px + var(--space-md));
   display: grid;
   gap: var(--space-sm);
   padding: var(--space-lg);
@@ -340,7 +349,7 @@ button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2p
 .data-table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
 .data-table td,
 .data-table th { padding: var(--space-xs) var(--space-sm); text-align: left; vertical-align: top; border-bottom: var(--rule-hair) solid var(--color-rule); }
-.data-table th { color: var(--color-muted); font-weight: 500; white-space: nowrap; position: sticky; top: 56px; background: var(--color-paper); z-index: var(--z-raised); }
+.data-table th { color: var(--color-muted); font-weight: 500; white-space: nowrap; position: sticky; top: 48px; background: var(--color-paper); z-index: var(--z-raised); }
 .data-table th.sortable { cursor: pointer; }
 .data-table th.sortable:hover { color: var(--color-ink); }
 .data-table th[aria-sort] { color: var(--color-ink); }
@@ -503,7 +512,9 @@ button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2p
   :root { --gutter: 20px; }
   .brand-sub { display: none; }
   .header-inner { flex-wrap: wrap; gap: 0 var(--space-md); padding-block: var(--space-xs); }
-  .site-nav { max-width: 100%; }
+  .site-nav { max-width: 100%; order: 3; width: 100%; margin-left: 0; }
+  .global-search { margin-left: auto; }
+  .global-search input[type="search"] { width: 10rem; min-height: 36px; }
   .two-col-figures,
   .figure-layout,
   .reading-block { grid-template-columns: minmax(0, 1fr); }
@@ -516,5 +527,5 @@ button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2p
 @media (max-width: 40rem) {
   .nipe-strip,
   .dossier-grid { grid-template-columns: minmax(0, 1fr); }
-  .site-nav a { font-size: var(--text-md); }
+  .site-nav a { font-size: var(--text-md); min-height: 44px; }
 }

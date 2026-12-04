@@ -30,3 +30,6 @@ build/
 .DS_Store
 Thumbs.db
 
+
+# Atlas visual: dependências do build em TypeScript (viz/js/ é versionado)
+viz/node_modules/
