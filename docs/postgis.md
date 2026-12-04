@@ -8,7 +8,7 @@ A fonte da verdade continua sendo `data/datapackage.json` + `data/tables/*.csv`.
 
 ```bash
 cp .env.example .env            # opcional: usuário, senha e porta
-docker compose up -d            # PostGIS 16 / 3.4, só em 127.0.0.1
+docker compose up -d postgis    # PostGIS 16 / 3.4, só em 127.0.0.1
 uv run nexus build              # garante tabelas válidas
 uv run nexus networks           # gera data/derived/*.csv
 uv run --group postgres nexus load postgres
@@ -21,7 +21,7 @@ Conexão padrão: `postgresql://nexus:nexus@localhost:5432/nexus`. Para usar out
 
 Os dados ficam no volume Docker `nexus_pgdata`.
 
-- `docker compose down` para o contêiner e mantém o volume.
+- `docker compose stop postgis` para o contêiner e mantém o volume.
 - `docker compose down -v` apaga o volume.
 
 ## O que é criado
