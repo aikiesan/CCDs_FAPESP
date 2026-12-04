@@ -29,6 +29,7 @@ import {
   renderUnverifiedBanner,
   stateHTML,
   legendSwatch,
+  truncate,
 } from "../common";
 import { getState, setState } from "../state";
 import type { GapEdge, NetworkData, NetworkNode, PotentialEdge, RealEdge, Summary } from "../types";
@@ -222,10 +223,12 @@ function renderForce(): View | null {
     person: COLORS.person,
     personText: COLORS.personText,
     instrument: COLORS.instrument,
+    gap: COLORS.gap,
+    accent: COLORS.accent,
     rule2: COLORS.rule2,
     ink: COLORS.ink,
     ink2: COLORS.ink2,
-    paper2: COLORS.paper2,
+    sheet: COLORS.sheet,
   };
   const nodes: SimNode[] = rawNodes.map((n) => ({ ...n }));
   const byId = new Map(nodes.map((n) => [n.id, n]));
@@ -243,20 +246,42 @@ function renderForce(): View | null {
     neighbors.get(l.target.id)?.add(l.source.id);
   }
 
-  // Layout assentado uma única vez, no espaço do quadro atual
+  // Pré-posicionamento em anel amplo agrupado por programa para leitura estrutural calma
   const { width, height } = size;
   const dense = nodes.length > 30;
+  const progOrder: Record<string, number> = { CCD: 0, CEPID: 1, CPA: 2, CPE: 2 };
+  const ordered = [...nodes].sort((a, b) => {
+    const pa = progOrder[a.program] ?? 3;
+    const pb = progOrder[b.program] ?? 3;
+    if (pa !== pb) return pa - pb;
+    return (neighbors.get(b.id)?.size ?? 0) - (neighbors.get(a.id)?.size ?? 0);
+  });
+  const ringR = Math.min(width, height) * 0.45 + nodes.length * 4;
+  ordered.forEach((n, idx) => {
+    const theta = (idx / Math.max(1, ordered.length)) * 2 * Math.PI;
+    n.x = width / 2 + Math.cos(theta) * ringR;
+    n.y = height / 2 + Math.sin(theta) * ringR * 0.72;
+  });
+
   const sim = d3
     .forceSimulation(nodes)
-    .force("link", d3.forceLink<SimNode, SimLink>(links).distance(dense ? 70 : 120))
-    .force("charge", d3.forceManyBody().strength(dense ? -150 : -320))
+    .force(
+      "link",
+      d3
+        .forceLink<SimNode, SimLink>(links)
+        .distance(dense ? 150 : 185)
+        .strength(dense ? 0.25 : 0.45)
+    )
+    .force("charge", d3.forceManyBody().strength(dense ? -520 : -620).distanceMax(680))
     .force("center", d3.forceCenter(width / 2, height / 2))
-    .force("x", d3.forceX(width / 2).strength(0.05))
-    .force("y", d3.forceY(height / 2).strength(0.05 * (width / Math.max(height, 1))))
-    .force("collide", d3.forceCollide(dense ? 9 : 14))
+    .force("x", d3.forceX(width / 2).strength(0.03))
+    .force("y", d3.forceY(height / 2).strength(0.055))
+    .force("collide", d3.forceCollide(dense ? 40 : 48).iterations(4))
     .stop();
   const ticks = Math.ceil(Math.log(sim.alphaMin()) / Math.log(1 - sim.alphaDecay()));
   for (let i = 0; i < ticks; i += 1) sim.tick();
+
+  packComponents(nodes, links, width / Math.max(height, 1));
 
   chart.innerHTML = "";
   const svg = d3
@@ -265,14 +290,20 @@ function renderForce(): View | null {
     .attr("role", "img")
     .attr("aria-label", `${MODE_TITLES[mode]}: ${nodes.length} centros e ${links.length} arestas`);
   const layer = svg.append("g");
+  // Rótulos em camada irmã, fora da escala do zoom: tamanho constante na tela e sem capturar cliques
+  const labelLayer = svg.append("g").attr("class", "net-labels").attr("aria-hidden", "true");
 
+  const degree = (d: SimNode) => neighbors.get(d.id)?.size ?? 0;
   const highlighted = (d: SimNode) => d.id === ego || NIPE_CENTER_IDS.has(d.id);
-  const edgeWidth = (d: SimLink) => Math.max(1, Math.min(6, (score(d.data) || 0.1) * 7));
+  const symbolArea = (d: SimNode) => (highlighted(d) ? 260 : nodes.length > 40 ? 110 : 190);
+  const symbolR = (d: SimNode) => Math.sqrt(symbolArea(d) / Math.PI) + 1;
+  const edgeWidth = (d: SimLink) => Math.max(0.8, Math.min(3.2, (score(d.data) || 0.1) * 4.2));
   const edgeStroke = (d: SimLink) => {
-    if (mode === "gap") return isGap(d.data) && isPriority(d.data) ? C.instrument : C.rule2;
+    if (mode === "gap") return isGap(d.data) && isPriority(d.data) ? C.gap : C.rule2;
     return mode === "real" ? C.person : C.instrument;
   };
-  const edgeOpacity = (d: SimLink) => (mode === "gap" && isGap(d.data) && !isPriority(d.data) ? 0.9 : 0.55);
+  const edgeOpacity = (d: SimLink) =>
+    mode === "gap" && isGap(d.data) && !isPriority(d.data) ? 0.55 : links.length > 80 ? 0.2 : 0.36;
 
   const link = layer
     .append("g")
@@ -291,25 +322,16 @@ function renderForce(): View | null {
     .join("g")
     .attr("class", "net-node");
 
+  // Área de acerto generosa e invisível: o clique sempre chega ao centro, mesmo nos aglomerados
+  node
+    .append("circle")
+    .attr("class", "net-hit")
+    .attr("r", (d) => Math.max(14, symbolR(d) + 7));
+
   const shapes = node
     .append("path")
-    .attr("d", (d) => {
-      const s = highlighted(d) ? 300 : nodes.length > 40 ? 120 : 220;
-      return d3.symbol().type(SYMBOLS[getProgramStyle(d.program).shape]).size(s)() ?? "";
-    })
+    .attr("d", (d) => d3.symbol().type(SYMBOLS[getProgramStyle(d.program).shape]).size(symbolArea(d))() ?? "")
     .attr("fill", (d) => getProgramStyle(d.program).color);
-
-  const labels = node
-    .append("text")
-    .attr("x", 10)
-    .attr("y", 4)
-    .attr("font-size", nodes.length > 45 ? 10.5 : 12)
-    .attr("font-weight", (d) => (highlighted(d) ? 500 : 400))
-    .attr("paint-order", "stroke")
-    .attr("stroke", C.paper2)
-    .attr("stroke-width", 3)
-    .attr("stroke-linejoin", "round")
-    .text((d) => d.acronym);
 
   const draw = () => {
     link
@@ -321,48 +343,203 @@ function renderForce(): View | null {
   };
   draw();
 
-  /* Foco: hover mostra a vizinhança; o clique fixa um nó ou uma aresta */
+  /* ---- Rótulos sem colisão, posicionados em espaço de tela ---- */
+  const LABEL_FONT = 11.5;
+  const LABEL_H = 14;
+  const PILL_X = 5;
+  const PILL_Y = 3;
+  const labelG = labelLayer
+    .selectAll<SVGGElement, SimNode>("g")
+    .data(nodes, (d) => d.id)
+    .join("g")
+    .attr("class", "net-label is-hidden");
+  const labelPill = labelG.append("rect").attr("class", "net-label-pill").attr("height", LABEL_H + PILL_Y * 2);
+  const labelText = labelG
+    .append("text")
+    .attr("font-size", LABEL_FONT)
+    .attr("dy", "0.35em")
+    .attr("paint-order", "stroke")
+    .attr("stroke", C.sheet)
+    .attr("stroke-width", 3)
+    .attr("stroke-linejoin", "round");
+
+  // Larguras medidas uma única vez por texto (o peso muda a largura, por isso entra na chave)
+  const measurer = labelLayer
+    .append("text")
+    .attr("font-size", LABEL_FONT)
+    .attr("visibility", "hidden")
+    .node();
+  const widthCache = new Map<string, number>();
+  const measure = (text: string, bold: boolean): number => {
+    const key = `${bold ? "b" : "r"}|${text}`;
+    const hit = widthCache.get(key);
+    if (hit !== undefined) return hit;
+    let w = text.length * 6.5;
+    if (measurer) {
+      measurer.setAttribute("font-weight", bold ? "600" : "400");
+      measurer.textContent = text;
+      w = measurer.getComputedTextLength() || w;
+    }
+    widthCache.set(key, w);
+    return w;
+  };
+
   let pinnedNode: SimNode | null = null;
   let pinnedLink: SimLink | null = null;
+  let hoveredNode: SimNode | null = null;
+  let transform = d3.zoomIdentity;
+  let zoomRatio = 1;
+  /** Ao aproximar, os símbolos crescem bem menos que as distâncias: o espaço ganho vai para os rótulos. */
+  let symbolScale = 1;
+  const nodeMarks = node.selectAll<SVGElement, SimNode>("path, circle");
 
-  const paint = (focusNode: SimNode | null, focusLink: SimLink | null) => {
+  interface Box {
+    x0: number;
+    y0: number;
+    x1: number;
+    y1: number;
+  }
+  const GAP = 5;
+  const hits = (a: Box, b: Box) => a.x0 < b.x1 + GAP && b.x0 < a.x1 + GAP && a.y0 < b.y1 + GAP && b.y0 < a.y1 + GAP;
+
+  /** Estado atual de foco, compartilhado entre pintura e rótulos. */
+  const focusState = () => {
+    const focusNode = hoveredNode ?? pinnedNode;
+    const focusLink = hoveredNode ? null : pinnedLink;
     const near = focusNode ? (neighbors.get(focusNode.id) ?? new Set<string>()) : null;
-    const nodeOn = (d: SimNode) =>
-      focusLink
-        ? d === focusLink.source || d === focusLink.target
-        : !near || d === focusNode || near.has(d.id);
+    const on = (d: SimNode) =>
+      focusLink ? d === focusLink.source || d === focusLink.target : !near || d === focusNode || near.has(d.id);
+    return { focusNode, focusLink, near, on };
+  };
+
+  const placeLabels = () => {
+    const { focusNode, focusLink, near, on } = focusState();
+    const { width: W, height: H } = size;
+    const k = transform.k * symbolScale;
+    const egoNode = ego ? byId.get(ego) : undefined;
+
+    const rank = (d: SimNode): number => {
+      if (d === pinnedNode || d === egoNode) return 0;
+      if (d === hoveredNode) return 1;
+      if (focusLink && (d === focusLink.source || d === focusLink.target)) return 2;
+      if (near?.has(d.id)) return 2;
+      if (NIPE_CENTER_IDS.has(d.id)) return 3;
+      return 4;
+    };
+    const candidates = nodes
+      .filter((d) => on(d))
+      .map((d) => {
+        const [sx, sy] = transform.apply([d.x ?? 0, d.y ?? 0]);
+        return { d, sx, sy, r: symbolR(d) * k, rank: rank(d) };
+      })
+      .filter((c) => c.sx > -40 && c.sx < W + 40 && c.sy > -40 && c.sy < H + 40)
+      .sort((a, b) => a.rank - b.rank || degree(b.d) - degree(a.d) || a.d.acronym.localeCompare(b.d.acronym));
+
+    // Símbolos dos nós visíveis são obstáculos: nenhum rótulo cobre um centro clicável
+    const symbols: { d: SimNode; box: Box }[] = candidates.map((c) => ({
+      d: c.d,
+      box: { x0: c.sx - c.r, y0: c.sy - c.r, x1: c.sx + c.r, y1: c.sy + c.r },
+    }));
+    const placed: Box[] = [];
+    const result = new Map<SimNode, { x: number; y: number; w: number; text: string; pill: boolean; bold: boolean }>();
+    const panoramic = zoomRatio < 1.6;
+
+    for (const c of candidates) {
+      const pill = c.rank <= 1;
+      const bold = c.rank <= 1 || highlighted(c.d);
+      const text = pill || !panoramic ? c.d.acronym : truncate(c.d.acronym, 18);
+      const tw = measure(text, bold);
+      const bw = tw + (pill ? PILL_X * 2 : 0);
+      const bh = LABEL_H + (pill ? PILL_Y * 2 : 0);
+      const off = c.r + 4;
+      // Âncoras: direita, esquerda, acima, abaixo e as quatro diagonais
+      const anchors: [number, number][] = [
+        [c.sx + off, c.sy - bh / 2],
+        [c.sx - off - bw, c.sy - bh / 2],
+        [c.sx - bw / 2, c.sy - off - bh],
+        [c.sx - bw / 2, c.sy + off],
+        [c.sx + off * 0.7, c.sy - off * 0.7 - bh],
+        [c.sx + off * 0.7, c.sy + off * 0.7],
+        [c.sx - off * 0.7 - bw, c.sy - off * 0.7 - bh],
+        [c.sx - off * 0.7 - bw, c.sy + off * 0.7],
+      ];
+      for (const [ax, ay] of anchors) {
+        const box = { x0: ax, y0: ay, x1: ax + bw, y1: ay + bh };
+        if (box.x0 < 2 || box.y0 < 2 || box.x1 > W - 2 || box.y1 > H - 2) continue;
+        if (placed.some((p) => hits(box, p))) continue;
+        if (symbols.some((s) => s.d !== c.d && hits(box, s.box))) continue;
+        placed.push(box);
+        result.set(c.d, { x: ax, y: ay, w: tw, text, pill, bold });
+        break;
+      }
+    }
+
+    labelG.each(function (d) {
+      const spot = result.get(d);
+      const g = d3.select(this);
+      g.classed("is-hidden", !spot);
+      if (!spot) return;
+      g.classed("is-focus", spot.pill).attr("transform", `translate(${spot.x},${spot.y})`);
+    });
+    labelPill
+      .attr("display", (d) => (result.get(d)?.pill ? null : "none"))
+      .attr("width", (d) => (result.get(d)?.w ?? 0) + PILL_X * 2);
+    labelText
+      .attr("x", (d) => (result.get(d)?.pill ? PILL_X : 0))
+      .attr("y", (d) => (result.get(d)?.pill ? PILL_Y + LABEL_H / 2 : LABEL_H / 2))
+      .attr("font-weight", (d) => (result.get(d)?.bold ? 600 : 400))
+      .attr("stroke-width", (d) => (result.get(d)?.pill ? 0 : 3))
+      .attr("fill", (d) => {
+        const r = result.get(d);
+        if (!r) return null;
+        if (d === pinnedNode || d === egoNode) return C.accent;
+        return r.bold || (focusNode && on(d)) ? C.ink : C.ink2;
+      })
+      .text((d) => result.get(d)?.text ?? "");
+  };
+
+  let frame = 0;
+  const scheduleLabels = () => {
+    if (frame) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      placeLabels();
+    });
+  };
+
+  const repaint = () => {
+    const { focusNode, focusLink, on } = focusState();
     const linkOn = (d: SimLink) =>
       focusLink ? d === focusLink : !focusNode || d.source === focusNode || d.target === focusNode;
-    node.classed("net-dim", (d) => !nodeOn(d));
+    node.classed("net-dim", (d) => !on(d));
     link
       .classed("net-dim", (d) => !linkOn(d))
-      .attr("stroke", (d) => (d === focusLink ? C.person : edgeStroke(d)))
+      .attr("stroke", (d) => (d === focusLink ? C.accent : edgeStroke(d)))
       .attr("stroke-opacity", (d) => (focusNode && linkOn(d) ? 0.95 : d === focusLink ? 1 : edgeOpacity(d)))
-      .attr("stroke-width", (d) => (d === focusLink ? Math.max(2.5, edgeWidth(d) + 1.5) : edgeWidth(d)));
+      .attr("stroke-width", (d) => (d === focusLink ? Math.max(2.5, edgeWidth(d) + 1.2) : edgeWidth(d)));
     const picked = (d: SimNode) => d === pinnedNode || d.id === ego;
     shapes
-      .attr("stroke", (d) => (picked(d) ? C.person : NIPE_CENTER_IDS.has(d.id) ? C.ink : C.paper2))
+      .attr("stroke", (d) => (picked(d) ? C.accent : NIPE_CENTER_IDS.has(d.id) ? C.ink : C.sheet))
       .attr("stroke-width", (d) => (picked(d) || highlighted(d) ? 2.2 : 1.2));
-    labels.attr("fill", (d) => (picked(d) ? C.personText : highlighted(d) ? C.ink : C.ink2));
     if (focusLink) link.filter((d) => d === focusLink).raise();
+    placeLabels();
   };
-  const repaint = () => paint(pinnedNode, pinnedLink);
+
+  const nodeTip = (event: PointerEvent, d: SimNode) =>
+    tip.show(
+      `<strong>${escapeHTML(d.acronym)}</strong><br/>${escapeHTML(d.name)}<br/>${num(formatInt(degree(d)))} vizinhos nesta vista`,
+      event
+    );
 
   node
     .on("pointerenter", (event: PointerEvent, d) => {
-      if (!pinnedNode && !pinnedLink) paint(d, null);
-      tip.show(
-        `<strong>${escapeHTML(d.acronym)}</strong><br/>${escapeHTML(d.name)}<br/>${num(formatInt(neighbors.get(d.id)?.size ?? 0))} vizinhos nesta vista`,
-        event
-      );
+      hoveredNode = d;
+      repaint();
+      nodeTip(event, d);
     })
-    .on("pointermove", (event: PointerEvent, d) => {
-      tip.show(
-        `<strong>${escapeHTML(d.acronym)}</strong><br/>${escapeHTML(d.name)}<br/>${num(formatInt(neighbors.get(d.id)?.size ?? 0))} vizinhos nesta vista`,
-        event
-      );
-    })
+    .on("pointermove", nodeTip)
     .on("pointerleave", () => {
+      hoveredNode = null;
       tip.hide();
       repaint();
     })
@@ -371,7 +548,7 @@ function renderForce(): View | null {
       pinnedNode = d;
       pinnedLink = null;
       repaint();
-      showNode(d, neighbors.get(d.id)?.size ?? 0);
+      showNode(d, degree(d));
     });
 
   link
@@ -399,6 +576,7 @@ function renderForce(): View | null {
         d.x = event.x;
         d.y = event.y;
         draw();
+        scheduleLabels();
       })
   );
 
@@ -406,16 +584,34 @@ function renderForce(): View | null {
     if (pinnedNode || pinnedLink) wb.closeInspector();
   });
 
-  const zc: ZoomController = createZoomController({ wb, hud, svg, layer, size });
-  repaint();
+  const zc: ZoomController = createZoomController({
+    wb,
+    hud,
+    svg,
+    layer,
+    size,
+    padding: 80,
+    maxFitScale: 1.05,
+    onZoom: (ratio, t) => {
+      zoomRatio = ratio;
+      transform = t;
+      const next = 1 / Math.pow(Math.max(1, ratio), 0.75);
+      if (Math.abs(next - symbolScale) > 0.005) {
+        symbolScale = next;
+        nodeMarks.attr("transform", symbolScale === 1 ? null : `scale(${symbolScale})`);
+      }
+      scheduleLabels();
+    },
+  });
   zc.fit(false);
+  repaint();
 
   // Ego vindo da URL ou do filtro: abre o inspetor do centro
   const egoNode = ego ? byId.get(ego) : undefined;
   if (egoNode) {
     pinnedNode = egoNode;
     repaint();
-    showNode(egoNode, neighbors.get(egoNode.id)?.size ?? 0);
+    showNode(egoNode, degree(egoNode));
   }
 
   return {
@@ -428,10 +624,87 @@ function renderForce(): View | null {
       repaint();
     },
     destroy: () => {
+      cancelAnimationFrame(frame);
       sim.stop();
       zc.destroy();
     },
   };
+}
+
+/**
+ * Componentes desconexos (pares e ilhas pequenas) são encostados ao componente principal,
+ * numa faixa ao lado ou abaixo dele, para que não alarguem o enquadramento e encolham o núcleo.
+ */
+function packComponents(nodes: SimNode[], links: SimLink[], aspect: number): void {
+  const parent = new Map<SimNode, SimNode>(nodes.map((n) => [n, n]));
+  const find = (n: SimNode): SimNode => {
+    let r = n;
+    while (parent.get(r) !== r) r = parent.get(r) ?? r;
+    let c = n;
+    while (parent.get(c) !== r) {
+      const next = parent.get(c) ?? r;
+      parent.set(c, r);
+      c = next;
+    }
+    return r;
+  };
+  for (const l of links) {
+    const a = find(l.source);
+    const b = find(l.target);
+    if (a !== b) parent.set(a, b);
+  }
+  const groups = new Map<SimNode, SimNode[]>();
+  for (const n of nodes) {
+    const r = find(n);
+    const g = groups.get(r) ?? [];
+    g.push(n);
+    groups.set(r, g);
+  }
+  if (groups.size < 2) return;
+
+  const PAD = 34;
+  const bbox = (g: SimNode[]) => {
+    const xs = g.map((n) => n.x ?? 0);
+    const ys = g.map((n) => n.y ?? 0);
+    return {
+      x0: Math.min(...xs) - PAD,
+      y0: Math.min(...ys) - PAD,
+      x1: Math.max(...xs) + PAD * 3,
+      y1: Math.max(...ys) + PAD,
+    };
+  };
+  // Empacotamento em prateleiras: o componente principal primeiro, depois as ilhas por tamanho,
+  // em linhas cuja largura dá ao conjunto a proporção do quadro
+  const GAP = 36;
+  const comps = [...groups.values()]
+    .sort((a, b) => b.length - a.length)
+    .map((g) => ({ g, b: bbox(g) }));
+  const area = comps.reduce((acc, c) => acc + (c.b.x1 - c.b.x0 + GAP) * (c.b.y1 - c.b.y0 + GAP), 0);
+  const first = comps[0];
+  if (!first) return;
+  const rowW = Math.max(first.b.x1 - first.b.x0, Math.sqrt(area * aspect));
+  const ox = first.b.x0;
+  const oy = first.b.y0;
+  let cx = ox;
+  let cy = oy;
+  let rowH = 0;
+  for (const { g, b } of comps) {
+    const w = b.x1 - b.x0;
+    const h = b.y1 - b.y0;
+    if (cx > ox && cx + w > ox + rowW) {
+      cx = ox;
+      cy += rowH + GAP;
+      rowH = 0;
+    }
+    const dx = cx - b.x0;
+    const dy = cy - b.y0;
+    for (const n of g) {
+      n.x = (n.x ?? 0) + dx;
+      n.y = (n.y ?? 0) + dy;
+    }
+    cx += w + GAP;
+    rowH = Math.max(rowH, h);
+  }
 }
 
 /* ---------- Quadrante ---------- */
@@ -446,11 +719,13 @@ function renderQuadrant(): View | null {
   const C = {
     person: COLORS.person,
     instrument: COLORS.instrument,
+    gap: COLORS.gap,
+    accent: COLORS.accent,
     mark: COLORS.mark,
     ink: COLORS.ink,
     ink2: COLORS.ink2,
     rule2: COLORS.rule2,
-    paper2: COLORS.paper2,
+    sheet: COLORS.sheet,
     coolSoft: COLORS.coolSoft,
   };
   const margin = { top: 24, right: 24, bottom: 52, left: 60 };
@@ -471,7 +746,7 @@ function renderQuadrant(): View | null {
   const clipId = "quad-clip";
   const clip = svg.append("clipPath").attr("id", clipId).append("rect");
   const zone = svg.append("rect").attr("fill", C.coolSoft).attr("clip-path", `url(#${clipId})`);
-  const zoneLabel = svg.append("text").attr("text-anchor", "end").attr("fill", C.instrument).attr("font-size", 12);
+  const zoneLabel = svg.append("text").attr("text-anchor", "end").attr("fill", C.gap).attr("font-size", 12);
   const guides = svg.append("g").attr("clip-path", `url(#${clipId})`);
   const xAxis = svg.append("g");
   const yAxis = svg.append("g");
@@ -490,7 +765,7 @@ function renderQuadrant(): View | null {
   const pointsG = svg.append("g").attr("clip-path", `url(#${clipId})`);
 
   const pointColor = (d: GapEdge) =>
-    isPriority(d) ? C.instrument : Number(d.real_weight) > 0.25 ? C.person : C.mark;
+    isPriority(d) ? C.gap : Number(d.real_weight) > 0.25 ? C.person : C.mark;
   const points = pointsG
     .selectAll<SVGCircleElement, GapEdge>("circle")
     .data([...edges].sort((a, b) => Number(isNipeEdge(a)) - Number(isNipeEdge(b))))
@@ -502,7 +777,7 @@ function renderQuadrant(): View | null {
   const paintPoints = () => {
     points
       .attr("r", (d) => (d === selected ? 7 : isNipeEdge(d) ? 5.5 : 4))
-      .attr("stroke", (d) => (d === selected ? C.person : isNipeEdge(d) ? C.ink : C.paper2))
+      .attr("stroke", (d) => (d === selected ? C.accent : isNipeEdge(d) ? C.ink : C.sheet))
       .attr("stroke-width", (d) => (d === selected ? 2.5 : isNipeEdge(d) ? 1.4 : 0.8));
     if (selected) points.filter((d) => d === selected).raise();
   };
@@ -710,15 +985,15 @@ function renderLegend(): void {
   if (mode === "potential") items.push(legendSwatch(COLORS.instrument, "Sinergia calculada"));
   else if (mode === "real") items.push(legendSwatch(COLORS.person, "Pesquisadores em comum"));
   else if (mode === "gap") {
-    items.push(legendSwatch(COLORS.instrument, "Lacuna prioritária", { dashed: true }));
+    items.push(legendSwatch(COLORS.gap, "Lacuna prioritária", { dashed: true }));
     items.push(legendSwatch(COLORS.rule2, "Outras lacunas"));
   } else {
-    items.push(legendSwatch(COLORS.instrument, "Lacuna prioritária"));
+    items.push(legendSwatch(COLORS.gap, "Lacuna prioritária"));
     items.push(legendSwatch(COLORS.person, "Real acima de 0,25"));
     items.push(legendSwatch(COLORS.mark, "Demais pares"));
     items.push(legendSwatch(COLORS.ink, "Contorno: par NIPE", { outline: true }));
   }
-  if (mode !== "quadrant") items.push(legendSwatch(COLORS.person, "Seleção atual", { outline: true }));
+  if (mode !== "quadrant") items.push(legendSwatch(COLORS.accent, "Seleção atual", { outline: true }));
   el.innerHTML = items.join("");
 }
 

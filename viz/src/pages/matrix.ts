@@ -74,7 +74,7 @@ const cellKey = (c: MatrixCell) => `${c.partner_id}|${c.center_id}`;
 function roleColor(role: string): string {
   const t = ROLE_RAMP[role] ?? ROLE_RAMP["a classificar"] ?? 0.28;
   // Os tokens são oklch: a mistura fica a cargo do CSS
-  return `color-mix(in oklab, ${COLORS.instrument} ${Math.round(t * 100)}%, ${COLORS.paper2})`;
+  return `color-mix(in oklab, ${COLORS.instrument} ${Math.round(t * 100)}%, ${COLORS.sheet})`;
 }
 
 function renderLegend(): void {
@@ -83,7 +83,7 @@ function renderLegend(): void {
   el.innerHTML = [
     ...Object.keys(ROLE_RAMP).map((role) => legendSwatch(roleColor(role), role, { bar: true })),
     legendSwatch(COLORS.ink2, "Tracejado: a confirmar", { dashed: true }),
-    legendSwatch(COLORS.person, "Seleção atual", { outline: true }),
+    legendSwatch(COLORS.accent, "Seleção atual", { outline: true }),
   ].join("");
 }
 
@@ -212,7 +212,15 @@ function draw(): void {
 
   const x = d3.scaleBand<string>().domain(centers.map((c) => c.center_id)).range([0, centers.length * cellW]).padding(0.1);
   const y = d3.scaleBand<string>().domain(rows.map((r) => r.partner_id)).range([4, 4 + rows.length * cellH]).padding(0.14);
-  const C = { ink: COLORS.ink, ink2: COLORS.ink2, muted: COLORS.muted, person: COLORS.person, paper2: COLORS.paper2, paper3: COLORS.paper3, hover: COLORS.markSoft };
+  const C = {
+    ink: COLORS.ink,
+    ink2: COLORS.ink2,
+    muted: COLORS.muted,
+    accent: COLORS.accent,
+    paper: COLORS.paper,
+    sheet: COLORS.sheet,
+    hover: COLORS.markSoft,
+  };
 
   chart.innerHTML = "";
   const grid = d3
@@ -247,7 +255,7 @@ function draw(): void {
     .attr("y", (d) => (y(d.partner_id) ?? 0) - (y.step() - y.bandwidth()) / 2)
     .attr("width", centers.length * cellW)
     .attr("height", y.step())
-    .attr("fill", (_, i) => (i % 2 === 0 ? C.paper3 : C.paper2));
+    .attr("fill", (_, i) => (i % 2 === 0 ? C.paper : C.sheet));
   const crossRow = body.append("rect").attr("fill", C.hover).attr("opacity", 0).attr("pointer-events", "none");
   const crossCol = body.append("rect").attr("fill", C.hover).attr("opacity", 0).attr("pointer-events", "none");
 
@@ -310,7 +318,7 @@ function draw(): void {
 
   const paint = () => {
     cellRects
-      .attr("stroke", (d) => (cellKey(d) === selectedKey ? C.person : restStroke(d)))
+      .attr("stroke", (d) => (cellKey(d) === selectedKey ? C.accent : restStroke(d)))
       .attr("stroke-width", (d) => (cellKey(d) === selectedKey ? 2.5 : 1))
       .attr("stroke-dasharray", (d) => (cellKey(d) === selectedKey || d.confidence === "confirmed" ? null : "2 2"));
     cellRects.filter((d) => cellKey(d) === selectedKey).raise();

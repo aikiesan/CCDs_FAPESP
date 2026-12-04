@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:36:29Z",
+  "generated_at": "2026-12-04T20:45:26Z",
   "has_unverified_records": true,
   "counts": {
     "centers": 200,
@@ -7,14 +7,14 @@
     "root_secretariats": 89,
     "public_problems": 29,
     "themes": 596,
-    "municipalities": 21,
+    "municipalities": 81,
     "people": 5177,
     "outputs": 0,
     "joint_projects": 0,
-    "potential_edges": 2383,
+    "potential_edges": 2495,
     "real_edges": 766,
-    "gap_edges": 2383,
-    "priority_gap_edges": 135
+    "gap_edges": 2495,
+    "priority_gap_edges": 145
   },
   "portfolio_totals": {
     "researchers": 5177,
@@ -63,20 +63,20 @@
   ],
   "top_secretariats": [
     {
-      "partner_id": "ses",
-      "acronym": "SES",
-      "name": "Secretaria de Estado da Saúde de São Paulo",
-      "type": "secretaria",
-      "level": "estadual",
-      "center_count": 24
-    },
-    {
       "partner_id": "saa",
       "acronym": "SAA",
       "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
       "type": "secretaria",
       "level": "estadual",
-      "center_count": 23
+      "center_count": 26
+    },
+    {
+      "partner_id": "ses",
+      "acronym": "SES",
+      "name": "Secretaria de Estado da Saúde de São Paulo",
+      "type": "secretaria",
+      "level": "estadual",
+      "center_count": 26
     },
     {
       "partner_id": "semil",
@@ -84,7 +84,7 @@
       "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
       "type": "secretaria",
       "level": "estadual",
-      "center_count": 21
+      "center_count": 22
     },
     {
       "partner_id": "mapa",
@@ -103,6 +103,14 @@
       "center_count": 12
     },
     {
+      "partner_id": "ipt",
+      "acronym": "IPT",
+      "name": "Instituto de Pesquisas Tecnológicas do Estado de São Paulo",
+      "type": "instituto de pesquisa",
+      "level": "estadual",
+      "center_count": 9
+    },
+    {
       "partner_id": "mcti",
       "acronym": "MCTI",
       "name": "Ministério da Ciência, Tecnologia e Inovação",
@@ -111,12 +119,12 @@
       "center_count": 9
     },
     {
-      "partner_id": "ipt",
-      "acronym": "IPT",
-      "name": "Instituto de Pesquisas Tecnológicas do Estado de São Paulo",
-      "type": "instituto de pesquisa",
+      "partner_id": "seduc",
+      "acronym": "SEDUC",
+      "name": "Secretaria da Educação do Estado de São Paulo",
+      "type": "secretaria",
       "level": "estadual",
-      "center_count": 8
+      "center_count": 7
     },
     {
       "partner_id": "pm_campinas",
@@ -132,14 +140,6 @@
       "name": "Prefeitura do Município de São Paulo",
       "type": "prefeitura",
       "level": "municipal",
-      "center_count": 6
-    },
-    {
-      "partner_id": "seduc",
-      "acronym": "SEDUC",
-      "name": "Secretaria da Educação do Estado de São Paulo",
-      "type": "secretaria",
-      "level": "estadual",
       "center_count": 6
     },
     {

@@ -3,12 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Atlas CCDs_FAPESP: Mapa</title>
-    <meta name="description" content="Municípios de São Paulo com sedes e atuação territorial dos centros FAPESP (CCD, CEPID e CPA)." />
+    <title>Mapa territorial | Atlas CCDs FAPESP</title>
+    <meta
+      name="description"
+      content="Municípios de São Paulo com sedes e atuação territorial declarada dos centros FAPESP (CCD, CEPID e CPA)."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
@@ -17,20 +20,29 @@
     <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
   </head>
   <body class="wb-page">
-    <a class="skip-link" href="#wb-canvas">Ir para a visualização</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html" data-carry-state>
-          <span class="brand-title">CCDs_FAPESP</span>
-          <span class="brand-sub">Atlas de centros e recortes setoriais</span>
+    <a class="skip-link" href="#wb-canvas">Ir para o mapa</a>
+
+    <header class="site-nav">
+      <div class="site-nav-inner">
+        <a class="logo" href="index.html" data-carry-state aria-label="Atlas CCDs FAPESP, página inicial">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path class="logo-wire" d="M8 21 L16 9 L24 19 M8 21 H24" />
+            <circle class="logo-node-accent" cx="16" cy="9" r="3.4" />
+            <circle class="logo-node-ink" cx="8" cy="21" r="2.7" />
+            <circle class="logo-node-ink" cx="24" cy="19" r="2.7" />
+            <path class="logo-base" d="M3 27 H29" />
+          </svg>
+          <span class="logo-word">Atlas CCDs</span>
         </a>
-        <nav class="site-nav" aria-label="Navegação principal">
-          <a href="index.html" data-carry-state>Visão geral</a>
-          <a href="matrix.html" data-carry-state>Matriz</a>
-          <a href="network.html" data-carry-state>Redes</a>
-          <a href="timeline.html" data-carry-state>Linha do tempo</a>
-          <a href="map.html" data-carry-state aria-current="page">Mapa</a>
-          <a href="themes.html" data-carry-state>Temas</a>
+        <nav aria-label="Navegação principal">
+          <ul>
+            <li><a class="ul-grow" href="index.html" data-carry-state>Caderno</a></li>
+            <li><a class="ul-grow" href="matrix.html" data-carry-state>Matriz</a></li>
+            <li><a class="ul-grow" href="network.html" data-carry-state>Redes</a></li>
+            <li><a class="ul-grow" href="timeline.html" data-carry-state>Linha do tempo</a></li>
+            <li><a class="ul-grow" href="map.html" data-carry-state aria-current="page">Mapa</a></li>
+            <li><a class="ul-grow" href="themes.html" data-carry-state>Temas</a></li>
+          </ul>
         </nav>
         <form class="global-search" role="search">
           <label class="visually-hidden" for="global-search">Buscar centro e abrir o dossiê</label>
@@ -41,53 +53,46 @@
       </div>
     </header>
 
-    <div class="wb-shell">
+    <div class="wb-shell" data-wb-mode="viewport">
       <div class="wb-command">
         <div class="wb-heading">
           <h1 class="wb-title" id="wb-title">Mapa territorial</h1>
           <div class="wb-info-wrap">
             <button type="button" class="wb-icon-btn" data-wb-toggle="info" aria-controls="wb-info" aria-expanded="false" aria-label="Sobre esta vista: método e fontes">?</button>
             <div class="wb-info" id="wb-info" hidden>
-              <h2>Onde os centros FAPESP estão sediados e onde atuam</h2>
-              <p>Cada círculo é um município com centros; a área é proporcional ao número de centros. Veja todas as presenças, só as sedes ou só a atuação territorial declarada (campo, piloto, parceria ou dados).</p>
-              <p class="detail-meta">Passe o cursor sobre um município para o resumo; clique para abrir a lista de centros e o ranking de municípios.</p>
+              <h2>Onde os centros estão sediados e onde atuam</h2>
+              <p>Cada círculo é um município com presença registrada (sede institucional ou atuação em campo, piloto, parceria ou dados).</p>
+              <p class="detail-meta">Passe o cursor para ver o resumo; clique em qualquer município para abrir os centros e o ranking territorial.</p>
               <p id="seed-banner" class="notice-banner" hidden></p>
-              <p class="wb-source">Coordenadas WGS84 na web, SIRGAS 2000 (EPSG:4674) em data/nexus.gpkg</p>
+              <p class="wb-source">WGS84 na web; SIRGAS 2000 (EPSG:4674) em <code>data/nexus.gpkg</code>.</p>
             </div>
           </div>
         </div>
+
         <div class="segmented wb-modes" role="group" aria-label="Camada territorial">
           <button type="button" data-layer="all" aria-pressed="true">Todas</button>
           <button type="button" data-layer="sede" aria-pressed="false">Sedes</button>
           <button type="button" data-layer="atuacao" aria-pressed="false">Atuação</button>
         </div>
+
+        <div class="wb-cmd-controls" role="region" aria-label="Filtros do mapa">
+          <label class="visually-hidden" for="map-program">Programa</label>
+          <select id="map-program" title="Programa">
+            <option value="">Todos os programas</option>
+            <option value="CCD">Somente CCD</option>
+            <option value="CEPID">Somente CEPID</option>
+            <option value="CPA">Somente CPA e CPE</option>
+          </select>
+          <button type="button" class="btn-secondary" id="map-reset">Limpar</button>
+        </div>
+
         <div class="wb-command-end">
-          <button type="button" class="wb-chip" data-wb-toggle="filters" aria-controls="wb-filters" aria-expanded="false">Filtros <span class="wb-filter-badge" hidden>0</span></button>
           <button type="button" class="wb-chip" data-wb-toggle="legend" aria-controls="wb-legend" aria-expanded="true">Legenda</button>
           <span class="wb-counter" aria-live="polite"></span>
         </div>
       </div>
 
       <div class="wb-stage" id="wb-stage">
-        <aside class="wb-drawer wb-filters" id="wb-filters" aria-label="Filtros">
-          <div class="wb-drawer-head">
-            <h2>Filtros</h2>
-            <button type="button" class="wb-close" data-wb-close="filters" aria-label="Fechar filtros">Fechar</button>
-          </div>
-          <div class="wb-drawer-body">
-            <div class="control-group">
-              <label for="map-program">Programa</label>
-              <select id="map-program">
-                <option value="">Todos</option>
-                <option value="CCD">CCD</option>
-                <option value="CEPID">CEPID</option>
-                <option value="CPA">CPA e CPE</option>
-              </select>
-            </div>
-            <button type="button" class="btn-secondary" id="map-reset">Limpar filtros</button>
-          </div>
-        </aside>
-
         <section class="wb-canvas" id="wb-canvas" aria-label="Mapa dos municípios com centros">
           <div class="wb-legend" id="wb-legend">
             <div class="legend-row" id="map-legend"></div>
@@ -95,7 +100,7 @@
           <div class="wb-figure" id="map-canvas" aria-label="Mapa dos municípios com centros"></div>
         </section>
 
-        <aside class="wb-drawer wb-inspector" id="wb-inspector" aria-label="Inspetor da seleção">
+        <aside class="wb-inspector" id="wb-inspector" aria-label="Inspetor da seleção">
           <div class="wb-drawer-head">
             <h2>Município selecionado</h2>
             <button type="button" class="wb-close" data-wb-close="inspector" aria-label="Fechar inspetor (Esc)">Fechar</button>

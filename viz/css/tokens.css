@@ -1,23 +1,121 @@
+/* Sistema visual Almanac (espelhado de Data_Biogas/design.md): papel claro (#f5f2eb), folha impressa (#fcfaf7), tinta (#141413), magenta editorial e gramática fixa de dados (Princípio 6). */
 :root {
   color-scheme: light;
-  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
-  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
-  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
-  --color-error: oklch(52% 0.15 28); --color-success: oklch(50% 0.1 155);
-  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
-  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  /* Névoa da serra: papel de neblina, tinta verde-ardósia, ipê para pessoas, lago para medidas */
-  --color-paper: oklch(96.6% 0.009 180); --color-paper-2: oklch(98.9% 0.004 180); --color-paper-3: oklch(94% 0.012 182);
-  --color-ink: oklch(29% 0.03 205); --color-ink-2: oklch(41% 0.028 205); --color-muted: oklch(52% 0.022 205);
-  --color-rule: oklch(89.5% 0.013 185); --color-rule-2: oklch(80% 0.017 190);
-  --color-accent: oklch(64% 0.125 75); --color-accent-ink: oklch(24% 0.045 70); --color-accent-soft: oklch(93.5% 0.04 86); --color-accent-text: oklch(47% 0.095 66); --color-focus: oklch(50% 0.08 222);
-  --color-cool: oklch(51% 0.075 222); --color-cool-soft: oklch(93.5% 0.022 222);
-  --color-ok: oklch(46% 0.09 155); --color-ok-soft: oklch(93.5% 0.035 155); --color-bad: oklch(50% 0.14 28); --color-bad-soft: oklch(94% 0.03 28);
-  --font-display: "Newsreader", ui-serif, Georgia, serif; --font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-outlier: var(--font-body);
-  --radius-card: 14px; --radius-pill: 8px; --rule-hair: 1px;
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.1rem, 3.6vw + 0.5rem, 3.25rem);
+  --text-display: clamp(2.5rem, 4.4vw + 0.8rem, 4.5rem);
+  --text-section: clamp(1.75rem, 2.2vw + 0.9rem, 2.75rem);
+  --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem);
+  --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-fade: cubic-bezier(0.33, 1, 0.68, 1);
+  --dur-micro: 120ms;
+  --dur-fade: 150ms;
+  --dur-short: 220ms;
+  --dur-underline: 300ms;
+  --dur-long: 420ms;
+
+  --container: 1440px;
+  --gutter: 48px;
+  --gap-columns: 32px;
+  --section-gap-s: 72px;
+  --section-gap: 96px;
+  --section-gap-l: 128px;
+  --nav-h: 64px;
+  --control-h: 40px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* Papel, folha impressa, tinta e fios */
+  --color-paper: oklch(96.2% 0.010 87);
+  --color-paper-2: oklch(93.2% 0.013 87);
+  --color-paper-3: oklch(89.6% 0.016 87);
+  --color-paper-hover: oklch(91.5% 0.015 87);
+  --color-sheet: oklch(98.6% 0.005 85);
+
+  --color-ink: oklch(19.1% 0.002 107);
+  --color-ink-2: oklch(35.3% 0.007 85);
+  --color-muted: oklch(50% 0.012 82);
+  --color-rule: oklch(83.7% 0.019 86);
+  --color-rule-2: oklch(30% 0.006 90);
+  --color-overlay: oklch(19.1% 0.002 107 / 0.32);
+
+  /* Acento Almanac único (< 5% da tela): magenta para ação, seleção e sublinhados */
+  --color-accent: oklch(45% 0.180 350);
+  --color-accent-2: oklch(37% 0.160 350);
+  --color-accent-ink: oklch(97% 0.006 245);
+  --color-accent-soft: oklch(93.5% 0.035 350);
+  --color-accent-hover: oklch(39% 0.165 350);
+  --color-accent-press: oklch(34% 0.150 350);
+  --color-focus: oklch(46% 0.190 350);
+
+  /* Estado editorial */
+  --color-error: oklch(52% 0.19 27);
+  --color-success: oklch(50% 0.12 150);
+  --color-ok: oklch(46% 0.11 150);
+  --color-ok-soft: oklch(93.5% 0.03 150);
+  --color-bad: oklch(52% 0.19 27);
+  --color-bad-soft: oklch(94% 0.035 27);
+
+  /* Gramática fixa de dados (Princípio 6: só em gráficos, marcas e barras KPI) */
+  --data-real: oklch(77% 0.158 84);
+  --data-real-ink: oklch(48% 0.115 78);
+  --data-potential: oklch(48.8% 0.217 264);
+  --data-potential-fill: oklch(54.6% 0.215 263);
+  --data-gap: oklch(53.5% 0.203 28);
+  --data-neutral: oklch(56.3% 0.011 88);
+
+  /* Aliases semânticos lidos por viz/src/common.ts */
+  --color-person: var(--data-real);
+  --color-accent-text: var(--data-real-ink);
+  --color-instrument: var(--data-potential);
+  --color-cool: var(--data-potential);
+  --color-cool-soft: oklch(93.5% 0.025 264);
+  --color-series-1: oklch(44% 0.19 264);
+  --color-series-2: oklch(58% 0.15 264);
+  --color-series-3: oklch(72% 0.14 82);
+  --color-series-other: oklch(68% 0.015 88);
+  --color-mark: oklch(56.3% 0.011 88);
+  --color-mark-soft: oklch(89.6% 0.016 87);
+
+  /* Tipografia Almanac */
+  --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Newsreader", ui-serif, Georgia, serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Superfícies: cantos retos, fios em vez de sombras */
+  --radius-card: 0;
+  --radius-pill: 2px;
+  --rule-hair: 1px;
+  --rule-bar: 2px;
   --shadow-card: none;
-  --tracking-display: -0.012em; --display-weight: 450;
+  --tracking-display: -0.02em;
+  --display-weight: 600;
 }

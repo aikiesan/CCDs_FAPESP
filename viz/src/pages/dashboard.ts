@@ -49,28 +49,78 @@ function renderKPIs(summary: Summary): void {
   if (c?.priority_gap_edges == null || c.potential_edges == null) {
     reading.innerHTML = stateHTML("empty", "Leitura de lacunas indisponível nesta exportação.");
   } else {
+    const potential = Math.max(1, c.potential_edges);
+    const real = Math.max(0, c.real_edges ?? 0);
+    const priorityGap = Math.max(0, c.priority_gap_edges);
+    const realPct = ((real / potential) * 100).toFixed(1).replace(".", ",");
+    const gapPct = ((priorityGap / potential) * 100).toFixed(1).replace(".", ",");
+    const realFlex = Math.max(2, Math.min(45, (real / potential) * 100));
+    const gapFlex = Math.max(2, Math.min(45, (priorityGap / potential) * 100));
+    const restFlex = Math.max(10, 100 - realFlex - gapFlex);
+    const realLabel = realFlex >= 10 ? `<span class="num">${realPct}%</span>` : "";
+    const gapLabel = gapFlex >= 10 ? `<span class="num">${gapPct}%</span>` : "";
     reading.innerHTML = `
-      <div class="reading">${formatInt(c.priority_gap_edges)}</div>
-      <div class="reading-caption">
-        <p><span class="measured">Lacunas prioritárias</span>: pares de centros com forte
-        sobreposição de temas ou de órgãos parceiros, mas sem nenhum pesquisador em comum.</p>
-        <p class="detail-meta">De <span class="mono">${formatInt(c.potential_edges)}</span> pares
-        potenciais calculados. Para comparação, <span class="mono">${formatInt(c.real_edges)}</span> pares já
-        compartilham pesquisadores.</p>
-        <p><a class="btn-link" href="network.html">Explorar as lacunas na rede</a></p>
-      </div>`;
+      <div class="sheet-head">
+        <h2 id="meter-title" class="sheet-title">Colaboração real contra potencial de sinergia</h2>
+        <span class="tag">rede calculada</span>
+      </div>
+      <p class="meter-period">Pares de centros com pesquisadores em comum na BV FAPESP comparados às lacunas prioritárias</p>
+      <div class="meter-bar" role="img" aria-label="${formatInt(real)} pares reais e ${formatInt(priorityGap)} lacunas prioritárias de ${formatInt(c.potential_edges)} pares potenciais">
+        <span class="meter-real" style="flex: ${realFlex.toFixed(1)} 0 0">${realLabel}</span>
+        <span class="meter-gap" style="flex: ${gapFlex.toFixed(1)} 0 0">${gapLabel}</span>
+        <span class="meter-rest" style="flex: ${restFlex.toFixed(1)} 0 0"><span class="num">demais</span></span>
+      </div>
+      <div class="meter-legend">
+        <span><span class="swatch swatch--real" aria-hidden="true"></span>Conexões reais (${formatInt(real)})</span>
+        <span><span class="swatch swatch--gap" aria-hidden="true"></span>Lacunas prioritárias (${formatInt(priorityGap)})</span>
+        <span><span class="swatch swatch--potential" aria-hidden="true"></span>Demais pares potenciais (${formatInt(Math.max(0, potential - priorityGap))})</span>
+      </div>
+      <dl class="meter-figures">
+        <div>
+          <dt>Pares potenciais</dt>
+          <dd class="num">${formatInt(c.potential_edges)}</dd>
+        </div>
+        <div>
+          <dt>Conexões reais</dt>
+          <dd class="num">${formatInt(real)}</dd>
+        </div>
+        <div>
+          <dt>Lacunas prioritárias</dt>
+          <dd class="num">${formatInt(priorityGap)}</dd>
+        </div>
+      </dl>
+      <figcaption>Fonte: <code>nexus networks</code> sobre portal CCD, levantamentos documentais e BV FAPESP.</figcaption>`;
   }
   const items = [
-    { label: "Centros mapeados", value: formatInt(c?.centers), note: `${formatInt(summary.by_confidence?.["confirmed"] ?? 0)} confirmados` },
-    { label: "Pesquisadores públicos", value: formatInt(p?.researchers ?? c?.people), note: "Responsáveis, principais e associados" },
-    { label: "Bolsas vinculadas", value: formatInt(p?.fellowships_total ?? 0), note: `${formatInt(p?.fellowships_active ?? 0)} em andamento` },
-    { label: "Conexões reais", value: formatInt(c?.real_edges), note: "Pares com pesquisadores em comum" },
-    { label: "Municípios no mapa", value: formatInt(c?.municipalities), note: `${formatInt(c?.root_secretariats ?? 0)} órgãos e secretarias raiz` },
+    {
+      cls: "kpi-infra",
+      label: "Centros mapeados",
+      value: formatInt(c?.centers),
+      note: `${formatInt(summary.by_confidence?.["confirmed"] ?? 0)} com ficha confirmada`,
+    },
+    {
+      cls: "kpi-biomass",
+      label: "Pesquisadores públicos",
+      value: formatInt(p?.researchers ?? c?.people),
+      note: "Responsáveis, principais e associados na BV",
+    },
+    {
+      cls: "",
+      label: "Bolsas vinculadas",
+      value: formatInt(p?.fellowships_total ?? 0),
+      note: `${formatInt(p?.fellowships_active ?? 0)} em andamento`,
+    },
+    {
+      cls: "kpi-gap",
+      label: "Municípios no mapa",
+      value: formatInt(c?.municipalities),
+      note: `${formatInt(c?.root_secretariats ?? 0)} órgãos e secretarias raiz`,
+    },
   ];
   byId("kpi-secondary").innerHTML = items
     .map(
       (it) => `
-      <div class="kpi-item">
+      <div class="kpi-card ${it.cls}">
         <div class="kpi-label">${escapeHTML(it.label)}</div>
         <div class="kpi-value">${it.value}</div>
         <div class="kpi-note">${escapeHTML(it.note)}</div>
@@ -204,7 +254,7 @@ function syncProgramSelection(): void {
   const selected = programSelect.value;
   d3.select("#chart-programs")
     .selectAll<SVGRectElement, ProgCount>(".prog-bar")
-    .attr("stroke", (d) => (d.key === selected ? COLORS.person : "none"))
+    .attr("stroke", (d) => (d.key === selected ? COLORS.accent : "none"))
     .attr("stroke-width", 2);
 }
 
@@ -212,7 +262,7 @@ function syncSecretariatSelection(hovered: string | null = null): void {
   const selected = secSelect.value;
   d3.select("#chart-secretariats")
     .selectAll<SVGRectElement, TopSecretariat>(".sec-bar")
-    .attr("fill", (d) => (d.partner_id === selected || d.partner_id === hovered ? COLORS.person : COLORS.mark));
+    .attr("fill", (d) => (d.partner_id === selected || d.partner_id === hovered ? COLORS.accent : COLORS.instrument));
 }
 
 function drawTopSecretariats(summary: Summary): void {

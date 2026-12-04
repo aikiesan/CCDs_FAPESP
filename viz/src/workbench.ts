@@ -188,6 +188,7 @@ export function initWorkbench(): Workbench {
   if (instance) return instance;
 
   const shell = req<HTMLElement>(".wb-shell");
+  const mode = shell.dataset["wbMode"] === "flow" ? "flow" : "viewport";
   const stage = req<HTMLElement>(".wb-stage");
   const canvas = req<HTMLElement>(".wb-canvas");
   const inspector = req<HTMLElement>(".wb-inspector");
@@ -201,9 +202,9 @@ export function initWorkbench(): Workbench {
   const closeListeners: (() => void)[] = [];
   let fitHandler: (() => void) | null = null;
 
-  /* Trava da página */
+  const isFlow = mode === "flow";
   const applyLock = () => {
-    const locked = lockMedia.matches;
+    const locked = !isFlow && lockMedia.matches;
     document.documentElement.classList.toggle("wb-lock", locked);
     document.body.classList.toggle("wb-lock", locked);
     if (locked) window.scrollTo(0, 0);
@@ -212,14 +213,14 @@ export function initWorkbench(): Workbench {
   lockMedia.addEventListener("change", applyLock);
   applyLock();
 
-  /* Gavetas e painéis alternáveis */
+  /* Painéis alternáveis (legenda, método; filtros são inline na barra) */
   const toggles = new Map<string, HTMLButtonElement[]>();
   document.querySelectorAll<HTMLButtonElement>("[data-wb-toggle]").forEach((btn) => {
     const name = btn.dataset["wbToggle"] ?? "";
     toggles.set(name, [...(toggles.get(name) ?? []), btn]);
   });
 
-  const setPanel = (name: "filters" | "legend" | "info", open: boolean, persist = true) => {
+  const setPanel = (name: "legend" | "info", open: boolean, persist = true) => {
     if (name === "info") {
       if (info) info.hidden = !open;
     } else {
@@ -228,23 +229,18 @@ export function initWorkbench(): Workbench {
     }
     toggles.get(name)?.forEach((b) => b.setAttribute("aria-expanded", String(open)));
   };
-  const isOpen = (name: "filters" | "legend" | "info") =>
+  const isOpen = (name: "legend" | "info") =>
     name === "info" ? Boolean(info && !info.hidden) : stage.dataset[name] === "open";
 
-  setPanel("filters", readPref("filters") === "open", false);
-  // Legenda aberta por padrão na bancada; no celular ela cobriria o gráfico
   const legendPref = readPref("legend");
   setPanel("legend", legend ? (legendPref ? legendPref === "open" : lockMedia.matches) : false, false);
   setPanel("info", false);
 
-  for (const name of ["filters", "legend", "info"] as const) {
+  for (const name of ["legend", "info"] as const) {
     toggles.get(name)?.forEach((btn) =>
       btn.addEventListener("click", (e) => {
         e.stopPropagation();
         setPanel(name, !isOpen(name));
-        if (name === "filters" && isOpen("filters")) {
-          stage.querySelector<HTMLElement>(".wb-filters select, .wb-filters input, .wb-filters button")?.focus();
-        }
       })
     );
   }
@@ -252,14 +248,14 @@ export function initWorkbench(): Workbench {
     btn.addEventListener("click", () => {
       const name = btn.dataset["wbClose"];
       if (name === "inspector") closeInspector();
-      else if (name === "filters" || name === "legend" || name === "info") setPanel(name, false);
+      else if (name === "legend" || name === "info") setPanel(name, false);
     })
   );
   document.addEventListener("click", (e) => {
     if (info && !info.hidden && !info.contains(e.target as Node)) setPanel("info", false);
   });
 
-  /* Inspetor */
+  /* Inspetor sob demanda em gaveta deslizante (todas as vistas) */
   const openInspector = (html: string): HTMLElement => {
     inspectorBody.innerHTML = html;
     inspectorBody.scrollTop = 0;
@@ -310,8 +306,16 @@ export function initWorkbench(): Workbench {
     document.querySelectorAll(".atlas-tooltip").forEach((t) => overlayHost().append(t));
   });
 
-  /* HUD flutuante do palco */
+  /* HUD flutuante do palco (apenas em vistas de pan/zoom 2D) */
   const hud = (opts: HudOptions): Hud => {
+    if (opts.fit) fitHandler = opts.fit.onFit;
+    if (isFlow) {
+      return {
+        setZoomPct() {},
+        setZoomEnabled() {},
+        setFitEnabled() {},
+      };
+    }
     const el = document.createElement("div");
     el.className = "wb-hud";
     el.setAttribute("role", "toolbar");
@@ -398,8 +402,8 @@ export function initWorkbench(): Workbench {
     shell,
     stage,
     canvas,
-    isLocked: () => lockMedia.matches,
-    wheelZoomAllowed: () => lockMedia.matches || document.fullscreenElement === shell,
+    isLocked: () => !isFlow && lockMedia.matches,
+    wheelZoomAllowed: () => (!isFlow && lockMedia.matches) || document.fullscreenElement === shell,
     onLockChange: (cb) => lockListeners.push(cb),
     openInspector,
     closeInspector,

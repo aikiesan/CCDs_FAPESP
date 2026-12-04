@@ -32,14 +32,16 @@ export interface ZoomOptions {
   /** Escala máxima ao enquadrar (evita ampliar demais grafos pequenos). */
   maxFitScale?: number;
   padding?: number;
+  /** Chamado a cada mudança de enquadramento, com a razão sobre o enquadramento e a transformação. */
+  onZoom?: (zoomRatio: number, transform: d3.ZoomTransform) => void;
 }
 
 const HINT = "Use Ctrl + scroll ou os botões + / − para zoom";
 
 export function createZoomController(opts: ZoomOptions): ZoomController {
-  const { wb, hud, svg, layer } = opts;
-  const pad = opts.padding ?? 28;
-  const maxFit = opts.maxFitScale ?? 2.4;
+  const { wb, hud, svg, layer, onZoom } = opts;
+  const pad = opts.padding ?? 72;
+  const maxFit = opts.maxFitScale ?? 1.15;
   let size = { ...opts.size };
   let fitScale = 1;
   let autoFit = true;
@@ -74,7 +76,9 @@ export function createZoomController(opts: ZoomOptions): ZoomController {
     .filter(filter)
     .on("zoom", (event: d3.D3ZoomEvent<SVGSVGElement, unknown>) => {
       layer.attr("transform", event.transform.toString());
-      hud.setZoomPct((event.transform.k / fitScale) * 100);
+      const ratio = event.transform.k / fitScale;
+      hud.setZoomPct(ratio * 100);
+      onZoom?.(ratio, event.transform);
       // Gestos do usuário (não as transições programadas) desligam o enquadramento automático
       if (event.sourceEvent) autoFit = false;
     });
@@ -99,11 +103,11 @@ export function createZoomController(opts: ZoomOptions): ZoomController {
     fit(animate = false) {
       const box = layer.node()?.getBBox();
       if (!node || !box || (!box.width && !box.height)) return;
-      const k = Math.min(
-        maxFit,
+      const rawScale = Math.min(
         (size.width - pad * 2) / Math.max(box.width, 1),
         (size.height - pad * 2) / Math.max(box.height, 1)
       );
+      const k = Math.min(maxFit, rawScale * 0.9);
       fitScale = k;
       autoFit = true;
       const t = d3.zoomIdentity

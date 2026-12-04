@@ -91,7 +91,7 @@ function renderLegend(): void {
   if (!el) return;
   el.innerHTML = [
     legendSwatch(COLORS.instrument, "Centros por município, pela área"),
-    legendSwatch(COLORS.person, "Município selecionado"),
+    legendSwatch(COLORS.accent, "Município selecionado"),
   ].join("");
   el.querySelectorAll(".legend-swatch").forEach((s) => s.classList.add("dot"));
 }
@@ -267,7 +267,7 @@ function initMap(): void {
       if (l.type === "symbol") m.setPaintProperty(l.id, "text-opacity", 0.45);
     }
     const cool = toRGB(COLORS.instrument);
-    const amber = toRGB(COLORS.person);
+    const sel = toRGB(COLORS.accent);
     m.addSource("municipalities", {
       type: "geojson",
       data: { type: "FeatureCollection", features: filtered } as GeoJSON.FeatureCollection,
@@ -291,10 +291,10 @@ function initMap(): void {
       filter: ["==", ["get", "ibge_code"], selectedCode],
       paint: {
         "circle-radius": RADIUS as unknown as number,
-        "circle-color": amber,
+        "circle-color": sel,
         "circle-opacity": 0.85,
         "circle-stroke-width": 2,
-        "circle-stroke-color": amber,
+        "circle-stroke-color": sel,
       },
     });
     m.addLayer({
@@ -310,7 +310,7 @@ function initMap(): void {
       },
       paint: {
         "text-color": toRGB(COLORS.ink2),
-        "text-halo-color": toRGB(COLORS.paper3),
+        "text-halo-color": toRGB(COLORS.sheet),
         "text-halo-width": 1.4,
       },
     });

@@ -75,7 +75,7 @@ function renderLegends(): void {
     gantt.innerHTML = [
       legendSwatch(COLORS.markSoft, "Concluído, esmaecido", { bar: true }),
       legendSwatch(COLORS.ink, "Caso NIPE", { outline: true }),
-      legendSwatch(COLORS.person, "Selecionado", { bar: true }),
+      legendSwatch(COLORS.accent, "Selecionado", { bar: true }),
     ].join("");
   }
 }
@@ -317,9 +317,9 @@ function drawGantt(): void {
   }
 
   const isNipe = (d: Item) => NIPE_CENTER_IDS.has(d.center_id);
-  const barFill = (d: Item) => (d.center_id === selectedId ? COLORS.person : getProgramStyle(d.program).color);
+  const barFill = (d: Item) => (d.center_id === selectedId ? COLORS.accent : getProgramStyle(d.program).color);
   const barOpacity = (d: Item) => (d.center_id === selectedId ? 1 : d.status === "ended" ? 0.4 : 1);
-  const labelFill = (d: Item) => (d.center_id === selectedId ? COLORS.personText : isNipe(d) ? COLORS.ink : COLORS.ink2);
+  const labelFill = (d: Item) => (d.center_id === selectedId ? COLORS.accent : isNipe(d) ? COLORS.ink : COLORS.ink2);
 
   const select = (d: Item) => {
     selectedId = d.center_id;

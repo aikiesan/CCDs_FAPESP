@@ -51,7 +51,7 @@ function renderLegend(): void {
   el.innerHTML = [
     legendSwatch(COLORS.instrument, "Centros", { bar: true }),
     legendSwatch(COLORS.ink, "Secretarias distintas", { tick: true }),
-    legendSwatch(COLORS.person, "Selecionado", { bar: true }),
+    legendSwatch(COLORS.accent, "Selecionado", { bar: true }),
   ].join("");
 }
 
@@ -217,8 +217,8 @@ function draw(): void {
     .text((d) => `${d.center_count} / ${d.secretariat_count}`);
 
   paintSelection = () => {
-    bars.attr("fill", (d) => (isSel(d) ? COLORS.person : COLORS.instrument));
-    labels.attr("fill", (d) => (isSel(d) ? COLORS.personText : COLORS.ink2));
+    bars.attr("fill", (d) => (isSel(d) ? COLORS.accent : COLORS.instrument));
+    labels.attr("fill", (d) => (isSel(d) ? COLORS.accent : COLORS.ink2));
   };
   paintSelection();
 
