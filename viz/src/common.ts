@@ -83,6 +83,33 @@ export const STATUS_LABELS: Record<string, string> = {
   unknown: "Não informado",
 };
 
+/** Tipos de entrega de políticas públicas (outputs.type) em pt-BR. */
+export const OUTPUT_TYPE_LABELS: Record<string, string> = {
+  sistema_implantado: "Sistema implantado",
+  plataforma_dados: "Plataforma de dados",
+  nota_tecnica: "Nota técnica",
+  protocolo_norma: "Protocolo/norma",
+  capacitacao_gestores: "Capacitação",
+  plano_politica: "Plano/política",
+};
+
+/** Códigos ODS válidos (1–17) de um campo `sdg` como "3;11;13". */
+export function sdgCodes(sdg: string | undefined): number[] {
+  const codes = (sdg ?? "")
+    .split(/[;,\s]+/)
+    .map((part) => Number(part))
+    .filter((n) => Number.isInteger(n) && n >= 1 && n <= 17);
+  return [...new Set(codes)].sort((a, b) => a - b);
+}
+
+/** Selos discretos "ODS n" para um campo `sdg`; vazio quando não há códigos. */
+export function renderSdgBadges(sdg: string | undefined): string {
+  const codes = sdgCodes(sdg);
+  if (!codes.length) return "";
+  const badges = codes.map((n) => `<span class="sdg-badge">ODS ${n}</span>`).join("");
+  return `<span class="sdg-badges" aria-label="Objetivos de Desenvolvimento Sustentável">${badges}</span>`;
+}
+
 export const NIPE_CENTER_IDS: ReadonlySet<string> = new Set(["cp2b", "cep", "cepil", "cpplei", "cpten"]);
 
 /** Filtro de programa: "CPA" cobre CPA e CPE, como no portal. */

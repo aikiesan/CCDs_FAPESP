@@ -129,6 +129,16 @@ export interface GapNeighbor {
   shared_partners: string;
 }
 
+export interface CenterOutput {
+  output_id: string;
+  title: string;
+  /** sistema_implantado, plataforma_dados, nota_tecnica, protocolo_norma, capacitacao_gestores, plano_politica */
+  type: string;
+  /** Ano de entrega (ano inicial quando a fonte traz um intervalo). */
+  year: number | null;
+  confidence: Confidence;
+}
+
 export interface Center {
   center_id: string;
   acronym: string;
@@ -153,6 +163,7 @@ export interface Center {
   partners: CenterPartner[];
   root_secretariats: PartnerRef[];
   problems: Problem[];
+  outputs?: CenterOutput[];
   themes: ThemeRef[];
   territories: Territory[];
   portfolio: Portfolio;

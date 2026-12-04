@@ -37,6 +37,21 @@ def test_export_all_writes_seven_enriched_json_files(tmp_path: Path) -> None:
     assert cp2b["portfolio"]["total_researchers"] > 0
     assert len(cp2b["top_real_neighbors"]) > 0
 
+    assert summary["counts"]["outputs"] == 16
+    assert summary["counts"]["public_problems"] == 70
+    assert cp2b["outputs"] == []
+    pescado = next(c for c in centers if c["center_id"] == "pescado_para_saude")
+    assert [o["title"][:6] for o in pescado["outputs"]] == ["Cartil", "Manual", "Turma "]
+    assert set(pescado["outputs"][0]) == {"output_id", "title", "type", "year", "confidence"}
+    crescimento = next(c for c in centers if c["center_id"] == "ccd_crescimento_urbano")
+    assert crescimento["outputs"][0]["year"] == 2024
+    years = [o["year"] for c in centers for o in c["outputs"]]
+    assert len(years) == 16 and all(isinstance(y, int) for y in years)
+    for c in centers:
+        assert [o["year"] for o in c["outputs"]] == sorted(
+            (o["year"] for o in c["outputs"]), reverse=True
+        )
+
     matrix = json.loads(written["matrix"].read_text(encoding="utf-8"))
     assert "secretariat_groups" in matrix
     assert len(matrix["secretariat_groups"]["root_partners"]) > 0

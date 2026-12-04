@@ -780,6 +780,66 @@ button {
   gap: var(--space-2xs);
 }
 
+/* Códigos ODS: selos discretos em mono, a cor fica com o conteúdo */
+.sdg-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-left: var(--space-xs);
+  vertical-align: 1px;
+}
+
+.sdg-badge {
+  display: inline-block;
+  padding: 0 4px;
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  color: var(--color-muted);
+  font-family: var(--font-outlier);
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.problem-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--space-xs);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
+/* Entregas de políticas públicas no dossiê */
+.output-list {
+  list-style: none;
+  padding-left: 0 !important;
+  gap: var(--space-sm) !important;
+}
+
+.output-item {
+  display: grid;
+  gap: 2px;
+  padding-left: var(--space-sm);
+  border-left: 2px solid var(--color-rule);
+}
+
+.output-title {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  line-height: 1.35;
+}
+
+.output-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
 /* Dica flutuante sólida */
 .atlas-tooltip {
   position: fixed;

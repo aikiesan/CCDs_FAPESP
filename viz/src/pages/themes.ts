@@ -14,7 +14,9 @@ import {
   getTooltip,
   legendSwatch,
   renderProgramGlyphSVG,
+  renderSdgBadges,
   renderUnverifiedBanner,
+  sdgCodes,
   stateHTML,
   truncate,
 } from "../common";
@@ -55,6 +57,54 @@ function renderLegend(): void {
   ].join("");
 }
 
+const PROBLEMS_SHOWN = 8;
+
+/** ODS e problemas públicos declarados pelos centros do tema. */
+function renderThemeProblems(item: ThemeItem): string {
+  const sdgCenters = new Map<number, Set<string>>();
+  const problems: { label: string; sdg: string; cid: string; acronym: string }[] = [];
+  const seen = new Set<string>();
+  for (const cid of item.center_ids ?? []) {
+    const c = centersById.get(cid);
+    for (const pr of c?.problems ?? []) {
+      for (const code of sdgCodes(pr.sdg)) {
+        if (!sdgCenters.has(code)) sdgCenters.set(code, new Set());
+        sdgCenters.get(code)?.add(cid);
+      }
+      const key = `${cid}|${pr.problem_id}`;
+      if (!seen.has(key)) {
+        seen.add(key);
+        problems.push({ label: pr.label, sdg: pr.sdg, cid, acronym: c?.acronym ?? cid });
+      }
+    }
+  }
+  if (!problems.length) return "";
+
+  const sdgChips = [...sdgCenters.entries()]
+    .sort((a, b) => b[1].size - a[1].size || a[0] - b[0])
+    .map(
+      ([code, set]) =>
+        `<span class="tag" title="${formatInt(set.size)} centros com problema público no ODS ${code}">ODS ${code}&nbsp;<span class="mono">(${formatInt(set.size)})</span></span>`
+    )
+    .join("");
+  problems.sort((a, b) => sdgCodes(b.sdg).length - sdgCodes(a.sdg).length || a.acronym.localeCompare(b.acronym, "pt-BR"));
+  const shown = problems.slice(0, PROBLEMS_SHOWN);
+  const rest = problems.length - shown.length;
+  const items = shown
+    .map(
+      (pr) =>
+        `<li><button type="button" class="clickable-chip" data-dossier="${escapeHTML(pr.cid)}">${escapeHTML(truncate(pr.acronym, 22))}</button> ${escapeHTML(pr.label)}${renderSdgBadges(pr.sdg)}</li>`
+    )
+    .join("");
+
+  return `
+    <h3>ODS dos problemas públicos</h3>
+    ${sdgChips ? `<div class="inline-list">${sdgChips}</div>` : `<p class="detail-meta">Os problemas deste tema ainda não têm ODS codificados.</p>`}
+    <h3>Problemas públicos declarados (<span class="mono">${formatInt(problems.length)}</span>)</h3>
+    <ul class="problem-list">${items}</ul>
+    ${rest > 0 ? `<p class="detail-meta">Mais ${formatInt(rest)} no dossiê de cada centro.</p>` : ""}`;
+}
+
 function showTheme(item: ThemeItem): void {
   selectedId = item.theme_id;
   paintSelection();
@@ -84,6 +134,7 @@ function showTheme(item: ThemeItem): void {
     <div class="inline-list">${progChips}</div>
     <h3>Secretarias presentes no tema</h3>
     ${secList}
+    ${renderThemeProblems(item)}
     <h3>Centros vinculados (<span class="mono">${formatInt(item.center_ids?.length ?? 0)}</span>)</h3>
     <div class="inline-list">${centerChips || `<span class="detail-meta">Nenhum centro.</span>`}</div>`);
   wireDossierButtons(body);

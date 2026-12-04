@@ -5,6 +5,7 @@
  */
 import {
   CONFIDENCE_LABELS,
+  OUTPUT_TYPE_LABELS,
   STATUS_LABELS,
   escapeHTML,
   fetchJSON,
@@ -12,8 +13,9 @@ import {
   formatScore,
   overlayHost,
   renderProgramGlyphSVG,
+  renderSdgBadges,
 } from "./common";
-import type { Center } from "./types";
+import type { Center, CenterOutput } from "./types";
 
 let centersIndex: Promise<Map<string, Center>> | null = null;
 
@@ -65,6 +67,35 @@ function list<T>(items: T[] | undefined, render: (item: T) => string, empty: str
   if (!items?.length) return `<p class="detail-meta">${escapeHTML(empty)}</p>`;
   const inner = items.map(render).join("");
   return tag === "ul" ? `<ul>${inner}</ul>` : `<div class="inline-list">${inner}</div>`;
+}
+
+function confidenceTag(conf: string): string {
+  const cls = conf === "confirmed" ? "tag tag-confirmed" : conf === "to_verify" ? "tag tag-verify" : "tag";
+  return `<span class="${cls}">${escapeHTML(CONFIDENCE_LABELS[conf] ?? conf)}</span>`;
+}
+
+function renderOutput(o: CenterOutput): string {
+  const type = OUTPUT_TYPE_LABELS[o.type] ?? o.type;
+  const meta = [type, o.year ? String(o.year) : ""].filter(Boolean).join(", ");
+  return `<li class="output-item">
+      <span class="output-title">${escapeHTML(o.title)}</span>
+      <span class="output-meta"><span class="detail-meta">${escapeHTML(meta)}</span>${confidenceTag(o.confidence)}</span>
+    </li>`;
+}
+
+function renderOutputsSection(c: Center): string {
+  const outputs = c.outputs ?? [];
+  // O levantamento de entregas cobriu só os CCDs: nos demais programas a seção some.
+  if (!outputs.length && c.program !== "CCD") return "";
+  return `
+    <div class="dossier-section">
+      <h3>Entregas de políticas públicas${outputs.length ? ` (${outputs.length})` : ""}</h3>
+      ${
+        outputs.length
+          ? `<ul class="output-list">${outputs.map(renderOutput).join("")}</ul>`
+          : `<p class="detail-meta">Nenhuma entrega a órgão público localizada nas fontes oficiais até agora.</p>`
+      }
+    </div>`;
 }
 
 function renderCenter(c: Center): string {
@@ -132,10 +163,12 @@ function renderCenter(c: Center): string {
       <h3>Problemas públicos declarados</h3>
       ${list(
         c.problems,
-        (pr) => `<li><strong>${escapeHTML(pr.label)}</strong>${pr.evidence ? `<br><span class="detail-meta">${escapeHTML(pr.evidence)}</span>` : ""}</li>`,
+        (pr) =>
+          `<li><strong>${escapeHTML(pr.label)}</strong>${renderSdgBadges(pr.sdg)}${pr.evidence ? `<br><span class="detail-meta">${escapeHTML(pr.evidence)}</span>` : ""}</li>`,
         "Problema público ainda não codificado separadamente."
       )}
     </div>
+${renderOutputsSection(c)}
 
     <div class="dossier-section">
       <h3>Temas e assuntos (${themes.length})</h3>

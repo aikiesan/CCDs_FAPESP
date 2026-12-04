@@ -169,6 +169,7 @@
         "confidence": "probable"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bioenergia_biogas",
@@ -743,6 +744,7 @@
         "confidence": "to_verify"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "economia_circular",
@@ -1132,6 +1134,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "eficiencia_energetica",
@@ -1441,6 +1444,7 @@
         "confidence": "to_verify"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "planejamento_energetico",
@@ -1627,6 +1631,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -1898,6 +1903,15 @@
         "domain": "",
         "sdg": "16",
         "evidence": "Problema declarado no deep research 2026-12: Uso de dados e IA para segurança pública",
+        "confidence": "confirmed"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_ccas_fgv_curso_de_formacao_de",
+        "title": "Curso de Formação de Gestores Municipais de Segurança e seminário de inovação institucional",
+        "type": "capacitacao_gestores",
+        "year": 2026,
         "confidence": "confirmed"
       }
     ],
@@ -2195,6 +2209,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -2629,6 +2644,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -2935,6 +2951,15 @@
         "domain": "",
         "sdg": "2;8;9;12",
         "evidence": "Problema declarado no deep research 2026-12: Inclusão digital e produtividade sustentável",
+        "confidence": "confirmed"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_ccd_ad_semear_distritos_agrotecnologicos_pilotos_com",
+        "title": "Distritos Agrotecnológicos pilotos com conectividade e serviços digitais rurais",
+        "type": "sistema_implantado",
+        "year": 2023,
         "confidence": "confirmed"
       }
     ],
@@ -3272,6 +3297,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -3557,6 +3583,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -3941,6 +3968,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -4127,6 +4155,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -4357,6 +4386,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -4633,6 +4663,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -4894,6 +4925,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -5140,6 +5172,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -5396,6 +5429,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -5661,6 +5695,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -5929,6 +5964,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -6089,6 +6125,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -6239,6 +6276,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_seguranca_alimentar",
@@ -6389,6 +6427,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_meio_ambiente",
@@ -6539,6 +6578,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -6689,6 +6729,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -6839,6 +6880,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -7004,6 +7046,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -7154,6 +7197,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -7304,6 +7348,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -7500,6 +7545,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -7618,6 +7664,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -7655,6 +7702,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -7698,6 +7746,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -7741,6 +7790,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -7831,6 +7881,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -7896,6 +7947,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -7939,6 +7991,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -7982,6 +8035,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -8046,6 +8100,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -8161,6 +8216,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -8285,6 +8341,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -8322,6 +8379,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -8359,6 +8417,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -8396,6 +8455,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -8433,6 +8493,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -8470,6 +8531,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [],
     "portfolio": {
@@ -8507,6 +8569,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_inteligencia_artificial",
@@ -8757,6 +8820,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_representacao_de_conhecimento",
@@ -8975,6 +9039,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_ciencia_de_dados",
@@ -9193,6 +9258,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_biologia_computacional",
@@ -9423,6 +9489,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_terapia_de_alvo_molecular",
@@ -9668,6 +9735,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_agricultura_sustentavel",
@@ -9891,6 +9959,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_ciencia_de_dados",
@@ -10045,6 +10114,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_aprendizado_computacional",
@@ -10252,6 +10322,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_algoritmos",
@@ -10500,6 +10571,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_eletroquimica",
@@ -10728,6 +10800,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_neurociencias",
@@ -10871,6 +10944,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_fitopatologia",
@@ -11114,6 +11188,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_inteligencia_artificial",
@@ -11326,6 +11401,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_infancia",
@@ -11480,6 +11556,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_imunologia",
@@ -11671,6 +11748,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_engenharia_de_petroleo",
@@ -11830,6 +11908,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_engenharia_aeronautica",
@@ -11967,6 +12046,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_biotecnologia_de_plantas",
@@ -12195,6 +12275,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_aprendizado_computacional",
@@ -12413,6 +12494,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_robotica",
@@ -12668,6 +12750,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_nanotecnologia",
@@ -12918,6 +13001,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_captura_e_armazenamento_de_carbono",
@@ -13188,6 +13272,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_redes_de_comunicacao",
@@ -13363,6 +13448,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_agricultura_sustentavel",
@@ -13611,6 +13697,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -13840,6 +13927,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -14090,6 +14178,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -14266,6 +14355,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -14546,6 +14636,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -14870,6 +14961,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -15229,6 +15321,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -15453,6 +15546,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -15694,6 +15788,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -15864,6 +15959,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_agropecuaria",
@@ -16091,6 +16187,15 @@
         "sdg": "11",
         "evidence": "Problema público consolidado (lote 2): Acomodação sustentável do crescimento urbano, considerando população, empregos, acessibilidade, infraestrutura, efeitos ambientais, caminhabilidade e espraiamento para subsidiar planejamento até 2040.",
         "confidence": "confirmed"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_ccd_crescimento_urbano_metodologia_de_simulacao_de",
+        "title": "Metodologia de simulação de crescimento sustentável e diretrizes contra espraiamento urbano",
+        "type": "plano_politica",
+        "year": 2024,
+        "confidence": "probable"
       }
     ],
     "themes": [
@@ -16374,6 +16479,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -16560,6 +16666,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -16792,6 +16899,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -17053,6 +17161,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -17322,6 +17431,15 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [
+      {
+        "output_id": "out_ccd_his_sp_plataforma_digital_de_espacializacao",
+        "title": "Plataforma Digital de espacialização de dados da produção de Habitação de Interesse Social",
+        "type": "plataforma_dados",
+        "year": 2024,
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -17566,6 +17684,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -17896,6 +18015,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -18095,6 +18215,22 @@
         "sdg": "9;11;13;15",
         "evidence": "Problema público consolidado (lote 2): Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",
         "confidence": "to_verify"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_ceuci_curso_online_territorios_do",
+        "title": "Curso online Territórios do Conhecimento de 4ª Geração (TC4)",
+        "type": "capacitacao_gestores",
+        "year": 2026,
+        "confidence": "confirmed"
+      },
+      {
+        "output_id": "out_ceuci_georedus_colecao_de_dados",
+        "title": "GeoReDUS: coleção de dados territoriais e abertura do código-fonte",
+        "type": "plataforma_dados",
+        "year": 2026,
+        "confidence": "confirmed"
       }
     ],
     "themes": [
@@ -18365,6 +18501,15 @@
         "sdg": "7;11;13",
         "evidence": "Problema público consolidado (lote 2): Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",
         "confidence": "to_verify"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_cirue_integracao_de_dados_urbanos",
+        "title": "Integração de dados urbanos e monitoramento energético por Digital Twin",
+        "type": "plataforma_dados",
+        "year": 2026,
+        "confidence": "probable"
       }
     ],
     "themes": [
@@ -18653,6 +18798,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -18931,6 +19077,15 @@
         "sdg": "10;11;16",
         "evidence": "Problema público consolidado (lote 2): Políticas públicas urbanas e acesso a oportunidades",
         "confidence": "confirmed"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_fgv_cidades_cursos_e_workshops_para",
+        "title": "Cursos e workshops para servidores públicos e multiplicadores",
+        "type": "capacitacao_gestores",
+        "year": 2021,
+        "confidence": "probable"
       }
     ],
     "themes": [
@@ -19337,6 +19492,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_cidades_sustentaveis",
@@ -19616,6 +19772,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -19803,6 +19960,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -19959,6 +20117,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -20100,6 +20259,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -20241,6 +20401,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -20467,6 +20628,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -20700,6 +20862,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -20934,6 +21097,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -21162,6 +21326,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -21376,6 +21541,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_educacao",
@@ -21629,6 +21795,7 @@
         "confidence": "to_verify"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -21888,6 +22055,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -22103,6 +22271,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -22244,6 +22413,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -22489,6 +22659,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -22719,6 +22890,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -22875,6 +23047,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -23084,6 +23257,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -23311,6 +23485,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -23571,6 +23746,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -23712,6 +23888,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -23862,6 +24039,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_gestao_publica",
@@ -24128,6 +24306,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -24439,6 +24618,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -24678,6 +24858,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -24952,6 +25133,15 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [
+      {
+        "output_id": "out_cmdta_protocolo_de_atividades_sensorio",
+        "title": "Protocolo de atividades sensório-motoras para crianças com dislexia",
+        "type": "protocolo_norma",
+        "year": 2025,
+        "confidence": "probable"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -25207,6 +25397,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -25429,6 +25620,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_inclusao",
@@ -25585,6 +25777,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_industria_4_0",
@@ -25878,6 +26071,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_meio_ambiente",
@@ -26158,6 +26352,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_meio_ambiente",
@@ -26340,6 +26535,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_meio_ambiente",
@@ -26690,6 +26886,7 @@
         "confidence": "to_verify"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_meio_ambiente",
@@ -26960,6 +27157,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -27101,6 +27299,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -27314,6 +27513,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -27464,6 +27664,7 @@
         "confidence": "probable"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -27687,6 +27888,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -27879,6 +28081,15 @@
         "domain": "",
         "sdg": "3;9",
         "evidence": "Problema público consolidado (lote 2): Biofármacos, vacinas e lotes-piloto",
+        "confidence": "confirmed"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_ccd_biofarmacos_v_biopharma_fabrica_escola",
+        "title": "V-BioPharma, fábrica-escola de amostras de biofármacos e plataformas de nanoanticorpos e proteínas recombinantes",
+        "type": "sistema_implantado",
+        "year": 2024,
         "confidence": "confirmed"
       }
     ],
@@ -28079,6 +28290,15 @@
         "sdg": "3",
         "evidence": "Problema público consolidado (lote 2): Melhoria da jornada do paciente e da cadeia da saúde por tecnologias de IA em prevenção, diagnóstico, tratamento e gestão; não foi localizada formulação específica atribuída a órgão governamental.",
         "confidence": "to_verify"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_inovahc_datalake_em_saude_e",
+        "title": "Datalake em saúde e hub de P&D&I para aplicações de inteligência artificial na jornada do paciente e gestão da saúde",
+        "type": "plataforma_dados",
+        "year": 2021,
+        "confidence": "confirmed"
       }
     ],
     "themes": [
@@ -28405,6 +28625,7 @@
         "confidence": "to_verify"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -28651,6 +28872,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -28897,6 +29119,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -29038,6 +29261,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -29198,6 +29422,7 @@
         "confidence": "to_verify"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -29473,6 +29698,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -29623,6 +29849,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -29869,6 +30096,7 @@
         "confidence": "to_verify"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -30087,6 +30315,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -30238,6 +30467,15 @@
       }
     ],
     "problems": [],
+    "outputs": [
+      {
+        "output_id": "out_nutera_fabrica_de_produtos_celulares",
+        "title": "Fábrica de produtos celulares para terapia celular e imunoterapias, com produção de células CAR-T e vetores virais em boas práticas de fabricação",
+        "type": "sistema_implantado",
+        "year": 2022,
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -30503,6 +30741,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -30722,6 +30961,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -30993,6 +31233,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -31211,6 +31452,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_saude",
@@ -31406,6 +31648,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_seguranca_alimentar",
@@ -31554,6 +31797,15 @@
         "sdg": "2",
         "evidence": "Problema público consolidado (lote 2): Doenças emergentes na criação de tilápia, especialmente Francisella orientalis e ISKNV, causando mortalidade e perdas econômicas e exigindo diagnósticos, vacinas e melhoramento genético.",
         "confidence": "to_verify"
+      }
+    ],
+    "outputs": [
+      {
+        "output_id": "out_ccd_sanidade_na_piscicultura_pacote_tecnologico_integrado_para",
+        "title": "Pacote tecnológico integrado para sanidade, segurança alimentar e qualidade genética da tilápia",
+        "type": "protocolo_norma",
+        "year": 2025,
+        "confidence": "probable"
       }
     ],
     "themes": [
@@ -31795,6 +32047,29 @@
       }
     ],
     "problems": [],
+    "outputs": [
+      {
+        "output_id": "out_pescado_para_saude_cartilha_resumo_sobre_consumo",
+        "title": "Cartilha-resumo sobre consumo e benefícios do pescado",
+        "type": "nota_tecnica",
+        "year": 2025,
+        "confidence": "confirmed"
+      },
+      {
+        "output_id": "out_pescado_para_saude_manual_pratico_sobre_consumo",
+        "title": "Manual prático sobre consumo de pescado para promoção da saúde",
+        "type": "nota_tecnica",
+        "year": 2025,
+        "confidence": "confirmed"
+      },
+      {
+        "output_id": "out_pescado_para_saude_turma_do_peixoto_gibi",
+        "title": "Turma do Peixoto: gibi de educação alimentar infantil",
+        "type": "capacitacao_gestores",
+        "year": 2025,
+        "confidence": "confirmed"
+      }
+    ],
     "themes": [
       {
         "theme_id": "ccd_seguranca_alimentar",
@@ -32027,6 +32302,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_seguranca_alimentar",
@@ -32347,6 +32623,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_seguranca_publica",
@@ -32447,6 +32724,7 @@
         "confidence": "to_verify"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_seguranca_publica",
@@ -32674,6 +32952,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_transicao_energetica",
@@ -32945,6 +33224,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_transicao_energetica",
@@ -33214,6 +33494,7 @@
         "confidence": "confirmed"
       }
     ],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_transicao_energetica",
@@ -33479,6 +33760,7 @@
       }
     ],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "ccd_transicao_energetica",
@@ -33603,6 +33885,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_inteligencia_artificial",
@@ -33841,6 +34124,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_doencas_infecciosas",
@@ -33995,6 +34279,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -34111,6 +34396,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -34191,6 +34477,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_tecnologias_5g",
@@ -34419,6 +34706,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_agricultura_de_precisao",
@@ -34582,6 +34870,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_nanotecnologia",
@@ -34772,6 +35061,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_mudanca_climatica",
@@ -34960,6 +35250,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_sistemas_complexos",
@@ -35188,6 +35479,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_biologia",
@@ -35356,6 +35648,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_inovacao",
@@ -35534,6 +35827,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_educacao",
@@ -35751,6 +36045,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_ciencia_de_dados",
@@ -35968,6 +36263,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [],
     "territories": [
       {
@@ -36084,6 +36380,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_governanca",
@@ -36197,6 +36494,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_agricultura_sustentavel",
@@ -36440,6 +36738,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_medicina_nuclear",
@@ -36602,6 +36901,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_biodiversidade",
@@ -36825,6 +37125,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_microbiologia",
@@ -36950,6 +37251,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_atencao_a_saude",
@@ -37183,6 +37485,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_fotoquimica",
@@ -37367,6 +37670,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_meio_ambiente",
@@ -37585,6 +37889,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_citrus",
@@ -37778,6 +38083,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_eletroquimica",
@@ -37904,6 +38210,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_psicologia_positiva",
@@ -38009,6 +38316,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_quimica_verde",
@@ -38146,6 +38454,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_motores_de_combustao_interna",
@@ -38256,6 +38565,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_antioxidantes",
@@ -38426,6 +38736,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_campos_aleatorios",
@@ -38654,6 +38965,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_controle_de_doencas_transmissiveis",
@@ -38838,6 +39150,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_neurociencias",
@@ -39066,6 +39379,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_biodiversidade",
@@ -39245,6 +39559,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_tecnologia",
@@ -39398,6 +39713,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_engenharia_de_alimentos",
@@ -39613,6 +39929,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_democracia",
@@ -39765,6 +40082,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_celulas_tronco",
@@ -39961,6 +40279,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_optica",
@@ -40108,6 +40427,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_ciclo_celular",
@@ -40331,6 +40651,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_crescimento_de_cristais",
@@ -40414,6 +40735,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_diabetes_mellitus",
@@ -40638,6 +40960,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_politicas_publicas",
@@ -40886,6 +41209,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_terapia_baseada_em_transplante_de_celulas_e_tecidos",
@@ -41078,6 +41402,7 @@
     "partners": [],
     "root_secretariats": [],
     "problems": [],
+    "outputs": [],
     "themes": [
       {
         "theme_id": "bv_modelagem_molecular",
