@@ -75,7 +75,7 @@ uv run nexus collect openalex
 Para consultar os dados com SQL ou SIG, há um PostGIS em Docker (`docker-compose.yml`), recriado a partir do datapackage:
 
 ```bash
-docker compose up -d
+docker compose up -d postgis
 uv run --group postgres nexus load postgres
 ```
 
@@ -83,7 +83,15 @@ Detalhes, visões analíticas e exemplos em [`docs/postgis.md`](docs/postgis.md)
 
 ## Como visualizar o site localmente
 
-O diretório `viz/` é um site estático compatível com GitHub Pages (sem etapa de build):
+O diretório `viz/` é um site estático compatível com GitHub Pages (sem etapa de build).
+
+Com Docker Desktop, o serviço `viz` serve o diretório com nginx em <http://localhost:8080> (porta em `VIZ_PORT`); edições em `viz/` aparecem ao recarregar a página:
+
+```bash
+docker compose up -d viz
+```
+
+Sem Docker:
 
 ```bash
 uv run python -m http.server 8000 -d viz

@@ -501,7 +501,7 @@ function renderForceGraph(container) {
     shapes
       .attr("stroke", (d) => (picked(d) ? COLORS.person : NIPE_CENTER_IDS.has(d.id) ? COLORS.ink : COLORS.paper2))
       .attr("stroke-width", (d) => (picked(d) || isHighlighted(d) ? 2.2 : 1.2));
-    labels.attr("fill", (d) => (picked(d) ? COLORS.person : isHighlighted(d) ? COLORS.ink : COLORS.ink2));
+    labels.attr("fill", (d) => (picked(d) ? COLORS.personText : isHighlighted(d) ? COLORS.ink : COLORS.ink2));
   };
 
   const resetEdges = () => {

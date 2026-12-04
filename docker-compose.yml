@@ -1,13 +1,33 @@
-# Banco PostGIS local e opcional para consultar as tabelas do repositório com SQL e SIG.
+# Serviços locais e opcionais:
+#   viz     atlas visual (viz/) servido por nginx em http://localhost:8080
+#   postgis banco para consultar as tabelas do repositório com SQL e SIG.
 # A fonte da verdade continua sendo data/datapackage.json + data/tables/*.csv:
 # o banco é descartável e é recriado com `uv run nexus load postgres` (ver docs/postgis.md).
 #
 # Uso:
-#   cp .env.example .env        # opcional: troque usuário/senha/porta
-#   docker compose up -d
+#   cp .env.example .env        # opcional: troque usuário/senha/portas
+#   docker compose up -d viz    # só o atlas
+#   docker compose up -d        # atlas e banco
 #   uv run --group postgres nexus load postgres
 
 services:
+  viz:
+    image: nginx:1.27-alpine
+    container_name: ccds-fapesp-viz
+    restart: unless-stopped
+    ports:
+      # Só na interface local, como o banco.
+      - "127.0.0.1:${VIZ_PORT:-8080}:80"
+    volumes:
+      # viz/ montado direto: edições aparecem ao recarregar, sem rebuild.
+      - ./viz:/usr/share/nginx/html:ro
+      - ./docker/viz.nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
   postgis:
     image: postgis/postgis:16-3.4
     container_name: ccds-fapesp-postgis

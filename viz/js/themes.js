@@ -227,7 +227,7 @@ function drawThemesChart() {
 
   redrawSelection = () => {
     bars.attr("fill", (d) => (isSel(d) ? COLORS.person : COLORS.instrument));
-    labels.style("fill", (d) => (isSel(d) ? COLORS.person : COLORS.ink2));
+    labels.style("fill", (d) => (isSel(d) ? COLORS.personText : COLORS.ink2));
   };
 
   const keep = items.find((d) => d.theme_id === selectedThemeId);
