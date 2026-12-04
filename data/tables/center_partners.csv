@@ -4,3 +4,287 @@ cp2b,saa,parceiro,Vínculo preliminar com aproveitamento de resíduos agroindust
 cepil,semil,demandante,Vínculo preliminar com agenda estadual de transição e eficiência energética municipal; confirmar órgão demandante oficial,src_project_brief,to_verify
 cpplei,semil,demandante,"Vínculo preliminar com agenda estadual de planejamento energético; confirmar nome oficial, modalidade e parceiro público",src_project_brief,to_verify
 cep,saa,parceiro,Vínculo preliminar temático com cadeias agrícolas e plasticultura; confirmar se há parceiro público formal além do parceiro empresarial,src_project_brief,to_verify
+cerdi,butantan,a classificar,"Portal CCD: ""Instituto Butantan""",src_ccd_portal,confirmed
+cerdi,ses,a classificar,"Listado como 'Secretaria da Saúde do Estado de São Paulo' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_ccd_portal,confirmed
+ccas_fgv,ssp,a classificar,"Listado como 'Secretaria da Segurança Pública de São Paulo' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_ccd_portal,confirmed
+biota_sintese,semil,a classificar,"Portal CCD: ""Secretaria do Meio Ambiente, Infraestrutura e Logística SP (Semil)""",src_ccd_portal,confirmed
+biota_sintese,ipa,a classificar,"Portal CCD: ""Instituto de Pesquisas Ambientais (IPA)""",src_ccd_portal,confirmed
+biota_sintese,ff,a classificar,"Portal CCD: ""Fundação Florestal (FF)""",src_ccd_portal,confirmed
+biota_sintese,saa,a classificar,"Portal CCD: ""Secretaria de Agricultura e Abastecimento SP (SAA)""",src_ccd_portal,confirmed
+ccd_ema,semil,a classificar,"Listado como 'SEMIL' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_ccd_portal,confirmed
+cenas_abertas,pmsp,a classificar,"Portal CCD: ""Prefeitura Municipal de São Paulo""",src_ccd_portal,confirmed
+cenas_abertas,ses,a classificar,"Portal CCD: ""Secretaria Estadual da Saúde de São Paulo (SSSP)""",src_ccd_portal,confirmed
+cenas_abertas,ssp,a classificar,"Portal CCD: ""Secretaria Estadual da Segurança Pública de São Paulo (SSPSP)""",src_ccd_portal,confirmed
+cenas_abertas,sds,a classificar,"Portal CCD: ""Secretaria Estadual de Desenvolvimento Social de São Paulo (SEDS)""",src_ccd_portal,confirmed
+hidrosis,semil,a classificar,"Portal CCD: ""Subsecretaria de Logística e Transporte/SLT/SEMIL""",src_ccd_portal,confirmed
+cistem,semil,a classificar,"Portal CCD: ""Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL""",src_ccd_portal,confirmed
+ceta,butantan,a classificar,"Listado como 'Instituto Butantan / Fundação Butantan' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte. Fonte agrupa Instituto Butantan e Fundação Butantan.",src_ccd_portal,confirmed
+ceta,ses,demandante,"Portal CCD: ""SES"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+cpt_mobi,semil,demandante,"Portal CCD: ""SEMIL"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+aries,embrapa,a classificar,"Listado como 'EMBRAPA' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+aries,cetesb,a classificar,"Listado como 'CETESB' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+aries,mapa,a classificar,"Listado como 'MAPA' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+aries,ms,a classificar,"Listado como 'Ministério da Saúde' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+aries,anvisa,a classificar,"Listado como 'ANVISA' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+cefavela,mcid,a classificar,"Listado como 'Ministério das Cidades' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+cefavela,ibge,a classificar,"Listado como 'IBGE' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+cefavela,unmp,a classificar,"Listado como 'UNMP' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+crisquam,senai_cimatec,a classificar,"Listado como 'SENAI-CIMATEC' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+climares,cemaden,a classificar,"Listado como 'CEMADEN' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+climares,mcti,a classificar,"Listado como 'MCTI / Rede Clima' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte. Fonte cita a Rede Clima do MCTI.",src_cepid_portal,confirmed
+cemol,mcti,a classificar,"Listado como 'MCTI' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+cemol,embrapa,a classificar,"Listado como 'Embrapa' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+cemol,ipen,a classificar,"Listado como 'IPEN' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cepid_portal,confirmed
+c4ai,ibm,a classificar,"Listado como 'IBM' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+centd,gsk,a classificar,"Listado como 'GSK' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+cep,braskem,a classificar,"Listado como 'Braskem' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+cine,shell,a classificar,"Listado como 'Shell' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+epic,equinor,a classificar,"Listado como 'Equinor' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+flymov,embraer,a classificar,"Listado como 'Embraer' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+otic,shell,a classificar,"Listado como 'BG E&P Brasil / Shell' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte. Fonte cita BG E&P Brasil, incorporada pela Shell.",src_cpa_portal,probable
+otic,ipt,a classificar,"Listado como 'IPT' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+rcgi,shell,a classificar,"Listado como 'Shell' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+smartness,ericsson,a classificar,"Listado como 'Ericsson' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+sparcbio,koppert,a classificar,"Listado como 'Koppert Biological Systems' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_cpa_portal,probable
+cp2b,comgas,a classificar,"Listado como 'Comgas' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_nipe_cp2b,probable
+cp2b,sabesp,a classificar,"Listado como 'SABESP' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte. Desestatizada em 2024; o deep research a classificou como órgão público.",src_nipe_cp2b,probable
+cp2b,copercana,a classificar,"Listado como 'Copercana' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_nipe_cp2b,probable
+cp2b,embrapii,a classificar,"Listado como 'Embrapii' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_nipe_cp2b,probable
+cp2b,unifal,a classificar,"Listado como 'Unifal' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_nipe_cp2b,probable
+cp2b,unesp,a classificar,"Listado como 'UNESP' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_nipe_cp2b,probable
+cepil,abcip,a classificar,"Listado como 'ABCIP' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_bv_cepisip,confirmed
+cepil,cpfl,a classificar,"Listado como 'CPFL' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_bv_cepisip,confirmed
+cepil,eletrobras,a classificar,"Listado como 'Eletrobras' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_bv_cepisip,confirmed
+cepil,ipt,a classificar,"Listado como 'IPT' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_bv_cepisip,confirmed
+cepil,senai,a classificar,"Listado como 'SENAI' no deep research 2026-12; papel (demandante, co-financiador ou parceiro) não diferenciado na fonte.",src_bv_cepisip,confirmed
+adapta,saa,demandante,"Portal CCD: ""SAA"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+biota_sintese,ib_sp,a classificar,"Portal CCD: ""Instituto Biológico (IBio)""",src_ccd_portal,confirmed
+biota_sintese,iz,a classificar,"Portal CCD: ""Instituto de Zootecnia (IZ)""",src_ccd_portal,confirmed
+biota_sintese,ipesca,a classificar,"Portal CCD: ""Instituto de Pesca (IP)""",src_ccd_portal,confirmed
+biota_sintese,ses,a classificar,"Portal CCD: ""Secretaria da Saúde SP""",src_ccd_portal,confirmed
+biota_sintese,ial,a classificar,"Portal CCD: ""Instituto Adolfo Lutz""",src_ccd_portal,confirmed
+biota_sintese,pasteur_sp,a classificar,"Portal CCD: ""Instituto Pasteur""",src_ccd_portal,confirmed
+biota_sintese,pmsp,a classificar,"Portal CCD: ""Secretaria Municipal do Verde e do Meio Ambiente da Cidade de São Paulo""",src_ccd_portal,confirmed
+biota_sintese,pm_santos,a classificar,"Portal CCD: ""Secretaria Municipal de Santos""",src_ccd_portal,confirmed
+biota_sintese,pm_campinas,a classificar,"Portal CCD: ""Secretaria Municipal de Campinas""",src_ccd_portal,confirmed
+cacau_360,apta,a classificar,"Portal CCD: ""APTA Regional-DDD/APTADDD/SAASP""",src_ccd_portal,confirmed
+cacau_360,mapa,a classificar,"Portal CCD: ""Comissão Executiva do Plano da Lavoura Cacaueira/CEPLAC/MAPA""",src_ccd_portal,confirmed
+cacau_360,cati,a classificar,"Portal CCD: ""Coordenadoria de Assistência Técnica Integral/CATI/SAASP""",src_ccd_portal,confirmed
+cacau_360,iac,a classificar,"Portal CCD: ""Instituto Agronômico de Campinas/IAC/SAASP""",src_ccd_portal,confirmed
+cacau_360,ib_sp,a classificar,"Portal CCD: ""Instituto Biológico de São Paulo/IB/SAASP""",src_ccd_portal,confirmed
+cacau_360,saa,a classificar,"Portal CCD: ""Secretaria Estadual de Agricultura e Abastecimento de São Paulo/SAASP""",src_ccd_portal,confirmed
+ccd_sb100,iac,a classificar,"Portal CCD: ""Instituto Agronômico da Secretaria de Agricultura e Meio Ambiente de SP""",src_ccd_portal,confirmed
+aquaintegra,embrapa,a classificar,"Portal CCD: ""Embrapa Agricultura Digital/CNPTIA/EMBRAPA""",src_ccd_portal,confirmed
+aquaintegra,iac,a classificar,"Portal CCD: ""Instituto Agronômico de Campinas/IAC/SAASP""",src_ccd_portal,confirmed
+aquaintegra,ib_sp,a classificar,"Portal CCD: ""Instituto Biológico de São Paulo/IB/SAASP""",src_ccd_portal,confirmed
+aquaintegra,iz,a classificar,"Portal CCD: ""Instituto de Zootecnia/IZ/SAASP""",src_ccd_portal,confirmed
+ccd_saude_unica_agropecuaria,saa,demandante,"Portal CCD: ""SAA"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_ad_semear,embrapa,a classificar,"Portal CCD: ""Embrapa Agricultura Digital""",src_ccd_portal,confirmed
+ccd_ad_semear,saa,a classificar,"Portal CCD: ""Secretaria de Agricultura e Abastecimento de São Paulo""",src_ccd_portal,confirmed
+ccd_biodiversidade_agricola,apta,a classificar,"Portal CCD: ""APTA Regional/Secretaria da Agricultura e Abastecimento do Estado de São Paulo (SAASP)""",src_ccd_portal,confirmed
+ccd_biodiversidade_agricola,cati,a classificar,"Portal CCD: ""Coordenadoria de Assistência Técnica Integral (CATI/SAASP)""",src_ccd_portal,confirmed
+ccd_biodiversidade_agricola,embrapa,a classificar,"Portal CCD: ""Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA)""",src_ccd_portal,confirmed
+ccd_resiliencia_agricola,cati,a classificar,"Portal CCD: ""Coordenadoria de Assistência Técnica Integral/CATI/SAASP""",src_ccd_portal,confirmed
+ccd_resiliencia_agricola,embrapa,a classificar,"Portal CCD: ""Embrapa Agricultura Digital/CNPTIA/EMBRAPA""",src_ccd_portal,confirmed
+ccd_resiliencia_agricola,ipa,a classificar,"Portal CCD: ""Instituto de Pesquisas Ambientais/IPA/SIMA""",src_ccd_portal,confirmed
+ccd_resiliencia_agricola,iz,a classificar,"Portal CCD: ""Instituto de Zootecnia/IZ/SAASP""",src_ccd_portal,confirmed
+ccd_manejo_de_pragas,saa,a classificar,"Portal CCD: ""Secretaria de Agricultura e Abastecimento SP""",src_ccd_portal,confirmed
+ccd_manejo_de_pragas,ib_sp,a classificar,"Portal CCD: ""Instituto Biológico""",src_ccd_portal,confirmed
+ccd_manejo_de_pragas,iea_sp,a classificar,"Portal CCD: ""Instituto de Economia Agrícola (IEA)""",src_ccd_portal,confirmed
+ccd_manejo_de_pragas,apta,a classificar,"Portal CCD: ""Departamento de Descentralização do Desenvolvimento (APTA Regional)""",src_ccd_portal,confirmed
+ccd_manejo_de_pragas,iac,a classificar,"Portal CCD: ""Instituto Agronômico (IAC)""",src_ccd_portal,confirmed
+ccd_manejo_de_pragas,ceetps,a classificar,"Portal CCD: ""Fatec Pompeia Shunji Nishimura""",src_ccd_portal,confirmed
+ccd_manejo_de_pragas,embrapa,a classificar,"Portal CCD: ""Embrapa Mandioca e Fruticultura""",src_ccd_portal,confirmed
+ccd_sanidade_animal,saa,a classificar,"Portal CCD: ""Secretaria de Agricultura e Abastecimento SP""",src_ccd_portal,confirmed
+ccd_sanidade_animal,ib_sp,a classificar,"Portal CCD: ""Instituto Biológico""",src_ccd_portal,confirmed
+ccd_sanidade_animal,iea_sp,a classificar,"Portal CCD: ""Instituto de Economia Agrícola (IEA)""",src_ccd_portal,confirmed
+ccd_sanidade_animal,apta,a classificar,"Portal CCD: ""APTA Regional""",src_ccd_portal,confirmed
+ccd_sanidade_animal,cda_sp,a classificar,"Portal CCD: ""Coordenadoria de Defesa Agropecuária (CDA-SAASP)""",src_ccd_portal,confirmed
+ccd_sanidade_animal,mapa,a classificar,"Portal CCD: ""Laboratório Federal de Defesa Agropecuária em São Paulo (LFDA/SP-MAPA)""",src_ccd_portal,confirmed
+ccd_sanidade_animal,ceetps,a classificar,"Portal CCD: ""Fatec Pompeia Shunji Nishimura""",src_ccd_portal,confirmed
+c_liga,semil,a classificar,"Portal CCD: ""Secretaria de Meio Ambiente, Infraestrutura e Logística de SP""",src_ccd_portal,confirmed
+c_liga,ipa,a classificar,"Portal CCD: ""Instituto de Pesquisas Ambientais""",src_ccd_portal,confirmed
+crop,iac,a classificar,"Portal CCD: ""Instituto Agronômico/Secretaria de Agricultura e Abastecimento SP""",src_ccd_portal,confirmed
+crop,iea_sp,a classificar,"Portal CCD: ""Instituto de Economia Agrícola (IEA)""",src_ccd_portal,confirmed
+crop,embrapa,a classificar,"Portal CCD: ""Embrapa Café""",src_ccd_portal,confirmed
+ccd_solos_arenosos,semil,demandante,"Portal CCD: ""Semil"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+neutropec,saa,a classificar,"Portal CCD: ""Secretaria de Agricultura e Abastecimento SP""",src_ccd_portal,confirmed
+neutropec,apta,a classificar,"Portal CCD: ""Agência Paulista de Tecnologia dos Agronegócios (APTA)""",src_ccd_portal,confirmed
+neutropec,iz,a classificar,"Portal CCD: ""Instituto de Zootecnia""",src_ccd_portal,confirmed
+ccd_crescimento_urbano,sduh,a classificar,"Portal CCD: ""Secretaria de Desenvolvimento Urbano e Habitação de SP""",src_ccd_portal,confirmed
+ccd_comunicacao_publica,fpa,demandante,"Portal CCD: ""Fundação Padre Anchieta"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_infraestrutura_rodoviaria,antt,a classificar,"Portal CCD: ""Agência Nacional de Transportes Terrestres""",src_ccd_portal,confirmed
+ccd_infraestrutura_rodoviaria,artesp,a classificar,"Portal CCD: ""Agência Reguladora de Serviços Públicos Delegados de Transporte do Estado de São Paulo""",src_ccd_portal,confirmed
+ccd_infraestrutura_rodoviaria,dnit,a classificar,"Portal CCD: ""Departamento Nacional de Infraestrutura de Transportes""",src_ccd_portal,confirmed
+ccd_infraestrutura_rodoviaria,der_sp,a classificar,"Portal CCD: ""Departamento de Estradas de Rodagem""",src_ccd_portal,confirmed
+ccd_citsmart,scti,demandante,"Portal CCD: ""SCTI"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_cidades_resilientes,cetesb,a classificar,"Portal CCD: ""Companhia Ambiental do Estado de São Paulo/CETESB/SIMA""",src_ccd_portal,confirmed
+ccd_cidades_resilientes,cptm,a classificar,"Portal CCD: ""Companhia Paulista de Trens Metropolitanos/CPTM/STM""",src_ccd_portal,confirmed
+ccd_cidades_resilientes,cdhu,a classificar,"Portal CCD: ""Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo/CDHU/SDUH""",src_ccd_portal,confirmed
+ccd_cidades_resilientes,metro_sp,a classificar,"Portal CCD: ""Companhia do Metropolitano de São Paulo - Metrô/METRO/STM""",src_ccd_portal,confirmed
+ccd_cidades_resilientes,daee,a classificar,"Portal CCD: ""Departamento de Águas e Energia Elétrica/DAEE/SIMA""",src_ccd_portal,confirmed
+ccd_cidades_resilientes,ses,a classificar,"Portal CCD: ""Secretaria Estadual da Saúde de São Paulo/SSSP""",src_ccd_portal,confirmed
+ccd_cidades_resilientes,scti,a classificar,"Portal CCD: ""Secretaria Estadual de Ciência Tecnologia e Inovação de São Paulo/SCTI""",src_ccd_portal,confirmed
+ccd_cidades_resilientes,sduh,a classificar,"Portal CCD: ""Secretaria Estadual de Desenvolvimento Urbano e Habitação de São Paulo/SDUH""",src_ccd_portal,confirmed
+ccd_cidades_resilientes,tcm_sp,a classificar,"Portal CCD: ""Tribunal de Contas do Município de São Paulo/TCMSP""",src_ccd_portal,confirmed
+ccd_his_sp,sduh,a classificar,"Portal CCD: ""Secretaria de Desenvolvimento Urbano e Habitação de SP""",src_ccd_portal,confirmed
+ccd_his_sp,agem_sorocaba,a classificar,"Portal CCD: ""Agência Metropolitana de Sorocaba""",src_ccd_portal,confirmed
+ccd_his_sp,agemcamp,a classificar,"Portal CCD: ""Agência Metropolitana de Campinas""",src_ccd_portal,confirmed
+ccd_circula,saa,a classificar,"Portal CCD: ""Secretaria de Agricultura e Abastecimento SP""",src_ccd_portal,confirmed
+ccd_circula,ital,a classificar,"Portal CCD: ""Instituto de Tecnologia de Alimentos (Ital)""",src_ccd_portal,confirmed
+ccd_circula,ipt,a classificar,"Portal CCD: ""Instituto de Pesquisas Tecnológicas (IPT)""",src_ccd_portal,confirmed
+ccd_hidrovias_urbanas,semil,a classificar,"Portal CCD: ""Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL""",src_ccd_portal,confirmed
+ccd_hidrovias_urbanas,pmsp,a classificar,"Portal CCD: ""São Paulo Urbanismo/SPURBANISMO""",src_ccd_portal,confirmed
+ceuci,sde,a classificar,"Portal CCD: ""Secretaria de Desenvolvimento Econômico SP""",src_ccd_portal,confirmed
+ceuci,pm_campinas,a classificar,"Portal CCD: ""Prefeitura Municipal de Campinas""",src_ccd_portal,confirmed
+ceuci,embrapa,a classificar,"Portal CCD: ""Embrapa Agricultura Digital""",src_ccd_portal,confirmed
+cirue,pm_santo_andre,a classificar,"Portal CCD: ""Secretaria Municipal de Desenvolvimento Econômico e Trabalho de Santo André/SDET/PMSA""",src_ccd_portal,confirmed
+ccd_resiliencia_urbana,pm_cordeiropolis,a classificar,"Portal CCD: ""Prefeitura Municipal de Cordeirópolis/PMC""",src_ccd_portal,confirmed
+ccd_resiliencia_urbana,pm_rio_claro,a classificar,"Portal CCD: ""Prefeitura Municipal de Rio Claro/PMRC""",src_ccd_portal,confirmed
+ccd_resiliencia_urbana,pm_santa_gertrudes,a classificar,"Portal CCD: ""Prefeitura Municipal de Santa Gertrudes/PMSG""",src_ccd_portal,confirmed
+ccd_resiliencia_urbana,semil,a classificar,"Portal CCD: ""Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL""",src_ccd_portal,confirmed
+cepil,pm_conchal,a classificar,"Portal CCD: ""Prefeitura Municipal de Conchal""",src_ccd_portal,confirmed
+cepil,pm_campinas,a classificar,"Portal CCD: ""Secretaria Municipal do Verde, Meio Ambiente e Desenvolvimento Sustentável de Campinas""",src_ccd_portal,confirmed
+cepil,mme,a classificar,"Portal CCD: ""Ministério de Minas e Energia""",src_ccd_portal,confirmed
+cepex,casa_militar_sp,a classificar,"Portal CCD: ""Casa Militar do Governo do Estado de São Paulo/CM""",src_ccd_portal,confirmed
+cepex,cemaden,a classificar,"Portal CCD: ""Centro Nacional de Monitoramento e Alertas de Desastres Naturais/CEMADEN/MCTI""",src_ccd_portal,confirmed
+fgv_cidades,pm_porto_alegre,a classificar,"Portal CCD: ""Prefeitura de Porto Alegre""",src_ccd_portal,confirmed
+fgv_cidades,pm_sao_jose_dos_campos,a classificar,"Portal CCD: ""Prefeitura de São José dos Campos""",src_ccd_portal,confirmed
+fgv_cidades,consorcio_abc,a classificar,"Portal CCD: ""Consórcio intermunicipal do ABC""",src_ccd_portal,confirmed
+fgv_cidades,gov_rs,a classificar,"Portal CCD: ""Governo do Estado do Rio Grande do Sul""",src_ccd_portal,confirmed
+fgv_cidades,sp_parcerias,a classificar,"Portal CCD: ""SP Parcerias""",src_ccd_portal,confirmed
+saneaclima,arsesp,a classificar,"Portal CCD: ""Agência Reguladora de Serviços Públicos do Estado de São Paulo/ARSESP/SPISP""",src_ccd_portal,confirmed
+saneaclima,cetesb,a classificar,"Portal CCD: ""Companhia Ambiental do Estado de São Paulo/CETESB/SIMA""",src_ccd_portal,confirmed
+saneaclima,sabesp,a classificar,"Portal CCD: ""Companhia de Saneamento Básico do Estado de São Paulo/SABESP/SIMA""",src_ccd_portal,confirmed
+saneaclima,daee,a classificar,"Portal CCD: ""Departamento de Águas e Energia Elétrica/DAEE/SIMA""",src_ccd_portal,confirmed
+saneaclima,pm_sao_vicente,a classificar,"Portal CCD: ""Prefeitura Municipal de São Vicente/PMSV""",src_ccd_portal,confirmed
+saneaclima,scti,a classificar,"Portal CCD: ""Secretaria Estadual de Ciência Tecnologia e Inovação de São Paulo/SCTI""",src_ccd_portal,confirmed
+saneaclima,semil,a classificar,"Portal CCD: ""Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL""",src_ccd_portal,confirmed
+saneaclima,pmsp,a classificar,"Portal CCD: ""Secretaria Municipal do Verde e Meio Ambiente de São Paulo/SMVMA/PMSP""",src_ccd_portal,confirmed
+saneaclima,pm_sao_carlos,a classificar,"Portal CCD: ""Serviço Autônomo de Água e Esgoto de São Carlos/SAAE/PMSC""",src_ccd_portal,confirmed
+ceeldia_sp,univesp,demandante,"Portal CCD: ""UNIVESP"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ceeldia_sp,sedpcd,demandante,"Portal CCD: ""SDPD"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_educacao_basica,seduc,a classificar,"Portal CCD: ""Secretaria da Educação de SP""",src_ccd_portal,confirmed
+ccdiccs,sceic,demandante,"Portal CCD: ""SCEIC"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_iaedu,sg_sp,a classificar,"Portal CCD: ""Secretaria Estadual de Governo de São Paulo/SGSP""",src_ccd_portal,confirmed
+ccd_ia_generativa_na_avaliacao,univesp,demandante,"Portal CCD: ""Univesp"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_iamai,seduc,a classificar,"Portal CCD: ""Secretaria Estadual da Educação de São Paulo/SESP""",src_ccd_portal,confirmed
+ccd_politicas_educacionais,seduc,a classificar,"Portal CCD: ""Secretaria da Educação de SP""",src_ccd_portal,confirmed
+ciatec,seduc,a classificar,"Portal CCD: ""Secretaria Estadual da Educação de São Paulo/SESP""",src_ccd_portal,confirmed
+ciatec,sedpcd,a classificar,"Portal CCD: ""Secretaria Estadual dos Direitos da Pessoa com Deficiência de São Paulo/SEDPCD""",src_ccd_portal,confirmed
+cpodv,cti_ra,a classificar,"Portal CCD: ""Centro de Tecnologia da Informação Renato Archer/CTI/MCTI""",src_ccd_portal,confirmed
+cpodv,seduc,a classificar,"Portal CCD: ""Diretoria de Ensino - Sorocaba/DESO/SESP""",src_ccd_portal,confirmed
+cpodv,sedpcd,a classificar,"Portal CCD: ""Secretaria Estadual dos Direitos da Pessoa com Deficiência de São Paulo/SEDPCD""",src_ccd_portal,confirmed
+ctaie,cti_ra,a classificar,"Portal CCD: ""Centro de Tecnologia da Informação Renato Archer/CTI/MCTI""",src_ccd_portal,confirmed
+ctaie,sedpcd,a classificar,"Portal CCD: ""Secretaria Estadual dos Direitos da Pessoa com Deficiência de São Paulo/SEDPCD""",src_ccd_portal,confirmed
+ccd_taebs,pm_campinas,a classificar,"Portal CCD: ""Secretaria Municipal de Educação de Campinas""",src_ccd_portal,confirmed
+ccdep,sefaz_sp,a classificar,"Portal CCD: ""Secretaria da Fazenda e Planejamento de SP""",src_ccd_portal,confirmed
+ccdep,seade,a classificar,"Portal CCD: ""Fundação Sistema Estadual de Análise de Dados (Seade)""",src_ccd_portal,confirmed
+prointe_sp,pge_sp,a classificar,"Portal CCD: ""Procuradoria Geral do Estado de São Paulo""",src_ccd_portal,confirmed
+ccd_giep,seduc,demandante,"Portal CCD: ""SEDUC"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_giep,tce_sp,demandante,"Portal CCD: ""Tribunal de Contas do Estado"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_shqv,embrapa,a classificar,"Portal CCD: ""Embrapa Instrumentação Agropecuária/CNPDIA/EMBRAPA""",src_ccd_portal,confirmed
+ccd_shqv,pm_sao_carlos,a classificar,"Portal CCD: ""Serviço Autônomo de Água e Esgoto de São Carlos/SAAE/PMSC""",src_ccd_portal,confirmed
+cepopi,scti,demandante,"Portal CCD: ""SCTI"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+cepopi,sduh,demandante,"Portal CCD: ""SDUH"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ia4gov,prodesp,a classificar,"Portal CCD: ""Companhia de Processamento de Dados do Estado de São Paulo/PRODESP/SGSP""",src_ccd_portal,confirmed
+cia_gp,casa_civil_sp,a classificar,"Portal CCD: ""Casa Civil do Estado de São Paulo/CVES""",src_ccd_portal,confirmed
+cistem,ceetps,a classificar,"Portal CCD: ""Faculdade de Tecnologia de Franco da Rocha Giuliano Cecchettini/FATECFDR/CEETPS""",src_ccd_portal,confirmed
+cistem,pm_birigui,a classificar,"Portal CCD: ""Prefeitura Municipal de Birigui""",src_ccd_portal,confirmed
+ccd_nf_e,cge_sp,demandante,"Portal CCD: ""CGE"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+cehigera,pm_pirassununga,a classificar,"Portal CCD: ""Serviço de Água e Esgoto de Pirassununga/SAEP/PMP""",src_ccd_portal,confirmed
+dats,pge_sp,a classificar,"Portal CCD: ""Procuradoria Geral do Estado de São Paulo/PGESP""",src_ccd_portal,confirmed
+dats,ses,a classificar,"Portal CCD: ""Secretaria Estadual da Saúde de São Paulo/SSSP""",src_ccd_portal,confirmed
+cemepi_pge,pge_sp,a classificar,"Portal CCD: ""Procuradoria Geral do Estado de São Paulo""",src_ccd_portal,confirmed
+cpten,semil,a classificar,"Portal CCD: ""Secretaria de Meio Ambiente, Infraestrutura e Logística de SP""",src_ccd_portal,confirmed
+cpten,cti_ra,a classificar,"Portal CCD: ""Centro de Tecnologia da Informação Renato Archer (CTI Renato Archer)""",src_ccd_portal,confirmed
+cpten,enbpar,a classificar,"Portal CCD: ""Enbpar/Procel""",src_ccd_portal,confirmed
+cenas_abertas,casa_civil_sp,a classificar,"Portal CCD: ""Casa Civil do Estado de São Paulo""",src_ccd_portal,confirmed
+cenas_abertas,vice_gov_sp,a classificar,"Portal CCD: ""Gabinete do Vice-Governador do Estado de São Paulo""",src_ccd_portal,confirmed
+integrasanca,pm_sao_carlos,a classificar,"Portal CCD: ""Prefeitura Municipal de São Carlos/PMSC""",src_ccd_portal,confirmed
+converge,sceic,demandante,"Portal CCD: ""SCEIC"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+converge,sedpcd,demandante,"Portal CCD: ""SDPD"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_orientacoes_pge,pge_sp,demandante,"Portal CCD: ""PGE"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+cid_sp_emergencias,ses,a classificar,"Portal CCD: ""Secretaria da Saúde SP""",src_ccd_portal,confirmed
+ccd_ema,inpe,a classificar,"Portal CCD: ""Instituto Nacional de Pesquisas Espaciais (Inpe)""",src_ccd_portal,confirmed
+ccd_taal,sedpcd,a classificar,"Portal CCD: ""Secretaria dos Direitos da Pessoa com Deficiência de SP""",src_ccd_portal,confirmed
+ccd_taal,ipt,a classificar,"Portal CCD: ""Instituto de Pesquisas Tecnológicas (IPT)""",src_ccd_portal,confirmed
+ccd_esporte_paralimpico,pm_leme,a classificar,"Portal CCD: ""Prefeitura Municipal de Leme/PML""",src_ccd_portal,confirmed
+ccd_esporte_paralimpico,pm_vinhedo,a classificar,"Portal CCD: ""Prefeitura Municipal de Vinhedo/PMV""",src_ccd_portal,confirmed
+ccd_esporte_paralimpico,pm_itatiba,a classificar,"Portal CCD: ""Esportes e Turismo de Itatiba/SCET/PMI""",src_ccd_portal,confirmed
+ccd_esporte_paralimpico,pm_campinas,a classificar,"Portal CCD: ""Secretaria Municipal de Educação de Campinas/SME/PMC""",src_ccd_portal,confirmed
+ccd_esporte_paralimpico,pm_valinhos,a classificar,"Portal CCD: ""Secretaria Municipal de Educação de Valinhos/SE/PMV""",src_ccd_portal,confirmed
+tecvida,ses,a classificar,"Portal CCD: ""Secretaria da Saúde de SP""",src_ccd_portal,confirmed
+tecvida,sedpcd,a classificar,"Portal CCD: ""Secretaria dos Direitos da Pessoa com Deficiência de SP""",src_ccd_portal,confirmed
+tecvida,ipt,a classificar,"Portal CCD: ""Instituto de Pesquisas Tecnológicas (IPT)""",src_ccd_portal,confirmed
+cmdta,sedpcd,a classificar,"Portal CCD: ""Secretaria dos Direitos da Pessoa com Deficiência de SP""",src_ccd_portal,confirmed
+cmdta,pm_rio_claro,a classificar,"Portal CCD: ""Secretaria Municipal de Educação de Rio Claro""",src_ccd_portal,confirmed
+cmepp,sedpcd,a classificar,"Portal CCD: ""Secretaria dos Direitos da Pessoa com Deficiência (SDPD)""",src_ccd_portal,confirmed
+ccdip_pcd,sedpcd,demandante,"Portal CCD: ""SDPD"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_carbono_neutro,pm_sao_jose_dos_campos,a classificar,"Portal CCD: ""Prefeitura Municipal de São José dos Campos""",src_ccd_portal,confirmed
+ccd_carbono_neutro,pm_santos,a classificar,"Portal CCD: ""Secretaria de Meio Ambiente de Santos""",src_ccd_portal,confirmed
+ccd_carbono_neutro,mcid,a classificar,"Portal CCD: ""Ministério das Cidades""",src_ccd_portal,confirmed
+ccd_carbono_neutro,midr,a classificar,"Portal CCD: ""Ministério da Integração e do Desenvolvimento Regional""",src_ccd_portal,confirmed
+ccd_carbono_neutro,cemaden,a classificar,"Portal CCD: ""Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden)""",src_ccd_portal,confirmed
+ccd_carbono_neutro,scti,a classificar,"Portal CCD: ""Secretaria de Ciência, Tecnologia e Inovação SP""",src_ccd_portal,confirmed
+cempas,semil,a classificar,"Portal CCD: ""Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL""",src_ccd_portal,confirmed
+cepa,ib_sp,a classificar,"Portal CCD: ""Instituto Biológico de São Paulo/IB/SAASP""",src_ccd_portal,confirmed
+ccd_seguranca_hidrica_e_alimentar,ipt,a classificar,"Portal CCD: ""Instituto de Pesquisas Tecnológicas (IPT)""",src_ccd_portal,confirmed
+ccd_seguranca_hidrica_e_alimentar,inpe,a classificar,"Portal CCD: ""Instituto Nacional de Pesquisas Espaciais (Inpe)""",src_ccd_portal,confirmed
+ccd_seguranca_hidrica_e_alimentar,daee,a classificar,"Portal CCD: ""Departamento de Águas e Energia Elétrica (DAEE)""",src_ccd_portal,confirmed
+ccd_seguranca_hidrica_e_alimentar,iac,a classificar,"Portal CCD: ""Instituto Agronômico (IAC)""",src_ccd_portal,confirmed
+ccd_seguranca_hidrica_e_alimentar,embrapa,a classificar,"Portal CCD: ""Embrapa Meio Ambiente, Jaguariúna""",src_ccd_portal,confirmed
+ccd_seguranca_hidrica_e_alimentar,pmsp,a classificar,"Portal CCD: ""Secretaria do Verde e Meio Ambiente de São Paulo (SVMA)""",src_ccd_portal,confirmed
+ccd_seguranca_hidrica_e_alimentar,cati,a classificar,"Portal CCD: ""Coordenadoria de Desenvolvimento Rural Sustentável de São Paulo (CDRS-CATI)""",src_ccd_portal,confirmed
+ccd_seguranca_hidrica_e_alimentar,pm_extrema,a classificar,"Portal CCD: ""Secretaria do Meio Ambiente da Prefeitura de Extrema, MG""",src_ccd_portal,confirmed
+cp2b,pm_campinas,a classificar,"Portal CCD: ""Secretaria Municipal do Verde, Meio Ambiente e Desenvolvimento Sustentável de Campinas""",src_ccd_portal,confirmed
+bfs,embrapa,a classificar,"Portal CCD: ""Embrapa Meio-Norte/CPAMN/EMBRAPA""",src_ccd_portal,confirmed
+bfs,ceetps,a classificar,"Portal CCD: ""Faculdade de Tecnologia de Pompéia Shunji Nishimura/FATECSN/CEETPS""",src_ccd_portal,confirmed
+bfs,ital,a classificar,"Portal CCD: ""Instituto de Tecnologia de Alimentos/ITAL/SAASP""",src_ccd_portal,confirmed
+bfs,pm_pompeia,a classificar,"Portal CCD: ""Prefeitura Municipal de Pompéia""",src_ccd_portal,confirmed
+bfs,pm_tupa,a classificar,"Portal CCD: ""Prefeitura Municipal de Tupã""",src_ccd_portal,confirmed
+bfs,saa,a classificar,"Portal CCD: ""Secretaria Estadual de Agricultura e Abastecimento de São Paulo/SAASP""",src_ccd_portal,confirmed
+ccd_sustenta_saude,ses,demandante,"Portal CCD: ""SES"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+aro_hcfmusp,ses,a classificar,"Portal CCD: ""Secretaria Estadual da Saúde de São Paulo/SSSP""",src_ccd_portal,confirmed
+ccif_sus,ses,demandante,"Portal CCD: ""SES"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_midem,ses,demandante,"Portal CCD: ""SES"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_xenotransplante,ipt,a classificar,"Portal CCD: ""Núcleo de Tecnologias Avançadas para Bem-estar e Saúde Aplicados às Ciências da Vida (Nutabes) do Instituto de Pesquisas Tecnológicas (IPT)""",src_ccd_portal,confirmed
+ccd_politicas_para_o_alcool,vice_gov_sp,demandante,"Portal CCD: ""Gabinete do Vice-Governador"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_biofarmacos,ses,a classificar,"Portal CCD: ""Secretaria de Saúde SP""",src_ccd_portal,confirmed
+ccd_biofarmacos,ial,a classificar,"Portal CCD: ""Instituto Adolfo Lutz (IAL)""",src_ccd_portal,confirmed
+ccd_biofarmacos,iier,a classificar,"Portal CCD: ""Instituto de Infectologia Emilio Ribas (IIER)""",src_ccd_portal,confirmed
+ccd_biofarmacos,saa,a classificar,"Portal CCD: ""Secretaria de Agricultura e Abastecimento SP""",src_ccd_portal,confirmed
+ccd_biofarmacos,ib_sp,a classificar,"Portal CCD: ""Instituto Biológico (IB)""",src_ccd_portal,confirmed
+cdt,hcfmb,a classificar,"Portal CCD: ""Hospital das Clínicas da Faculdade de Medicina da Universidade Estadual Paulista (Unesp) de Botucatu""",src_ccd_portal,confirmed
+cdt,hcfmrp,a classificar,"Portal CCD: ""Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo (USP) de Ribeirão Preto""",src_ccd_portal,confirmed
+cdt,pmsp,a classificar,"Portal CCD: ""Hospital Municipal Dr. Moysés Deutsch - M’Boi Mirim""",src_ccd_portal,confirmed
+cdt,hcfmusp,a classificar,"Portal CCD: ""Hospital das Clínicas da USP""",src_ccd_portal,confirmed
+cift,sedpcd,demandante,"Portal CCD: ""SDPD"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+cpdvi_sp,ses,demandante,"Portal CCD: ""SES"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+cepi_raiva,butantan,a classificar,"Portal CCD: ""Instituto Butantan""",src_ccd_portal,confirmed
+criar,sedpcd,demandante,"Portal CCD: ""SDPD"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_genero_e_substancias_psicoativas,vice_gov_sp,demandante,"Portal CCD: ""Gabinete do Vice-Governador"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+core_hi,ses,demandante,"Portal CCD: ""SES"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+cevivas,butantan,a classificar,"Portal CCD: ""Instituto Butantan""",src_ccd_portal,confirmed
+cf_med,ses,demandante,"Portal CCD: ""SES"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+conecta_sp,fosp,a classificar,"Portal CCD: ""Fundação Oncocentro de São Paulo (FOSP)""",src_ccd_portal,confirmed
+gda_zika,butantan,a classificar,"Portal CCD: ""Instituto Butantan""",src_ccd_portal,confirmed
+integra_cd,ses,demandante,"Portal CCD: ""SES"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_cuidados_paliativos,ses,a classificar,"Portal CCD: ""Secretaria da Saúde de SP""",src_ccd_portal,confirmed
+ccd_radioligantes_psma,ipen,a classificar,"Portal CCD: ""Instituto de Pesquisas Energéticas e Nucleares (Ipen)""",src_ccd_portal,confirmed
+ccd_radioligantes_psma,hcfmusp,a classificar,"Portal CCD: ""Hospital das Clínicas (Icesp/HC/FMUSP)""",src_ccd_portal,confirmed
+ccd_saude_mental_musica,sceic,a classificar,"Portal CCD: ""Secretaria Estadual da Cultura, Economia e Indústria Criativas de São Paulo/SCECSP""",src_ccd_portal,confirmed
+ccd_agricultura_tropical,saa,demandante,"Portal CCD: ""SAA"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+procarne_60,saa,demandante,"Portal CCD: ""SAA"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+fgv_analytics_2,ssp,demandante,"Portal CCD: ""SSP"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+ccd_conhecimento_ao_vivo,ssp,a classificar,"Portal CCD: ""Secretaria da Segurança Pública do Estado de São Paulo""",src_ccd_portal,confirmed
+ccd_etanol,apta,a classificar,"Portal CCD: ""Agência Paulista de Tecnologia dos Agronegócios/APTA/SAASP""",src_ccd_portal,confirmed
+ccd_etanol,embrapa,a classificar,"Portal CCD: ""Empresa Brasileira de Pesquisa Agropecuária/EMBRAPA""",src_ccd_portal,confirmed
+ccd_etanol,iac,a classificar,"Portal CCD: ""Instituto Agronômico de Campinas/IAC/SAASP""",src_ccd_portal,confirmed
+ccd_etanol,ital,a classificar,"Portal CCD: ""Instituto de Tecnologia de Alimentos/ITAL/SAASP""",src_ccd_portal,confirmed
+ccd_etanol,iz,a classificar,"Portal CCD: ""Instituto de Zootecnia/IZ/SAASP""",src_ccd_portal,confirmed
+ccd_ercf,semil,a classificar,"Portal CCD: ""Secretaria de Meio Ambiente, Infraestrutura e Logística de SP""",src_ccd_portal,confirmed
+ccd_ercf,ipt,a classificar,"Portal CCD: ""Instituto de Pesquisas Tecnológicas (IPT)""",src_ccd_portal,confirmed
+cpplei,sggd,demandante,"Portal CCD: ""SGGD"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+lappi_gove,semil,demandante,"Portal CCD: ""SEMIL"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable
+lappi_gove,sduh,demandante,"Portal CCD: ""SDUH"" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",src_ccd_portal,probable

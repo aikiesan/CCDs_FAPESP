@@ -1,5 +1,30 @@
 center_id,problem_id,evidence,source_id,confidence
-cp2b,prob_residuos_biogas,Foco declarado no aproveitamento de resíduos agroindustriais e urbanos para biogás e bioprodutos,src_nipe_portal,to_verify
+cp2b,prob_residuos_biogas,Problema declarado no deep research 2026-12: Aproveitamento inteligente de resíduos,src_nipe_cp2b,probable
 cep,prob_plasticultura_circular,Foco declarado em plasticultura sustentável e logística reversa no agronegócio,src_nipe_portal,to_verify
-cepil,prob_iluminacao_publica,Foco declarado em inovação e eficiência para serviços municipais de iluminação pública,src_nipe_portal,to_verify
-cpplei,prob_planejamento_energetico,Foco preliminar em planejamento energético integrado e políticas de transição no Estado de SP,src_project_brief,to_verify
+cepil,prob_iluminacao_publica,"Problema declarado no deep research 2026-12: Modernização, eficiência e gestão da iluminação pública",src_bv_cepisip,confirmed
+cpplei,prob_planejamento_energetico,Problema declarado no deep research 2026-12: Planejamento energético integrado,src_unicamp_faepex_2026_09,to_verify
+cerdi,prob_desenvolvimento_de_vacinas_e_anticorpos_monoclon,Problema declarado no deep research 2026-12: Desenvolvimento de vacinas e anticorpos monoclonais,src_ccd_portal,confirmed
+ccas_fgv,prob_uso_de_dados_e_ia_para_seguranca_publica,Problema declarado no deep research 2026-12: Uso de dados e IA para segurança pública,src_ccd_portal,confirmed
+crop,prob_doencas_produtividade_e_sustentabilidade_agricol,"Problema declarado no deep research 2026-12: Doenças, produtividade e sustentabilidade agrícola",src_ccd_portal,confirmed
+biota_sintese,prob_politicas_socioambientais_agricultura_sustentave,"Problema declarado no deep research 2026-12: Políticas socioambientais, agricultura sustentável e restauração",src_ccd_portal,confirmed
+ccd_ad_semear,prob_inclusao_digital_e_produtividade_sustentavel,Problema declarado no deep research 2026-12: Inclusão digital e produtividade sustentável,src_ccd_portal,confirmed
+ccd_ema,prob_restauracao_e_metas_climaticas_biodiversidade,Problema declarado no deep research 2026-12: Restauração e metas climáticas/biodiversidade,src_ccd_portal,confirmed
+cpten,prob_gestao_publica_de_energia_e_transicao_energetica,Problema declarado no deep research 2026-12: Gestão pública de energia e transição energética,src_ccd_portal,confirmed
+cenas_abertas,prob_avaliacao_de_politicas_sobre_cenas_abertas_de_us,Problema declarado no deep research 2026-12: Avaliação de políticas sobre cenas abertas de uso de drogas,src_ccd_portal,confirmed
+hidrosis,prob_revalorizacao_do_transporte_hidroviario,Problema declarado no deep research 2026-12: Revalorização do transporte hidroviário,src_ccd_portal,confirmed
+cistem,prob_transicao_energetica_municipal_e_resiliencia_cli,Problema declarado no deep research 2026-12: Transição energética municipal e resiliência climática,src_ccd_portal,confirmed
+bfs,prob_deficiencia_de_selenio_e_doencas_cronicas,Problema declarado no deep research 2026-12: Deficiência de selênio e doenças crônicas,src_ccd_portal,confirmed
+ccd_shqv,prob_contaminacao_de_agua_esgoto_e_vigilancia,Problema declarado no deep research 2026-12: Contaminação de água/esgoto e vigilância,src_ccd_portal,confirmed
+cehigera,prob_gestao_de_recursos_hidricos_e_ambientais,Problema declarado no deep research 2026-12: Gestão de recursos hídricos e ambientais,src_ccd_portal,confirmed
+aquaintegra,prob_efluentes_da_aquicultura_e_biofertilizantes,Problema declarado no deep research 2026-12: Efluentes da aquicultura e biofertilizantes,src_ccd_portal,confirmed
+cepex,prob_monitoramento_e_decisao_para_desastres,Problema declarado no deep research 2026-12: Monitoramento e decisão para desastres,src_ccd_portal,confirmed
+ccd_giep,prob_gestao_intergovernamental_e_educacao_publica,Problema declarado no deep research 2026-12: Gestão intergovernamental e educação pública,src_ccd_portal,confirmed
+ceta,prob_arboviroses,Problema declarado no deep research 2026-12: Arboviroses,src_ccd_portal,confirmed
+procarne_60,prob_envelhecimento_saudavel,Problema declarado no deep research 2026-12: Envelhecimento saudável,src_ccd_portal,confirmed
+cpt_mobi,prob_descarbonizacao_do_transporte_rodoviario,Problema declarado no deep research 2026-12: Descarbonização do transporte rodoviário,src_ccd_portal,confirmed
+adapta,prob_sustentabilidade_de_bovinos,Problema declarado no deep research 2026-12: Sustentabilidade de bovinos,src_ccd_portal,confirmed
+core_hi,prob_gestao_do_sus,Problema declarado no deep research 2026-12: Gestão do SUS,src_ccd_portal,confirmed
+ccd_midem,prob_cuidado_de_pessoas_com_demencia,Problema declarado no deep research 2026-12: Cuidado de pessoas com demência,src_ccd_portal,confirmed
+ceeldia_sp,prob_inclusao_educacional_e_laboral,Problema declarado no deep research 2026-12: Inclusão educacional e laboral,src_ccd_portal,confirmed
+cift,prob_funcionalidade_e_reabilitacao,Problema declarado no deep research 2026-12: Funcionalidade e reabilitação,src_ccd_portal,confirmed
+cpdvi_sp,prob_doencas_infecciosas,Problema declarado no deep research 2026-12: Doenças infecciosas,src_ccd_portal,confirmed

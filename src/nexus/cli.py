@@ -6,15 +6,19 @@ import argparse
 import json
 import sys
 from collections.abc import Sequence
+from pathlib import Path
 
 from nexus.build import build_all, validate_datapackage
-from nexus.collect.bv_fapesp import collect_bv_fapesp
+from nexus.collect.bv_fapesp import collect_bv_fapesp, import_bv_fapesp
+from nexus.collect.ccd_portal import import_ccd_portal
 from nexus.collect.center_sites import collect_center_sites
+from nexus.collect.deep_research import DEFAULT_BATCH, import_deep_research
 from nexus.collect.openalex import collect_openalex
 from nexus.collect.sp_gov import collect_sp_gov
 from nexus.config import DEFAULT_POTENTIAL_WEIGHTS, Paths
 from nexus.export import export_all
 from nexus.networks import compute_networks
+from nexus.postgres import load_postgres
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -52,9 +56,41 @@ def build_parser() -> argparse.ArgumentParser:
     oa_p.add_argument("--center", default=None, help="Filtra um center_id específico.")
     oa_p.add_argument("--dry-run", action="store_true", help="Apenas inspeciona os alvos.")
 
-    col_sub.add_parser("bv-fapesp", help="Esqueleto do coletor da BV FAPESP.")
+    col_sub.add_parser(
+        "bv-fapesp",
+        help="Importa dumps locais da BV FAPESP em data/raw/bv_fapesp/.",
+    )
     col_sub.add_parser("center-sites", help="Esqueleto do coletor de sites dos centros.")
     col_sub.add_parser("sp-gov", help="Esqueleto do coletor de documentos do Governo de SP.")
+
+    imp_p = sub.add_parser("import", help="Importa lotes de pesquisa para data/tables/.")
+    imp_sub = imp_p.add_subparsers(dest="source", required=True)
+    dr_p = imp_sub.add_parser(
+        "deep-research", help="Normaliza as tabelas de research/<lote>/ (upsert idempotente)."
+    )
+    dr_p.add_argument("--batch", default=DEFAULT_BATCH, help="Pasta do lote em research/.")
+    cp_p = imp_sub.add_parser(
+        "ccd-portal",
+        help="Importa o inventário oficial de ccd.fapesp.br salvo em data/raw/ccd_portal/.",
+    )
+    cp_p.add_argument("--html", default=None, help="Página salva (padrão: a mais recente).")
+    bv_p = imp_sub.add_parser(
+        "bv-fapesp",
+        help="Importa os CSVs oficiais da BV FAPESP salvos em data/raw/bv_fapesp/.",
+    )
+    bv_p.add_argument("--raw-dir", default=None, help="Diretório com os CSVs da BV FAPESP.")
+    bv_p.add_argument(
+        "--include-fellows",
+        action="store_true",
+        help="Inclui bolsistas e supervisores vinculados em people/center_people.",
+    )
+    load_p = sub.add_parser("load", help="Carrega as tabelas num banco externo.")
+    load_sub = load_p.add_subparsers(dest="target", required=True)
+    pg_p = load_sub.add_parser(
+        "postgres", help="Recria os schemas nexus/derived no PostGIS (docker-compose.yml)."
+    )
+    pg_p.add_argument("--dsn", default=None, help="DSN (padrão: NEXUS_PG_DSN ou POSTGRES_*).")
+    pg_p.add_argument("--no-derived", action="store_true", help="Não carrega data/derived/.")
     return parser
 
 
@@ -95,11 +131,37 @@ def main(argv: Sequence[str] | None = None) -> int:
             print(json.dumps(result, ensure_ascii=False, indent=2))
             return 0
         if args.source == "bv-fapesp":
-            collect_bv_fapesp(paths)
+            result = collect_bv_fapesp(paths)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0
         elif args.source == "center-sites":
             collect_center_sites(paths)
         elif args.source == "sp-gov":
             collect_sp_gov(paths)
+
+    if args.command == "import" and args.source == "deep-research":
+        counts = import_deep_research(paths=paths, batch=args.batch)
+        print(json.dumps(counts, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.command == "import" and args.source == "ccd-portal":
+        counts = import_ccd_portal(paths=paths, html_path=args.html)
+        print(json.dumps(counts, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.command == "import" and args.source == "bv-fapesp":
+        counts = import_bv_fapesp(
+            paths=paths,
+            raw_dir=Path(args.raw_dir) if args.raw_dir else None,
+            include_fellows=args.include_fellows,
+        )
+        print(json.dumps(counts, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.command == "load" and args.target == "postgres":
+        counts = load_postgres(paths=paths, dsn=args.dsn, include_derived=not args.no_derived)
+        print(json.dumps(counts, ensure_ascii=False, indent=2))
+        return 0
 
     return 1
 

@@ -1,0 +1,612 @@
+center_id,fapesp_process,partner_raw,partner_id,formato
+adapta,2026/04601-9,SAA,saa,curto
+biota_sintese,2020/06694-8,Instituto de Estudos Avançados (IEA-USP),,lista
+biota_sintese,2020/06694-8,"Secretaria do Meio Ambiente, Infraestrutura e Logística SP (Semil)",semil,lista
+biota_sintese,2020/06694-8,Instituto de Pesquisas Ambientais (IPA),ipa,lista
+biota_sintese,2020/06694-8,Fundação Florestal (FF),ff,lista
+biota_sintese,2020/06694-8,Secretaria de Agricultura e Abastecimento SP (SAA),saa,lista
+biota_sintese,2020/06694-8,Instituto Biológico (IBio),ib_sp,lista
+biota_sintese,2020/06694-8,Instituto de Zootecnia (IZ),iz,lista
+biota_sintese,2020/06694-8,Instituto de Pesca (IP),ipesca,lista
+biota_sintese,2020/06694-8,Secretaria da Saúde SP,ses,lista
+biota_sintese,2020/06694-8,Instituto Adolfo Lutz,ial,lista
+biota_sintese,2020/06694-8,Instituto Pasteur,pasteur_sp,lista
+biota_sintese,2020/06694-8,Centro de Controle de Doenças (CCD),ses,lista
+biota_sintese,2020/06694-8,Instituto de Biociências (IB-USP),,lista
+biota_sintese,2020/06694-8,Escola de Agricultura “Luiz de Queiroz” (Esalq-USP),,lista
+biota_sintese,2020/06694-8,Faculdade de Saúde Pública (FSP-USP),,lista
+biota_sintese,2020/06694-8,Faculdade de Medicina (FM-USP),,lista
+biota_sintese,2020/06694-8,Faculdade de Arquitetura e Urbanismo (FAU-USP),,lista
+biota_sintese,2020/06694-8,"Instituto de Astronomia, Geofísica e Ciências Atmosféricas (IAG-USP)",,lista
+biota_sintese,2020/06694-8,"Faculdade de Filosofia, Ciências e Letras de Ribeirão Preto (FFCLRP-USP)",,lista
+biota_sintese,2020/06694-8,"Faculdade de Economia, Administração e Contabilidade (FEA-USP)",,lista
+biota_sintese,2020/06694-8,"Escola de Artes, Ciências e Humanidades (EACH-USP)",,lista
+biota_sintese,2020/06694-8,Instituto de Biologia (IB-Unicamp),,lista
+biota_sintese,2020/06694-8,Centro de Pesquisas Meteorológicas e Climáticas Aplicadas à Agricultura (Cepagri-Unicamp),,lista
+biota_sintese,2020/06694-8,"Centro de Engenharia, Modelagem e Ciências Sociais Aplicadas da Universidade Federal do ABC (CECS-UFABC)",,lista
+biota_sintese,2020/06694-8,Centro de Ciências Biológicas e da Saúde (CBS-UFSCar),,lista
+biota_sintese,2020/06694-8,Centro de Ciências da Natureza (CCN-UFSCar),,lista
+biota_sintese,2020/06694-8,Faculdade de Ciências Agrárias e Veterinárias (FCAV-Unesp),,lista
+biota_sintese,2020/06694-8,Instituto de Pesquisas Ecológicas (IPÊ),,lista
+biota_sintese,2020/06694-8,SOS Mata Atlântica,,lista
+biota_sintese,2020/06694-8,Pacto para Restauração da Mata Atlântica,,lista
+biota_sintese,2020/06694-8,WWF Brasil,,lista
+biota_sintese,2020/06694-8,Secretaria Municipal do Verde e do Meio Ambiente da Cidade de São Paulo,pmsp,lista
+biota_sintese,2020/06694-8,Secretaria Municipal de Santos,pm_santos,lista
+biota_sintese,2020/06694-8,Secretaria Municipal de Campinas,pm_campinas,lista
+cacau_360,2025/06909-8,APTA Regional-DDD/APTADDD/SAASP,apta,lista
+cacau_360,2025/06909-8,Bioinfood Soluções em Biotecnologia Ltda./BIOINFOOD,,lista
+cacau_360,2025/06909-8,Comissão Executiva do Plano da Lavoura Cacaueira/CEPLAC/MAPA,mapa,lista
+cacau_360,2025/06909-8,Coordenadoria de Assistência Técnica Integral/CATI/SAASP,cati,lista
+cacau_360,2025/06909-8,Escola Superior de Agricultura Luiz de Queiroz/ESALQ/USP,,lista
+cacau_360,2025/06909-8,Gencau São Paulo - Indústria e Comércio de Ingredientes Alimentícios S.A. (Filial)/GENCAU,,lista
+cacau_360,2025/06909-8,Instituto Agronômico de Campinas/IAC/SAASP,iac,lista
+cacau_360,2025/06909-8,Instituto Biológico de São Paulo/IB/SAASP,ib_sp,lista
+cacau_360,2025/06909-8,Secretaria Estadual de Agricultura e Abastecimento de São Paulo/SAASP,saa,lista
+cacau_360,2025/06909-8,Universidade Estadual de Campinas/UNICAMP,,lista
+cacau_360,2025/06909-8,Universidade Estadual de Santa Cruz /UESC,,lista
+cacau_360,2025/06909-8,Universidade Federal de São Carlos/UFSCAR,,lista
+ccd_sb100,2024/00985-1,Instituto Agronômico da Secretaria de Agricultura e Meio Ambiente de SP,iac,lista
+aquaintegra,2025/06843-7,Centro de Aqüicultura da Unesp,,lista
+aquaintegra,2025/06843-7,Embrapa Agricultura Digital/CNPTIA/EMBRAPA,embrapa,lista
+aquaintegra,2025/06843-7,Embrapa Meio Ambiente/CNPMA/EMBRAPA,embrapa,lista
+aquaintegra,2025/06843-7,Fundação de Apoio à Pesquisa Agrícola/FUNDAG,,lista
+aquaintegra,2025/06843-7,Instituto Agronômico de Campinas/IAC/SAASP,iac,lista
+aquaintegra,2025/06843-7,Instituto Biológico de São Paulo/IB/SAASP,ib_sp,lista
+aquaintegra,2025/06843-7,Instituto de Zootecnia/IZ/SAASP,iz,lista
+aquaintegra,2025/06843-7,Universidade Federal de São Carlos/UFSCAR,,lista
+aquaintegra,2025/06843-7,University of Melbourne,,lista
+ccd_saude_unica_agropecuaria,2026/04814-2,SAA,saa,curto
+ccd_ad_semear,2022/09319-9,CGI.br,,lista
+ccd_ad_semear,2022/09319-9,Embrapa Agricultura Digital,embrapa,lista
+ccd_ad_semear,2022/09319-9,Secretaria de Agricultura e Abastecimento de São Paulo,saa,lista
+ccd_ad_semear,2022/09319-9,Universidade Estadual de Campinas (Unicamp),,lista
+ccd_ad_semear,2022/09319-9,Universidade de São Paulo (USP),,lista
+ccd_biodiversidade_agricola,2025/07018-0,APTA Regional/Secretaria da Agricultura e Abastecimento do Estado de São Paulo (SAASP),apta,lista
+ccd_biodiversidade_agricola,2025/07018-0,André Luis Seixas e Outro (Produtor Rural)/ALSO,,lista
+ccd_biodiversidade_agricola,2025/07018-0,Associação Nacional de Produtores de Sementes de Gramíneas e Leguminosas Forrageiras/ANPROSEM,,lista
+ccd_biodiversidade_agricola,2025/07018-0,Centro de Energia Nuclear na Agricultura/CENA/USP,,lista
+ccd_biodiversidade_agricola,2025/07018-0,Cooperativa de Cafeicultores e Agropecuaristas,,lista
+ccd_biodiversidade_agricola,2025/07018-0,Coordenadoria de Assistência Técnica Integral (CATI/SAASP),cati,lista
+ccd_biodiversidade_agricola,2025/07018-0,Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA),embrapa,lista
+ccd_biodiversidade_agricola,2025/07018-0,Escola Superior de Agricultura Luiz de Queiroz (ESALQ/USP),,lista
+ccd_resiliencia_agricola,2025/07122-1,Agropixel Brasil Ltda./AGROPIXEL,,lista
+ccd_resiliencia_agricola,2025/07122-1,Alex Humberto Calori - ME/AEROPÔNICA,,lista
+ccd_resiliencia_agricola,2025/07122-1,Algatec Bioinsumos Penha Ltda./SEACARBON,,lista
+ccd_resiliencia_agricola,2025/07122-1,Amazon Agrosciences Ltda./AA,,lista
+ccd_resiliencia_agricola,2025/07122-1,BRK Ambiental - Rio Claro S.A./BRK,,lista
+ccd_resiliencia_agricola,2025/07122-1,Barenbrug do Brasil Sementes Ltda/BARENBRUG,,lista
+ccd_resiliencia_agricola,2025/07122-1,Centro de Ciências Agrárias/CCA/UFSCAR,,lista
+ccd_resiliencia_agricola,2025/07122-1,Centro de Energia Nuclear na Agricultura/CENA/USP,,lista
+ccd_resiliencia_agricola,2025/07122-1,Centro de Pesquisas Meteorológicas e Climáticas Aplicadas à Agricultura/CEPAGRI/UNICAMP,,lista
+ccd_resiliencia_agricola,2025/07122-1,Cooperativa Regional de Cafeicultores em Guaxupé Ltda. (COOPERATIVA)/CRCG,,lista
+ccd_resiliencia_agricola,2025/07122-1,Coordenadoria de Assistência Técnica Integral/CATI/SAASP,cati,lista
+ccd_resiliencia_agricola,2025/07122-1,Curtin University/CU,,lista
+ccd_resiliencia_agricola,2025/07122-1,Defense Fertilizer Ltda./DF,,lista
+ccd_resiliencia_agricola,2025/07122-1,Embrapa Agricultura Digital/CNPTIA/EMBRAPA,embrapa,lista
+ccd_resiliencia_agricola,2025/07122-1,Embrapa Café/SAPC/EMBRAPA,embrapa,lista
+ccd_resiliencia_agricola,2025/07122-1,Embrapa Pecuária Sudeste/CPPSE/EMBRAPA,embrapa,lista
+ccd_resiliencia_agricola,2025/07122-1,Faculdade de Ciências Agrárias e Veterinárias de Jaboticabal/FCAV/UNESP,,lista
+ccd_resiliencia_agricola,2025/07122-1,Faculdade de Engenharia Agrícola/FEAGRI/UNICAMP,,lista
+ccd_resiliencia_agricola,2025/07122-1,IDGeo - Inteligência em Dados Geográficos Ltda./IDGEO,,lista
+ccd_resiliencia_agricola,2025/07122-1,Instituto de Biociências de Botucatu/IBB/UNESP,,lista
+ccd_resiliencia_agricola,2025/07122-1,Instituto de Biologia/IB/UNICAMP,,lista
+ccd_resiliencia_agricola,2025/07122-1,Instituto de Física Gleb Wataghin/IFGW/UNICAMP,,lista
+ccd_resiliencia_agricola,2025/07122-1,Instituto de Pesquisas Ambientais/IPA/SIMA,ipa,lista
+ccd_resiliencia_agricola,2025/07122-1,Instituto de Zootecnia/IZ/SAASP,iz,lista
+ccd_resiliencia_agricola,2025/07122-1,Prometeus Ltda./PROMETEUS,,lista
+ccd_resiliencia_agricola,2025/07122-1,Salk Institute for Biological Studies/SIBS,,lista
+ccd_resiliencia_agricola,2025/07122-1,Santos & Borin Serviços de Engenharia Agronômica Ltda./RURALCLIMA,,lista
+ccd_resiliencia_agricola,2025/07122-1,Simone Cristina Picchi 14451225884/CIACAMP,,lista
+ccd_resiliencia_agricola,2025/07122-1,Sorbonne Université/SU,,lista
+ccd_resiliencia_agricola,2025/07122-1,Universidade Federal de Lavras/UFLA,,lista
+ccd_resiliencia_agricola,2025/07122-1,"University of California, Davis/UCDAVIS",,lista
+ccd_resiliencia_agricola,2025/07122-1,University of Florida/UFL,,lista
+ccd_resiliencia_agricola,2025/07122-1,University of Maryland/UMD,,lista
+ccd_manejo_de_pragas,2021/11965-3,Secretaria de Agricultura e Abastecimento SP,saa,lista
+ccd_manejo_de_pragas,2021/11965-3,Instituto Biológico,ib_sp,lista
+ccd_manejo_de_pragas,2021/11965-3,Instituto de Economia Agrícola (IEA),iea_sp,lista
+ccd_manejo_de_pragas,2021/11965-3,Departamento de Descentralização do Desenvolvimento (APTA Regional),apta,lista
+ccd_manejo_de_pragas,2021/11965-3,Instituto Agronômico (IAC),iac,lista
+ccd_manejo_de_pragas,2021/11965-3,Fatec Pompeia Shunji Nishimura,ceetps,lista
+ccd_manejo_de_pragas,2021/11965-3,Universidade de Araraquara (Uniara),,lista
+ccd_manejo_de_pragas,2021/11965-3,Embrapa Mandioca e Fruticultura,embrapa,lista
+ccd_manejo_de_pragas,2021/11965-3,Unesp de Jaboticabal,,lista
+ccd_manejo_de_pragas,2021/11965-3,Fundecitrus e outras,,lista
+ccd_sanidade_animal,2021/11968-2,Secretaria de Agricultura e Abastecimento SP,saa,lista
+ccd_sanidade_animal,2021/11968-2,Instituto Biológico,ib_sp,lista
+ccd_sanidade_animal,2021/11968-2,Instituto de Economia Agrícola (IEA),iea_sp,lista
+ccd_sanidade_animal,2021/11968-2,APTA Regional,apta,lista
+ccd_sanidade_animal,2021/11968-2,Coordenadoria de Defesa Agropecuária (CDA-SAASP),cda_sp,lista
+ccd_sanidade_animal,2021/11968-2,Centro Pan-Americano de Febre Aftosa e Saúde Pública Veterinária (Panaftosa),,lista
+ccd_sanidade_animal,2021/11968-2,Faculdade de Zootecnia e Engenharia de Alimentos (FZEA-USP),,lista
+ccd_sanidade_animal,2021/11968-2,Instituto de Biologia (IB-Unicamp),,lista
+ccd_sanidade_animal,2021/11968-2,Instituto de Biotecnologia (IBTEC-Unesp),,lista
+ccd_sanidade_animal,2021/11968-2,Laboratório Federal de Defesa Agropecuária em São Paulo (LFDA/SP-MAPA),mapa,lista
+ccd_sanidade_animal,2021/11968-2,Laboratório Federal de Defesa Agropecuária em Minas Gerais (LFDA/MG-MAPA),mapa,lista
+ccd_sanidade_animal,2021/11968-2,Fatec Pompeia Shunji Nishimura,ceetps,lista
+ccd_sanidade_animal,2021/11968-2,Mentto Consultoria,,lista
+c_liga,2024/01069-9,"Secretaria de Meio Ambiente, Infraestrutura e Logística de SP",semil,lista
+c_liga,2024/01069-9,Instituto de Pesquisas Ambientais,ipa,lista
+c_liga,2024/01069-9,Centro de Componentes e Semicondutores da Unicamp,,lista
+crop,2020/07045-3,Instituto Agronômico/Secretaria de Agricultura e Abastecimento SP,iac,lista
+crop,2020/07045-3,Escola Superior de Agricultura Luiz de Queiroz (Esalq-USP),,lista
+crop,2020/07045-3,"Faculdade de Filosofia, Ciências e Letras de Ribeirão Preto (FFCLRP-USP)",,lista
+crop,2020/07045-3,Fundação de Apoio à Pesquisa Agrícola (Fundag),,lista
+crop,2020/07045-3,Instituto de Economia Agrícola (IEA),iea_sp,lista
+crop,2020/07045-3,Universidade da Flórida (EUA),,lista
+crop,2020/07045-3,Universidade de Queensland (Austrália),,lista
+crop,2020/07045-3,Agroterenas,,lista
+crop,2020/07045-3,Amazon AgroSciences,,lista
+crop,2020/07045-3,CiaCamp,,lista
+crop,2020/07045-3,Citrosuco,,lista
+crop,2020/07045-3,Daterra Coffee,,lista
+crop,2020/07045-3,Embrapa Café,embrapa,lista
+crop,2020/07045-3,Jacto,,lista
+crop,2020/07045-3,Nuseed Brasil,,lista
+crop,2020/07045-3,JF Citrus,,lista
+ccd_solos_arenosos,2026/04903-5,Semil,semil,curto
+neutropec,2021/11922-2,Secretaria de Agricultura e Abastecimento SP,saa,lista
+neutropec,2021/11922-2,Agência Paulista de Tecnologia dos Agronegócios (APTA),apta,lista
+neutropec,2021/11922-2,Instituto de Zootecnia,iz,lista
+neutropec,2021/11922-2,Centro de Pecuária Sustentável,,lista
+neutropec,2021/11922-2,Centro Avançado de Pesquisa de Bovinos de Corte,,lista
+neutropec,2021/11922-2,DSM,,lista
+neutropec,2021/11922-2,Silvateam,,lista
+neutropec,2021/11922-2,Alltech,,lista
+neutropec,2021/11922-2,JBS,,lista
+ccd_crescimento_urbano,2024/0109-7,Secretaria de Desenvolvimento Urbano e Habitação de SP,sduh,lista
+ccd_crescimento_urbano,2024/0109-7,Escola Politécnica da USP,,lista
+ccd_comunicacao_publica,2026/04682-9,Fundação Padre Anchieta,fpa,curto
+ccd_infraestrutura_rodoviaria,2025/07146-8,Agência Nacional de Transportes Terrestres,antt,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Agência Reguladora de Serviços Públicos Delegados de Transporte do Estado de São Paulo,artesp,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Arteris S.A,,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Associação Brasileira das Empresas Distribuidoras de Asfaltos,,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Copavel Tecnologia em Engenharia Ltda,,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Departamento Nacional de Infraestrutura de Transportes,dnit,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Departamento de Estradas de Rodagem,der_sp,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Ecorodovias Concessões e Serviços S.A,,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Entrevias Concessionária de Rodovias S.A,,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Escola de Engenharia de Lorena,,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Escola de Engenharia de São Carlos,,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Faculdade de Tecnologia/Unicamp,,lista
+ccd_infraestrutura_rodoviaria,2025/07146-8,Roadrunner Engenharia Ltda,,lista
+ccd_citsmart,2026/04972-7,SCTI,scti,curto
+ccd_cidades_resilientes,2025/07114-9,Associação dos Bolsistas JICA São Paulo/ABJICA,,lista
+ccd_cidades_resilientes,2025/07114-9,Bentley Systems do Brasil Ltda./BENTLEY,,lista
+ccd_cidades_resilientes,2025/07114-9,"Centro de Engenharia, Modelagem e Ciências Sociais Aplicadas/CECS/UFABC",,lista
+ccd_cidades_resilientes,2025/07114-9,Companhia Ambiental do Estado de São Paulo/CETESB/SIMA,cetesb,lista
+ccd_cidades_resilientes,2025/07114-9,Companhia Paulista de Trens Metropolitanos/CPTM/STM,cptm,lista
+ccd_cidades_resilientes,2025/07114-9,Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo/CDHU/SDUH,cdhu,lista
+ccd_cidades_resilientes,2025/07114-9,Companhia do Metropolitano de São Paulo - Metrô/METRO/STM,metro_sp,lista
+ccd_cidades_resilientes,2025/07114-9,Departamento de Águas e Energia Elétrica/DAEE/SIMA,daee,lista
+ccd_cidades_resilientes,2025/07114-9,Escola Superior de Propaganda e Marketing/ESPM/AESPM,,lista
+ccd_cidades_resilientes,2025/07114-9,Faculdade de Arquitetura e Urbanismo/FAU/USP,,lista
+ccd_cidades_resilientes,2025/07114-9,"Faculdade de Engenharia Civil, Arquitetura e Urbanismo/FEC/UNICAMP",,lista
+ccd_cidades_resilientes,2025/07114-9,Faculdade de Engenharia Elétrica e de Computação/FEEC/UNICAMP,,lista
+ccd_cidades_resilientes,2025/07114-9,Insper - Instituto de Ensino e Pesquisa/INSPER,,lista
+ccd_cidades_resilientes,2025/07114-9,Institute for Water Education/IHEDELFT,,lista
+ccd_cidades_resilientes,2025/07114-9,"Instituto de Astronomia, Geofísica e Ciências Atmosféricas/IAG/USP",,lista
+ccd_cidades_resilientes,2025/07114-9,Instituto de Geociências/IG/UNICAMP,,lista
+ccd_cidades_resilientes,2025/07114-9,Katholieke Universiteit Leuven/KULEUVEN,,lista
+ccd_cidades_resilientes,2025/07114-9,MMF Projetos de Engenharia e Arquitetura Ltda./MMF,,lista
+ccd_cidades_resilientes,2025/07114-9,Secretaria Estadual da Saúde de São Paulo/SSSP,ses,lista
+ccd_cidades_resilientes,2025/07114-9,Secretaria Estadual de Ciência Tecnologia e Inovação de São Paulo/SCTI,scti,lista
+ccd_cidades_resilientes,2025/07114-9,Secretaria Estadual de Desenvolvimento Urbano e Habitação de São Paulo/SDUH,sduh,lista
+ccd_cidades_resilientes,2025/07114-9,Technische Universitat Hamburg-Harburg/TUHH,,lista
+ccd_cidades_resilientes,2025/07114-9,Tribunal de Contas do Município de São Paulo/TCMSP,tcm_sp,lista
+ccd_cidades_resilientes,2025/07114-9,Tubos Tigre-Ads do Brasil Limitada/TIGRE,,lista
+ccd_cidades_resilientes,2025/07114-9,Universidade Federal Rural do Semi-Árido/UFERSA,,lista
+ccd_cidades_resilientes,2025/07114-9,Universidade Federal do Ceará/UFC,,lista
+ccd_cidades_resilientes,2025/07114-9,Universidade Nove de Julho/UNINOVE,,lista
+ccd_cidades_resilientes,2025/07114-9,Universidade São Judas Tadeu/USJ,,lista
+ccd_his_sp,2024/01128-5,Secretaria de Desenvolvimento Urbano e Habitação de SP,sduh,lista
+ccd_his_sp,2024/01128-5,Agência Metropolitana de Sorocaba,agem_sorocaba,lista
+ccd_his_sp,2024/01128-5,Agência Metropolitana de Campinas,agemcamp,lista
+hidrosis,2025/07367-4,Subsecretaria de Logística e Transporte/SLT/SEMIL,semil,lista
+ccd_circula,2021/11967-6,Secretaria de Agricultura e Abastecimento SP,saa,lista
+ccd_circula,2021/11967-6,Instituto de Tecnologia de Alimentos (Ital),ital,lista
+ccd_circula,2021/11967-6,Instituto de Pesquisas Tecnológicas (IPT),ipt,lista
+ccd_circula,2021/11967-6,Universidade de São Paulo (USP),,lista
+ccd_circula,2021/11967-6,Faculdade de Zootecnia e Engenharia de Alimentos (FZEA),,lista
+ccd_circula,2021/11967-6,Faculdade de Ciências Farmacêuticas (FCF),,lista
+ccd_circula,2021/11967-6,Universidade Estadual de Campinas (Unicamp),,lista
+ccd_circula,2021/11967-6,Instituto de Química (IQ),,lista
+ccd_circula,2021/11967-6,Faculdade de Engenharia de Alimentos (FEA),,lista
+ccd_circula,2021/11967-6,Faculdade de Engenharia Agrícola (Feagri),,lista
+ccd_circula,2021/11967-6,Faculdade de Ciências e Engenharia (FCE-Unesp),,lista
+ccd_circula,2021/11967-6,Laboratório Nacional de Nanotecnologia (LNNano) do Centro Nacional de Pesquisa em Energia e Materiais (CNPEM),,lista
+ccd_circula,2021/11967-6,Escola de Administração de Empresas de São Paulo da Fundação Getúlio Vargas (Eaesp-FGV),,lista
+ccd_circula,2021/11967-6,Escola Senai Prof. Dr. Euryclides de Jesus Zerbini,,lista
+ccd_circula,2021/11967-6,Centro de Tecnologia de Embalagem (Cetea),ital,lista
+ccd_circula,2021/11967-6,Grupo Boticário,,lista
+ccd_circula,2021/11967-6,Ambev,,lista
+ccd_circula,2021/11967-6,Braskem,,lista
+ccd_circula,2021/11967-6,Sonoco,,lista
+ccd_circula,2021/11967-6,Klabin,,lista
+ccd_circula,2021/11967-6,Natura,,lista
+ccd_circula,2021/11967-6,Tetra Pak,,lista
+ccd_hidrovias_urbanas,2025/07142-2,Delft University of Technology/TUDELFT,,lista
+ccd_hidrovias_urbanas,2025/07142-2,Escola Politécnica/USP,,lista
+ccd_hidrovias_urbanas,2025/07142-2,"Faculdade de Engenharias, Arquitetura e Urbanismo e Geografia/FAENG/UFMS",,lista
+ccd_hidrovias_urbanas,2025/07142-2,Massachusetts Institute of Technology/MIT,,lista
+ccd_hidrovias_urbanas,2025/07142-2,"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL",semil,lista
+ccd_hidrovias_urbanas,2025/07142-2,São Paulo Urbanismo/SPURBANISMO,pmsp,lista
+ceuci,2021/11962-4,Universidade Estadual de Campinas (Unicamp),,lista
+ceuci,2021/11962-4,"Faculdade de Engenharia Civil, Arquitetura e Urbanismo (FECFAU)",,lista
+ceuci,2021/11962-4,Faculdade de Ciências Aplicadas (FCA),,lista
+ceuci,2021/11962-4,Faculdade de Tecnologia (FT),,lista
+ceuci,2021/11962-4,Agência de Inovação da Unicamp,,lista
+ceuci,2021/11962-4,Secretaria de Desenvolvimento Econômico SP,sde,lista
+ceuci,2021/11962-4,Centro de Pesquisa e Desenvolvimento em Telecomunicações (CPQD),,lista
+ceuci,2021/11962-4,Prefeitura Municipal de Campinas,pm_campinas,lista
+ceuci,2021/11962-4,Banco Interamericano de Desenvolvimento,,lista
+ceuci,2021/11962-4,Embrapa Agricultura Digital,embrapa,lista
+ceuci,2021/11962-4,Instituto 17,,lista
+ceuci,2021/11962-4,Cariba Empreendimentos e Participações,,lista
+ceuci,2021/11962-4,"Ecclo Projetos de Saneamento, Arquitetura e Urbanismo",,lista
+ceuci,2021/11962-4,Flock Estratégia Urbana e Paisagem,,lista
+ceuci,2021/11962-4,Instituto EcoFuturo,,lista
+ceuci,2021/11962-4,Rewood Soluções Estruturais em Madeira Laminada Colada,,lista
+ceuci,2021/11962-4,International Association of Science Parks and Areas of Innovation (IASP),,lista
+cirue,2025/07142-2,Secretaria Municipal de Desenvolvimento Econômico e Trabalho de Santo André/SDET/PMSA,pm_santo_andre,lista
+cirue,2025/07142-2,Secretaria Municipal de Manutenção e Serviços Urbanos de Santo André/SMSU/PMSA,pm_santo_andre,lista
+cirue,2025/07142-2,Secretaria Municipal de Meio Ambiente e Mudanças Climáticas de Santo André/SMAMC/PMSA,pm_santo_andre,lista
+ccd_resiliencia_urbana,2025/07159-2,Associação Nacional dos Fabricantes de Cerâmica para Revestimentos,,lista
+ccd_resiliencia_urbana,2025/07159-2,Louças Sanitárias e Congêneres/ANFACER,,lista
+ccd_resiliencia_urbana,2025/07159-2,Associação Paulista das Cerâmicas de Revestimento/ASPACER,,lista
+ccd_resiliencia_urbana,2025/07159-2,Centro de Ciências Exatas e de Tecnologia/CCET/UFSCAR,,lista
+ccd_resiliencia_urbana,2025/07159-2,Cerâmica Alfagrês Indústria e Comércio Ltda./ALFAGRES,,lista
+ccd_resiliencia_urbana,2025/07159-2,Cerâmica Almeida Ltda./CERALMEIDA,,lista
+ccd_resiliencia_urbana,2025/07159-2,Cerâmica Carmelo Fior Ltda./CECAFI,,lista
+ccd_resiliencia_urbana,2025/07159-2,Cerâmica City Ltda./CITY,,lista
+ccd_resiliencia_urbana,2025/07159-2,Cerâmica Savane Ltda./SAVANE,,lista
+ccd_resiliencia_urbana,2025/07159-2,Delta Indústria Cerâmica Ltda. (Filial)/DELTA,,lista
+ccd_resiliencia_urbana,2025/07159-2,Escola Politécnica/EP/USP,,lista
+ccd_resiliencia_urbana,2025/07159-2,Escola de Engenharia de São Carlos/EESC/USP,,lista
+ccd_resiliencia_urbana,2025/07159-2,Faculdade de Arquitetura e Urbanismo/FAU/UPM,,lista
+ccd_resiliencia_urbana,2025/07159-2,Faculdade de Arquitetura e Urbanismo/FAU/USP,,lista
+ccd_resiliencia_urbana,2025/07159-2,"Faculdade de Arquitetura, Artes, Comunicação e Design de Bauru/FAAC/UNESP",,lista
+ccd_resiliencia_urbana,2025/07159-2,Instituto de Geociências e Ciências Exatas de Rio Claro/IGCE/UNESP,,lista
+ccd_resiliencia_urbana,2025/07159-2,Prefeitura Municipal de Cordeirópolis/PMC,pm_cordeiropolis,lista
+ccd_resiliencia_urbana,2025/07159-2,Prefeitura Municipal de Rio Claro/PMRC,pm_rio_claro,lista
+ccd_resiliencia_urbana,2025/07159-2,Prefeitura Municipal de Santa Gertrudes/PMSG,pm_santa_gertrudes,lista
+ccd_resiliencia_urbana,2025/07159-2,Secretaria Municipal de Meio Ambiente/SEMA/PMRC,pm_rio_claro,lista
+ccd_resiliencia_urbana,2025/07159-2,Secretaria Municipal do Meio Ambiente de Santa Gertrudes/SMA/PMSG,pm_santa_gertrudes,lista
+ccd_resiliencia_urbana,2025/07159-2,Viva Pisos e Revestimentos Ltda./VIVACERAMICA,,lista
+ccd_resiliencia_urbana,2025/07159-2,"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL",semil,lista
+cepil,2024/01110-9,"Secretaria de Meio Ambiente, Infraestrutura e Logística de SP",semil,lista
+cepil,2024/01110-9,Prefeitura Municipal de Conchal,pm_conchal,lista
+cepil,2024/01110-9,"Secretaria Municipal do Verde, Meio Ambiente e Desenvolvimento Sustentável de Campinas",pm_campinas,lista
+cepil,2024/01110-9,Ministério de Minas e Energia,mme,lista
+cepil,2024/01110-9,Universidade Estadual de Campinas (Unicamp),,lista
+cepex,2025/07171-2,Casa Militar do Governo do Estado de São Paulo/CM,casa_militar_sp,lista
+cepex,2025/07171-2,Centro Nacional de Monitoramento e Alertas de Desastres Naturais/CEMADEN/MCTI,cemaden,lista
+cepex,2025/07171-2,Universidade Estadual Paulista Júlio de Mesquita Filho/UNESP,,lista
+cepex,2025/07171-2,Universidade Estadual de Campinas/UNICAMP,,lista
+cepex,2025/07171-2,Universidade de São Paulo/USP,,lista
+fgv_cidades,2021/11959-3,Parque de Inovação Tecnológica São José dos Campos (PIT),,lista
+fgv_cidades,2021/11959-3,Innovact,,lista
+fgv_cidades,2021/11959-3,Prefeitura de Porto Alegre,pm_porto_alegre,lista
+fgv_cidades,2021/11959-3,Prefeitura de São José dos Campos,pm_sao_jose_dos_campos,lista
+fgv_cidades,2021/11959-3,Consórcio intermunicipal do ABC,consorcio_abc,lista
+fgv_cidades,2021/11959-3,Governo do Estado do Rio Grande do Sul,gov_rs,lista
+fgv_cidades,2021/11959-3,SP Parcerias,sp_parcerias,lista
+saneaclima,2025/07394-1,Agência Reguladora de Serviços Públicos do Estado de São Paulo/ARSESP/SPISP,arsesp,lista
+saneaclima,2025/07394-1,Companhia Ambiental do Estado de São Paulo/CETESB/SIMA,cetesb,lista
+saneaclima,2025/07394-1,Companhia de Saneamento Básico do Estado de São Paulo/SABESP/SIMA,sabesp,lista
+saneaclima,2025/07394-1,Departamento de Águas e Energia Elétrica/DAEE/SIMA,daee,lista
+saneaclima,2025/07394-1,Instituto Água e Saneamento/IAS/IAS,,lista
+saneaclima,2025/07394-1,Prefeitura Municipal de São Vicente/PMSV,pm_sao_vicente,lista
+saneaclima,2025/07394-1,Secretaria Estadual de Ciência Tecnologia e Inovação de São Paulo/SCTI,scti,lista
+saneaclima,2025/07394-1,"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL",semil,lista
+saneaclima,2025/07394-1,Secretaria Municipal do Verde e Meio Ambiente de São Paulo/SMVMA/PMSP,pmsp,lista
+saneaclima,2025/07394-1,Serviço Autônomo de Água e Esgoto de São Carlos/SAAE/PMSC,pm_sao_carlos,lista
+ceeldia_sp,2026/04902-9,UNIVESP,univesp,curto
+ceeldia_sp,2026/04902-9,SDPD,sedpcd,curto
+ccd_educacao_basica,2024/01116-7,Secretaria da Educação de SP,seduc,lista
+ccd_educacao_basica,2024/01116-7,Instituto de Psicologia da USP,,lista
+ccdiccs,2026/04997-0,SCEIC,sceic,curto
+ccd_iaedu,2025/07162-3,Instituto de Computação/IC/UFAL,,lista
+ccd_iaedu,2025/07162-3,Secretaria Estadual de Governo de São Paulo/SGSP,sg_sp,lista
+ccd_ia_generativa_na_avaliacao,2026/04965-0,Univesp,univesp,curto
+ccd_iamai,2025/07028-5,Secretaria Estadual da Educação de São Paulo/SESP,seduc,lista
+ccd_iamai,2025/07028-5,Universidade Estadual Paulista Júlio de Mesquita Filho/UNESP,,lista
+ccd_politicas_educacionais,2024/01101-0,Secretaria da Educação de SP,seduc,lista
+ccd_politicas_educacionais,2024/01101-0,Escola de Administração de Empresas de São Paulo (Eaesp-FGV),,lista
+ciatec,2025/07104-3,Federação Nacional das Apaes - APAE Brasil/APAE,,lista
+ciatec,2025/07104-3,Secretaria Estadual da Educação de São Paulo/SESP,seduc,lista
+ciatec,2025/07104-3,Secretaria Estadual dos Direitos da Pessoa com Deficiência de São Paulo/SEDPCD,sedpcd,lista
+ciatec,2025/07104-3,The University of Exeter/UE,,lista
+ciatec,2025/07104-3,Universidade Estadual Paulista Júlio de Mesquita Filho/UNESP,,lista
+ciatec,2025/07104-3,Universidade Estadual de Campinas/UNICAMP,,lista
+ciatec,2025/07104-3,Universidade Federal de Juiz de Fora/UFJF,,lista
+ciatec,2025/07104-3,Universidade Federal de São Carlos/UFSCAR,,lista
+ciatec,2025/07104-3,Universidade do Estado de Santa Catarina/UDESC,,lista
+cpodv,2025/07173-5,Associação Sorocabana de Atividades para Deficientes Visuais/ASAC,,lista
+cpodv,2025/07173-5,Centro de Tecnologia da Informação Renato Archer/CTI/MCTI,cti_ra,lista
+cpodv,2025/07173-5,Comitê Paraolímpico Brasileiro/CPB,,lista
+cpodv,2025/07173-5,Diretoria de Ensino - Sorocaba/DESO/SESP,seduc,lista
+cpodv,2025/07173-5,Fundação Dorina Nowill para Cegos/FDNC/FDNC,,lista
+cpodv,2025/07173-5,Instituto Judiaiense Luiz Braille/BRAILLEJUNDIAI,,lista
+cpodv,2025/07173-5,Instituto Riopretense dos Cegos Trabalhadores/IRCT/IRCT,,lista
+cpodv,2025/07173-5,Lar das Moças Cegas/LMC,,lista
+cpodv,2025/07173-5,Secretaria Estadual dos Direitos da Pessoa com Deficiência de São Paulo/SEDPCD,sedpcd,lista
+cpodv,2025/07173-5,Universidade Estadual de Campinas/UNICAMP,,lista
+cpodv,2025/07173-5,Universidade Federal de São Carlos/UFSCAR,,lista
+cpodv,2025/07173-5,Universidade Federal de São Paulo/UNIFESP,,lista
+ctaie,2025/07166-9,Aalborg University/AU,,lista
+ctaie,2025/07166-9,Centro de Tecnologia da Informação Renato Archer/CTI/MCTI,cti_ra,lista
+ctaie,2025/07166-9,Faculdade de Filosofia e Ciências de Marília/FFC/UNESP,,lista
+ctaie,2025/07166-9,Secretaria Estadual dos Direitos da Pessoa com Deficiência de São Paulo/SEDPCD,sedpcd,lista
+ctaie,2025/07166-9,Universidad de La Frontera/UFRO,,lista
+ccd_taebs,2024/01130-0,Secretaria Municipal de Educação de Campinas,pm_campinas,lista
+ccd_taebs,2024/01130-0,Faculdade de Ciências Médicas da Unicamp,,lista
+ccdep,2023/18026-8,Secretaria da Fazenda e Planejamento de SP,sefaz_sp,lista
+ccdep,2023/18026-8,Fundação Sistema Estadual de Análise de Dados (Seade),seade,lista
+prointe_sp,2024/01027-4,Procuradoria Geral do Estado de São Paulo,pge_sp,lista
+prointe_sp,2024/01027-4,Insper,,lista
+ccd_giep,2026/04978-5,SEDUC,seduc,curto
+ccd_giep,2026/04978-5,Tribunal de Contas do Estado,tce_sp,curto
+ccd_shqv,2025/07196-5,Centro de Ciências Biológicas e da Saúde/CCBS/UFSCAR,,lista
+ccd_shqv,2025/07196-5,Embrapa Instrumentação Agropecuária/CNPDIA/EMBRAPA,embrapa,lista
+ccd_shqv,2025/07196-5,Instituto de Ciências Matemáticas e de Computação/ICMC/USP,,lista
+ccd_shqv,2025/07196-5,SG Soluções Científicas Ltda,,lista
+ccd_shqv,2025/07196-5,Serviço Autônomo de Água e Esgoto de São Carlos/SAAE/PMSC,pm_sao_carlos,lista
+cepopi,2026/04885-7,SCTI,scti,curto
+cepopi,2026/04885-7,SDUH,sduh,curto
+ia4gov,2025/07198-8,Companhia de Processamento de Dados do Estado de São Paulo/PRODESP/SGSP,prodesp,lista
+ia4gov,2025/07198-8,Instituto de Matemática e Estatística/IME/USP,,lista
+cia_gp,2025/07136-2,Casa Civil do Estado de São Paulo/CVES,casa_civil_sp,lista
+cia_gp,2025/07136-2,Faculdade de Computação e Informática/FCI/UPM,,lista
+cia_gp,2025/07136-2,Subsecretaria de Análise Governamental/SAG/CVES,casa_civil_sp,lista
+cistem,2025/06850-3,Faculdade de Tecnologia de Franco da Rocha Giuliano Cecchettini/FATECFDR/CEETPS,ceetps,lista
+cistem,2025/06850-3,Prefeitura Municipal de Birigui,pm_birigui,lista
+cistem,2025/06850-3,"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL",semil,lista
+ccd_nf_e,2026/04990-5,CGE,cge_sp,curto
+cehigera,2025/06965-5,Fundação de Estudos Agrários Luiz de Queiroz/FEALQ,,lista
+cehigera,2025/06965-5,Serviço de Água e Esgoto de Pirassununga/SAEP/PMP,pm_pirassununga,lista
+cehigera,2025/06965-5,University of Nevada Las Vegas,,lista
+dats,2025/07183-0,Fundação José Luiz Egydio Setúbal/FJLES,,lista
+dats,2025/07183-0,Instituto de Pesquisa Pensi/IPENSI,,lista
+dats,2025/07183-0,Procuradoria Geral do Estado de São Paulo/PGESP,pge_sp,lista
+dats,2025/07183-0,Secretaria Estadual da Saúde de São Paulo/SSSP,ses,lista
+cemepi_pge,2024/01122-7,"Faculdade de Economia, Administração e Contabilidade da USP de Ribeirão Preto",,lista
+cemepi_pge,2024/01122-7,Procuradoria Geral do Estado de São Paulo,pge_sp,lista
+cpten,2021/11380-5,"Secretaria de Meio Ambiente, Infraestrutura e Logística de SP",semil,lista
+cpten,2021/11380-5,Universidade de São Paulo (USP),,lista
+cpten,2021/11380-5,Universidade Estadual Paulista (Unesp),,lista
+cpten,2021/11380-5,Universidade Tecnológica Federal do Paraná (UTFPR),,lista
+cpten,2021/11380-5,Universidade Federal de Goiás (UFG),,lista
+cpten,2021/11380-5,Universidade Presbiteriana Mackenzie,,lista
+cpten,2021/11380-5,Pontifícia Universidade Católica de Minas Gerais (PUC-Minas),,lista
+cpten,2021/11380-5,"Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP)",,lista
+cpten,2021/11380-5,Pontifícia Universidade Católica de Campinas (PUC-Campinas),,lista
+cpten,2021/11380-5,Universidade Nove de Julho (Uninove),,lista
+cpten,2021/11380-5,Centro de Tecnologia da Informação Renato Archer (CTI Renato Archer),cti_ra,lista
+cpten,2021/11380-5,Delft University of Technology – TU Delft (Países Baixos),,lista
+cpten,2021/11380-5,Lappeenranta-Lahti University of Technology – LUT University (Finlândia),,lista
+cpten,2021/11380-5,Enbpar/Procel,enbpar,lista
+cpten,2021/11380-5,CPFL,,lista
+cpten,2021/11380-5,Radaz,,lista
+cpten,2021/11380-5,Mahindra,,lista
+cpten,2021/11380-5,Horiba,,lista
+cenas_abertas,2025/07172-9,Prefeitura Municipal de São Paulo,pmsp,lista
+cenas_abertas,2025/07172-9,Casa Civil do Estado de São Paulo,casa_civil_sp,lista
+cenas_abertas,2025/07172-9,Gabinete do Vice-Governador do Estado de São Paulo,vice_gov_sp,lista
+cenas_abertas,2025/07172-9,Secretaria Estadual da Saúde de São Paulo (SSSP),ses,lista
+cenas_abertas,2025/07172-9,Secretaria Estadual da Segurança Pública de São Paulo (SSPSP),ssp,lista
+cenas_abertas,2025/07172-9,Secretaria Estadual de Desenvolvimento Social de São Paulo (SEDS),sds,lista
+integrasanca,2025/07160-0,Escola Politécnica/USP,,lista
+integrasanca,2025/07160-0,"Escola de Artes, Ciências e Humanidades/EACH/USP",,lista
+integrasanca,2025/07160-0,Instituto Tecnológico de Aeronáutica/ITA,,lista
+integrasanca,2025/07160-0,Prefeitura Municipal de São Carlos/PMSC,pm_sao_carlos,lista
+integrasanca,2025/07160-0,Universidade Federal de Alagoas/UFAL,,lista
+integrasanca,2025/07160-0,Universidade Federal de Minas Gerais/UFMG,,lista
+integrasanca,2025/07160-0,Universidade Federal de São Carlos/UFSCAR,,lista
+converge,2026/04783-0,SCEIC,sceic,curto
+converge,2026/04783-0,SDPD,sedpcd,curto
+ccd_orientacoes_pge,2026/04992-8,PGE,pge_sp,curto
+cid_sp_emergencias,2024/01114-4,Secretaria da Saúde SP,ses,lista
+cid_sp_emergencias,2024/01114-4,Faculdade de Medicina da USP,,lista
+ccd_ema,2021/11940-0,Universidade Federal de São Carlos (UFSCar),,lista
+ccd_ema,2021/11940-0,Universidade de São Paulo (USP),,lista
+ccd_ema,2021/11940-0,Instituto Nacional de Pesquisas Espaciais (Inpe),inpe,lista
+ccd_taal,2024/00914-7,Secretaria dos Direitos da Pessoa com Deficiência de SP,sedpcd,lista
+ccd_taal,2024/00914-7,Universidade Estadual de Campinas (Unicamp),,lista
+ccd_taal,2024/00914-7,Universidade de São Paulo (USP),,lista
+ccd_taal,2024/00914-7,Universidade Federal de São Carlos (UFSCar),,lista
+ccd_taal,2024/00914-7,Instituto de Pesquisas Tecnológicas (IPT),ipt,lista
+ccd_esporte_paralimpico,2025/07078-2,Associação Brasileira de Rugby em Cadeira de Rodas/ABRC/ABRC,,lista
+ccd_esporte_paralimpico,2025/07078-2,Confederação Brasileira de Desportos na Neve/CBDN,,lista
+ccd_esporte_paralimpico,2025/07078-2,Confederação Brasileira de Esgrima/CBE,,lista
+ccd_esporte_paralimpico,2025/07078-2,Escola de Educação Física Fisioterapia e Terapia Ocupacional/EEFFTO/UFMG,,lista
+ccd_esporte_paralimpico,2025/07078-2,Faculdade de Ciências Aplicadas/FCA/UNICAMP,,lista
+ccd_esporte_paralimpico,2025/07078-2,Faculdade de Ciências e Tecnologia de Presidente Prudente/FCT/UNESP,,lista
+ccd_esporte_paralimpico,2025/07078-2,Fundação Special Olympics Brasil - Promoção de Esportes/SOB,,lista
+ccd_esporte_paralimpico,2025/07078-2,Prefeitura Municipal de Leme/PML,pm_leme,lista
+ccd_esporte_paralimpico,2025/07078-2,Prefeitura Municipal de Vinhedo/PMV,pm_vinhedo,lista
+ccd_esporte_paralimpico,2025/07078-2,Secretaria Municipal de Cultura,,lista
+ccd_esporte_paralimpico,2025/07078-2,Esportes e Turismo de Itatiba/SCET/PMI,pm_itatiba,lista
+ccd_esporte_paralimpico,2025/07078-2,Secretaria Municipal de Educação de Campinas/SME/PMC,pm_campinas,lista
+ccd_esporte_paralimpico,2025/07078-2,Secretaria Municipal de Educação de Valinhos/SE/PMV,pm_valinhos,lista
+tecvida,2024/01120-4,Secretaria da Saúde de SP,ses,lista
+tecvida,2024/01120-4,Secretaria dos Direitos da Pessoa com Deficiência de SP,sedpcd,lista
+tecvida,2024/01120-4,Instituto de Pesquisas Tecnológicas (IPT),ipt,lista
+tecvida,2024/01120-4,Escola Politécnica da USP,,lista
+cmdta,2024/01132-2,Secretaria dos Direitos da Pessoa com Deficiência de SP,sedpcd,lista
+cmdta,2024/01132-2,Secretaria Municipal de Educação de Rio Claro,pm_rio_claro,lista
+cmdta,2024/01132-2,Faculdade de Ciências da Unesp de Bauru,,lista
+cmepp,2025/07056-9,Comitê Paraolímpico Brasileiro/CPB,,lista
+cmepp,2025/07056-9,Faculdade de Ciências e Tecnologia de Presidente Prudente/FCT/UNESP,,lista
+cmepp,2025/07056-9,Faculdade de Educação Física/FEF/UNICAMP,,lista
+cmepp,2025/07056-9,Instituto de Saúde e Sociedade/ISS/UNIFESP,,lista
+cmepp,2025/07056-9,Secretaria dos Direitos da Pessoa com Deficiência (SDPD),sedpcd,lista
+ccdip_pcd,2026/04979-1,SDPD,sedpcd,curto
+ccd_carbono_neutro,2024/01115-0,Prefeitura Municipal de São José dos Campos,pm_sao_jose_dos_campos,lista
+ccd_carbono_neutro,2024/01115-0,Secretaria de Meio Ambiente de Santos,pm_santos,lista
+ccd_carbono_neutro,2024/01115-0,Agência de Desenvolvimento e Inovação de Sorocaba - Inova Sorocaba,,lista
+ccd_carbono_neutro,2024/01115-0,Ministério das Cidades,mcid,lista
+ccd_carbono_neutro,2024/01115-0,Ministério da Integração e do Desenvolvimento Regional,midr,lista
+ccd_carbono_neutro,2024/01115-0,Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden),cemaden,lista
+ccd_carbono_neutro,2024/01115-0,"Secretaria de Ciência, Tecnologia e Inovação SP",scti,lista
+cempas,2025/07151-1,"Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo/SEMIL",semil,lista
+cepa,2025/07156-3,Apis Flora Industrial e Comercial Ltda./AF,,lista
+cepa,2025/07156-3,Basile Indústria e Comércio de Produtos Ltda./MBEE,,lista
+cepa,2025/07156-3,Centro de Ciências Agrárias/CCA/UFSCAR,,lista
+cepa,2025/07156-3,Centro de Ciências Exatas e Naturais/CCEN/UFERSA,,lista
+cepa,2025/07156-3,Centro de Ciências Naturais e Humanas/CCNH/UFABC,,lista
+cepa,2025/07156-3,Instituto Biológico de São Paulo/IB/SAASP,ib_sp,lista
+cepa,2025/07156-3,"Instituto de Ciências Ambientais, Químicas e Farmacêuticas/ICAQF/UNIFESP",,lista
+cepa,2025/07156-3,Reenvolver Serviços Socioambientais Ltda./REENVOLVER,,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,"Instituto de Astronomia, Geofísica e Ciências Atmosféricas (IAG-USP)",,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Instituto de Pesquisas Tecnológicas (IPT),ipt,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Instituto Nacional de Pesquisas Espaciais (Inpe),inpe,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Faculdade de Arquitetura e Urbanismo (FAU-USP),,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Departamento de Águas e Energia Elétrica (DAEE),daee,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Instituto Agronômico (IAC),iac,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,"Embrapa Meio Ambiente, Jaguariúna",embrapa,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Secretaria do Verde e Meio Ambiente de São Paulo (SVMA),pmsp,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Coordenadoria de Desenvolvimento Rural Sustentável de São Paulo (CDRS-CATI),cati,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Fundação de Apoio à Pesquisa Agrícola (Fundag),,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,"Center for Artificial Intelligence (C4AI, Agência USP de Inovação)",,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,"Secretaria do Meio Ambiente da Prefeitura de Extrema, MG",pm_extrema,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,Queens University at Belfast (Reino Unido),,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,University of Vienna (Áustria),,lista
+ccd_seguranca_hidrica_e_alimentar,2021/11762-5,University of Bristol (Reino Unido),,lista
+cp2b,2024/01112-1,Secretaria de Agricultura e Abastecimento de SP,saa,lista
+cp2b,2024/01112-1,"Secretaria Municipal do Verde, Meio Ambiente e Desenvolvimento Sustentável de Campinas",pm_campinas,lista
+cp2b,2024/01112-1,Universidade Estadual de Campinas (Unicamp),,lista
+cpt_mobi,2026/05002-1,SEMIL,semil,curto
+bfs,2025/07109-5,Embrapa Meio-Norte/CPAMN/EMBRAPA,embrapa,lista
+bfs,2025/07109-5,Faculdade de Medicina de Marília/FAMEMA/SDE,,lista
+bfs,2025/07109-5,Faculdade de Tecnologia de Pompéia Shunji Nishimura/FATECSN/CEETPS,ceetps,lista
+bfs,2025/07109-5,Fundação Shunji Nishimura de Tecnologia/FSNT/FSNT,,lista
+bfs,2025/07109-5,Instituto de Tecnologia de Alimentos/ITAL/SAASP,ital,lista
+bfs,2025/07109-5,Prefeitura Municipal de Pompéia,pm_pompeia,lista
+bfs,2025/07109-5,Prefeitura Municipal de Tupã,pm_tupa,lista
+bfs,2025/07109-5,Secretaria Estadual de Agricultura e Abastecimento de São Paulo/SAASP,saa,lista
+bfs,2025/07109-5,Universidade Federal de São Paulo/UNIFESP,,lista
+ccd_sustenta_saude,2026/04962-1,SES,ses,curto
+aro_hcfmusp,2025/07154-0,Faculdade de Medicina/USP,,lista
+aro_hcfmusp,2025/07154-0,Secretaria Estadual da Saúde de São Paulo/SSSP,ses,lista
+ccif_sus,2026/04872-2,SES,ses,curto
+ccd_midem,2026/04592-0,SES,ses,curto
+ccd_xenotransplante,2021/11872-5,Universidade de São Paulo (USP),,lista
+ccd_xenotransplante,2021/11872-5,Faculdade de Medicina da USP (FM),,lista
+ccd_xenotransplante,2021/11872-5,Centro de Estudos do Genoma Humano e Células-Tronco,,lista
+ccd_xenotransplante,2021/11872-5,Instituto de Biociências da USP (IB),,lista
+ccd_xenotransplante,2021/11872-5,XenoBR,,lista
+ccd_xenotransplante,2021/11872-5,Núcleo de Tecnologias Avançadas para Bem-estar e Saúde Aplicados às Ciências da Vida (Nutabes) do Instituto de Pesquisas Tecnológicas (IPT),ipt,lista
+ccd_xenotransplante,2021/11872-5,Biotec Solução Ambiental,,lista
+ccd_politicas_para_o_alcool,2026/04714-8,Gabinete do Vice-Governador,vice_gov_sp,curto
+ccd_biofarmacos,2021/11936-3,"Universidade Estadual Paulista ""Júlio de Mesquita Filho"" (Unesp)",,lista
+ccd_biofarmacos,2021/11936-3,Centro de Estudos de Venenos e Animais Peçonhentos da Unesp (Cevap),,lista
+ccd_biofarmacos,2021/11936-3,Universidade de São Paulo (USP),,lista
+ccd_biofarmacos,2021/11936-3,Faculdade de Ciências Farmacêuticas de Ribeirão Preto (FCFRP),,lista
+ccd_biofarmacos,2021/11936-3,Faculdade de Ciências Farmacêuticas (FCF),,lista
+ccd_biofarmacos,2021/11936-3,Universidade Federal de São Paulo (Unifesp),,lista
+ccd_biofarmacos,2021/11936-3,Secretaria de Saúde SP,ses,lista
+ccd_biofarmacos,2021/11936-3,Instituto Adolfo Lutz (IAL),ial,lista
+ccd_biofarmacos,2021/11936-3,Instituto de Infectologia Emilio Ribas (IIER),iier,lista
+ccd_biofarmacos,2021/11936-3,Secretaria de Agricultura e Abastecimento SP,saa,lista
+ccd_biofarmacos,2021/11936-3,Instituto Biológico (IB),ib_sp,lista
+ccd_biofarmacos,2021/11936-3,Academia de Ciências Farmacêuticas do Brasil (ACFB),,lista
+ccd_biofarmacos,2021/11936-3,"Instituto Vital Brasil (IVB), Niterói, RJ",,lista
+ccd_biofarmacos,2021/11936-3,Universidade Federal de Roraima (UFRR),,lista
+ccd_biofarmacos,2021/11936-3,Universidade Federal de Uberlândia (UFU),,lista
+ccd_biofarmacos,2021/11936-3,Katholieke Universiteit Leuven – KUL (Bélgica),,lista
+ccd_biofarmacos,2021/11936-3,"SRM University Delhi-NCR, Sonepat, Haryana (Índia)",,lista
+cdt,2021/11963-0,Sociedade Brasileira de Trombose e Hemostasia (SBTH),,lista
+cdt,2021/11963-0,Hospital de Clínicas da Unicamp,,lista
+cdt,2021/11963-0,Hemocentro da Unicamp,,lista
+cdt,2021/11963-0,Centro de Atenção Integral à Saúde da Mulher (Caism) de Campinas,,lista
+cdt,2021/11963-0,Hospital da PUC de Campinas,,lista
+cdt,2021/11963-0,Hospital Dr. Domingos Boldrini em Campinas,,lista
+cdt,2021/11963-0,Hospital das Clínicas da Faculdade de Medicina da Universidade Estadual Paulista (Unesp) de Botucatu,hcfmb,lista
+cdt,2021/11963-0,Hospital de Base da Fundação da Faculdade de Medicina de São José do Rio Preto,,lista
+cdt,2021/11963-0,Hospital do Amor de Barretos,,lista
+cdt,2021/11963-0,Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo (USP) de Ribeirão Preto,hcfmrp,lista
+cdt,2021/11963-0,Hospital Municipal Dr. Moysés Deutsch - M’Boi Mirim,pmsp,lista
+cdt,2021/11963-0,Hospital Municipal Vila Santa Catarina,pmsp,lista
+cdt,2021/11963-0,Hospital Santa Marcelina de Itaquera,,lista
+cdt,2021/11963-0,Hospital das Clínicas da USP,hcfmusp,lista
+cdt,2021/11963-0,Hospital Universitário da Universidade Federal de São Paulo (Unifesp),,lista
+cdt,2021/11963-0,Stago,,lista
+cdt,2021/11963-0,Daiichi Sankyo,,lista
+cdt,2021/11963-0,Sanofi,,lista
+cdt,2021/11963-0,Pfizer,,lista
+cdt,2021/11963-0,Siemens,,lista
+cdt,2021/11963-0,Werfen,,lista
+cdt,2021/11963-0,Sigvaris,,lista
+cift,2026/05004-4,SDPD,sedpcd,curto
+cerdi,2020/07040-1,Instituto Butantan,butantan,lista
+cerdi,2020/07040-1,Fundação Butantan,butantan,lista
+cerdi,2020/07040-1,Faculdade de Medicina da USP,,lista
+cerdi,2020/07040-1,Universidade Municipal de São Caetano do Sul,,lista
+cerdi,2020/07040-1,Universidade de Oxford,,lista
+cerdi,2020/07040-1,Blue Water Vaccines Inc,,lista
+cerdi,2020/07040-1,Mabloc LLC,,lista
+cerdi,2020/07040-1,Bionovis,,lista
+cpdvi_sp,2026/04991-1,SES,ses,curto
+cepi_raiva,2024/01094-3,Instituto Butantan,butantan,lista
+cepi_raiva,2024/01094-3,Fundação Butantan,butantan,lista
+criar,2026/04681-2,SDPD,sedpcd,curto
+ceta,2026/04976-2,SES,ses,curto
+ccd_genero_e_substancias_psicoativas,2026/04939-0,Gabinete do Vice-Governador,vice_gov_sp,curto
+core_hi,2026/04727-2,SES,ses,curto
+cevivas,2021/11944-6,Instituto Butantan,butantan,lista
+cevivas,2021/11944-6,Fundação Butantan,butantan,lista
+cevivas,2021/11944-6,Mendelics,,lista
+cevivas,2021/11944-6,Osang Helathcare (OHC),,lista
+cf_med,2026/05023-9,SES,ses,curto
+conecta_sp,2021/11794-4,Fundação Oncocentro de São Paulo (FOSP),fosp,lista
+conecta_sp,2021/11794-4,Faculdade de Saúde Pública da USP (FSP-USP),,lista
+conecta_sp,2021/11794-4,Faculdade de Medicina da USP (FMUSP),,lista
+conecta_sp,2021/11794-4,"Faculdade de Medicina da Unesp, campus Botucatu (FMB-Unesp)",,lista
+conecta_sp,2021/11794-4,Instituto Oncoguia,,lista
+conecta_sp,2021/11794-4,Instituto Mauá de Tecnologia (IMT),,lista
+conecta_sp,2021/11794-4,Agência Internacional para Pesquisa em Câncer (IARC-WHO),,lista
+gda_zika,24/00880-5,Instituto Butantan,butantan,lista
+gda_zika,24/00880-5,Fundação Butantan,butantan,lista
+integra_cd,2026/04973-3,SES,ses,curto
+ccd_cuidados_paliativos,2024/01468-0,Secretaria da Saúde de SP,ses,lista
+ccd_cuidados_paliativos,2024/01468-0,Faculdade de Medicina da USP,,lista
+ccd_radioligantes_psma,2020/07065-4,Instituto de Pesquisas Energéticas e Nucleares (Ipen),ipen,lista
+ccd_radioligantes_psma,2020/07065-4,Hospital de Amor,,lista
+ccd_radioligantes_psma,2020/07065-4,Hospital das Clínicas (Icesp/HC/FMUSP),hcfmusp,lista
+ccd_radioligantes_psma,2020/07065-4,Universidade Estadual de Campinas (Unicamp),,lista
+ccd_radioligantes_psma,2020/07065-4,Universidade Federal de São Paulo (Unifesp),,lista
+ccd_saude_mental_musica,2025/07092-5,"Associação de Cultura, Educação e Assistência Social Santa Marcelina/ACEASSM",,lista
+ccd_saude_mental_musica,2025/07092-5,Centro de Artes e Letras/CAL/UFSM,,lista
+ccd_saude_mental_musica,2025/07092-5,Centro de Ciências Biológicas/CCB/UEL,,lista
+ccd_saude_mental_musica,2025/07092-5,Centro de Educação e Ciências Humanas/CECH/UFSCAR,,lista
+ccd_saude_mental_musica,2025/07092-5,"Centro de Matemática, Computação e Cognição/CMCC/UFABC",,lista
+ccd_saude_mental_musica,2025/07092-5,Escola Paulista de Medicina/EPM/UNIFESP,,lista
+ccd_saude_mental_musica,2025/07092-5,"Escola de Artes, Ciências e Humanidades/EACH/USP",,lista
+ccd_saude_mental_musica,2025/07092-5,Escola de Comunicações e Artes/ECA/USP,,lista
+ccd_saude_mental_musica,2025/07092-5,Faculdade de Ciências de Bauru/FC/UNESP,,lista
+ccd_saude_mental_musica,2025/07092-5,Faculdade de Ciências e Tecnologia de Presidente Prudente/FCT/UNESP,,lista
+ccd_saude_mental_musica,2025/07092-5,Ostfold University College/HIOF,,lista
+ccd_saude_mental_musica,2025/07092-5,"Secretaria Estadual da Cultura, Economia e Indústria Criativas de São Paulo/SCECSP",sceic,lista
+ccd_saude_mental_musica,2025/07092-5,University of Southern California/USC,,lista
+ccd_agricultura_tropical,2026/04958-4,SAA,saa,curto
+procarne_60,2026/04962-1,SAA,saa,curto
+fgv_analytics_2,2026/04957-8,SSP,ssp,curto
+ccd_conhecimento_ao_vivo,2020/06950-4,Universidade de São Paulo (USP),,lista
+ccd_conhecimento_ao_vivo,2020/06950-4,Secretaria da Segurança Pública do Estado de São Paulo,ssp,lista
+ccd_conhecimento_ao_vivo,2020/06950-4,Equinix,,lista
+ccd_etanol,2025/07150-5,Agência Paulista de Tecnologia dos Agronegócios/APTA/SAASP,apta,lista
+ccd_etanol,2025/07150-5,Empresa Brasileira de Pesquisa Agropecuária/EMBRAPA,embrapa,lista
+ccd_etanol,2025/07150-5,Tecnologias em Açúcar e Alcool Ltda./FERMENTEC,,lista
+ccd_etanol,2025/07150-5,Fundação de Desenvolvimento da Pesquisa do Agronegócio/FUNDEPAG,,lista
+ccd_etanol,2025/07150-5,Instituto Agronômico de Campinas/IAC/SAASP,iac,lista
+ccd_etanol,2025/07150-5,Instituto de Energia e Ambiente/IEE/USP,,lista
+ccd_etanol,2025/07150-5,Instituto de Tecnologia de Alimentos/ITAL/SAASP,ital,lista
+ccd_etanol,2025/07150-5,Instituto de Zootecnia/IZ/SAASP,iz,lista
+ccd_ercf,2024/01059-3,"Secretaria de Meio Ambiente, Infraestrutura e Logística de SP",semil,lista
+ccd_ercf,2024/01059-3,Instituto de Pesquisas Tecnológicas (IPT),ipt,lista
+cpplei,2026/05010-4,SEMIL,semil,curto
+cpplei,2026/05010-4,SGGD,sggd,curto
+lappi_gove,2026/04948-9,SEMIL,semil,curto
+lappi_gove,2026/04948-9,SDUH,sduh,curto

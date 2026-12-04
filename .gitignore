@@ -1,13 +1,15 @@
 # Ignorado pelo git: material interno da proposta (estratégia, orçamento, notas)
 _privado/
 
-# Dados brutos e derivados locais (apenas data/raw/MANIFEST.csv é versionado)
+# Dados brutos e derivados locais (versionados: data/raw/MANIFEST.csv e o portfólio da BV FAPESP,
+# que a CI não consegue regenerar sem os dumps brutos)
 data/raw/*
 !data/raw/MANIFEST.csv
 data/nexus.duckdb
 data/nexus.duckdb.wal
 data/*.gpkg
-data/derived/
+data/derived/*
+!data/derived/bv_center_portfolio.csv
 
 # Python e ambientes virtuais
 .venv/
@@ -24,6 +26,7 @@ build/
 # Variáveis de ambiente e sistema operacional
 .env
 .env.*
+!.env.example
 .DS_Store
 Thumbs.db
 

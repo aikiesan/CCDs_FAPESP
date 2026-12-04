@@ -3,78 +3,155 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CCDs_FAPESP — Painel de Centros</title>
+    <title>Atlas CCDs_FAPESP: visão geral</title>
+    <meta
+      name="description"
+      content="Inventário dos centros de pesquisa financiados pela FAPESP no estado de São Paulo, com seus órgãos públicos parceiros, pesquisadores, bolsas e conexões entre centros."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
   </head>
   <body>
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="index.html">
           <span class="brand-title">CCDs_FAPESP</span>
-          <span class="brand-sub">Centros FAPESP e recortes setoriais</span>
+          <span class="brand-sub">Atlas de centros e recortes setoriais</span>
         </a>
         <nav class="site-nav" aria-label="Navegação principal">
-          <a href="index.html" aria-current="page">Painel</a>
+          <a href="index.html" aria-current="page">Visão geral</a>
           <a href="matrix.html">Matriz</a>
           <a href="network.html">Redes</a>
+          <a href="timeline.html">Linha do tempo</a>
           <a href="map.html">Mapa</a>
+          <a href="themes.html">Temas</a>
         </nav>
       </div>
     </header>
 
     <main class="container">
       <section class="page-intro">
-        <h1>Inventário e filtros dos centros FAPESP</h1>
+        <h1 id="headline">Panorama dos centros FAPESP e suas conexões intersetoriais</h1>
         <p>
-          Visão geral dos centros catalogados, sua vinculação institucional, órgãos públicos
-          parceiros e grau de verificação documental.
+          Inventário dos centros FAPESP no estado de São Paulo, com vigências de 2013 a 2035, a partir do
+          portal CCD, da Biblioteca Virtual da FAPESP (cerca de 300 mil processos) e de levantamento
+          documental. Clique em qualquer centro para abrir o dossiê.
         </p>
       </section>
 
       <div id="seed-banner" class="notice-banner" hidden></div>
 
-      <section class="kpi-strip" id="kpi-strip" aria-label="Indicadores gerais"></section>
+      <section class="reading-block" id="kpi-strip" aria-label="Lacunas prioritárias entre centros" aria-live="polite">
+        <p class="state-loading" role="status">Carregando indicadores.</p>
+      </section>
 
-      <div class="legend-row" id="program-legend" aria-label="Legenda de modalidades"></div>
+      <section class="kpi-strip" id="kpi-secondary" aria-label="Outros indicadores do atlas"></section>
 
-      <section class="controls-bar" aria-label="Filtros do inventário">
-        <div class="control-group">
-          <label for="filter-program">Programa</label>
-          <select id="filter-program">
-            <option value="">Todos</option>
-          </select>
+      <section class="two-col-figures" aria-label="Síntese visual">
+        <div class="figure-panel">
+          <div class="figure-header">
+            <h2 class="figure-title">Composição por programa e chamadas CCD</h2>
+          </div>
+          <p class="figure-subtitle">
+            Centros por modalidade (clique para filtrar) e CCDs selecionados em cada chamada.
+          </p>
+          <div id="chart-programs"><p class="state-loading" role="status">Carregando gráfico.</p></div>
         </div>
-        <div class="control-group">
-          <label for="filter-partner">Secretaria / Parceiro</label>
-          <select id="filter-partner">
-            <option value="">Todos</option>
-          </select>
-        </div>
-        <div class="control-group">
-          <label for="filter-host">Instituição sede</label>
-          <select id="filter-host">
-            <option value="">Todas</option>
-          </select>
+        <div class="figure-panel">
+          <div class="figure-header">
+            <h2 class="figure-title">Principais secretarias-mãe e órgãos parceiros</h2>
+          </div>
+          <p class="figure-subtitle">
+            Institutos e autarquias agrupados sob a secretaria de tutela. Clique em uma barra para filtrar o diretório.
+          </p>
+          <div id="chart-secretariats"><p class="state-loading" role="status">Carregando gráfico.</p></div>
         </div>
       </section>
 
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>Sigla e nome</th>
-            <th>Programa</th>
-            <th>Sede</th>
-            <th>Parceiros públicos</th>
-            <th>Problema público</th>
-            <th>Confiança</th>
-          </tr>
-        </thead>
-        <tbody id="centers-tbody"></tbody>
-      </table>
+      <section class="spotlight-section" aria-label="Caso aplicado NIPE Unicamp">
+        <h2 class="section-heading">Caso aplicado: ecossistema NIPE na Unicamp</h2>
+        <p class="section-lead">
+          Quatro iniciativas sediadas no NIPE e o CPTEn na FEEC/Unicamp. Clique em um cartão para inspecionar equipe, bolsas e lacunas.
+        </p>
+        <div class="nipe-strip" id="nipe-strip"><p class="state-loading" role="status">Carregando centros.</p></div>
+      </section>
+
+      <section class="spotlight-section" aria-label="Diretório completo de centros">
+        <div class="figure-header">
+          <h2 class="section-heading">Diretório de centros (<span id="dir-count">0</span>)</h2>
+          <div class="legend-row" id="program-legend"></div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="control-group">
+            <label for="filter-search">Buscar</label>
+            <input
+              id="filter-search"
+              type="search"
+              placeholder="Sigla, nome, processo ou coordenador…"
+            />
+          </div>
+          <div class="control-group">
+            <label for="filter-program">Programa</label>
+            <select id="filter-program">
+              <option value="">Todos</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="filter-secretariat">Secretaria-mãe</label>
+            <select id="filter-secretariat">
+              <option value="">Todas</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="filter-status">Status</label>
+            <select id="filter-status">
+              <option value="">Todos</option>
+              <option value="active">Em andamento</option>
+              <option value="ended">Concluído</option>
+              <option value="planned">Planejado</option>
+              <option value="unknown">Não informado</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="filter-host">Instituição sede</label>
+            <select id="filter-host">
+              <option value="">Todas</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="sortable" data-sort="acronym">Centro</th>
+                <th class="sortable" data-sort="program">Programa</th>
+                <th class="sortable" data-sort="host_institution">Sede</th>
+                <th class="sortable" data-sort="start_year">Vigência</th>
+                <th>Secretaria / Parceiros</th>
+                <th class="sortable num-cell" data-sort="researchers">Pesq.</th>
+                <th class="sortable num-cell" data-sort="fellowships">Bolsas</th>
+                <th class="sortable num-cell" data-sort="real_degree">Conexões</th>
+                <th class="sortable" data-sort="confidence">Confiança</th>
+              </tr>
+            </thead>
+            <tbody id="centers-tbody">
+              <tr><td colspan="9" class="state-loading" role="status">Carregando diretório.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <span>Repositório CCDs_FAPESP — NIPE/Unicamp (caso inicial)</span>
+      <span>CCDs_FAPESP. Dados CC BY 4.0, código MIT.</span>
       <span id="generated-at"></span>
     </footer>
 

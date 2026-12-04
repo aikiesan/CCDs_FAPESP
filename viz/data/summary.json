@@ -1,26 +1,162 @@
 {
-  "generated_at": "2026-12-03T19:35:13Z",
+  "generated_at": "2026-12-04T00:36:29Z",
   "has_unverified_records": true,
   "counts": {
-    "centers": 4,
-    "public_partners": 2,
-    "public_problems": 4,
-    "themes": 8,
-    "municipalities": 1,
-    "people": 0,
+    "centers": 200,
+    "public_partners": 116,
+    "root_secretariats": 89,
+    "public_problems": 29,
+    "themes": 596,
+    "municipalities": 21,
+    "people": 5177,
     "outputs": 0,
     "joint_projects": 0,
-    "potential_edges": 6,
-    "real_edges": 0,
-    "gap_edges": 6,
-    "priority_gap_edges": 6
+    "potential_edges": 2383,
+    "real_edges": 766,
+    "gap_edges": 2383,
+    "priority_gap_edges": 135
+  },
+  "portfolio_totals": {
+    "researchers": 5177,
+    "fellowships_active": 1959,
+    "fellowships_ended": 3536,
+    "fellowships_total": 5495,
+    "subgrants_total": 531
   },
   "by_program": {
-    "CCD": 2,
-    "CPE": 1,
-    "other": 1
+    "CCD": 115,
+    "CEPID": 46,
+    "CPA": 37,
+    "other": 2
   },
   "by_confidence": {
-    "to_verify": 4
-  }
+    "confirmed": 193,
+    "to_verify": 5,
+    "probable": 2
+  },
+  "by_status": {
+    "active": 176,
+    "ended": 23,
+    "planned": 1
+  },
+  "ccd_calls": [
+    {
+      "call_year": 2019,
+      "count": 10
+    },
+    {
+      "call_year": 2021,
+      "count": 19
+    },
+    {
+      "call_year": 2023,
+      "count": 20
+    },
+    {
+      "call_year": 2024,
+      "count": 34
+    },
+    {
+      "call_year": 2025,
+      "count": 32
+    }
+  ],
+  "top_secretariats": [
+    {
+      "partner_id": "ses",
+      "acronym": "SES",
+      "name": "Secretaria de Estado da Saúde de São Paulo",
+      "type": "secretaria",
+      "level": "estadual",
+      "center_count": 24
+    },
+    {
+      "partner_id": "saa",
+      "acronym": "SAA",
+      "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo",
+      "type": "secretaria",
+      "level": "estadual",
+      "center_count": 23
+    },
+    {
+      "partner_id": "semil",
+      "acronym": "SEMIL",
+      "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",
+      "type": "secretaria",
+      "level": "estadual",
+      "center_count": 21
+    },
+    {
+      "partner_id": "mapa",
+      "acronym": "MAPA",
+      "name": "Ministério da Agricultura e Pecuária",
+      "type": "ministério",
+      "level": "federal",
+      "center_count": 15
+    },
+    {
+      "partner_id": "sedpcd",
+      "acronym": "SEDPcD",
+      "name": "Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo",
+      "type": "secretaria",
+      "level": "estadual",
+      "center_count": 12
+    },
+    {
+      "partner_id": "mcti",
+      "acronym": "MCTI",
+      "name": "Ministério da Ciência, Tecnologia e Inovação",
+      "type": "ministério",
+      "level": "federal",
+      "center_count": 9
+    },
+    {
+      "partner_id": "ipt",
+      "acronym": "IPT",
+      "name": "Instituto de Pesquisas Tecnológicas do Estado de São Paulo",
+      "type": "instituto de pesquisa",
+      "level": "estadual",
+      "center_count": 8
+    },
+    {
+      "partner_id": "pm_campinas",
+      "acronym": "Prefeitura Municipal de Campinas",
+      "name": "Prefeitura Municipal de Campinas",
+      "type": "prefeitura",
+      "level": "municipal",
+      "center_count": 6
+    },
+    {
+      "partner_id": "pmsp",
+      "acronym": "PMSP",
+      "name": "Prefeitura do Município de São Paulo",
+      "type": "prefeitura",
+      "level": "municipal",
+      "center_count": 6
+    },
+    {
+      "partner_id": "seduc",
+      "acronym": "SEDUC",
+      "name": "Secretaria da Educação do Estado de São Paulo",
+      "type": "secretaria",
+      "level": "estadual",
+      "center_count": 6
+    },
+    {
+      "partner_id": "scti",
+      "acronym": "SCTI",
+      "name": "Secretaria de Ciência, Tecnologia e Inovação do Estado de São Paulo",
+      "type": "secretaria",
+      "level": "estadual",
+      "center_count": 5
+    },
+    {
+      "partner_id": "sduh",
+      "acronym": "SDUH",
+      "name": "Secretaria de Desenvolvimento Urbano e Habitação do Estado de São Paulo",
+      "type": "secretaria",
+      "level": "estadual",
+      "center_count": 5
+    }
+  ]
 }

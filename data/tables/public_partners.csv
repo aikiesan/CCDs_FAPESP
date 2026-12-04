@@ -1,3 +1,117 @@
-partner_id,name,acronym,type,level,current_name,former_names,source_id,confidence
-semil,"Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",SEMIL,secretaria,estadual,"Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",Secretaria de Infraestrutura e Meio Ambiente (SIMA),src_project_brief,to_verify
-saa,Secretaria de Agricultura e Abastecimento do Estado de São Paulo,SAA,secretaria,estadual,Secretaria de Agricultura e Abastecimento do Estado de São Paulo,,src_project_brief,to_verify
+partner_id,name,acronym,type,level,parent_id,current_name,former_names,source_id,confidence
+semil,"Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",SEMIL,secretaria,estadual,,"Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo",Secretaria de Infraestrutura e Meio Ambiente (SIMA),src_ccd_portal,confirmed
+saa,Secretaria de Agricultura e Abastecimento do Estado de São Paulo,SAA,secretaria,estadual,,Secretaria de Agricultura e Abastecimento do Estado de São Paulo,,src_ccd_portal,confirmed
+butantan,Instituto Butantan,Butantan,instituto de pesquisa,estadual,ses,,,src_ccd_portal,confirmed
+ses,Secretaria de Estado da Saúde de São Paulo,SES,secretaria,estadual,,,,src_ccd_portal,confirmed
+ssp,Secretaria da Segurança Pública do Estado de São Paulo,SSP,secretaria,estadual,,,,src_ccd_portal,confirmed
+ipa,Instituto de Pesquisas Ambientais,IPA,instituto de pesquisa,estadual,semil,,,src_ccd_portal,confirmed
+ff,Fundação Florestal do Estado de São Paulo,FF,fundação,estadual,semil,,,src_ccd_portal,confirmed
+pmsp,Prefeitura do Município de São Paulo,PMSP,prefeitura,municipal,,,,src_ccd_portal,confirmed
+sds,Secretaria de Desenvolvimento Social do Estado de São Paulo,SDS,secretaria,estadual,,,,src_ccd_portal,confirmed
+embrapa,Empresa Brasileira de Pesquisa Agropecuária,Embrapa,empresa,federal,mapa,,,src_ccd_portal,confirmed
+cetesb,Companhia Ambiental do Estado de São Paulo,CETESB,agência,estadual,semil,,,src_ccd_portal,confirmed
+mapa,Ministério da Agricultura e Pecuária,MAPA,ministério,federal,,,,src_ccd_portal,confirmed
+ms,Ministério da Saúde,MS,ministério,federal,,,,src_deep_research_2026_12,probable
+anvisa,Agência Nacional de Vigilância Sanitária,ANVISA,agência,federal,,,,src_deep_research_2026_12,probable
+mcid,Ministério das Cidades,MCID,ministério,federal,,,,src_ccd_portal,confirmed
+ibge,Instituto Brasileiro de Geografia e Estatística,IBGE,fundação,federal,,,,src_deep_research_2026_12,probable
+unmp,União Nacional por Moradia Popular,UNMP,organização da sociedade civil,sociedade civil,,,,src_deep_research_2026_12,probable
+senai_cimatec,SENAI CIMATEC,SENAI CIMATEC,outro,privado,,,,src_deep_research_2026_12,probable
+cemaden,Centro Nacional de Monitoramento e Alertas de Desastres Naturais,CEMADEN,instituto de pesquisa,federal,mcti,,,src_ccd_portal,confirmed
+mcti,"Ministério da Ciência, Tecnologia e Inovação",MCTI,ministério,federal,,,,src_ccd_portal,confirmed
+ipen,Instituto de Pesquisas Energéticas e Nucleares,IPEN,instituto de pesquisa,federal,,,,src_ccd_portal,confirmed
+ibm,IBM,IBM,empresa,privado,,,,src_deep_research_2026_12,probable
+gsk,GSK,GSK,empresa,privado,,,,src_deep_research_2026_12,probable
+braskem,Braskem,Braskem,empresa,privado,,,,src_deep_research_2026_12,probable
+shell,Shell,Shell,empresa,privado,,,,src_deep_research_2026_12,probable
+equinor,Equinor,Equinor,empresa,privado,,,,src_deep_research_2026_12,probable
+embraer,Embraer,Embraer,empresa,privado,,,,src_deep_research_2026_12,probable
+ipt,Instituto de Pesquisas Tecnológicas do Estado de São Paulo,IPT,instituto de pesquisa,estadual,,,,src_ccd_portal,confirmed
+ericsson,Ericsson,Ericsson,empresa,privado,,,,src_deep_research_2026_12,probable
+koppert,Koppert Biological Systems,Koppert Biological Systems,empresa,privado,,,,src_deep_research_2026_12,probable
+comgas,Comgas,Comgas,empresa,privado,,,,src_deep_research_2026_12,probable
+sabesp,Companhia de Saneamento Básico do Estado de São Paulo,SABESP,empresa,privado,,,,src_ccd_portal,confirmed
+copercana,Copercana,Copercana,empresa,privado,,,,src_deep_research_2026_12,probable
+embrapii,Empresa Brasileira de Pesquisa e Inovação Industrial,Embrapii,outro,federal,,,,src_deep_research_2026_12,probable
+unifal,Universidade Federal de Alfenas,Unifal,universidade,federal,,,,src_deep_research_2026_12,probable
+unesp,Universidade Estadual Paulista,Unesp,universidade,estadual,,,,src_deep_research_2026_12,probable
+abcip,Associação Brasileira das Concessionárias de Iluminação Pública,ABCIP,outro,privado,,,,src_deep_research_2026_12,probable
+cpfl,CPFL,CPFL,empresa,privado,,,,src_deep_research_2026_12,probable
+eletrobras,Eletrobras,Eletrobras,empresa,privado,,,,src_deep_research_2026_12,probable
+senai,Serviço Nacional de Aprendizagem Industrial,SENAI,outro,privado,,,,src_deep_research_2026_12,probable
+ib_sp,Instituto Biológico,IB,instituto de pesquisa,estadual,saa,,,src_ccd_portal,confirmed
+iz,Instituto de Zootecnia,IZ,instituto de pesquisa,estadual,saa,,,src_ccd_portal,confirmed
+ipesca,Instituto de Pesca,IP,instituto de pesquisa,estadual,saa,,,src_ccd_portal,confirmed
+ial,Instituto Adolfo Lutz,IAL,instituto de pesquisa,estadual,ses,,,src_ccd_portal,confirmed
+pasteur_sp,Instituto Pasteur,Pasteur,instituto de pesquisa,estadual,ses,,,src_ccd_portal,confirmed
+pm_santos,Prefeitura Municipal de Santos,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_campinas,Prefeitura Municipal de Campinas,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+apta,Agência Paulista de Tecnologia dos Agronegócios,APTA,agência,estadual,saa,,,src_ccd_portal,confirmed
+cati,Coordenadoria de Desenvolvimento Rural Sustentável (antiga CATI),CDRS/CATI,outro,estadual,saa,,,src_ccd_portal,confirmed
+iac,Instituto Agronômico,IAC,instituto de pesquisa,estadual,saa,,,src_ccd_portal,confirmed
+iea_sp,Instituto de Economia Agrícola,IEA,instituto de pesquisa,estadual,saa,,,src_ccd_portal,confirmed
+ceetps,Centro Estadual de Educação Tecnológica Paula Souza,CEETPS,autarquia,estadual,,,,src_ccd_portal,confirmed
+cda_sp,Coordenadoria de Defesa Agropecuária,CDA,outro,estadual,saa,,,src_ccd_portal,confirmed
+sduh,Secretaria de Desenvolvimento Urbano e Habitação do Estado de São Paulo,SDUH,secretaria,estadual,,,,src_ccd_portal,confirmed
+fpa,Fundação Padre Anchieta,FPA,fundação,estadual,,,,src_ccd_portal,confirmed
+antt,Agência Nacional de Transportes Terrestres,ANTT,agência,federal,,,,src_ccd_portal,confirmed
+artesp,Agência Reguladora de Serviços Públicos Delegados de Transporte do Estado de São Paulo,ARTESP,agência,estadual,,,,src_ccd_portal,confirmed
+dnit,Departamento Nacional de Infraestrutura de Transportes,DNIT,autarquia,federal,,,,src_ccd_portal,confirmed
+der_sp,Departamento de Estradas de Rodagem do Estado de São Paulo,DER,autarquia,estadual,,,,src_ccd_portal,confirmed
+scti,"Secretaria de Ciência, Tecnologia e Inovação do Estado de São Paulo",SCTI,secretaria,estadual,,,,src_ccd_portal,confirmed
+cptm,Companhia Paulista de Trens Metropolitanos,CPTM,empresa,estadual,,,,src_ccd_portal,confirmed
+cdhu,Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo,CDHU,empresa,estadual,sduh,,,src_ccd_portal,confirmed
+metro_sp,Companhia do Metropolitano de São Paulo,Metrô,empresa,estadual,,,,src_ccd_portal,confirmed
+daee,Departamento de Águas e Energia Elétrica (atual SP Águas),DAEE,autarquia,estadual,semil,,,src_ccd_portal,confirmed
+tcm_sp,Tribunal de Contas do Município de São Paulo,TCMSP,outro,municipal,,,,src_ccd_portal,confirmed
+agem_sorocaba,Agência Metropolitana de Sorocaba,Agem Sorocaba,autarquia,estadual,,,,src_ccd_portal,confirmed
+agemcamp,Agência Metropolitana de Campinas,Agemcamp,autarquia,estadual,,,,src_ccd_portal,confirmed
+ital,Instituto de Tecnologia de Alimentos,Ital,instituto de pesquisa,estadual,saa,,,src_ccd_portal,confirmed
+sde,Secretaria de Desenvolvimento Econômico do Estado de São Paulo,SDE,secretaria,estadual,,,,src_ccd_portal,confirmed
+pm_santo_andre,Prefeitura Municipal de Santo André,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_cordeiropolis,Prefeitura Municipal de Cordeirópolis,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_rio_claro,Prefeitura Municipal de Rio Claro,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_santa_gertrudes,Prefeitura Municipal de Santa Gertrudes,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_conchal,Prefeitura Municipal de Conchal,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+mme,Ministério de Minas e Energia,MME,ministério,federal,,,,src_ccd_portal,confirmed
+casa_militar_sp,Casa Militar do Estado de São Paulo,Casa Militar,secretaria,estadual,,,,src_ccd_portal,confirmed
+pm_porto_alegre,Prefeitura Municipal de Porto Alegre (RS),,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_sao_jose_dos_campos,Prefeitura Municipal de São José dos Campos,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+consorcio_abc,Consórcio Intermunicipal Grande ABC,Consórcio ABC,outro,municipal,,,,src_ccd_portal,confirmed
+gov_rs,Governo do Estado do Rio Grande do Sul,RS,outro,estadual,,,,src_ccd_portal,confirmed
+sp_parcerias,Companhia Paulista de Parcerias,SP Parcerias,empresa,estadual,,,,src_ccd_portal,confirmed
+arsesp,Agência Reguladora de Serviços Públicos do Estado de São Paulo,ARSESP,agência,estadual,,,,src_ccd_portal,confirmed
+pm_sao_vicente,Prefeitura Municipal de São Vicente,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_sao_carlos,Prefeitura Municipal de São Carlos,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+univesp,Universidade Virtual do Estado de São Paulo,Univesp,universidade,estadual,,,,src_ccd_portal,confirmed
+sedpcd,Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo,SEDPcD,secretaria,estadual,,,,src_ccd_portal,confirmed
+seduc,Secretaria da Educação do Estado de São Paulo,SEDUC,secretaria,estadual,,,,src_ccd_portal,confirmed
+sceic,"Secretaria da Cultura, Economia e Indústria Criativas do Estado de São Paulo",SCEIC,secretaria,estadual,,,,src_ccd_portal,confirmed
+sg_sp,Secretaria de Governo do Estado de São Paulo,SG,secretaria,estadual,,,,src_ccd_portal,confirmed
+cti_ra,Centro de Tecnologia da Informação Renato Archer,CTI,instituto de pesquisa,federal,mcti,,,src_ccd_portal,confirmed
+sefaz_sp,Secretaria da Fazenda e Planejamento do Estado de São Paulo,SEFAZ,secretaria,estadual,,,,src_ccd_portal,confirmed
+seade,Fundação Sistema Estadual de Análise de Dados,Seade,fundação,estadual,,,,src_ccd_portal,confirmed
+pge_sp,Procuradoria Geral do Estado de São Paulo,PGE,outro,estadual,,,,src_ccd_portal,confirmed
+tce_sp,Tribunal de Contas do Estado de São Paulo,TCE-SP,outro,estadual,,,,src_ccd_portal,confirmed
+prodesp,Companhia de Processamento de Dados do Estado de São Paulo,Prodesp,empresa,estadual,,,,src_ccd_portal,confirmed
+casa_civil_sp,Casa Civil do Estado de São Paulo,Casa Civil,secretaria,estadual,,,,src_ccd_portal,confirmed
+pm_birigui,Prefeitura Municipal de Birigui,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+cge_sp,Controladoria Geral do Estado de São Paulo,CGE,outro,estadual,,,,src_ccd_portal,confirmed
+pm_pirassununga,Prefeitura Municipal de Pirassununga,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+enbpar,Empresa Brasileira de Participações em Energia Nuclear e Binacional (Procel),ENBPar,empresa,federal,mme,,,src_ccd_portal,confirmed
+vice_gov_sp,Gabinete do Vice-Governador do Estado de São Paulo,Vice-Governadoria,outro,estadual,,,,src_ccd_portal,confirmed
+inpe,Instituto Nacional de Pesquisas Espaciais,INPE,instituto de pesquisa,federal,mcti,,,src_ccd_portal,confirmed
+pm_leme,Prefeitura Municipal de Leme,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_vinhedo,Prefeitura Municipal de Vinhedo,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_itatiba,Prefeitura Municipal de Itatiba,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_valinhos,Prefeitura Municipal de Valinhos,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+midr,Ministério da Integração e do Desenvolvimento Regional,MIDR,ministério,federal,,,,src_ccd_portal,confirmed
+pm_extrema,Prefeitura Municipal de Extrema (MG),,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_pompeia,Prefeitura Municipal de Pompéia,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+pm_tupa,Prefeitura Municipal de Tupã,,prefeitura,municipal,,,,src_ccd_portal,confirmed
+iier,Instituto de Infectologia Emílio Ribas,IIER,autarquia,estadual,ses,,,src_ccd_portal,confirmed
+hcfmb,Hospital das Clínicas da Faculdade de Medicina de Botucatu,HCFMB,autarquia,estadual,ses,,,src_ccd_portal,confirmed
+hcfmrp,Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP,HCFMRP,autarquia,estadual,ses,,,src_ccd_portal,confirmed
+hcfmusp,Hospital das Clínicas da Faculdade de Medicina da USP,HCFMUSP,autarquia,estadual,ses,,,src_ccd_portal,confirmed
+fosp,Fundação Oncocentro de São Paulo,FOSP,fundação,estadual,ses,,,src_ccd_portal,confirmed
+sggd,Secretaria de Gestão e Governo Digital do Estado de São Paulo,SGGD,secretaria,estadual,,,,src_ccd_portal,confirmed

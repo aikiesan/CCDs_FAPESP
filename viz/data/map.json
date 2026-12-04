@@ -6,43 +6,505 @@
       "properties": {
         "ibge_code": "3509502",
         "name": "Campinas",
-        "center_count": 4,
+        "center_count": 38,
+        "sede_count": 38,
+        "atuacao_count": 0,
+        "researchers_sum": 1564,
+        "fellowships_sum": 1494,
         "centers": [
+          {
+            "center_id": "bios",
+            "acronym": "BIOS",
+            "name": "Brazilian Institute of Data Science",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "João Marcos Travassos Romano",
+            "fapesp_process": "2020/09838-0",
+            "total_researchers": 117,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "brainn",
+            "acronym": "BRAINN",
+            "name": "Instituto Brasileiro de Neurociência e Neurotecnologia - BRAINN",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Fernando Cendes",
+            "fapesp_process": "2013/07559-3",
+            "total_researchers": 91,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_08371_2",
+            "acronym": "FAPESP 2024/08371-2",
+            "name": "Viva bem: inteligência artificial para saúde e bem-estar",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Anderson de Rezende Rocha",
+            "fapesp_process": "2024/08371-2",
+            "total_researchers": 16,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_08934_7",
+            "acronym": "FAPESP 2024/08934-7",
+            "name": "Centro para sustentabilidade da indústria de citros",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Fernando Alves de Azevedo",
+            "fapesp_process": "2024/08934-7",
+            "total_researchers": 43,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "c_liga",
+            "acronym": "C-Liga",
+            "name": "Centro de Pesquisa de lignina grafitizada para transformação de solos agrícolas e ambientais - C-Liga",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Stanislav Moshkalev",
+            "fapesp_process": "2024/01069-9",
+            "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cacau_360",
+            "acronym": "Cacau 360°",
+            "name": "Cacau 360° - Soluções inovadoras para o desenvolvimento sustentável da cadeia produtiva do cacau em São Paulo",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Valdecir Luccas",
+            "fapesp_process": "2025/06909-8",
+            "total_researchers": 61,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cancerthera",
+            "acronym": "CANCERTHERA",
+            "name": "Cancer Theranostics Innovation Center",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Carmino Antonio de Souza",
+            "fapesp_process": "",
+            "total_researchers": 0,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cancerthera_2021_10265_8",
+            "acronym": "CancerThera",
+            "name": "Centro de Inovação Teranóstica em Câncer (CancerThera)",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Carmino Antonio de Souza",
+            "fapesp_process": "2021/10265-8",
+            "total_researchers": 48,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cbg",
+            "acronym": "CBG",
+            "name": "Brazilian Geometry Center",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Marcos Benevenuto Jardim",
+            "fapesp_process": "",
+            "total_researchers": 0,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cbg_2024_00923_6",
+            "acronym": "CBG",
+            "name": "Centro Brasileiro de Geometria (CBG)",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Marcos Benevenuto Jardim",
+            "fapesp_process": "2024/00923-6",
+            "total_researchers": 49,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_ad_semear",
+            "acronym": "CCD-AD/SemeAr",
+            "name": "Centro de Ciência para o Desenvolvimento em Agricultura Digital (CCD-AD/SemeAr)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Silvia Maria Fonseca Silveira Massruhá",
+            "fapesp_process": "2022/09319-9",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_biodiversidade_agricola",
+            "acronym": "CCD Biodiversidade Agrícola",
+            "name": "Centro de Inovação para a Preservação da Biodiversidade Agrícola e Produção Sustentável",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Alisson Fernando Chiorato",
+            "fapesp_process": "2025/07018-0",
+            "total_researchers": 39,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_circula",
+            "acronym": "CCD Circula",
+            "name": "Centro de Ciência para o Desenvolvimento de Soluções para os Resíduos Pós-Consumo: Embalagens e Produtos (CCD Circula)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Eloísa Elena Corrêa Garcia",
+            "fapesp_process": "2021/11967-6",
+            "total_researchers": 72,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_esporte_paralimpico",
+            "acronym": "CCD Esporte Paralímpico",
+            "name": "Centro de Pesquisa e Inovação em Equidade, Educação Física Inclusiva e Esporte Paralímpico",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Maria Luíza Tanure Alves",
+            "fapesp_process": "2025/07078-2",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_etanol",
+            "acronym": "CCD Etanol",
+            "name": "Centro de Ciência para o Desenvolvimento do Etanol - CCD Etanol",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Luis Augusto Barbosa Cortez",
+            "fapesp_process": "2025/07150-5",
+            "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_resiliencia_agricola",
+            "acronym": "CCD Resiliência Agrícola",
+            "name": "Centro de Inovação para Aumento da Resiliência Agrícola Frente aos Estresses do Clima",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Marco Aurélio Takita",
+            "fapesp_process": "2025/07122-1",
+            "total_researchers": 39,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_sb100",
+            "acronym": "CCD-SB100",
+            "name": "Centro Avançado de Pesquisa Smart B100 (CCD-SB100)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Dirceu de Mattos Junior",
+            "fapesp_process": "2024/00985-1",
+            "total_researchers": 35,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_taal",
+            "acronym": "CCD-TAAL",
+            "name": "Centro de Ciência para o Desenvolvimento - Tecnologia Assistiva e Acessibilidade em Libras (CCD-TAAL)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "José Mario de Martino",
+            "fapesp_process": "2024/00914-7",
+            "total_researchers": 9,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_taebs",
+            "acronym": "CCD-TAEBS",
+            "name": "Desenvolvimento de Tecnologia Assistiva para a Educação Bilíngue de Surdos (CCD-TAEBS)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Ivani Rodrigues Silva",
+            "fapesp_process": "2024/01130-0",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cdt",
+            "acronym": "CDT",
+            "name": "Centro de Doenças Tromboembólicas (CDT)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Joyce Maria Annichino-Bizzacchi",
+            "fapesp_process": "2021/11963-0",
+            "total_researchers": 34,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cecc",
+            "acronym": "CECC",
+            "name": "CECC - Centro de Engenharia e Ciências Computacionais",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Munir Salomao Skaf",
+            "fapesp_process": "2013/08293-7",
+            "total_researchers": 28,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cem2p",
+            "acronym": "CeM²P",
+            "name": "Centro de Melhoramento Molecular de Plantas",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Anete Pereira de Souza",
+            "fapesp_process": "2022/04006-2",
+            "total_researchers": 68,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cemol",
+            "acronym": "CEMOL",
+            "name": "Molecular Engineering for Advanced Materials",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Edson Roberto Leite",
+            "fapesp_process": "",
+            "total_researchers": 0,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cemol_2024_00989_7",
+            "acronym": "CEMol",
+            "name": "Centro de Pesquisa em Engenharia Molecular para Materiais Avançados (CEMol)",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Edson Roberto Leite",
+            "fapesp_process": "2024/00989-7",
+            "total_researchers": 47,
+            "confidence": "confirmed"
+          },
           {
             "center_id": "cep",
             "acronym": "CEP",
-            "program": "CPE",
+            "name": "Centro de Engenharia da Plasticultura",
+            "program": "CPA",
             "activity_types": [
-              "dados"
+              "sede"
             ],
-            "confidence": "to_verify"
+            "coordinator": "Caio Gomide Otoni",
+            "fapesp_process": "2021/05251-8",
+            "total_researchers": 75,
+            "confidence": "confirmed"
           },
           {
             "center_id": "cepil",
-            "acronym": "CePIL",
+            "acronym": "CePIL/CePISIP",
+            "name": "Centro Paulista de Inovação em Serviços de Iluminação Pública (CePISIP)",
             "program": "CCD",
             "activity_types": [
-              "dados"
+              "sede"
             ],
-            "confidence": "to_verify"
+            "coordinator": "Gilberto de Martino Jannuzzi",
+            "fapesp_process": "2024/01110-9",
+            "total_researchers": 35,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cine",
+            "acronym": "CINE",
+            "name": "Centro de Inovação em Novas Energias",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Rubens Maciel Filho",
+            "fapesp_process": "2017/11986-5; 2017/11958-1",
+            "total_researchers": 43,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cmpo",
+            "acronym": "CMPO",
+            "name": "CMPO - Centro Multidisciplinar de Pesquisa em Obesidade e Doenças Associadas",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Licio Augusto Velloso",
+            "fapesp_process": "2013/07607-8",
+            "total_researchers": 64,
+            "confidence": "confirmed"
           },
           {
             "center_id": "cp2b",
             "acronym": "CP2b",
+            "name": "Centro Paulista de Estudos em Biogás e Bioprodutos (CP2B)",
             "program": "CCD",
             "activity_types": [
-              "dados"
+              "sede"
             ],
-            "confidence": "to_verify"
+            "coordinator": "Bruna de Souza Moraes",
+            "fapesp_process": "2024/01112-1",
+            "total_researchers": 58,
+            "confidence": "confirmed"
           },
           {
             "center_id": "cpplei",
             "acronym": "CPPLEI",
-            "program": "other",
+            "name": "Centro Paulista de Planejamento Energético Integrado - CPPLEI",
+            "program": "CCD",
             "activity_types": [
-              "dados"
+              "sede"
             ],
-            "confidence": "to_verify"
+            "coordinator": "Marcelo Pereira da Cunha",
+            "fapesp_process": "2026/05010-4",
+            "total_researchers": 0,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpten",
+            "acronym": "CPTEn",
+            "name": "Centro Paulista de Estudos da Transição Energética (CPTEn)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Luiz Carlos Pereira da Silva",
+            "fapesp_process": "2021/11380-5",
+            "total_researchers": 128,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crisquam",
+            "acronym": "CRISQUAM",
+            "name": "Center for Smart and Quantum Materials",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Daniel Ugarte",
+            "fapesp_process": "",
+            "total_researchers": 0,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crisquam_2024_00998_6",
+            "acronym": "CRISQuaM",
+            "name": "Centro de Pesquisa e Inovação de Materiais Inteligentes e Quânticos (CRISQuaM)",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Daniel Mario Ugarte",
+            "fapesp_process": "2024/00998-6",
+            "total_researchers": 40,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crop",
+            "acronym": "CROP",
+            "name": "Estratégias biotecnológicas e genômicas para qualidade, produtividade e manejo sustentável de citros, café e cana-de-açúcar no Estado de São Paulo (CROP)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Mariângela Cristofani-Yaly",
+            "fapesp_process": "2020/07045-3",
+            "total_researchers": 36,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "epic",
+            "acronym": "EPIC",
+            "name": "Inovação em Produção de Energia",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Denis José Schiozer",
+            "fapesp_process": "2017/15736-3",
+            "total_researchers": 37,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "gccrc",
+            "acronym": "GCCRC",
+            "name": "Genômica Aplicada às Mudanças Climáticas",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Edi Lúcia Sartorato",
+            "fapesp_process": "2016/23218-0",
+            "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pbis",
+            "acronym": "PBIS",
+            "name": "Plataforma Biotecnológica Integrada de Ingredientes Saudáveis (PBIS)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Maria Teresa Bertoldo Pacheco",
+            "fapesp_process": "2020/07015-7",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "smartness",
+            "acronym": "SMARTNESS",
+            "name": "Redes e Serviços Inteligentes rumo a 2030",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Christian Rodolfo Esteve Rothenberg",
+            "fapesp_process": "2021/00199-8",
+            "total_researchers": 69,
+            "confidence": "confirmed"
           }
         ],
         "confidence": "confirmed"
@@ -52,6 +514,1945 @@
         "coordinates": [
           -47.0608,
           -22.9056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3506508",
+        "name": "Birigui",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 9,
+        "fellowships_sum": 3,
+        "centers": [
+          {
+            "center_id": "cistem",
+            "acronym": "CISTEM",
+            "name": "Centro de Inovação e Soluções para Transição Energética em Municípios (CISTEM)",
+            "program": "CCD",
+            "activity_types": [
+              "piloto"
+            ],
+            "coordinator": "Andre Luiz Veiga Gimenes",
+            "fapesp_process": "2025/06850-3",
+            "total_researchers": 9,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.3432,
+          -21.291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3538709",
+        "name": "Piracicaba",
+        "center_count": 5,
+        "sede_count": 5,
+        "atuacao_count": 0,
+        "researchers_sum": 318,
+        "fellowships_sum": 220,
+        "centers": [
+          {
+            "center_id": "bv_2025_20876_5",
+            "acronym": "FAPESP 2025/20876-5",
+            "name": "Centro de Pesquisa em Proteína Animal (APRC): P&D integrado em Produção Animal Sustentável, Tecnologia Industrial e de Produtos, Bioenergia e Coprodutos, Saúde e Nutrição Humana e Inteligência Artificial & TI",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Sergio de Zen",
+            "fapesp_process": "2025/20876-5",
+            "total_researchers": 110,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccarbon",
+            "acronym": "CCARBON",
+            "name": "Center for Carbon Research in Tropical Agriculture",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Carlos Eduardo Pellegrino Cerri",
+            "fapesp_process": "",
+            "total_researchers": 0,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccarbon_2021_10573_4",
+            "acronym": "CCARBON",
+            "name": "Centro de Pesquisa de Carbono em Agricultura Tropical (CCARBON)",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Carlos Eduardo Pellegrino Cerri",
+            "fapesp_process": "2021/10573-4",
+            "total_researchers": 93,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpa_citros",
+            "acronym": "CPA Citros",
+            "name": "Inovação e Sustentabilidade da Citricultura",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Lilian Amorim",
+            "fapesp_process": "2024/10713-9",
+            "total_researchers": 84,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "sparcbio",
+            "acronym": "SPARCBio",
+            "name": "Controle Biológico Avançado",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "José Roberto Postali Parra",
+            "fapesp_process": "2018/02317-5",
+            "total_researchers": 31,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.6492,
+          -22.7253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3539301",
+        "name": "Pirassununga",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 1,
+        "researchers_sum": 11,
+        "fellowships_sum": 6,
+        "centers": [
+          {
+            "center_id": "cehigera",
+            "acronym": "CEHIGERA",
+            "name": "Centro de Pesquisa Aplicada em Sustentabilidade Hídrica e Gestão de Recursos Ambientais (CEHIGERA)",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "sede"
+            ],
+            "coordinator": "Ernane José Xavier Costa",
+            "fapesp_process": "2025/06965-5",
+            "total_researchers": 11,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.4257,
+          -21.996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3540002",
+        "name": "Pompéia",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 34,
+        "fellowships_sum": 0,
+        "centers": [
+          {
+            "center_id": "bfs",
+            "acronym": "BFS",
+            "name": "BioForti na Saúde (BFS)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "André Rodrigues dos Reis",
+            "fapesp_process": "2025/07109-5",
+            "total_researchers": 34,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.176,
+          -22.107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3543907",
+        "name": "Rio Claro",
+        "center_count": 2,
+        "sede_count": 2,
+        "atuacao_count": 0,
+        "researchers_sum": 126,
+        "fellowships_sum": 138,
+        "centers": [
+          {
+            "center_id": "bv_2021_10639_5",
+            "acronym": "FAPESP 2021/10639-5",
+            "name": "Centro de Pesquisa em Biodiversidade e Mudanças do Clima",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Leonor Patricia Cerdeira Morellato",
+            "fapesp_process": "2021/10639-5",
+            "total_researchers": 126,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cbioclima",
+            "acronym": "CBIOCLIMA",
+            "name": "Biodiversity Dynamics and Climate Change",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Patrícia Morellato",
+            "fapesp_process": "",
+            "total_researchers": 0,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.5546,
+          -22.3984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3548906",
+        "name": "São Carlos",
+        "center_count": 12,
+        "sede_count": 12,
+        "atuacao_count": 1,
+        "researchers_sum": 640,
+        "fellowships_sum": 923,
+        "centers": [
+          {
+            "center_id": "bv_2014_50249_8",
+            "acronym": "FAPESP 2014/50249-8",
+            "name": "Green chemistry: sustainable synthetic methods employing benign solvents, safer reagents, and bio-renewable feedstock",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Arlene Gonçalves Corrêa",
+            "fapesp_process": "2014/50249-8",
+            "total_researchers": 6,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_08485_8",
+            "acronym": "FAPESP 2024/08485-8",
+            "name": "Centro para inteligência artificial em gestão de saúde",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Alexandre Cláudio Botazzo Delbem",
+            "fapesp_process": "2024/08485-8",
+            "total_researchers": 104,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_shqv",
+            "acronym": "CCD-SHQV",
+            "name": "Centro de Ciência para o Desenvolvimento em Saúde Hidrossanitária e Qualidade de Vida (CCD - SHQV)",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "sede"
+            ],
+            "coordinator": "Emanuel Carrilho",
+            "fapesp_process": "2025/07196-5",
+            "total_researchers": 7,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cdii",
+            "acronym": "CDII",
+            "name": "Ciência de Dados para a Indústria Inteligente",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "José Alberto Cuminato",
+            "fapesp_process": "2023/14427-8",
+            "total_researchers": 59,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cdmf",
+            "acronym": "CDMF",
+            "name": "CDMF - Centro de Desenvolvimento de Materiais Funcionais",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Elson Longo da Silva",
+            "fapesp_process": "2013/07296-2",
+            "total_researchers": 57,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cemeai",
+            "acronym": "CeMEAI",
+            "name": "CeMEAI - Centro de Ciências Matemáticas Aplicadas à Indústria",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Francisco Louzada Neto",
+            "fapesp_process": "2013/07375-0",
+            "total_researchers": 176,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cepiv",
+            "acronym": "CEPIV",
+            "name": "CEPIV - Centro de Ensino, Pesquisa e Inovação em Vidros",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Edgar Dutra Zanotto",
+            "fapesp_process": "2013/07793-6",
+            "total_researchers": 18,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cepof",
+            "acronym": "CEPOF",
+            "name": "CEPOF - Centro de Pesquisa em Óptica e Fotônica",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Vanderlei Salvador Bagnato",
+            "fapesp_process": "2013/07276-1",
+            "total_researchers": 47,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cibfar",
+            "acronym": "CIBFar",
+            "name": "CIBFar - Centro de Inovação em Biodiversidade e Fármacos",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Glaucius Oliva",
+            "fapesp_process": "2013/07600-3",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cine_2017_11631_2",
+            "acronym": "CINE",
+            "name": "CINE: desenvolvimento computacional de materiais utilizando simulações atomísticas, meso-escala, multi-física e inteligência artificial para aplicações energéticas",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Juarez Lopes Ferreira da Silva",
+            "fapesp_process": "2017/11631-2",
+            "total_researchers": 16,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "iara",
+            "acronym": "IARA",
+            "name": "Inteligência Artificial Recriando Ambientes",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "André Carlos Ponce de Leon Ferreira de Carvalho",
+            "fapesp_process": "2020/09835-1",
+            "total_researchers": 106,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "integrasanca",
+            "acronym": "IntegraSanca",
+            "name": "Conectando Dados, Transformando São Carlos (IntegraSanca)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Kalinka Regina Lucas Jaquie Castelo Branco",
+            "fapesp_process": "2025/07160-0",
+            "total_researchers": 18,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.8911,
+          -22.0175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3550308",
+        "name": "São Paulo",
+        "center_count": 75,
+        "sede_count": 75,
+        "atuacao_count": 1,
+        "researchers_sum": 2658,
+        "fellowships_sum": 2049,
+        "centers": [
+          {
+            "center_id": "aquaintegra",
+            "acronym": "AQUAINTEGRA",
+            "name": "Centro de Ciência para o Desenvolvimento da Aquicultura Integrada para a Produção de Alimentos (AQUAINTEGRA)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Fabiana Garcia Scaloppi",
+            "fapesp_process": "2025/06843-7",
+            "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "aro_hcfmusp",
+            "acronym": "ARO-HCFMUSP",
+            "name": "Centro Avançado para o Desenvolvimento de Pesquisas Clínicas ARO-HCFMUSP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Rossana Pulcineli Vieira Francisco",
+            "fapesp_process": "2025/07154-0",
+            "total_researchers": 13,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "biota_sintese",
+            "acronym": "BIOTA Síntese",
+            "name": "BIOTA Síntese - Núcleo de Análise e Síntese de Soluções Baseadas na Natureza",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Jean Paul Walter Metzger",
+            "fapesp_process": "2020/06694-8",
+            "total_researchers": 44,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2013_07699_0",
+            "acronym": "FAPESP 2013/07699-0",
+            "name": "Centro de Pesquisa, Inovação e Difusão em Neuromatemática - NeuroMat",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Oswaldo Baffa Filho",
+            "fapesp_process": "2013/07699-0",
+            "total_researchers": 78,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2013_07923_7",
+            "acronym": "FAPESP 2013/07923-7",
+            "name": "Núcleo de Estudos da Violência - NEV/USP",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Sergio França Adorno de Abreu",
+            "fapesp_process": "2013/07923-7",
+            "total_researchers": 52,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2013_07937_8",
+            "acronym": "FAPESP 2013/07937-8",
+            "name": "Redoxoma",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Ohara Augusto",
+            "fapesp_process": "2013/07937-8",
+            "total_researchers": 29,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2014_50282_5",
+            "acronym": "FAPESP 2014/50282-5",
+            "name": "Positive psychology and neuroscience: translational research to promote well-being and emotional regulation",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Emma Otta",
+            "fapesp_process": "2014/50282-5",
+            "total_researchers": 9,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2017_11937_4",
+            "acronym": "FAPESP 2017/11937-4",
+            "name": "Rota sustentável para a conversão de metano com tecnologias eletroquímicas avançadas",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Fabio Coral Fonseca",
+            "fapesp_process": "2017/11937-4",
+            "total_researchers": 16,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2021_10577_0",
+            "acronym": "FAPESP 2021/10577-0",
+            "name": "Centro de Pesquisa em Biologia de Bactérias e Bacteriófagos (CEPID B3)",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Shaker Chuck Farah",
+            "fapesp_process": "2021/10577-0",
+            "total_researchers": 24,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2021_10599_3",
+            "acronym": "FAPESP 2021/10599-3",
+            "name": "Instituto Paulista de Resistência aos Antimicrobianos (Projeto ARIES)",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Arnaldo Lopes Colombo",
+            "fapesp_process": "2021/10599-3",
+            "total_researchers": 53,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2022_14558_2",
+            "acronym": "FAPESP 2022/14558-2",
+            "name": "Governança de Mudanças Ambientais Globais",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "José Antonio Puppim de Oliveira",
+            "fapesp_process": "2022/14558-2",
+            "total_researchers": 38,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2022_14561_3",
+            "acronym": "FAPESP 2022/14561-3",
+            "name": "CEPID Bridge: Gestão de Ecossistemas para transições sustentáveis",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "José Afonso Mazzon",
+            "fapesp_process": "2022/14561-3",
+            "total_researchers": 94,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_00949_5",
+            "acronym": "FAPESP 2024/00949-5",
+            "name": "Centro de Pesquisa em Resiliência em Crises Climáticas e Desastres",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Tercio Ambrizzi",
+            "fapesp_process": "2024/00949-5",
+            "total_researchers": 121,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2024_21006_1",
+            "acronym": "FAPESP 2024/21006-1",
+            "name": "Centro de inovação em redes 5G e inteligência artificial",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Eduardo de Senzi Zancul",
+            "fapesp_process": "2024/21006-1",
+            "total_researchers": 50,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "bv_2025_28129_4",
+            "acronym": "FAPESP 2025/28129-4",
+            "name": "CIP IPSP - Centro Internacional Institut Pasteur de São Paulo",
+            "program": "other",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Paola Marcella Camargo Minoprio",
+            "fapesp_process": "2025/28129-4",
+            "total_researchers": 13,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "c4ai",
+            "acronym": "C4AI",
+            "name": "Center for Artificial Intelligence",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Fabio Gagliardi Cozman",
+            "fapesp_process": "2019/07665-4",
+            "total_researchers": 97,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccas_fgv",
+            "acronym": "CCAS-FGV",
+            "name": "Centro de Estudos em Analytics e Políticas de Segurança - FGV Analytics",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "João Luiz Becker",
+            "fapesp_process": "2020/07019-2",
+            "total_researchers": 38,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_captura_de_co2",
+            "acronym": "CCD Captura de CO2",
+            "name": "Centro de Ciência para o Desenvolvimento de Tecnologias para Captura e Armazenamento de CO2 da Indústria Sucroenergética",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Bruno Souza Carmo",
+            "fapesp_process": "2025/07179-3",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_carbono_neutro",
+            "acronym": "CCD Carbono Neutro",
+            "name": "Centro de Ciência para o Desenvolvimento Carbono Neutro",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Liedi Legi Bariani Bernucci",
+            "fapesp_process": "2024/01115-0",
+            "total_researchers": 97,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_cidades_resilientes",
+            "acronym": "CCD Cidades Resilientes",
+            "name": "Centro de Ciência para o Desenvolvimento (CCD) - Cidades Resilientes a Inundações",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Filipe Antonio Marques Falcetta",
+            "fapesp_process": "2025/07114-9",
+            "total_researchers": 28,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_conhecimento_ao_vivo",
+            "acronym": "CCD Conhecimento ao Vivo",
+            "name": "Centro de Pesquisa e Desenvolvimento sobre Conhecimento ao Vivo",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "João Eduardo Ferreira",
+            "fapesp_process": "2020/06950-4",
+            "total_researchers": 6,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_crescimento_urbano",
+            "acronym": "CCD Crescimento Urbano",
+            "name": "Acomodação Sustentável do Crescimento Urbano das Cidades Paulistas",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Miguel Luiz Bucalem",
+            "fapesp_process": "2024/01097-2",
+            "total_researchers": 13,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_cuidados_paliativos",
+            "acronym": "CCD Cuidados Paliativos",
+            "name": "Observatório Regional de Saúde em doenças de evolução avançada e cuidados paliativos",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Ricardo Tavares de Carvalho",
+            "fapesp_process": "2024/01468-0",
+            "total_researchers": 12,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_educacao_basica",
+            "acronym": "CCD Educação Básica",
+            "name": "Centro de Ciência para o Desenvolvimento da Educação Básica: Aprendizagem e Convivência Escolar",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Marilene Proença Rebello de Souza",
+            "fapesp_process": "2024/01116-7",
+            "total_researchers": 28,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_ercf",
+            "acronym": "CCD-ERCF",
+            "name": "Centro de Ciências para o Desenvolvimento em Energias Renováveis e Combustíveis do Futuro (CCD-ERCF)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Adriano Marim de Oliveira",
+            "fapesp_process": "2024/01059-3",
+            "total_researchers": 40,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_hidrovias_urbanas",
+            "acronym": "CCD Hidrovias Urbanas",
+            "name": "Centro de Ciência para o Desenvolvimento Hidrovias Urbanas",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Alexandre Carlos Penha Delijaicov",
+            "fapesp_process": "2025/07142-2",
+            "total_researchers": 14,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_iamai",
+            "acronym": "CCD IAMAI",
+            "name": "Centro de Ciência para o Desenvolvimento: Inteligência Artificial para Matemática e Aprendizagem Inovadora (CCD IAMAI)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Roberto Marcondes Cesar Junior",
+            "fapesp_process": "2025/07028-5",
+            "total_researchers": 25,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_infraestrutura_rodoviaria",
+            "acronym": "CCD Infraestrutura Rodoviária",
+            "name": "CCD Sustentabilidade e Inovação em Infraestrutura Rodoviária - Reciclagem de Pavimentos como Pilar da Descarbonização",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Kamilla Vasconcelos Savasini",
+            "fapesp_process": "2025/07146-8",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_manejo_de_pragas",
+            "acronym": "CCD Manejo de Pragas",
+            "name": "Centro de Manejo Sustentável de pragas, doenças e plantas daninhas",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Mário Eidi Sato",
+            "fapesp_process": "2021/11965-3",
+            "total_researchers": 45,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_politicas_educacionais",
+            "acronym": "CCD Políticas Educacionais",
+            "name": "Centro de Estudos em Implementação de Políticas Educacionais",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Gabriela Spanghero Lotta",
+            "fapesp_process": "2024/01101-0",
+            "total_researchers": 38,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_radioligantes_psma",
+            "acronym": "CCD Radioligantes PSMA",
+            "name": "Programa multicêntrico utilizando radioligantes de PSMA para o diagnóstico e terapia de pacientes com câncer de próstata",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Wilson Aparecido Parejo Calvo",
+            "fapesp_process": "2020/07065-4",
+            "total_researchers": 41,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_sanidade_animal",
+            "acronym": "CCD Sanidade Animal",
+            "name": "Centro de P&D em Sanidade Animal",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Alessandra Figueiredo de Castro Nassar",
+            "fapesp_process": "2021/11968-2",
+            "total_researchers": 18,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_sanidade_na_piscicultura",
+            "acronym": "CCD Sanidade na Piscicultura",
+            "name": "Centro de Ciência para o Desenvolvimento em Sanidade na Piscicultura",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Maria José Tavares Ranzani de Paiva",
+            "fapesp_process": "2021/11955-8",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_saude_mental_musica",
+            "acronym": "CCD Saúde Mental Música",
+            "name": "Saúde mental de adolescentes e jovens estudantes de música: Um estudo misto no Guri e Escola de Música do Estado de São Paulo/Emesp - Tom Jobim",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Graziela Bortz",
+            "fapesp_process": "2025/07092-5",
+            "total_researchers": 14,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_seguranca_hidrica_e_alimentar",
+            "acronym": "CCD Segurança Hídrica e Alimentar",
+            "name": "Centro para Segurança Hídrica e Alimentar em Zonas Críticas",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Humberto Ribeiro da Rocha",
+            "fapesp_process": "2021/11762-5",
+            "total_researchers": 47,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_xenotransplante",
+            "acronym": "CCD Xenotransplante",
+            "name": "Centro de Ciência para o Desenvolvimento em Xenotransplante",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Jorge Elias Kalil Filho",
+            "fapesp_process": "2021/11872-5",
+            "total_researchers": 12,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccdep",
+            "acronym": "CCDEP",
+            "name": "Centro de Ciência de Dados para Estatísticas Públicas (CCDEP)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Carlos Eduardo Torres Freire",
+            "fapesp_process": "2023/18026-8",
+            "total_researchers": 49,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cegh_cel",
+            "acronym": "CEGH-CEL",
+            "name": "CEGH-CEL - Centro de Estudos do Genoma Humano e de Células-Tronco",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Mayana Zatz",
+            "fapesp_process": "2013/08028-1",
+            "total_researchers": 32,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cem",
+            "acronym": "CEM",
+            "name": "CEM - Centro de Estudos da Metrópole",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Eduardo Cesar Leão Marques",
+            "fapesp_process": "2013/07616-7",
+            "total_researchers": 46,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cenas_abertas",
+            "acronym": "Cenas Abertas",
+            "name": "Centros de Ciência para o Desenvolvimento Cenas Abertas de Uso de Drogas",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "sede"
+            ],
+            "coordinator": "Amâncio Jorge Silva Nunes de Oliveira",
+            "fapesp_process": "2025/07172-9",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "centd",
+            "acronym": "CENTD",
+            "name": "Centro de Excelência para Descoberta de Alvos Moleculares",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Ana Marisa Chudzinski-Tavassi",
+            "fapesp_process": "2015/50040-4; 2020/13139-0",
+            "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cepa",
+            "acronym": "CEPA",
+            "name": "Centro de Estudos e Proteção das Abelhas (CEPA)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Tiago Mauricio Francoy",
+            "fapesp_process": "2025/07156-3",
+            "total_researchers": 27,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cepi_raiva",
+            "acronym": "CePI-Raiva",
+            "name": "Centro de Produção e Imunobiológicos - Vacina da Raiva (CePI - Raiva)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Esper Georges Kallás",
+            "fapesp_process": "2024/01094-3",
+            "total_researchers": 32,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cerdi",
+            "acronym": "CeRDI",
+            "name": "Centro de Pesquisa e Desenvolvimento em Imunobiológicos (CeRDI)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Ana Maria Moro",
+            "fapesp_process": "2020/07040-1",
+            "total_researchers": 34,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cetics",
+            "acronym": "CeTICS",
+            "name": "CeTICS - Centro de Toxinas, Imuno-Resposta e Sinalização Celular",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Hugo Aguirre Armelin",
+            "fapesp_process": "2013/07467-1",
+            "total_researchers": 71,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cevivas",
+            "acronym": "CeVIVAS",
+            "name": "Centro para Vigilância Viral e Avaliação Sorológica (CeVIVAS)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Sandra Coccuzzo Sampaio Vessoni",
+            "fapesp_process": "2021/11944-6",
+            "total_researchers": 31,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cia_gp",
+            "acronym": "CIA-GP",
+            "name": "Centro de IA e Gestão Pública (CIA-GP)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Marcelo Fantinato",
+            "fapesp_process": "2025/07136-2",
+            "total_researchers": 23,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ciatec",
+            "acronym": "CIATec",
+            "name": "Centro de Inclusão e Acessibilidade por meio da Tecnologia (CIATec)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Carlos Bandeira de Mello Monteiro",
+            "fapesp_process": "2025/07104-3",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cid_sp_emergencias",
+            "acronym": "CID-SP Emergências",
+            "name": "Projeto CID-SP EMERGÊNCIAS: Centro de Inteligência de Dados em Saúde Pública",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Ludhmila Abrahão Hajjar",
+            "fapesp_process": "2024/01114-4",
+            "total_researchers": 15,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cirue",
+            "acronym": "CIRUE",
+            "name": "Centro de Inovação em Resiliência Urbana e Energética (CIRUE)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Alfeu Joãozinho Sguarezi Filho",
+            "fapesp_process": "2025/07022-7",
+            "total_researchers": 34,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cism",
+            "acronym": "CISM",
+            "name": "Centro de Pesquisa e Inovação em Saúde Mental",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Eurípedes Constantino Miguel Filho",
+            "fapesp_process": "2021/12901-9",
+            "total_researchers": 49,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cistem",
+            "acronym": "CISTEM",
+            "name": "Centro de Inovação e Soluções para Transição Energética em Municípios (CISTEM)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Andre Luiz Veiga Gimenes",
+            "fapesp_process": "2025/06850-3",
+            "total_researchers": 9,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cmepp",
+            "acronym": "CMEPP",
+            "name": "Centro Multiprofissional de Estudos Paralímpico e Paradesportivo (CMEPP)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "José Cesar Rosa Neto",
+            "fapesp_process": "2025/07056-9",
+            "total_researchers": 35,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "conecta_sp",
+            "acronym": "ConeCta-SP",
+            "name": "Controle do Câncer no Estado de São Paulo (ConeCta-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Victor Wünsch Filho",
+            "fapesp_process": "2021/11794-4",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpapi",
+            "acronym": "CPAPI",
+            "name": "Pesquisa Aplicada à Primeira Infância",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Naercio Aquino Menezes Filho",
+            "fapesp_process": "2019/12553-0",
+            "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpodv",
+            "acronym": "CPODV",
+            "name": "Centro de Pesquisa e Orientação sobre Deficiência Visual (CPODV)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Maria Célia Pereira Lima Hernandes",
+            "fapesp_process": "2025/07173-5",
+            "total_researchers": 36,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "crio",
+            "acronym": "CRIO",
+            "name": "Pesquisa em Imuno-oncologia",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Kenneth John Gollob",
+            "fapesp_process": "2021/00408-6",
+            "total_researchers": 34,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ctaie",
+            "acronym": "CTAIE",
+            "name": "Centro de Tecnologia Assistiva e Inclusão Escolar (CTAIE)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Maria Cecilia Martinelli",
+            "fapesp_process": "2025/07166-9",
+            "total_researchers": 23,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "dats",
+            "acronym": "DATS",
+            "name": "Centro de Pesquisas em Direito e Avaliação de Tecnologias em Saúde (DATS)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Daniel Wei Liang Wang",
+            "fapesp_process": "2025/07183-0",
+            "total_researchers": 24,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "fgv_cidades",
+            "acronym": "FGV Cidades",
+            "name": "FGV Cidades: Centro de Inovação em Políticas Públicas Urbanas",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Ciro Biderman",
+            "fapesp_process": "2021/11959-3",
+            "total_researchers": 23,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "forc",
+            "acronym": "FoRC",
+            "name": "FoRC - Centro de Pesquisa em Alimentos",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Bernadette Dora Gombossy de Melo Franco",
+            "fapesp_process": "2013/07914-8",
+            "total_researchers": 38,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "gda_zika",
+            "acronym": "GDA-Zika",
+            "name": "Grupo para Desenvolvimento Avançado - Vacina de Zika (GDA-Zika)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Renato Mancini Astray",
+            "fapesp_process": "2024/00880-5",
+            "total_researchers": 19,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "hidrosis",
+            "acronym": "HIDROSIS",
+            "name": "Centro de Ciência para o Desenvolvimento de Sistemas Hidroviários Interiores (HIDROSIS)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "André Bergsten Mendes",
+            "fapesp_process": "2025/07367-4",
+            "total_researchers": 8,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ia4gov",
+            "acronym": "IA4GOV",
+            "name": "Centro de Excelência em IA SP GOV (IA4GOV)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Roberto Hirata Junior",
+            "fapesp_process": "2025/07198-8",
+            "total_researchers": 11,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "iasmin",
+            "acronym": "IASMIN",
+            "name": "IA para Indústria 5.0",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Jefferson de Oliveira Gomes",
+            "fapesp_process": "2020/09850-0",
+            "total_researchers": 110,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "inovahc",
+            "acronym": "InovaHC",
+            "name": "Centro de Ciência, Tecnologia e Desenvolvimento para inovação em Medicina e Saúde: In.lab.iNovaHC FMUSP",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Giovanni Guido Cerri",
+            "fapesp_process": "2021/11905-0",
+            "total_researchers": 17,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "mam",
+            "acronym": "MAM",
+            "name": "Núcleo de Pesquisa em Manufatura Aditiva de Metais (MAM)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Mário Boccalini Júnior",
+            "fapesp_process": "2020/06984-6",
+            "total_researchers": 20,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "otic",
+            "acronym": "OTIC",
+            "name": "Centro de Inovação em Tecnologia Offshore",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Gustavo Roque da Silva Assi",
+            "fapesp_process": "2022/03698-8",
+            "total_researchers": 101,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pescado_para_saude",
+            "acronym": "Pescado para Saúde",
+            "name": "Núcleo de Pesquisa Pescado para Saúde",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Daniel Eduardo Lavanholi de Lemos",
+            "fapesp_process": "2020/06830-9",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "pites",
+            "acronym": "PITES",
+            "name": "Plataforma de Inovação Tecnológica para Emergências em Saúde (PITES)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Durvanei Augusto Maria",
+            "fapesp_process": "2021/11946-9",
+            "total_researchers": 33,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "prointe_sp",
+            "acronym": "PROINTE-SP",
+            "name": "Centro de Ciência e Desenvolvimento: Procuradoria, Inovação e Tecnologia - São Paulo (PROINTE-SP)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Paulo Furquim de Azevedo",
+            "fapesp_process": "2024/01027-4",
+            "total_researchers": 13,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "rcgi",
+            "acronym": "RCGI",
+            "name": "Pesquisa para Inovação em Gases de Efeito Estufa",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Julio Romano Meneghini",
+            "fapesp_process": "2014/50279-4; 2020/15230-5",
+            "total_researchers": 137,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "saneaclima",
+            "acronym": "SANEACLIMA",
+            "name": "Saneamento e Resiliência Climática (SANEACLIMA)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Marcelo Antunes Nolasco",
+            "fapesp_process": "2025/07394-1",
+            "total_researchers": 28,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "tecvida",
+            "acronym": "Tecvida",
+            "name": "Centro de Tecnologias Assistivas para as Atividades da Vida Diária (Tecvida)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Arturo Forner Cordero",
+            "fapesp_process": "2024/01120-4",
+            "total_researchers": 18,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "usp",
+            "acronym": "USP",
+            "name": "Centro Internacional de Pesquisa CNRS - USP",
+            "program": "other",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Liviu-Petru Nicu",
+            "fapesp_process": "2025/01171-0",
+            "total_researchers": 28,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.6333,
+          -23.5505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3555000",
+        "name": "Tupã",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 1,
+        "researchers_sum": 34,
+        "fellowships_sum": 0,
+        "centers": [
+          {
+            "center_id": "bfs",
+            "acronym": "BFS",
+            "name": "BioForti na Saúde (BFS)",
+            "program": "CCD",
+            "activity_types": [
+              "campo",
+              "sede"
+            ],
+            "coordinator": "André Rodrigues dos Reis",
+            "fapesp_process": "2025/07109-5",
+            "total_researchers": 34,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.5191,
+          -21.9335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3546702",
+        "name": "Santa Gertrudes",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 21,
+        "fellowships_sum": 5,
+        "centers": [
+          {
+            "center_id": "ccd_resiliencia_urbana",
+            "acronym": "CCD Resiliência Urbana",
+            "name": "Centro de Pesquisa em Resiliência Urbana e Sustentabilidade",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Ana Paula Margarido Menegazzo",
+            "fapesp_process": "2025/07159-2",
+            "total_researchers": 21,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.53,
+          -22.457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3547809",
+        "name": "Santo André",
+        "center_count": 2,
+        "sede_count": 2,
+        "atuacao_count": 0,
+        "researchers_sum": 89,
+        "fellowships_sum": 57,
+        "centers": [
+          {
+            "center_id": "bv_2022_12259_8",
+            "acronym": "FAPESP 2022/12259-8",
+            "name": "Centro de Estudos da Favela (CEFAVELA).",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Jeroen Johannes Klink",
+            "fapesp_process": "2022/12259-8",
+            "total_researchers": 55,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cirue",
+            "acronym": "CIRUE",
+            "name": "Centro de Inovação em Resiliência Urbana e Energética (CIRUE)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Alfeu Joãozinho Sguarezi Filho",
+            "fapesp_process": "2025/07022-7",
+            "total_researchers": 34,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.5317,
+          -23.6564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3507506",
+        "name": "Botucatu",
+        "center_count": 2,
+        "sede_count": 2,
+        "atuacao_count": 0,
+        "researchers_sum": 39,
+        "fellowships_sum": 38,
+        "centers": [
+          {
+            "center_id": "ccd_biofarmacos",
+            "acronym": "CCD Biofármacos",
+            "name": "Centro de Ciência Translacional e Desenvolvimento de Biofármacos",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Benedito Barraviera",
+            "fapesp_process": "2021/11936-3",
+            "total_researchers": 31,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cempas",
+            "acronym": "CEMPAS",
+            "name": "Centro de Ciência para o Desenvolvimento: Cetras Universitário - CEMPAS (Centro de Medicina e Pesquisa em Animais Selvagens)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Sheila Canevese Rahal",
+            "fapesp_process": "2025/07151-1",
+            "total_researchers": 8,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.445,
+          -22.8858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3543402",
+        "name": "Ribeirão Preto",
+        "center_count": 4,
+        "sede_count": 4,
+        "atuacao_count": 0,
+        "researchers_sum": 119,
+        "fellowships_sum": 308,
+        "centers": [
+          {
+            "center_id": "cemepi_pge",
+            "acronym": "CeMEPI-PGE",
+            "name": "Centro Multidisciplinar de Estratégia, Pesquisa e Inovação da Procuradoria Geral do Estado de São Paulo (CeMEPI-PGE)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Luciana Romano Morilas",
+            "fapesp_process": "2024/01122-7",
+            "total_researchers": 19,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpdi",
+            "acronym": "CPDI",
+            "name": "CPDI - Centro de Pesquisa em Doenças Inflamatórias",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Fernando de Queiroz Cunha",
+            "fapesp_process": "2013/08216-2",
+            "total_researchers": 37,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ctc",
+            "acronym": "CTC",
+            "name": "CTC - Centro de Terapia Celular",
+            "program": "CEPID",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Dimas Tadeu Covas",
+            "fapesp_process": "2013/08135-2",
+            "total_researchers": 48,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "nutera",
+            "acronym": "Nutera",
+            "name": "Núcleo de Terapia Avançada (Nutera)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Rodrigo do Tocantins Calado de Saloma Rodrigues",
+            "fapesp_process": "2020/07055-9",
+            "total_researchers": 15,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.8103,
+          -21.1775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3552205",
+        "name": "Sorocaba",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 22,
+        "fellowships_sum": 10,
+        "centers": [
+          {
+            "center_id": "ccd_his_sp",
+            "acronym": "CCD HIS SP",
+            "name": "Centro de Ciência para o Desenvolvimento de Habitação de Interesse Social do Estado de São Paulo (CCD HIS SP)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "José Arnaldo Frutuoso Roveda",
+            "fapesp_process": "2024/01128-5",
+            "total_researchers": 22,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.4581,
+          -23.5017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3506003",
+        "name": "Bauru",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 49,
+        "fellowships_sum": 56,
+        "centers": [
+          {
+            "center_id": "cmdta",
+            "acronym": "CMDTA",
+            "name": "Centro Multidisciplinar para o Desenvolvimento de Tecnologia Assistiva (CMDTA)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Carlos Roberto Grandini",
+            "fapesp_process": "2024/01132-2",
+            "total_researchers": 49,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.0606,
+          -22.3147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3533403",
+        "name": "Nova Odessa",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 32,
+        "fellowships_sum": 19,
+        "centers": [
+          {
+            "center_id": "neutropec",
+            "acronym": "NeuTroPec",
+            "name": "Pecuária de Corte em Regiões Tropicais (NeuTroPec)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Renata Helena Branco Arnandes",
+            "fapesp_process": "2021/11922-2",
+            "total_researchers": 32,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.296,
+          -22.778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3508009",
+        "name": "Buri",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 43,
+        "fellowships_sum": 10,
+        "centers": [
+          {
+            "center_id": "ccd_ema",
+            "acronym": "CCD-EMA",
+            "name": "Restauração de vegetação nativa na Mata Atlântica pela combinação estratégica de medidas obrigatórias e compromissos voluntários (CCD-EMA)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Paulo Guilherme Molin",
+            "fapesp_process": "2021/11940-0",
+            "total_researchers": 43,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.5958,
+          -23.7977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3549904",
+        "name": "São José dos Campos",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 23,
+        "fellowships_sum": 37,
+        "centers": [
+          {
+            "center_id": "flymov",
+            "acronym": "Flymov",
+            "name": "Engenharia para Mobilidade Aérea do Futuro",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Domingos Alves Rade",
+            "fapesp_process": "2021/11258-5",
+            "total_researchers": 23,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.8872,
+          -23.1791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3526902",
+        "name": "Limeira",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 40,
+        "fellowships_sum": 47,
+        "centers": [
+          {
+            "center_id": "ceuci",
+            "acronym": "CEUCI",
+            "name": "Centro de Estudos sobre o Urbanismo para o Conhecimento e a Inovação (CEUCI)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Milena Pavan Serafim",
+            "fapesp_process": "2021/11962-4",
+            "total_researchers": 40,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.41,
+          -22.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3524303",
+        "name": "Jaboticabal",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 41,
+        "fellowships_sum": 23,
+        "centers": [
+          {
+            "center_id": "cepenfito",
+            "acronym": "Cepenfito",
+            "name": "CPE Fitossanidade em Cana",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Odair Aparecido Fernandes",
+            "fapesp_process": "2017/25258-1",
+            "total_researchers": 41,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.31,
+          -21.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3548807",
+        "name": "São Caetano do Sul",
+        "center_count": 1,
+        "sede_count": 1,
+        "atuacao_count": 0,
+        "researchers_sum": 6,
+        "fellowships_sum": 10,
+        "centers": [
+          {
+            "center_id": "bv_2013_50238_3",
+            "acronym": "FAPESP 2013/50238-3",
+            "name": "Estudo conceitual de um motor avançado a etanol",
+            "program": "CPA",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "Francisco Emílio Baccaro Nigro",
+            "fapesp_process": "2013/50238-3",
+            "total_researchers": 6,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.5721,
+          -23.6064
         ]
       }
     }

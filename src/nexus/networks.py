@@ -60,8 +60,13 @@ def compute_networks(
     min_potential_gap: float = GAP_PRIORITY_MIN_POTENTIAL,
     max_real_gap: float = GAP_PRIORITY_MAX_REAL,
     refresh_exports: bool = True,
+    territory_exclude: tuple[str, ...] = ("sede",),
 ) -> dict[str, pd.DataFrame]:
-    """Calcula `edges_potential`, `edges_real` e `edges_gap` e salva em `data/derived/`."""
+    """Calcula `edges_potential`, `edges_real` e `edges_gap` e salva em `data/derived/`.
+
+    Vínculos territoriais do tipo `sede` são ignorados por padrão: compartilhar a cidade-sede
+    indica co-localização institucional, não atuação sobre o mesmo território.
+    """
     cfg = paths or Paths.from_root()
     total_w = w_theme + w_territory + w_partner
     if total_w <= 0:
@@ -89,7 +94,7 @@ def compute_networks(
     territory_map: dict[str, set[str]] = {cid: set() for cid in center_ids}
     for _, row in center_territories_df.iterrows():
         cid = row["center_id"]
-        if cid in territory_map:
+        if cid in territory_map and row["activity_type"] not in territory_exclude:
             territory_map[cid].add(row["ibge_code"])
 
     partner_map: dict[str, set[str]] = {cid: set() for cid in center_ids}

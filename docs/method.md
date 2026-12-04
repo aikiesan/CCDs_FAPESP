@@ -13,13 +13,17 @@ Para cada par não ordenado de centros $(i, j)$, calculam-se três componentes d
 
    Caso ambos os conjuntos de temas sejam vazios, $S_{\text{tema}}(i, j) = 0$.
 
+   Os CCDs recebem os eixos do portal ccd.fapesp.br como temas `ccd_<eixo>` com peso 1,0 (ADR 0004). Até a codificação temática única, esses eixos convivem com a taxonomia inicial do NIPE.
+
 2. **Sobreposição territorial ($S_{\text{território}}$)**:
    Calculada como o índice de Jaccard simples dos conjuntos de códigos IBGE (`ibge_code`) em `center_territories`:
 
    $$S_{\text{território}}(i, j) = \frac{|M_i \cap M_j|}{|M_i \cup M_j|}$$
 
+   Vínculos com `activity_type = sede` ficam fora de $M_i$: compartilhar a cidade-sede indica co-localização institucional, não atuação sobre o mesmo território (ADR 0003).
+
 3. **Parceiros públicos em comum ($S_{\text{parceiro}}$)**:
-   Calculada como o índice de Jaccard simples dos conjuntos de `partner_id` em `center_partners`:
+   Calculada como o índice de Jaccard simples dos conjuntos de `partner_id` em `center_partners` (o órgão citado, não a secretaria-mãe; a hierarquia fica em `public_partners.parent_id`):
 
    $$S_{\text{parceiro}}(i, j) = \frac{|P_i \cap P_j|}{|P_i \cup P_j|}$$
 

@@ -82,4 +82,45 @@ SP_MUNICIPALITY_COORDS: dict[str, tuple[float, float]] = {
     "3541406": (-51.3889, -22.1256),  # Presidente Prudente
     "3549805": (-49.3794, -20.8197),  # São José do Rio Preto
     "3552205": (-47.4581, -23.5017),  # Sorocaba
+    # Fonte: kelvins/municipios-brasileiros (consulta em 2026-12-03).
+    "3506508": (-50.3432, -21.2910),  # Birigui
+    "3539301": (-47.4257, -21.9960),  # Pirassununga
+    "3540002": (-50.1760, -22.1070),  # Pompéia
+    "3555000": (-50.5191, -21.9335),  # Tupã
+    "3543907": (-47.5546, -22.3984),  # Rio Claro
+    # Municípios sede adicionais identificados nos exports da BV FAPESP (IBGE).
+    "3508009": (-48.5958, -23.7977),  # Buri
+    "3524303": (-48.3100, -21.2500),  # Jaboticabal
+    "3526902": (-47.4100, -22.5700),  # Limeira
+    "3533403": (-47.2960, -22.7780),  # Nova Odessa
+    "3546702": (-47.5300, -22.4570),  # Santa Gertrudes
+    "3547809": (-46.5317, -23.6564),  # Santo André
+    "3548807": (-46.5721, -23.6064),  # São Caetano do Sul
+}
+
+SP_MUNICIPALITY_NAMES: dict[str, str] = {
+    "3509502": "Campinas",
+    "3550308": "São Paulo",
+    "3548906": "São Carlos",
+    "3543402": "Ribeirão Preto",
+    "3549904": "São José dos Campos",
+    "3538709": "Piracicaba",
+    "3506003": "Bauru",
+    "3507506": "Botucatu",
+    "3503208": "Araraquara",
+    "3541406": "Presidente Prudente",
+    "3549805": "São José do Rio Preto",
+    "3552205": "Sorocaba",
+    "3506508": "Birigui",
+    "3539301": "Pirassununga",
+    "3540002": "Pompéia",
+    "3555000": "Tupã",
+    "3543907": "Rio Claro",
+    "3508009": "Buri",
+    "3524303": "Jaboticabal",
+    "3526902": "Limeira",
+    "3533403": "Nova Odessa",
+    "3546702": "Santa Gertrudes",
+    "3547809": "Santo André",
+    "3548807": "São Caetano do Sul",
 }

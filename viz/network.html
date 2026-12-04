@@ -3,7 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CCDs_FAPESP — Rede Potencial × Real × Lacunas</title>
+    <title>Atlas CCDs_FAPESP: Redes e lacunas</title>
+    <meta name="description" content="Rede potencial, rede real e lacunas de colaboração entre os centros FAPESP (CCD, CEPID e CPA), com ego-rede por centro e quadrante potencial contra real." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
   </head>
@@ -12,50 +19,90 @@
       <div class="header-inner">
         <a class="brand" href="index.html">
           <span class="brand-title">CCDs_FAPESP</span>
-          <span class="brand-sub">Centros FAPESP e recortes setoriais</span>
+          <span class="brand-sub">Atlas de centros e recortes setoriais</span>
         </a>
         <nav class="site-nav" aria-label="Navegação principal">
-          <a href="index.html">Painel</a>
+          <a href="index.html">Visão geral</a>
           <a href="matrix.html">Matriz</a>
           <a href="network.html" aria-current="page">Redes</a>
+          <a href="timeline.html">Linha do tempo</a>
           <a href="map.html">Mapa</a>
+          <a href="themes.html">Temas</a>
         </nav>
       </div>
     </header>
 
     <main class="container">
       <section class="page-intro">
-        <h1>Redes entre centros: potencial, real e lacunas</h1>
+        <h1 id="network-headline">Onde há sinergia potencial sem colaboração real</h1>
         <p>
-          Alterne a camada exibida para comparar sinergia potencial (temas, municípios e parceiros
-          em comum), colaboração real observada e pares com lacuna prioritária.
+          Compare a rede potencial (temas, municípios e parceiros em comum) com a rede real
+          (pesquisadores compartilhados na BV FAPESP) e veja, no quadrante, onde cada par se situa.
         </p>
       </section>
 
       <div id="seed-banner" class="notice-banner" hidden></div>
 
       <div class="controls-bar">
-        <div class="segmented" role="group" aria-label="Modo da rede">
+        <div class="segmented" role="group" aria-label="Modo de visualização">
           <button type="button" data-mode="potential" aria-pressed="true">Potencial</button>
           <button type="button" data-mode="real" aria-pressed="false">Real</button>
           <button type="button" data-mode="gap" aria-pressed="false">Lacunas</button>
+          <button type="button" data-mode="quadrant" aria-pressed="false">Quadrante</button>
         </div>
-        <div class="legend-row" id="program-legend" style="margin-bottom: 0"></div>
+        <div class="control-group">
+          <label for="network-focus">Recorte</label>
+          <select id="network-focus">
+            <option value="nipe">Caso NIPE, Unicamp e vizinhos</option>
+            <option value="all" selected>Todos os centros conectados</option>
+            <option value="CCD">Somente CCD</option>
+            <option value="CEPID">Somente CEPID</option>
+            <option value="CPA">Somente CPA e CPE</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="network-center-search">Ego-rede</label>
+          <input
+            id="network-center-search"
+            type="search"
+            list="network-centers-datalist"
+            placeholder="Sigla, por exemplo CP2b"
+          />
+          <datalist id="network-centers-datalist"></datalist>
+        </div>
+        <div class="control-group">
+          <label for="network-threshold">Peso mínimo</label>
+          <select id="network-threshold">
+            <option value="0">Todos (&gt; 0)</option>
+            <option value="0.1">≥ 0,10</option>
+            <option value="0.25" selected>≥ 0,25</option>
+            <option value="0.4">≥ 0,40</option>
+          </select>
+        </div>
       </div>
 
       <div class="figure-layout">
-        <div class="figure-panel">
-          <div id="network-chart"></div>
-        </div>
+        <section class="figure-panel" aria-labelledby="network-figure-title">
+          <div class="figure-header">
+            <h2 class="figure-title" id="network-figure-title">Rede potencial</h2>
+            <button type="button" class="btn-secondary" id="network-refit">Reenquadrar</button>
+          </div>
+          <div class="legend-row" id="network-edge-legend"></div>
+          <div class="legend-row" id="program-legend"></div>
+          <div id="network-chart"><p class="state-loading" role="status">Carregando a rede.</p></div>
+        </section>
         <aside class="detail-panel" id="network-detail">
           <h2>Inspeção da rede</h2>
-          <p class="detail-meta">Clique em um nó ou aresta para ver temas, municípios e parceiros compartilhados.</p>
+          <p class="detail-meta">
+            Clique em um nó, aresta ou ponto do quadrante para ver temas, parceiros e pesquisadores
+            em comum e abrir o dossiê. Arraste os nós; role para aproximar.
+          </p>
         </aside>
       </div>
     </main>
 
     <footer class="site-footer">
-      <span>Repositório CCDs_FAPESP — Camadas 2 e 3</span>
+      <span>Rede Potencial, Rede Real e Lacunas</span>
       <span id="network-caption"></span>
     </footer>
 

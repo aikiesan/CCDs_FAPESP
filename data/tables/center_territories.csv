@@ -1,5 +1,158 @@
 center_id,ibge_code,activity_type,evidence,source_id,confidence
-cp2b,3509502,dados,Sede institucional no NIPE/Unicamp em Campinas; municípios adicionais de campo e parceria a mapear na Issue #7,src_nipe_portal,to_verify
-cep,3509502,dados,Sede institucional no NIPE/Unicamp em Campinas; municípios adicionais de campo e piloto a mapear na Issue #7,src_nipe_portal,to_verify
-cepil,3509502,dados,Sede institucional no NIPE/Unicamp em Campinas; municípios atendidos pelo projeto a mapear na Issue #7,src_nipe_portal,to_verify
-cpplei,3509502,dados,Sede institucional prevista no NIPE/Unicamp em Campinas; abrangência territorial a confirmar após definição oficial,src_project_brief,to_verify
+cpplei,3509502,sede,Sede institucional prevista no NIPE/Unicamp em Campinas; abrangência territorial a confirmar após definição oficial,src_project_brief,to_verify
+cenas_abertas,3550308,campo,Escopo declarado: Município de São Paulo,src_ccd_portal,confirmed
+cistem,3506508,piloto,Escopo declarado: municípios paulistas; Birigui,src_ccd_portal,confirmed
+bfs,3540002,campo,Escopo declarado: São Paulo; Pompéia/Tupã,src_ccd_portal,confirmed
+bfs,3555000,campo,Escopo declarado: São Paulo; Pompéia/Tupã,src_ccd_portal,confirmed
+ccd_shqv,3548906,campo,Escopo declarado: São Carlos,src_ccd_portal,confirmed
+cehigera,3539301,campo,Escopo declarado: Pirassununga e região,src_ccd_portal,confirmed
+cbg,3509502,sede,Escopo publicado: Campinas; redes,src_cepid_portal,confirmed
+cancerthera,3509502,sede,Escopo publicado: Campinas e SP,src_cepid_portal,confirmed
+ccarbon,3538709,sede,Escopo publicado: Piracicaba; Brasil,src_cepid_portal,confirmed
+crisquam,3509502,sede,Escopo publicado: Campinas; SP,src_cepid_portal,confirmed
+cbioclima,3543907,sede,Escopo publicado: Rio Claro; Brasil,src_cepid_portal,confirmed
+cemol,3509502,sede,Escopo publicado: Campinas; Brasil,src_cepid_portal,confirmed
+cirue,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
+bfs,3555000,sede,Cidade-sede oficial na BV FAPESP (2025/07109-5),src_bv_fapesp_auxilios_andamento,confirmed
+ia4gov,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07198-8),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_08371_2,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/08371-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_captura_de_co2,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07179-3),src_bv_fapesp_auxilios_andamento,confirmed
+aro_hcfmusp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07154-0),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2025_28129_4,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/28129-4),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_cidades_resilientes,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07114-9),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_resiliencia_urbana,3546702,sede,Cidade-sede oficial na BV FAPESP (2025/07159-2),src_bv_fapesp_auxilios_andamento,confirmed
+cistem,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/06850-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_saude_mental_musica,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07092-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_shqv,3548906,sede,Cidade-sede oficial na BV FAPESP (2025/07196-5),src_bv_fapesp_auxilios_andamento,confirmed
+dats,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07183-0),src_bv_fapesp_auxilios_andamento,confirmed
+cirue,3547809,sede,Cidade-sede oficial na BV FAPESP (2025/07022-7),src_bv_fapesp_auxilios_andamento,confirmed
+cenas_abertas,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07172-9),src_bv_fapesp_auxilios_andamento,confirmed
+aquaintegra,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/06843-7),src_bv_fapesp_auxilios_andamento,confirmed
+cacau_360,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/06909-8),src_bv_fapesp_auxilios_andamento,confirmed
+saneaclima,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07394-1),src_bv_fapesp_auxilios_andamento,confirmed
+cepa,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07156-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_esporte_paralimpico,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07078-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_etanol,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07150-5),src_bv_fapesp_auxilios_andamento,confirmed
+cia_gp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07136-2),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2025_20876_5,3538709,sede,Cidade-sede oficial na BV FAPESP (2025/20876-5),src_bv_fapesp_auxilios_andamento,confirmed
+cpa_citros,3538709,sede,Cidade-sede oficial na BV FAPESP (2024/10713-9),src_bv_fapesp_auxilios_andamento,confirmed
+hidrosis,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07367-4),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_biodiversidade_agricola,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07018-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_resiliencia_agricola,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07122-1),src_bv_fapesp_auxilios_andamento,confirmed
+cbg_2024_00923_6,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00923-6),src_bv_fapesp_auxilios_andamento,confirmed
+ctaie,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07166-9),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_iamai,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07028-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_hidrovias_urbanas,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
+cempas,3507506,sede,Cidade-sede oficial na BV FAPESP (2025/07151-1),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_infraestrutura_rodoviaria,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07146-8),src_bv_fapesp_auxilios_andamento,confirmed
+cmepp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07056-9),src_bv_fapesp_auxilios_andamento,confirmed
+cehigera,3539301,sede,Cidade-sede oficial na BV FAPESP (2025/06965-5),src_bv_fapesp_auxilios_andamento,confirmed
+ciatec,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07104-3),src_bv_fapesp_auxilios_andamento,confirmed
+cpodv,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07173-5),src_bv_fapesp_auxilios_andamento,confirmed
+integrasanca,3548906,sede,Cidade-sede oficial na BV FAPESP (2025/07160-0),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_21006_1,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/21006-1),src_bv_fapesp_auxilios_andamento,confirmed
+prointe_sp,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01027-4),src_bv_fapesp_auxilios_andamento,confirmed
+crisquam_2024_00998_6,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00998-6),src_bv_fapesp_auxilios_andamento,confirmed
+c_liga,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01069-9),src_bv_fapesp_auxilios_andamento,confirmed
+cemol_2024_00989_7,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00989-7),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_00949_5,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/00949-5),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_08485_8,3548906,sede,Cidade-sede oficial na BV FAPESP (2024/08485-8),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_cuidados_paliativos,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01468-0),src_bv_fapesp_auxilios_andamento,confirmed
+usp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/01171-0),src_bv_fapesp_auxilios_andamento,confirmed
+cem2p,3509502,sede,Cidade-sede oficial na BV FAPESP (2022/04006-2),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2022_14561_3,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/14561-3),src_bv_fapesp_auxilios_andamento,confirmed
+cp2b,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01112-1),src_bv_fapesp_auxilios_andamento,confirmed
+cdii,3548906,sede,Cidade-sede oficial na BV FAPESP (2023/14427-8),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_politicas_educacionais,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01101-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccdep,3550308,sede,Cidade-sede oficial na BV FAPESP (2023/18026-8),src_bv_fapesp_auxilios_andamento,confirmed
+cemepi_pge,3543402,sede,Cidade-sede oficial na BV FAPESP (2024/01122-7),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_his_sp,3552205,sede,Cidade-sede oficial na BV FAPESP (2024/01128-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_carbono_neutro,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01115-0),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2022_12259_8,3547809,sede,Cidade-sede oficial na BV FAPESP (2022/12259-8),src_bv_fapesp_auxilios_andamento,confirmed
+cepil,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01110-9),src_bv_fapesp_auxilios_andamento,confirmed
+cid_sp_emergencias,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01114-4),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_educacao_basica,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01116-7),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2022_14558_2,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/14558-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_crescimento_urbano,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01097-2),src_bv_fapesp_auxilios_andamento,confirmed
+tecvida,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01120-4),src_bv_fapesp_auxilios_andamento,confirmed
+cmdta,3506003,sede,Cidade-sede oficial na BV FAPESP (2024/01132-2),src_bv_fapesp_auxilios_andamento,confirmed
+cepi_raiva,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01094-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_taal,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00914-7),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_taebs,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01130-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_sb100,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00985-1),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_ercf,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01059-3),src_bv_fapesp_auxilios_andamento,confirmed
+gda_zika,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/00880-5),src_bv_fapesp_auxilios_andamento,confirmed
+otic,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/03698-8),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_sanidade_animal,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11968-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_manejo_de_pragas,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11965-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccarbon_2021_10573_4,3538709,sede,Cidade-sede oficial na BV FAPESP (2021/10573-4),src_bv_fapesp_auxilios_andamento,confirmed
+bios,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/09838-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_radioligantes_psma,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/07065-4),src_bv_fapesp_auxilios_andamento,confirmed
+iara,3548906,sede,Cidade-sede oficial na BV FAPESP (2020/09835-1),src_bv_fapesp_auxilios_andamento,confirmed
+cancerthera_2021_10265_8,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/10265-8),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2021_10639_5,3543907,sede,Cidade-sede oficial na BV FAPESP (2021/10639-5),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2021_10577_0,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/10577-0),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2021_10599_3,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/10599-3),src_bv_fapesp_auxilios_andamento,confirmed
+smartness,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/00199-8),src_bv_fapesp_auxilios_andamento,confirmed
+neutropec,3533403,sede,Cidade-sede oficial na BV FAPESP (2021/11922-2),src_bv_fapesp_auxilios_andamento,confirmed
+iasmin,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/09850-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_ema,3508009,sede,Cidade-sede oficial na BV FAPESP (2021/11940-0),src_bv_fapesp_auxilios_andamento,confirmed
+cep,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/05251-8),src_bv_fapesp_auxilios_andamento,confirmed
+ccas_fgv,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/07019-2),src_bv_fapesp_auxilios_andamento,confirmed
+flymov,3549904,sede,Cidade-sede oficial na BV FAPESP (2021/11258-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_biofarmacos,3507506,sede,Cidade-sede oficial na BV FAPESP (2021/11936-3),src_bv_fapesp_auxilios_andamento,confirmed
+mam,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06984-6),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_seguranca_hidrica_e_alimentar,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11762-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_ad_semear,3509502,sede,Cidade-sede oficial na BV FAPESP (2022/09319-9),src_bv_fapesp_auxilios_andamento,confirmed
+cism,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/12901-9),src_bv_fapesp_auxilios_andamento,confirmed
+cdt,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/11963-0),src_bv_fapesp_auxilios_andamento,confirmed
+fgv_cidades,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11959-3),src_bv_fapesp_auxilios_andamento,confirmed
+conecta_sp,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11794-4),src_bv_fapesp_auxilios_andamento,confirmed
+pescado_para_saude,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06830-9),src_bv_fapesp_auxilios_andamento,confirmed
+ceuci,3526902,sede,Cidade-sede oficial na BV FAPESP (2021/11962-4),src_bv_fapesp_auxilios_andamento,confirmed
+crio,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/00408-6),src_bv_fapesp_auxilios_andamento,confirmed
+inovahc,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11905-0),src_bv_fapesp_auxilios_andamento,confirmed
+cpten,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/11380-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_circula,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/11967-6),src_bv_fapesp_auxilios_andamento,confirmed
+cevivas,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11944-6),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_sanidade_na_piscicultura,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11955-8),src_bv_fapesp_auxilios_andamento,confirmed
+pites,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11946-9),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_xenotransplante,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11872-5),src_bv_fapesp_auxilios_andamento,confirmed
+biota_sintese,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06694-8),src_bv_fapesp_auxilios_andamento,confirmed
+pbis,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/07015-7),src_bv_fapesp_auxilios_andamento,confirmed
+cpapi,3550308,sede,Cidade-sede oficial na BV FAPESP (2019/12553-0),src_bv_fapesp_auxilios_andamento,confirmed
+centd,3550308,sede,Cidade-sede oficial na BV FAPESP (2015/50040-4),src_bv_fapesp_auxilios_concluidos,confirmed
+cepenfito,3524303,sede,Cidade-sede oficial na BV FAPESP (2017/25258-1),src_bv_fapesp_auxilios_andamento,confirmed
+nutera,3543402,sede,Cidade-sede oficial na BV FAPESP (2020/07055-9),src_bv_fapesp_auxilios_andamento,confirmed
+cerdi,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/07040-1),src_bv_fapesp_auxilios_andamento,confirmed
+rcgi,3550308,sede,Cidade-sede oficial na BV FAPESP (2014/50279-4),src_bv_fapesp_auxilios_concluidos,confirmed
+sparcbio,3538709,sede,Cidade-sede oficial na BV FAPESP (2018/02317-5),src_bv_fapesp_auxilios_andamento,confirmed
+epic,3509502,sede,Cidade-sede oficial na BV FAPESP (2017/15736-3),src_bv_fapesp_auxilios_andamento,confirmed
+gccrc,3509502,sede,Cidade-sede oficial na BV FAPESP (2016/23218-0),src_bv_fapesp_auxilios_andamento,confirmed
+cine,3509502,sede,Cidade-sede oficial na BV FAPESP (2017/11958-1),src_bv_fapesp_auxilios_concluidos,confirmed
+cine_2017_11631_2,3548906,sede,Cidade-sede oficial na BV FAPESP (2017/11631-2),src_bv_fapesp_auxilios_andamento,confirmed
+cdmf,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07296-2),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_08934_7,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/08934-7),src_bv_fapesp_auxilios_concluidos,confirmed
+ccd_conhecimento_ao_vivo,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06950-4),src_bv_fapesp_auxilios_concluidos,confirmed
+crop,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/07045-3),src_bv_fapesp_auxilios_concluidos,confirmed
+c4ai,3550308,sede,Cidade-sede oficial na BV FAPESP (2019/07665-4),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2017_11937_4,3550308,sede,Cidade-sede oficial na BV FAPESP (2017/11937-4),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2014_50282_5,3550308,sede,Cidade-sede oficial na BV FAPESP (2014/50282-5),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2014_50249_8,3548906,sede,Cidade-sede oficial na BV FAPESP (2014/50249-8),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2013_50238_3,3548807,sede,Cidade-sede oficial na BV FAPESP (2013/50238-3),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2013_07937_8,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07937-8),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2013_07699_0,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07699-0),src_bv_fapesp_auxilios_concluidos,confirmed
+cpdi,3543402,sede,Cidade-sede oficial na BV FAPESP (2013/08216-2),src_bv_fapesp_auxilios_concluidos,confirmed
+brainn,3509502,sede,Cidade-sede oficial na BV FAPESP (2013/07559-3),src_bv_fapesp_auxilios_concluidos,confirmed
+cibfar,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07600-3),src_bv_fapesp_auxilios_concluidos,confirmed
+cemeai,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07375-0),src_bv_fapesp_auxilios_concluidos,confirmed
+forc,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07914-8),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2013_07923_7,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07923-7),src_bv_fapesp_auxilios_concluidos,confirmed
+cegh_cel,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/08028-1),src_bv_fapesp_auxilios_concluidos,confirmed
+cepof,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07276-1),src_bv_fapesp_auxilios_concluidos,confirmed
+cetics,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07467-1),src_bv_fapesp_auxilios_concluidos,confirmed
+cepiv,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07793-6),src_bv_fapesp_auxilios_concluidos,confirmed
+cmpo,3509502,sede,Cidade-sede oficial na BV FAPESP (2013/07607-8),src_bv_fapesp_auxilios_concluidos,confirmed
+cem,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07616-7),src_bv_fapesp_auxilios_concluidos,confirmed
+ctc,3543402,sede,Cidade-sede oficial na BV FAPESP (2013/08135-2),src_bv_fapesp_auxilios_concluidos,confirmed
+cecc,3509502,sede,Cidade-sede oficial na BV FAPESP (2013/08293-7),src_bv_fapesp_auxilios_concluidos,confirmed
