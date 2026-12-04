@@ -78,12 +78,16 @@ def test_collect_openalex_parses_works_and_writes_manifest(tmp_path: Path) -> No
     assert summary["links_written"] == 1
     assert any("mailto:coleta@instituicao.example" in ua for ua in captured_headers)
 
-    outputs = pd.read_csv(tmp_data / "tables" / "outputs.csv", dtype=str).fillna("")
+    all_outputs = pd.read_csv(tmp_data / "tables" / "outputs.csv", dtype=str).fillna("")
+    # A coleta acrescenta obras do OpenAlex sem apagar entregas curadas de outras fontes.
+    outputs = all_outputs[all_outputs["openalex_id"] != ""].reset_index(drop=True)
     assert len(outputs) == 1
+    assert (all_outputs["source_id"] == "src_ccd_policy_outputs").sum() == len(all_outputs) - 1
     assert outputs.iloc[0]["openalex_id"] == "W123456789"
     assert outputs.iloc[0]["doi"] == "10.1234/example"
 
     links = pd.read_csv(tmp_data / "tables" / "output_centers.csv", dtype=str).fillna("")
+    links = links[links["output_id"] == outputs.iloc[0]["output_id"]].reset_index(drop=True)
     assert len(links) == 1
     assert links.iloc[0]["center_id"] == "cp2b"
     assert links.iloc[0]["link_method"] == "award_id"

@@ -28,3 +28,44 @@ ccd_midem,prob_cuidado_de_pessoas_com_demencia,Problema declarado no deep resear
 ceeldia_sp,prob_inclusao_educacional_e_laboral,Problema declarado no deep research 2026-12: Inclusão educacional e laboral,src_ccd_portal,confirmed
 cift,prob_funcionalidade_e_reabilitacao,Problema declarado no deep research 2026-12: Funcionalidade e reabilitação,src_ccd_portal,confirmed
 cpdvi_sp,prob_doencas_infecciosas,Problema declarado no deep research 2026-12: Doenças infecciosas,src_ccd_portal,confirmed
+ccd_conhecimento_ao_vivo,prob_ccd_conhecimento_ao_vivo,"Problema público consolidado (lote 2): Automatização inteligente do monitoramento de vídeo ao vivo para detecção e rastreamento de pessoas e veículos, planejamento de segurança pública, transporte inteligente e vigilância epidemiológica.",src_ccd_enrichment_49,to_verify
+ccd_biofarmacos,prob_ccd_biofarmacos,"Problema público consolidado (lote 2): Biofármacos, vacinas e lotes-piloto",src_ccd_enrichment_49,confirmed
+ccd_circula,prob_ccd_circula,"Problema público consolidado (lote 2): Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",src_ccd_enrichment_49,confirmed
+ccd_manejo_de_pragas,prob_ccd_manejo_de_pragas,"Problema público consolidado (lote 2): Manejo sustentável de pragas, doenças e plantas daninhas",src_ccd_enrichment_49,confirmed
+ccd_sanidade_animal,prob_ccd_sanidade_animal,"Problema público consolidado (lote 2): Sanidade animal, zoonoses, diagnóstico e prevenção",src_ccd_enrichment_49,confirmed
+ccd_sanidade_na_piscicultura,prob_ccd_sanidade_na_piscicultura,"Problema público consolidado (lote 2): Doenças emergentes na criação de tilápia, especialmente Francisella orientalis e ISKNV, causando mortalidade e perdas econômicas e exigindo diagnósticos, vacinas e melhoramento genético.",src_ccd_enrichment_49,to_verify
+ccd_seguranca_hidrica_e_alimentar,prob_ccd_seguranca_hidrica_e_alimentar,"Problema público consolidado (lote 2): Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",src_ccd_enrichment_49,to_verify
+ccd_xenotransplante,prob_ccd_xenotransplante,"Problema público consolidado (lote 2): Escassez de órgãos para transplante no Brasil, com mais de 70 mil pacientes na fila; desenvolvimento de porcos geneticamente modificados para fornecer órgãos com menor risco de rejeição.",src_ccd_enrichment_49,probable
+ccdep,prob_ccdep,"Problema público consolidado (lote 2): Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",src_ccd_enrichment_49,to_verify
+cdt,prob_cdt,"Problema público consolidado (lote 2): Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",src_ccd_enrichment_49,to_verify
+ceuci,prob_ceuci,"Problema público consolidado (lote 2): Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",src_ccd_enrichment_49,to_verify
+cevivas,prob_cevivas,"Problema público consolidado (lote 2): Vigilância genômica de influenza, SARS-CoV-2 e DENV, avaliação de vacinas e produção de dados para apoiar o sistema de saúde.",src_ccd_enrichment_49,to_verify
+conecta_sp,prob_conecta_sp,Problema público consolidado (lote 2): Controle do câncer em São Paulo,src_ccd_enrichment_49,confirmed
+fgv_cidades,prob_fgv_cidades,Problema público consolidado (lote 2): Políticas públicas urbanas e acesso a oportunidades,src_ccd_enrichment_49,confirmed
+inovahc,prob_inovahc,"Problema público consolidado (lote 2): Melhoria da jornada do paciente e da cadeia da saúde por tecnologias de IA em prevenção, diagnóstico, tratamento e gestão; não foi localizada formulação específica atribuída a órgão governamental.",src_ccd_enrichment_49,to_verify
+neutropec,prob_neutropec,Problema público consolidado (lote 2): Neutralidade de carbono na pecuária de corte tropical,src_ccd_enrichment_49,confirmed
+pites,prob_pites,Problema público consolidado (lote 2): Resposta a doenças virais emergentes e imunobiológicos,src_ccd_enrichment_49,confirmed
+c_liga,prob_c_liga,Problema público consolidado (lote 2): Lignina grafitizada para recuperação de solos e sequestro de carbono,src_ccd_enrichment_49,confirmed
+ccd_carbono_neutro,prob_ccd_carbono_neutro,Problema público consolidado (lote 2): Descarbonização e resiliência de infraestruturas urbanas,src_ccd_enrichment_49,confirmed
+ccd_crescimento_urbano,prob_ccd_crescimento_urbano,"Problema público consolidado (lote 2): Acomodação sustentável do crescimento urbano, considerando população, empregos, acessibilidade, infraestrutura, efeitos ambientais, caminhabilidade e espraiamento para subsidiar planejamento até 2040.",src_ccd_enrichment_49,confirmed
+ccd_cuidados_paliativos,prob_ccd_cuidados_paliativos,Problema público consolidado (lote 2): Rede e evidências para cuidados paliativos,src_ccd_enrichment_49,confirmed
+ccd_educacao_basica,prob_ccd_educacao_basica,Problema público consolidado (lote 2): Aprendizagem e convivência escolar,src_ccd_enrichment_49,confirmed
+ccd_his_sp,prob_ccd_his_sp,Problema público consolidado (lote 2): Habitação de interesse social e políticas habitacionais,src_ccd_enrichment_49,confirmed
+ccd_politicas_educacionais,prob_ccd_politicas_educacionais,Problema público consolidado (lote 2): Implementação de políticas educacionais,src_ccd_enrichment_49,confirmed
+ccd_ercf,prob_ccd_ercf,Problema público consolidado (lote 2): Descarbonização industrial e transporte com hidrogênio de baixo carbono,src_ccd_enrichment_49,confirmed
+ccd_sb100,prob_ccd_sb100,Problema público consolidado (lote 2): Plataforma digital para fertilidade do solo e insumos,src_ccd_enrichment_49,confirmed
+ccd_taal,prob_ccd_taal,Problema público consolidado (lote 2): Acessibilidade e tradução Libras-português,src_ccd_enrichment_49,confirmed
+ccd_taebs,prob_ccd_taebs,Problema público consolidado (lote 2): Educação bilíngue de surdos,src_ccd_enrichment_49,confirmed
+cid_sp_emergencias,prob_cid_sp_emergencias,Problema público consolidado (lote 2): Regulação de urgências e emergências com dados e IA,src_ccd_enrichment_49,confirmed
+cmdta,prob_cmdta,Problema público consolidado (lote 2): Tecnologias assistivas e inclusão,src_ccd_enrichment_49,confirmed
+cemepi_pge,prob_cemepi_pge,Problema público consolidado (lote 2): Eficiência e inovação na PGE-SP,src_ccd_enrichment_49,confirmed
+cepi_raiva,prob_cepi_raiva,Problema público consolidado (lote 2): Produção de vacina da raiva para o SUS,src_ccd_enrichment_49,confirmed
+gda_zika,prob_gda_zika,"Problema público consolidado (lote 2): Necessidade de prevenção eficaz de novos surtos de Zika; desenvolvimento de vacina nacional ainda requer conclusão, ensaios pré-clínicos e lote em boas práticas de fabricação.",src_ccd_enrichment_49,to_verify
+prointe_sp,prob_prointe_sp,Problema público consolidado (lote 2): Gestão de processos judiciais e judicialização,src_ccd_enrichment_49,confirmed
+tecvida,prob_tecvida,Problema público consolidado (lote 2): Mobilidade e tecnologia assistiva,src_ccd_enrichment_49,confirmed
+ccd_esporte_paralimpico,prob_ccd_esporte_paralimpico,Problema público consolidado (lote 2): Equidade e esporte paralímpico,src_ccd_enrichment_49,confirmed
+ccd_etanol,prob_ccd_etanol,"Problema público consolidado (lote 2): Etanol, emissões e desenvolvimento regional",src_ccd_enrichment_49,confirmed
+ccd_resiliencia_urbana,prob_ccd_resiliencia_urbana,"Problema público consolidado (lote 2): Emissões, resíduos e materiais resilientes",src_ccd_enrichment_49,confirmed
+cirue,prob_cirue,"Problema público consolidado (lote 2): Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",src_ccd_enrichment_49,to_verify
+integrasanca,prob_integrasanca,Problema público consolidado (lote 2): Integração de dados para gestão municipal,src_ccd_enrichment_49,confirmed
+saneaclima,prob_saneaclima,Problema público consolidado (lote 2): Universalização do saneamento e resiliência climática,src_ccd_enrichment_49,confirmed

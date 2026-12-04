@@ -4,18 +4,18 @@ prob_plasticultura_circular,Uso sustentável e logística reversa de plásticos 
 prob_iluminacao_publica,Eficiência energética e modernização da iluminação pública municipal,Infraestrutura Urbana e Energia,7;11,,src_taxonomia_inicial,to_verify
 prob_planejamento_energetico,Planejamento energético integrado e descarbonização estadual,Planejamento Energético e Clima,7;13,,src_taxonomia_inicial,to_verify
 prob_desenvolvimento_de_vacinas_e_anticorpos_monoclon,Desenvolvimento de vacinas e anticorpos monoclonais,,,,src_ccd_portal,confirmed
-prob_uso_de_dados_e_ia_para_seguranca_publica,Uso de dados e IA para segurança pública,,,,src_ccd_portal,confirmed
+prob_uso_de_dados_e_ia_para_seguranca_publica,Uso de dados e IA para segurança pública,,16,,src_ccd_portal,confirmed
 prob_doencas_produtividade_e_sustentabilidade_agricol,"Doenças, produtividade e sustentabilidade agrícola",,,,src_ccd_portal,confirmed
-prob_politicas_socioambientais_agricultura_sustentave,"Políticas socioambientais, agricultura sustentável e restauração",,,,src_ccd_portal,confirmed
-prob_inclusao_digital_e_produtividade_sustentavel,Inclusão digital e produtividade sustentável,,,,src_ccd_portal,confirmed
-prob_restauracao_e_metas_climaticas_biodiversidade,Restauração e metas climáticas/biodiversidade,,,,src_ccd_portal,confirmed
-prob_gestao_publica_de_energia_e_transicao_energetica,Gestão pública de energia e transição energética,,,,src_ccd_portal,confirmed
+prob_politicas_socioambientais_agricultura_sustentave,"Políticas socioambientais, agricultura sustentável e restauração",,2;3;11;13;15,,src_ccd_portal,confirmed
+prob_inclusao_digital_e_produtividade_sustentavel,Inclusão digital e produtividade sustentável,,2;8;9;12,,src_ccd_portal,confirmed
+prob_restauracao_e_metas_climaticas_biodiversidade,Restauração e metas climáticas/biodiversidade,,13;15,,src_ccd_portal,confirmed
+prob_gestao_publica_de_energia_e_transicao_energetica,Gestão pública de energia e transição energética,,7,,src_ccd_portal,confirmed
 prob_avaliacao_de_politicas_sobre_cenas_abertas_de_us,Avaliação de políticas sobre cenas abertas de uso de drogas,,,,src_ccd_portal,confirmed
 prob_revalorizacao_do_transporte_hidroviario,Revalorização do transporte hidroviário,,,,src_ccd_portal,confirmed
-prob_transicao_energetica_municipal_e_resiliencia_cli,Transição energética municipal e resiliência climática,,,,src_ccd_portal,confirmed
+prob_transicao_energetica_municipal_e_resiliencia_cli,Transição energética municipal e resiliência climática,,7;9;11;13,,src_ccd_portal,confirmed
 prob_deficiencia_de_selenio_e_doencas_cronicas,Deficiência de selênio e doenças crônicas,,,,src_ccd_portal,confirmed
-prob_contaminacao_de_agua_esgoto_e_vigilancia,Contaminação de água/esgoto e vigilância,,,,src_ccd_portal,confirmed
-prob_gestao_de_recursos_hidricos_e_ambientais,Gestão de recursos hídricos e ambientais,,,,src_ccd_portal,confirmed
+prob_contaminacao_de_agua_esgoto_e_vigilancia,Contaminação de água/esgoto e vigilância,,3;6;11,,src_ccd_portal,confirmed
+prob_gestao_de_recursos_hidricos_e_ambientais,Gestão de recursos hídricos e ambientais,,6;11;12,,src_ccd_portal,confirmed
 prob_efluentes_da_aquicultura_e_biofertilizantes,Efluentes da aquicultura e biofertilizantes,,,,src_ccd_portal,confirmed
 prob_monitoramento_e_decisao_para_desastres,Monitoramento e decisão para desastres,,,,src_ccd_portal,confirmed
 prob_gestao_intergovernamental_e_educacao_publica,Gestão intergovernamental e educação pública,,,,src_ccd_portal,confirmed
@@ -28,3 +28,44 @@ prob_cuidado_de_pessoas_com_demencia,Cuidado de pessoas com demência,,,,src_ccd
 prob_inclusao_educacional_e_laboral,Inclusão educacional e laboral,,,,src_ccd_portal,confirmed
 prob_funcionalidade_e_reabilitacao,Funcionalidade e reabilitação,,,,src_ccd_portal,confirmed
 prob_doencas_infecciosas,Doenças infecciosas,,,,src_ccd_portal,confirmed
+prob_ccd_conhecimento_ao_vivo,"Automatização inteligente do monitoramento de vídeo ao vivo para detecção e rastreamento de pessoas e veículos, planejamento de segurança pública, transporte inteligente e vigilância epidemiológica.",,16,,src_ccd_enrichment_49,to_verify
+prob_ccd_biofarmacos,"Biofármacos, vacinas e lotes-piloto",,3;9,,src_ccd_enrichment_49,confirmed
+prob_ccd_circula,"Gestão de resíduos sólidos urbanos e resíduos pós-consumo, com pendências de logística reversa, destinação, reciclagem, tratamento, inclusão de catadores e economia circular.",,12,,src_ccd_enrichment_49,confirmed
+prob_ccd_manejo_de_pragas,"Manejo sustentável de pragas, doenças e plantas daninhas",,2;12;15,,src_ccd_enrichment_49,confirmed
+prob_ccd_sanidade_animal,"Sanidade animal, zoonoses, diagnóstico e prevenção",,2;3;15,,src_ccd_enrichment_49,confirmed
+prob_ccd_sanidade_na_piscicultura,"Doenças emergentes na criação de tilápia, especialmente Francisella orientalis e ISKNV, causando mortalidade e perdas econômicas e exigindo diagnósticos, vacinas e melhoramento genético.",,2,,src_ccd_enrichment_49,to_verify
+prob_ccd_seguranca_hidrica_e_alimentar,"Segurança hídrica e alimentar em zonas críticas, envolvendo previsibilidade hidrológica, abastecimento, outorga, irrigação, tempestades, inundações, produtividade agrícola, restauração de nascentes e adaptação climática urbana.",,2;6;11;13,,src_ccd_enrichment_49,to_verify
+prob_ccd_xenotransplante,"Escassez de órgãos para transplante no Brasil, com mais de 70 mil pacientes na fila; desenvolvimento de porcos geneticamente modificados para fornecer órgãos com menor risco de rejeição.",,3,,src_ccd_enrichment_49,probable
+prob_ccdep,"Modernização da produção de estatísticas e indicadores para a gestão pública diante do volume crescente de dados e novas fontes digitais, usando métodos computacionais e IA para gerar indicadores mais tempestivos e precisos.",,,,src_ccd_enrichment_49,to_verify
+prob_cdt,"Tromboembolismo venoso como problema de saúde pública de grande impacto, com escassez de dados epidemiológicos brasileiros e de custo-benefício para decisões e políticas do SUS.",,3,,src_ccd_enrichment_49,to_verify
+prob_ceuci,"Planejamento de áreas urbanas do conhecimento, com habitação, serviços, saneamento e espaços livres em franjas urbanas diante de mudanças climáticas, destruição de ecossistemas e crise econômico-social.",,9;11;13;15,,src_ccd_enrichment_49,to_verify
+prob_cevivas,"Vigilância genômica de influenza, SARS-CoV-2 e DENV, avaliação de vacinas e produção de dados para apoiar o sistema de saúde.",,3,,src_ccd_enrichment_49,to_verify
+prob_conecta_sp,Controle do câncer em São Paulo,,3;10,,src_ccd_enrichment_49,confirmed
+prob_fgv_cidades,Políticas públicas urbanas e acesso a oportunidades,,10;11;16,,src_ccd_enrichment_49,confirmed
+prob_inovahc,"Melhoria da jornada do paciente e da cadeia da saúde por tecnologias de IA em prevenção, diagnóstico, tratamento e gestão; não foi localizada formulação específica atribuída a órgão governamental.",,3,,src_ccd_enrichment_49,to_verify
+prob_neutropec,Neutralidade de carbono na pecuária de corte tropical,,2;12;13,,src_ccd_enrichment_49,confirmed
+prob_pites,Resposta a doenças virais emergentes e imunobiológicos,,3;9,,src_ccd_enrichment_49,confirmed
+prob_c_liga,Lignina grafitizada para recuperação de solos e sequestro de carbono,,2;12;13;15,,src_ccd_enrichment_49,confirmed
+prob_ccd_carbono_neutro,Descarbonização e resiliência de infraestruturas urbanas,,9;11;13,,src_ccd_enrichment_49,confirmed
+prob_ccd_crescimento_urbano,"Acomodação sustentável do crescimento urbano, considerando população, empregos, acessibilidade, infraestrutura, efeitos ambientais, caminhabilidade e espraiamento para subsidiar planejamento até 2040.",,11,,src_ccd_enrichment_49,confirmed
+prob_ccd_cuidados_paliativos,Rede e evidências para cuidados paliativos,,3;10,,src_ccd_enrichment_49,confirmed
+prob_ccd_educacao_basica,Aprendizagem e convivência escolar,,4;10;16,,src_ccd_enrichment_49,confirmed
+prob_ccd_his_sp,Habitação de interesse social e políticas habitacionais,,10;11,,src_ccd_enrichment_49,confirmed
+prob_ccd_politicas_educacionais,Implementação de políticas educacionais,,4;16,,src_ccd_enrichment_49,confirmed
+prob_ccd_ercf,Descarbonização industrial e transporte com hidrogênio de baixo carbono,,7;9;13,,src_ccd_enrichment_49,confirmed
+prob_ccd_sb100,Plataforma digital para fertilidade do solo e insumos,,2;9;12,,src_ccd_enrichment_49,confirmed
+prob_ccd_taal,Acessibilidade e tradução Libras-português,,4;9;10,,src_ccd_enrichment_49,confirmed
+prob_ccd_taebs,Educação bilíngue de surdos,,4;10,,src_ccd_enrichment_49,confirmed
+prob_cid_sp_emergencias,Regulação de urgências e emergências com dados e IA,,3;9;16,,src_ccd_enrichment_49,confirmed
+prob_cmdta,Tecnologias assistivas e inclusão,,3;9;10,,src_ccd_enrichment_49,confirmed
+prob_cemepi_pge,Eficiência e inovação na PGE-SP,,16;17,,src_ccd_enrichment_49,confirmed
+prob_cepi_raiva,Produção de vacina da raiva para o SUS,,3;9,,src_ccd_enrichment_49,confirmed
+prob_gda_zika,"Necessidade de prevenção eficaz de novos surtos de Zika; desenvolvimento de vacina nacional ainda requer conclusão, ensaios pré-clínicos e lote em boas práticas de fabricação.",,3,,src_ccd_enrichment_49,to_verify
+prob_prointe_sp,Gestão de processos judiciais e judicialização,,16;17,,src_ccd_enrichment_49,confirmed
+prob_tecvida,Mobilidade e tecnologia assistiva,,3;9;10,,src_ccd_enrichment_49,confirmed
+prob_ccd_esporte_paralimpico,Equidade e esporte paralímpico,,3;4;10,,src_ccd_enrichment_49,confirmed
+prob_ccd_etanol,"Etanol, emissões e desenvolvimento regional",,7;8;9;13,,src_ccd_enrichment_49,confirmed
+prob_ccd_resiliencia_urbana,"Emissões, resíduos e materiais resilientes",,9;11;12;13,,src_ccd_enrichment_49,confirmed
+prob_cirue,"Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",,7;11;13,,src_ccd_enrichment_49,to_verify
+prob_integrasanca,Integração de dados para gestão municipal,,9;11;16,,src_ccd_enrichment_49,confirmed
+prob_saneaclima,Universalização do saneamento e resiliência climática,,6;11;13,,src_ccd_enrichment_49,confirmed

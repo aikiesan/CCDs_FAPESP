@@ -1,1 +1,17 @@
 output_id,doi,openalex_id,title,year,type,source_id,confidence
+out_ccas_fgv_curso_de_formacao_de,,,Curso de Formação de Gestores Municipais de Segurança e seminário de inovação institucional,2026,capacitacao_gestores,src_ccd_policy_outputs,confirmed
+out_ccd_ad_semear_distritos_agrotecnologicos_pilotos_com,,,Distritos Agrotecnológicos pilotos com conectividade e serviços digitais rurais,2023,sistema_implantado,src_ccd_policy_outputs,confirmed
+out_ccd_biofarmacos_v_biopharma_fabrica_escola,,,"V-BioPharma, fábrica-escola de amostras de biofármacos e plataformas de nanoanticorpos e proteínas recombinantes",2024,sistema_implantado,src_ccd_policy_outputs,confirmed
+out_ccd_crescimento_urbano_metodologia_de_simulacao_de,,,Metodologia de simulação de crescimento sustentável e diretrizes contra espraiamento urbano,2024,plano_politica,src_ccd_policy_outputs,probable
+out_ccd_his_sp_plataforma_digital_de_espacializacao,,,Plataforma Digital de espacialização de dados da produção de Habitação de Interesse Social,2024,plataforma_dados,src_ccd_policy_outputs,confirmed
+out_ccd_sanidade_na_piscicultura_pacote_tecnologico_integrado_para,,,"Pacote tecnológico integrado para sanidade, segurança alimentar e qualidade genética da tilápia",2025,protocolo_norma,src_ccd_policy_outputs,probable
+out_ceuci_curso_online_territorios_do,,,Curso online Territórios do Conhecimento de 4ª Geração (TC4),2026,capacitacao_gestores,src_ccd_policy_outputs,confirmed
+out_ceuci_georedus_colecao_de_dados,,,GeoReDUS: coleção de dados territoriais e abertura do código-fonte,2026,plataforma_dados,src_ccd_policy_outputs,confirmed
+out_cirue_integracao_de_dados_urbanos,,,Integração de dados urbanos e monitoramento energético por Digital Twin,2026,plataforma_dados,src_ccd_policy_outputs,probable
+out_cmdta_protocolo_de_atividades_sensorio,,,Protocolo de atividades sensório-motoras para crianças com dislexia,2025,protocolo_norma,src_ccd_policy_outputs,probable
+out_fgv_cidades_cursos_e_workshops_para,,,Cursos e workshops para servidores públicos e multiplicadores,2021,capacitacao_gestores,src_ccd_policy_outputs,probable
+out_inovahc_datalake_em_saude_e,,,Datalake em saúde e hub de P&D&I para aplicações de inteligência artificial na jornada do paciente e gestão da saúde,2021,plataforma_dados,src_ccd_policy_outputs,confirmed
+out_nutera_fabrica_de_produtos_celulares,,,"Fábrica de produtos celulares para terapia celular e imunoterapias, com produção de células CAR-T e vetores virais em boas práticas de fabricação",2022,sistema_implantado,src_ccd_policy_outputs,confirmed
+out_pescado_para_saude_cartilha_resumo_sobre_consumo,,,Cartilha-resumo sobre consumo e benefícios do pescado,2025,nota_tecnica,src_ccd_policy_outputs,confirmed
+out_pescado_para_saude_manual_pratico_sobre_consumo,,,Manual prático sobre consumo de pescado para promoção da saúde,2025,nota_tecnica,src_ccd_policy_outputs,confirmed
+out_pescado_para_saude_turma_do_peixoto_gibi,,,Turma do Peixoto: gibi de educação alimentar infantil,2025,capacitacao_gestores,src_ccd_policy_outputs,confirmed

@@ -911,13 +911,23 @@ def _protect_portal_fields(rows: list[dict[str, Any]], existing: pd.DataFrame) -
                 row[field] = ""
 
 
+PROTECTED_SOURCES = {
+    "src_ccd_portal",
+    "src_ccd_editais_roles",
+    "src_ccd_territorios_extra",
+    "src_ccd_territorios_lote2",
+    "src_ccd_enrichment_49",
+    "src_ccd_policy_outputs",
+}
+
+
 def _drop_portal_rows(
     rows: list[dict[str, Any]], existing: pd.DataFrame, key: list[str]
 ) -> list[dict[str, Any]]:
-    """Descarta linhas cuja chave já foi registrada a partir do portal oficial."""
+    """Descarta linhas cuja chave já foi registrada por fontes oficiais ou de enriquecimento."""
     if existing.empty:
         return rows
-    portal = existing[existing["source_id"] == "src_ccd_portal"]
+    portal = existing[existing["source_id"].isin(PROTECTED_SOURCES)]
     taken = {tuple(r[k] for k in key) for _, r in portal.iterrows()}
     return [r for r in rows if tuple(str(r[k]) for k in key) not in taken]
 
@@ -937,7 +947,27 @@ def import_deep_research(paths: Paths | None = None, batch: str = DEFAULT_BATCH)
     rows["center_partners"] = _drop_portal_rows(
         rows["center_partners"], existing_partners, ["center_id", "partner_id"]
     )
-    modes = {"centers": "fill", "sources": "keep", "municipalities": "keep"}
+    rows["center_territories"] = _drop_portal_rows(
+        rows["center_territories"],
+        _read(cfg.tables_dir / "center_territories.csv"),
+        ["center_id", "ibge_code", "activity_type"],
+    )
+    rows["public_problems"] = _drop_portal_rows(
+        rows["public_problems"],
+        _read(cfg.tables_dir / "public_problems.csv"),
+        ["problem_id"],
+    )
+    rows["center_problems"] = _drop_portal_rows(
+        rows["center_problems"],
+        _read(cfg.tables_dir / "center_problems.csv"),
+        ["center_id", "problem_id"],
+    )
+    modes = {
+        "centers": "fill",
+        "sources": "keep",
+        "municipalities": "keep",
+        "public_problems": "fill",
+    }
     counts: dict[str, int] = {}
     for resource in [
         "sources",
