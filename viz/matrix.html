@@ -3,7 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CCDs_FAPESP — Matriz Secretaria × Centro</title>
+    <title>Atlas CCDs_FAPESP: Secretarias, centros e problemas</title>
+    <meta name="description" content="Matriz que cruza secretarias e órgãos públicos de São Paulo com os centros FAPESP ligados a eles, o papel de cada órgão e o problema público declarado." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
   </head>
@@ -12,44 +19,89 @@
       <div class="header-inner">
         <a class="brand" href="index.html">
           <span class="brand-title">CCDs_FAPESP</span>
-          <span class="brand-sub">Centros FAPESP e recortes setoriais</span>
+          <span class="brand-sub">Atlas de centros e recortes setoriais</span>
         </a>
         <nav class="site-nav" aria-label="Navegação principal">
-          <a href="index.html">Painel</a>
+          <a href="index.html">Visão geral</a>
           <a href="matrix.html" aria-current="page">Matriz</a>
           <a href="network.html">Redes</a>
+          <a href="timeline.html">Linha do tempo</a>
           <a href="map.html">Mapa</a>
+          <a href="themes.html">Temas</a>
         </nav>
       </div>
     </header>
 
     <main class="container">
       <section class="page-intro">
-        <h1>Matriz secretaria × centro × problema público</h1>
+        <h1 id="matrix-headline">Secretarias, centros e problemas públicos</h1>
         <p>
-          Cada célula mostra o papel do órgão público estadual junto ao centro. Passe o cursor ou
-          clique em uma célula para inspecionar o problema público atacado e a evidência registrada.
+          Cada linha é um órgão público, ou a secretaria-mãe que agrupa seus institutos; cada coluna,
+          um centro ligado a ele. Clique em uma célula para ver o problema público declarado, ou em
+          uma sigla de centro para abrir o dossiê.
         </p>
       </section>
 
       <div id="seed-banner" class="notice-banner" hidden></div>
 
-      <div class="legend-row" id="matrix-legend"></div>
+      <div class="controls-bar">
+        <div class="segmented" role="group" aria-label="Agrupamento da matriz">
+          <button type="button" data-group="grouped" aria-pressed="true">Por secretaria</button>
+          <button type="button" data-group="individual" aria-pressed="false">Por órgão</button>
+        </div>
+        <div class="control-group">
+          <label for="matrix-program">Programa</label>
+          <select id="matrix-program">
+            <option value="">Todos</option>
+            <option value="CCD">CCD</option>
+            <option value="CEPID">CEPID</option>
+            <option value="CPA">CPA e CPE</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="matrix-call">Chamada CCD</label>
+          <select id="matrix-call">
+            <option value="">Todas</option>
+            <option value="2019">2019</option>
+            <option value="2021">2021</option>
+            <option value="2023">2023</option>
+            <option value="2024">2024</option>
+            <option value="2025">2025</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="matrix-min-centers">Órgãos com</label>
+          <select id="matrix-min-centers">
+            <option value="2" selected>≥ 2 centros</option>
+            <option value="1">≥ 1 centro (todos)</option>
+          </select>
+        </div>
+      </div>
 
       <div class="figure-layout">
-        <div class="figure-panel">
-          <div id="matrix-chart"></div>
-        </div>
+        <section class="figure-panel" aria-labelledby="matrix-figure-title">
+          <div class="figure-header">
+            <h2 class="figure-title" id="matrix-figure-title">Vínculos por papel do órgão</h2>
+            <div class="legend-row" id="program-legend"></div>
+          </div>
+          <div class="legend-row" id="matrix-legend"></div>
+          <div class="matrix-scroll">
+            <div id="matrix-chart"><p class="state-loading" role="status">Carregando a matriz.</p></div>
+          </div>
+        </section>
         <aside class="detail-panel" id="matrix-detail">
           <h2>Detalhe do vínculo</h2>
-          <p class="detail-meta">Selecione uma célula preenchida na matriz para ver o problema público e a evidência.</p>
+          <p class="detail-meta">
+            Clique em uma célula preenchida para ver o problema público declarado, os sub-órgãos e a
+            evidência.
+          </p>
         </aside>
       </div>
     </main>
 
     <footer class="site-footer">
-      <span>Repositório CCDs_FAPESP — Camada 1: Recorte setorial</span>
-      <span>Cores por papel do órgão público</span>
+      <span>Camada 1: Herança setorial</span>
+      <span id="matrix-caption"></span>
     </footer>
 
     <script type="module" src="js/matrix.js"></script>

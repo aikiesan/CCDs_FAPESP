@@ -3,51 +3,102 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CCDs_FAPESP — Mapa Territorial</title>
+    <title>Atlas CCDs_FAPESP: Mapa</title>
+    <meta
+      name="description"
+      content="Municípios paulistas onde os centros FAPESP têm sede ou atuação territorial declarada, com a lista de centros por município."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
     <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <style>
+      .map-panel { padding: var(--space-xs); gap: var(--space-xs); grid-template-columns: minmax(0, 1fr); }
+      .map-legend { padding: 0 var(--space-xs) var(--space-2xs); }
+      .map-detail { display: grid; gap: var(--space-xs); margin-top: var(--space-sm); }
+      .map-detail ul { list-style: none; padding-left: 0; }
+      .map-detail .clickable-chip { gap: var(--space-2xs); }
+      .map-detail li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-xs); }
+      .rank-count { color: var(--color-ink-2); font-size: var(--text-sm); }
+      .legend-swatch.dot { width: 10px; height: 10px; border-radius: 50%; }
+      #map-canvas .maplibregl-ctrl-group { background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule-2); box-shadow: none; }
+      #map-canvas .maplibregl-ctrl-group button + button { border-top-color: var(--color-rule-2); }
+      #map-canvas .maplibregl-ctrl-group button:hover { background-color: var(--color-paper); }
+      #map-canvas .maplibregl-ctrl-icon { filter: invert(1); }
+      #map-canvas .maplibregl-ctrl-attrib { background: var(--color-paper-3); color: var(--color-muted); }
+      #map-canvas .maplibregl-ctrl-attrib a { color: var(--color-ink-2); }
+      #map-canvas .maplibregl-ctrl-attrib-button { filter: invert(1); }
+    </style>
   </head>
   <body>
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="index.html">
           <span class="brand-title">CCDs_FAPESP</span>
-          <span class="brand-sub">Centros FAPESP e recortes setoriais</span>
+          <span class="brand-sub">Atlas de centros e recortes setoriais</span>
         </a>
         <nav class="site-nav" aria-label="Navegação principal">
-          <a href="index.html">Painel</a>
+          <a href="index.html">Visão geral</a>
           <a href="matrix.html">Matriz</a>
           <a href="network.html">Redes</a>
+          <a href="timeline.html">Linha do tempo</a>
           <a href="map.html" aria-current="page">Mapa</a>
+          <a href="themes.html">Temas</a>
         </nav>
       </div>
     </header>
 
     <main class="container">
       <section class="page-intro">
-        <h1>Sobreposição territorial nos municípios paulistas</h1>
+        <h1 id="map-headline">Onde os centros FAPESP estão sediados e onde atuam no território</h1>
         <p>
-          Municípios de atuação coloridos e dimensionados pela quantidade de centros atuando no
-          território. Clique em um município para ver os centros e tipos de atividade.
+          Veja todas as presenças, só as sedes ou só a atuação territorial declarada (campo,
+          piloto, parceria ou dados). Selecione um município no mapa ou na lista ao lado.
         </p>
       </section>
 
       <div id="seed-banner" class="notice-banner" hidden></div>
 
-      <div class="figure-layout">
-        <div class="figure-panel" style="padding: 0">
-          <div id="map-canvas"></div>
+      <div class="controls-bar">
+        <div class="segmented" role="group" aria-label="Camada territorial">
+          <button type="button" data-layer="all" aria-pressed="true">Todas</button>
+          <button type="button" data-layer="sede" aria-pressed="false">Sedes</button>
+          <button type="button" data-layer="atuacao" aria-pressed="false">Atuação</button>
         </div>
-        <aside class="detail-panel" id="map-detail">
-          <h2>Município selecionado</h2>
-          <p class="detail-meta">Selecione um ponto no mapa para listar os centros com atuação declarada.</p>
+        <div class="control-group">
+          <label for="map-program">Programa</label>
+          <select id="map-program">
+            <option value="">Todos</option>
+            <option value="CCD">CCD</option>
+            <option value="CEPID">CEPID</option>
+            <option value="CPA">CPA e CPE</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="figure-layout">
+        <div class="figure-panel map-panel">
+          <div id="map-canvas" aria-label="Mapa dos municípios com centros"></div>
+          <div class="legend-row map-legend" id="map-legend"></div>
+        </div>
+        <aside class="detail-panel" id="map-aside">
+          <h2>Municípios mapeados (<span id="muni-count" class="mono">0</span>)</h2>
+          <ul class="rank-list" id="muni-rank-list"><li class="state-loading">Carregando municípios…</li></ul>
+          <div id="map-detail" class="map-detail">
+            <h3>Centros no município</h3>
+            <p class="detail-meta">Clique em um município no mapa ou na lista acima.</p>
+          </div>
         </aside>
       </div>
     </main>
 
     <footer class="site-footer">
-      <span>Repositório CCDs_FAPESP — Sobreposição territorial (EPSG:4326 na web / EPSG:4674 no GPKG)</span>
+      <span>Coordenadas WGS84 na web, SIRGAS 2000 (EPSG:4674) em data/nexus.gpkg</span>
       <span id="map-count"></span>
     </footer>
 

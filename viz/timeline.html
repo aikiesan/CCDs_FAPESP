@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlas CCDs_FAPESP: Linha do tempo</title>
+    <meta
+      name="description"
+      content="Vigências contratuais dos centros CCD, CEPID e CPA de 2013 a 2035: quantos estão ativos em cada ano e o cronograma de cada centro."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-title">CCDs_FAPESP</span>
+          <span class="brand-sub">Atlas de centros e recortes setoriais</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="index.html">Visão geral</a>
+          <a href="matrix.html">Matriz</a>
+          <a href="network.html">Redes</a>
+          <a href="timeline.html" aria-current="page">Linha do tempo</a>
+          <a href="map.html">Mapa</a>
+          <a href="themes.html">Temas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-intro">
+        <h1 id="timeline-headline">Sobreposição de vigências entre chamadas CCD, CEPID e CPA</h1>
+        <p>
+          Acima, quantos centros estão vigentes em cada ano, por modalidade. Abaixo, a duração
+          contratual de cada centro. Clique em uma barra para abrir o dossiê.
+        </p>
+      </section>
+
+      <div id="seed-banner" class="notice-banner" hidden></div>
+
+      <section class="figure-panel">
+        <div class="figure-header">
+          <h2 class="figure-title">Centros vigentes por ano e modalidade, 2013 a 2035</h2>
+          <div class="legend-row" id="program-legend"></div>
+        </div>
+        <p class="figure-subtitle">
+          As linhas tracejadas marcam 2026, ano do levantamento, e 2027, ano de submissão ao FICA-SP.
+        </p>
+        <div id="chart-yearly"><p class="state-loading">Carregando vigências…</p></div>
+      </section>
+
+      <section class="figure-panel">
+        <div class="figure-header">
+          <h2 class="figure-title">Cronograma de cada centro (<span id="tl-count" class="mono">0</span>)</h2>
+          <div class="legend-row" id="gantt-legend"></div>
+        </div>
+        <div class="controls-bar">
+          <div class="control-group">
+            <label for="tl-search">Buscar</label>
+            <input id="tl-search" type="search" placeholder="Sigla, nome ou processo…" />
+          </div>
+          <div class="control-group">
+            <label for="tl-scope">Recorte</label>
+            <select id="tl-scope">
+              <option value="all">Todos com vigência</option>
+              <option value="nipe">Caso NIPE, Unicamp</option>
+              <option value="CCD">Somente CCD</option>
+              <option value="CEPID">Somente CEPID</option>
+              <option value="CPA">Somente CPA e CPE</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="tl-sort">Ordenar por</label>
+            <select id="tl-sort">
+              <option value="start">Início, mais antigos primeiro</option>
+              <option value="end">Término, encerramento próximo</option>
+              <option value="researchers">Pesquisadores, maior equipe</option>
+              <option value="program">Programa e sigla</option>
+            </select>
+          </div>
+        </div>
+        <div class="timeline-scroll">
+          <div id="chart-gantt"><p class="state-loading">Carregando cronograma…</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Cronologia contratual (BV FAPESP e portal CCD)</span>
+      <span id="tl-caption"></span>
+    </footer>
+
+    <script type="module" src="js/timeline.js"></script>
+  </body>
+</html>

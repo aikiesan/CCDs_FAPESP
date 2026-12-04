@@ -1,0 +1,29 @@
+[
+ {
+  "shape": "app screen, six views",
+  "theme": "console",
+  "axes": "dark/grotesk-sans/chromatic-amber",
+  "hero": "reading",
+  "nav": "top bar, kept",
+  "footer": "kept",
+  "imagery": "data figures",
+  "photos": 0,
+  "entry": "redesign full",
+  "fingerprint": "atlas-console-r0",
+  "sections": [
+   "overview",
+   "matrix",
+   "network",
+   "timeline",
+   "map",
+   "themes"
+  ],
+  "signature": "135 priority gaps set large; real ties amber over computed potential in cool",
+  "waived": [
+   "39b"
+  ],
+  "prompt": "Hallmark redesign do atlas CCDs_FAPESP",
+  "date": "2026-12-04",
+  "mode": "build"
+ }
+]
