@@ -8,7 +8,11 @@
 Foram obtidos quatro arquivos CSV oficiais exportados da Biblioteca Virtual da FAPESP (`bv.fapesp.br`, atualizados em 2026-11-30), totalizando ~744 MB e ~300 mil registros de auxílios e bolsas (`auxilios_em_andamento.csv`, `auxilios_concluidos.csv`, `bolsas_no_brasil_em_andamento.csv`, `bolsas_no_brasil_concluidas.csv`).
 
 A inspeção empírica revelou particularidades estruturais nesses exports:
-1. O cabeçalho declara 30 colunas, mas todas as linhas válidas de dados possuem **33 campos** (índices `0..32`, separados por `;`), pois os campos de pesquisadores adicionais e resumo em inglês ficam deslocados em relação ao cabeçalho;
+1. O cabeçalho dos dumps gerais declara 30 colunas, mas todas as linhas válidas de dados possuem **33 campos** (índices `0..32`, separados por `;`), pois colunas de pesquisadores e resumo em inglês ficam deslocadas; o export filtrado dos 72 CCDs vigentes (`bv.fapesp.br/63211`, arquivado em `data/raw/bv_fapesp/ccds_em_andamento_2026-12-03.csv`) confirma os 33 nomes exatos, incluindo:
+   - `col[10]`: `Pesquisadores Principais (Atuais)`
+   - `col[11]`: `Pesquisadores Principais (Últimos)` (preenchido em 30 centros concluídos)
+   - `col[12]`: `Pesquisadores Principais (Anteriores)`
+   - `col[13]`: `Pesquisadores Associados`
 2. As últimas linhas contêm rodapé institucional (`>>> Biblioteca Virtual da FAPESP`, data de atualização e URL);
 3. A chamada inicial dos CCDs de 2019 aparece na BV FAPESP sob a modalidade `Núcleos de Pesquisa Orientada a Problemas em São Paulo` (incluindo `BIOTA - Núcleos de Pesquisa Orientada a Problemas em São Paulo`);
 4. O processo `2024/01112-1` consta oficialmente como auxílio principal do **CP2b** (Centro Paulista de Estudos em Biogás e Bioprodutos) na modalidade CCD, com vigência de `2025-02-01` a `2030-01-31` e coordenação de Bruna de Souza Moraes.

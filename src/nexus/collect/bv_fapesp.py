@@ -124,8 +124,9 @@ COL_BENEFICIARY = 3
 COL_INSTITUTION = 4
 COL_CITY = 5
 COL_PI = 9
-COL_PRINCIPAL_1 = 10
-COL_PRINCIPAL_2 = 12
+COL_PRINCIPAL_ATUAIS = 10
+COL_PRINCIPAL_ULTIMOS = 11
+COL_PRINCIPAL_ANTERIORES = 12
 COL_ASSOCIATED = 13
 COL_MODALITY = 18
 COL_GRAND_AREA = 19
@@ -269,6 +270,9 @@ def _write_table(df: pd.DataFrame, path: Path, columns: list[str]) -> None:
 def _upsert_manifest(manifest_path: Path, entries: list[dict[str, str]]) -> None:
     fields = ["url", "retrieved_at", "sha256", "path"]
     existing = _read_table(manifest_path, fields)
+    # Normaliza caminhos gravados com prefixo `data/raw/` para caminhos relativos
+    if not existing.empty:
+        existing["path"] = existing["path"].str.replace(r"^data/raw/", "", regex=True)
     incoming = pd.DataFrame(entries, columns=fields)
     combined = pd.concat([existing, incoming], ignore_index=True)
     combined = combined.drop_duplicates(subset=["path"], keep="last").reset_index(drop=True)
@@ -326,9 +330,9 @@ def import_bv_fapesp(
             continue
         digest, updated_date = _file_sha256_and_date(fpath)
         try:
-            rel_path = fpath.relative_to(cfg.root).as_posix()
+            rel_path = fpath.relative_to(cfg.raw_dir).as_posix()
         except ValueError:
-            rel_path = fpath.as_posix()
+            rel_path = f"bv_fapesp/{filename}"
         manifest_entries.append(
             {
                 "url": BV_BASE_URL,
@@ -349,6 +353,18 @@ def import_bv_fapesp(
             }
         )
         available_files[key] = (fpath, source_id, updated_date)
+
+    ccd_filtered = bv_dir / "ccds_em_andamento_2026-12-03.csv"
+    if ccd_filtered.exists():
+        digest_ccd, updated_ccd = _file_sha256_and_date(ccd_filtered)
+        manifest_entries.append(
+            {
+                "url": "https://bv.fapesp.br/63211",
+                "retrieved_at": updated_ccd if updated_ccd else "2026-12-03",
+                "sha256": digest_ccd,
+                "path": "bv_fapesp/ccds_em_andamento_2026-12-03.csv",
+            }
+        )
 
     if not available_files:
         raise FileNotFoundError(f"Nenhum CSV oficial da BV FAPESP encontrado em {bv_dir}.")
@@ -439,7 +455,7 @@ def import_bv_fapesp(
         end_y = end_d[:4] if len(end_d) >= 4 else ""
         pi_name = re.sub(r"\s+", " ", row[COL_PI]).strip()
 
-        cid = proc_to_existing.get(proc) or title_to_existing.get(_slugify(title))
+        cid = title_to_existing.get(_slugify(title)) or proc_to_existing.get(proc)
         if cid and cid in existing_by_id:
             centers_matched += 1
             rec = existing_by_id[cid]
@@ -452,11 +468,13 @@ def import_bv_fapesp(
             if not rec["fapesp_process"]:
                 rec["fapesp_process"] = proc
             elif proc not in _split_processes(rec["fapesp_process"]):
-                # Corrige processos truncados pelo portal (ex.: 2024/0109-7 -> 2024/01097-2)
-                if cid == "ccd_crescimento_urbano":
+                # Corrige processos truncados ou duplicados no portal (ex.: 2024/0109-7 e CIRUE)
+                if cid in {"ccd_crescimento_urbano", "cirue"}:
                     rec["fapesp_process"] = proc
                 else:
                     rec["fapesp_process"] = f"{rec['fapesp_process']}; {proc}"
+            elif cid == "cirue" and rec["fapesp_process"] != proc:
+                rec["fapesp_process"] = proc
 
             # Se o centro tiver processo ativo e concluído, prioriza o ativo para vigência/status.
             if status_val == "active" or rec["status"] in {"", "unknown", "planned"}:
@@ -550,11 +568,12 @@ def import_bv_fapesp(
                 "confidence": "confirmed",
             }
 
-        # Pesquisadores públicos (responsável, principais, associados)
+        # Pesquisadores públicos (responsável, principais atuais/últimos/anteriores, associados)
         role_batches = [
             (pi_name, "pesquisador_responsavel", "single"),
-            (row[COL_PRINCIPAL_1], "pesquisador_principal", "comma"),
-            (row[COL_PRINCIPAL_2], "pesquisador_principal", "comma"),
+            (row[COL_PRINCIPAL_ATUAIS], "pesquisador_principal", "comma"),
+            (row[COL_PRINCIPAL_ULTIMOS], "pesquisador_principal", "comma"),
+            (row[COL_PRINCIPAL_ANTERIORES], "pesquisador_principal_anterior", "comma"),
             (row[COL_ASSOCIATED], "pesquisador_associado", "dash"),
         ]
         for raw_names, role_name, mode in role_batches:

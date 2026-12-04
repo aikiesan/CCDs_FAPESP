@@ -12,6 +12,7 @@ ccarbon,3538709,sede,Escopo publicado: Piracicaba; Brasil,src_cepid_portal,confi
 crisquam,3509502,sede,Escopo publicado: Campinas; SP,src_cepid_portal,confirmed
 cbioclima,3543907,sede,Escopo publicado: Rio Claro; Brasil,src_cepid_portal,confirmed
 cemol,3509502,sede,Escopo publicado: Campinas; Brasil,src_cepid_portal,confirmed
+cirue,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
 bfs,3555000,sede,Cidade-sede oficial na BV FAPESP (2025/07109-5),src_bv_fapesp_auxilios_andamento,confirmed
 ia4gov,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07198-8),src_bv_fapesp_auxilios_andamento,confirmed
 bv_2024_08371_2,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/08371-2),src_bv_fapesp_auxilios_andamento,confirmed
@@ -41,7 +42,7 @@ ccd_resiliencia_agricola,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/071
 cbg_2024_00923_6,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00923-6),src_bv_fapesp_auxilios_andamento,confirmed
 ctaie,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07166-9),src_bv_fapesp_auxilios_andamento,confirmed
 ccd_iamai,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07028-5),src_bv_fapesp_auxilios_andamento,confirmed
-cirue,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_hidrovias_urbanas,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
 cempas,3507506,sede,Cidade-sede oficial na BV FAPESP (2025/07151-1),src_bv_fapesp_auxilios_andamento,confirmed
 ccd_infraestrutura_rodoviaria,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07146-8),src_bv_fapesp_auxilios_andamento,confirmed
 cmepp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07056-9),src_bv_fapesp_auxilios_andamento,confirmed

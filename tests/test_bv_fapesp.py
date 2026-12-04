@@ -20,6 +20,7 @@ def _make_bv_row(
     modality: str,
     pi: str,
     principals: str = "",
+    principals_ultimos: str = "",
     associated: str = "",
     subjects: str = "Biogás:Políticas públicas",
     start_date: str = "2024-07-01",
@@ -37,6 +38,7 @@ def _make_bv_row(
     row[5] = city
     row[9] = pi
     row[10] = principals
+    row[11] = principals_ultimos
     row[13] = associated
     row[18] = modality
     row[19] = "Interdisciplinar"
@@ -129,6 +131,7 @@ def test_import_bv_fapesp_updates_centers_people_themes_and_is_idempotent(tmp_pa
                 "CeMEAI - Centro de Ciências Matemáticas Aplicadas à Indústria",
                 "Auxílio à Pesquisa - Centros de Pesquisa, Inovação e Difusão - CEPIDs",
                 pi="José Alberto Cuminato",
+                principals_ultimos="Pesquisador Ultimo Exemplo",
                 city="São Carlos",
                 institution="Universidade de São Paulo (USP). ICMC",
                 start_date="2013-07-01",
@@ -185,3 +188,10 @@ def test_import_bv_fapesp_updates_centers_people_themes_and_is_idempotent(tmp_pa
     portfolio = pd.read_csv(cfg.derived_dir / "bv_center_portfolio.csv", dtype=str).fillna("")
     cp2b_port = portfolio[portfolio["center_id"] == "cp2b"].iloc[0]
     assert int(cp2b_port["linked_fellowships_active"]) == 1
+
+    cp = pd.read_csv(cfg.tables_dir / "center_people.csv", dtype=str).fillna("")
+    assert (
+        (cp["center_id"] == "cemeai")
+        & (cp["person_id"] == "pesquisador_ultimo_exemplo")
+        & (cp["role"] == "pesquisador_principal")
+    ).any()

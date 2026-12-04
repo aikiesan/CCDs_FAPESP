@@ -1,7 +1,8 @@
 url,retrieved_at,sha256,path
 https://ccd.fapesp.br/,2026-12-03,83e80d09dd47ec180e8cec1d4520d10142b25afc160641049db13276762bee17,ccd_portal/ccd_portal_2026-12-03.html
 https://ccd.fapesp.br/sobre,2026-12-03,5e299c8496b7881e93cacad70a90dbbe484cd4b5785030920580dae20a2d8ce6,ccd_portal/ccd_sobre_2026-12-03.html
-https://bv.fapesp.br/,2026-12-03,488b670a7bfa953a5e64bf27ef3f450188095c7e464ac935c6e9aea259f4f80e,data/raw/bv_fapesp/auxilios_em_andamento.csv
-https://bv.fapesp.br/,2026-12-03,36b7aeece752c7cf2920b727b451034cc0a22527931e1555c64f9fab3cef5d33,data/raw/bv_fapesp/auxilios_concluidos.csv
-https://bv.fapesp.br/,2026-12-03,5f02b69895fbf78525f410eb9edc5f9ff8ea3950529bac5952648bcc5ab613f7,data/raw/bv_fapesp/bolsas_no_brasil_em_andamento.csv
-https://bv.fapesp.br/,2026-12-03,c4ce026593ec754c11b8dc283ce24d8f750383e4af934bb664de3c263096f017,data/raw/bv_fapesp/bolsas_no_brasil_concluidas.csv
+https://bv.fapesp.br/,2026-12-03,488b670a7bfa953a5e64bf27ef3f450188095c7e464ac935c6e9aea259f4f80e,bv_fapesp/auxilios_em_andamento.csv
+https://bv.fapesp.br/,2026-12-03,36b7aeece752c7cf2920b727b451034cc0a22527931e1555c64f9fab3cef5d33,bv_fapesp/auxilios_concluidos.csv
+https://bv.fapesp.br/,2026-12-03,5f02b69895fbf78525f410eb9edc5f9ff8ea3950529bac5952648bcc5ab613f7,bv_fapesp/bolsas_no_brasil_em_andamento.csv
+https://bv.fapesp.br/,2026-12-03,c4ce026593ec754c11b8dc283ce24d8f750383e4af934bb664de3c263096f017,bv_fapesp/bolsas_no_brasil_concluidas.csv
+https://bv.fapesp.br/63211,2026-12-03,bfe0f87255550589de7412c95afcd9333300cbfec1091648a3a660996c1f06ee,bv_fapesp/ccds_em_andamento_2026-12-03.csv
