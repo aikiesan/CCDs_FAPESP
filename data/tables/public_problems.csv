@@ -69,3 +69,49 @@ prob_ccd_resiliencia_urbana,"Emissões, resíduos e materiais resilientes",,9;11
 prob_cirue,"Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",,7;11;13,,src_ccd_enrichment_49,to_verify
 prob_integrasanca,Integração de dados para gestão municipal,,9;11;16,,src_ccd_enrichment_49,confirmed
 prob_saneaclima,Universalização do saneamento e resiliência climática,,6;11;13,,src_ccd_enrichment_49,confirmed
+prob_ccd_radioligantes_psma,Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA),,3;9,,src_ccd_problemas_lote3,confirmed
+prob_mam,Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva,,9,,src_ccd_problemas_lote3,confirmed
+prob_nutera,Acesso limitado a terapia celular e imunoterapias avançadas (CAR-T) para pacientes com neoplasias,,3,,src_ccd_problemas_lote3,confirmed
+prob_pbis,"Baixa tecnificação da indústria alimentícia e oferta limitada de ingredientes saudáveis, com efeito sobre doenças crônicas",,2;3;9,,src_ccd_problemas_lote3,confirmed
+prob_pescado_para_saude,Baixo consumo de peixes e alimentos de origem aquática pela população,,2;3;14,,src_ccd_problemas_lote3,confirmed
+prob_aro_hcfmusp,Capacidade limitada de pesquisa clínica acadêmica no SUS paulista,,3;9,,src_ccd_problemas_lote3,confirmed
+prob_ccd_biodiversidade_agricola,Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ),,2;15,,src_ccd_problemas_lote3,confirmed
+prob_ccd_captura_de_co2,Descarbonização da bioenergia por captura e armazenamento do CO2 da produção de etanol (BECCS),,7;9;13,,src_ccd_problemas_lote3,confirmed
+prob_ccd_cidades_resilientes,"Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",,11;13,,src_ccd_problemas_lote3,confirmed
+prob_ccd_hidrovias_urbanas,Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos,,9;11;13,,src_ccd_problemas_lote3,confirmed
+prob_ccd_iamai,Inovação na educação matemática com apoio de inteligência artificial,,4,,src_ccd_problemas_lote3,confirmed
+prob_ccd_infraestrutura_rodoviaria,Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias,,9;12,,src_ccd_problemas_lote3,confirmed
+prob_ccd_resiliencia_agricola,Produção de alimentos em qualidade e quantidade diante das adversidades climáticas,,2;13,,src_ccd_problemas_lote3,confirmed
+prob_ccd_saude_mental_musica,Saúde mental de adolescentes e jovens estudantes de música e avaliação de programas de formação musical,,3;4,,src_ccd_problemas_lote3,confirmed
+prob_ccd_iaedu,"Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",,4,,src_ccd_problemas_lote3,confirmed
+prob_cempas,Destinação e reabilitação de animais silvestres apreendidos ou resgatados no Estado,,15,,src_ccd_problemas_lote3,confirmed
+prob_cepa,Conservação de abelhas e polinizadores e fortalecimento da meliponicultura,,2;15,,src_ccd_problemas_lote3,confirmed
+prob_cia_gp,Complexidade crescente da gestão normativa do Estado,,16,,src_ccd_problemas_lote3,confirmed
+prob_ciatec,"Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",,4;10,,src_ccd_problemas_lote3,confirmed
+prob_cmepp,Desenvolvimento do esporte paralímpico e do paradesporto,,3;10,,src_ccd_problemas_lote3,confirmed
+prob_cpodv,"Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",,4;10,,src_ccd_problemas_lote3,confirmed
+prob_ctaie,Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino,,4;10,,src_ccd_problemas_lote3,confirmed
+prob_cacau_360,"Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",,2;8,,src_ccd_problemas_lote3,confirmed
+prob_dats,Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica,,3;16,,src_ccd_problemas_lote3,confirmed
+prob_ia4gov,Transformação digital da gestão governamental com aprendizado de máquina e IA,,9;16,,src_ccd_problemas_lote3,confirmed
+prob_ccd_agricultura_tropical,"Sustentabilidade da agricultura tropical: ciência, biodiversidade e inovação",,2;15,,src_ccd_problemas_lote3,to_verify
+prob_ccd_saude_unica_agropecuaria,Inovação agropecuária integrada à abordagem de Saúde Única,,2;3,,src_ccd_problemas_lote3,to_verify
+prob_ccd_solos_arenosos,Baixa resiliência de solos arenosos aos impactos das mudanças climáticas,,2;13;15,,src_ccd_problemas_lote3,to_verify
+prob_ccd_comunicacao_publica,"Comunicação pública diante da transformação digital (IA, TV 3.0 e inovação cidadã)",,9;16,,src_ccd_problemas_lote3,to_verify
+prob_ccd_citsmart,Integração entre ambientes promotores de inovação e ecossistemas locais de inovação,,9;11,,src_ccd_problemas_lote3,to_verify
+prob_ccdiccs,Desenvolvimento das indústrias culturais e criativas,,8,,src_ccd_problemas_lote3,to_verify
+prob_ccd_ia_generativa_na_avaliacao,Uso de IA generativa no processo de avaliação educacional,,4,,src_ccd_problemas_lote3,to_verify
+prob_cepopi,Evidências e governança para políticas públicas de inovação,,9;16,,src_ccd_problemas_lote3,to_verify
+prob_ccd_nf_e,Auditoria e compliance fiscal com inteligência analítica sobre notas fiscais eletrônicas,,16;17,,src_ccd_problemas_lote3,to_verify
+prob_converge,Convergência de documentação com soluções digitais colaborativas,,,,src_ccd_problemas_lote3,to_verify
+prob_ccd_orientacoes_pge,Aplicação das orientações da PGE-SP pela gestão pública paulista,,16,,src_ccd_problemas_lote3,to_verify
+prob_ccdip_pcd,Inclusão produtiva da pessoa com deficiência,,8;10,,src_ccd_problemas_lote3,to_verify
+prob_ccd_sustenta_saude,Modernização tecnológica e econômica do SUS,,3,,src_ccd_problemas_lote3,to_verify
+prob_ccif_sus,Cuidados em fonoaudiologia no SUS,,3,,src_ccd_problemas_lote3,to_verify
+prob_ccd_politicas_para_o_alcool,Políticas públicas para o consumo de álcool,,3,,src_ccd_problemas_lote3,to_verify
+prob_criar,"Inclusão, autonomia e reabilitação de pessoas com deficiência por meio da robótica",,3;10,,src_ccd_problemas_lote3,to_verify
+prob_ccd_genero_e_substancias_psicoativas,Vulnerabilidade de mulheres e uso de substâncias psicoativas,,3;5,,src_ccd_problemas_lote3,to_verify
+prob_cf_med,Detecção de resistência antimicrobiana com biossensores point-of-care,,3,,src_ccd_problemas_lote3,to_verify
+prob_integra_cd,Integração do cuidado em câncer digestivo,,3,,src_ccd_problemas_lote3,to_verify
+prob_fgv_analytics_2,Inteligência territorial para políticas de segurança pública,,16,,src_ccd_problemas_lote3,to_verify
+prob_lappi_gove,Governança energética municipal,,7;11,,src_ccd_problemas_lote3,to_verify

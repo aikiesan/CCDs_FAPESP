@@ -1,5 +1,6 @@
 center_id,ibge_code,activity_type,evidence,source_id,confidence
 aquaintegra,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/06843-7),src_bv_fapesp_auxilios_andamento,confirmed
+aquaintegra,3557105,campo,"[Instituto de Pesca, unidade de Votuporanga] A Agência FAPESP informa que o Aquaintegra é sediado no Instituto de Pesca em Votuporanga, com foco em efluentes da aquicultura e biofertilizantes.",src_ccd_territorios_lote3,probable
 aro_hcfmusp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07154-0),src_bv_fapesp_auxilios_andamento,confirmed
 bfs,3540002,campo,Escopo declarado: São Paulo; Pompéia/Tupã,src_ccd_portal,confirmed
 bfs,3555000,campo,Escopo declarado: São Paulo; Pompéia/Tupã,src_ccd_portal,confirmed
@@ -84,9 +85,15 @@ ccd_educacao_basica,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01116-7)
 ccd_ema,3508009,sede,Cidade-sede oficial na BV FAPESP (2021/11940-0),src_bv_fapesp_auxilios_andamento,confirmed
 ccd_ema,3552106,campo,"[Trecho urbano do Rio do Peixe, município de Socorro (SP)] Estudo de campo no Rio do Peixe, Socorro, com agradecimento ao projeto CCD-EMA, processo 2021/11940-0.",src_ccd_territorios_extra,probable
 ccd_ercf,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01059-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_esporte_paralimpico,3509502,parceria,[Rede municipal de ensino de Campinas] O portal oficial lista a Secretaria Municipal de Educação de Campinas entre as parceiras.,src_ccd_territorios_lote3,confirmed
 ccd_esporte_paralimpico,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07078-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_esporte_paralimpico,3523404,parceria,"[Prefeitura de Itatiba] O portal oficial lista a Secretaria Municipal de Cultura, Esportes e Turismo de Itatiba entre as parceiras.",src_ccd_territorios_lote3,confirmed
+ccd_esporte_paralimpico,3526704,parceria,[Prefeitura de Leme] O portal oficial lista a Prefeitura Municipal de Leme entre as parceiras.,src_ccd_territorios_lote3,confirmed
+ccd_esporte_paralimpico,3556206,parceria,[Rede municipal de ensino de Valinhos] O portal oficial lista a Secretaria Municipal de Educação de Valinhos entre as parceiras.,src_ccd_territorios_lote3,confirmed
+ccd_esporte_paralimpico,3556701,parceria,[Prefeitura de Vinhedo] O portal oficial lista a Prefeitura Municipal de Vinhedo entre as parceiras.,src_ccd_territorios_lote3,confirmed
 ccd_etanol,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07150-5),src_bv_fapesp_auxilios_andamento,confirmed
 ccd_hidrovias_urbanas,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_his_sp,3509502,parceria,[Região Metropolitana de Campinas] O portal oficial lista a Agência Metropolitana de Campinas entre as instituições parceiras do CCD HIS SP.,src_ccd_territorios_lote3,probable
 ccd_his_sp,3552205,sede,Cidade-sede oficial na BV FAPESP (2024/01128-5),src_bv_fapesp_auxilios_andamento,confirmed
 ccd_iamai,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07028-5),src_bv_fapesp_auxilios_andamento,confirmed
 ccd_infraestrutura_rodoviaria,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07146-8),src_bv_fapesp_auxilios_andamento,confirmed
@@ -138,6 +145,7 @@ centd,3550308,sede,Cidade-sede oficial na BV FAPESP (2015/50040-4),src_bv_fapesp
 cep,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/05251-8),src_bv_fapesp_auxilios_andamento,confirmed
 cepa,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07156-3),src_bv_fapesp_auxilios_andamento,confirmed
 cepenfito,3524303,sede,Cidade-sede oficial na BV FAPESP (2017/25258-1),src_bv_fapesp_auxilios_andamento,confirmed
+cepex,3506003,sede,"[Instituto de Pesquisas Meteorológicas (IPMet/Unesp)] A BV FAPESP registra o CePEX como centro de integração de dados para monitoramento de eventos extremos; a imprensa regional informa sede inicial no IPMet, em Bauru.",src_ccd_territorios_lote3,probable
 cepi_raiva,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01094-3),src_bv_fapesp_auxilios_andamento,confirmed
 cepil,3509502,parceria,[Estado de São Paulo (escopo estadual declarado)] FAPESP lista explicitamente a Secretaria Municipal de Campinas entre as instituições parceiras do CePISIP.,src_ccd_territorios_extra,confirmed
 cepil,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01110-9),src_bv_fapesp_auxilios_andamento,confirmed
@@ -242,6 +250,7 @@ cpa_citros,3538709,sede,Cidade-sede oficial na BV FAPESP (2024/10713-9),src_bv_f
 cpapi,3550308,sede,Cidade-sede oficial na BV FAPESP (2019/12553-0),src_bv_fapesp_auxilios_andamento,confirmed
 cpdi,3543402,sede,Cidade-sede oficial na BV FAPESP (2013/08216-2),src_bv_fapesp_auxilios_concluidos,confirmed
 cpodv,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07173-5),src_bv_fapesp_auxilios_andamento,confirmed
+cpodv,3552205,parceria,[Diretoria de Ensino de Sorocaba] O portal oficial lista a Diretoria de Ensino - Sorocaba (Seduc-SP) entre as instituições parceiras do CPODV.,src_ccd_territorios_lote3,probable
 cpplei,3509502,sede,Sede institucional prevista no NIPE/Unicamp em Campinas; abrangência territorial a confirmar após definição oficial,src_project_brief,to_verify
 cpten,3509502,dados,[Bairro Cidade Satélite Íris / município de Campinas] Dados coletados serão analisados qualitativa e quantitativamente para subsidiar decisões no contexto do piloto.,src_ccd_territorios_extra,confirmed
 cpten,3509502,parceria,[Município de Campinas] Trabalhos desenvolvidos em parceria com a Prefeitura de Campinas e PROGEN; há proposta de escritório de projetos para demandas municipais.,src_ccd_territorios_extra,confirmed
@@ -253,6 +262,7 @@ crisquam,3509502,sede,Escopo publicado: Campinas; SP,src_cepid_portal,confirmed
 crisquam_2024_00998_6,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00998-6),src_bv_fapesp_auxilios_andamento,confirmed
 crop,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/07045-3),src_bv_fapesp_auxilios_concluidos,confirmed
 crop,3512407,campo,"[Centro de Citricultura Sylvio Moreira do IAC, onde a atividade é desenvolvida.] A Agência FAPESP liga o projeto ao Centro de Citricultura instalado em Cordeirópolis; o auxílio descreve ensaios de campo.",src_ccd_territorios_lote2,probable
+ctaie,3509502,parceria,[Rede municipal de ensino de Campinas] O portal oficial informa que as ações serão desenvolvidas com apoio das secretarias de educação de Campinas e São Paulo e lista a Secretaria Municipal de Educação de Campinas como parceira.,src_ccd_territorios_lote3,confirmed
 ctaie,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07166-9),src_bv_fapesp_auxilios_andamento,confirmed
 ctc,3543402,sede,Cidade-sede oficial na BV FAPESP (2013/08135-2),src_bv_fapesp_auxilios_concluidos,confirmed
 dats,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07183-0),src_bv_fapesp_auxilios_andamento,confirmed
@@ -272,6 +282,7 @@ ia4gov,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07198-8),src_bv_fapes
 iara,3548906,sede,Cidade-sede oficial na BV FAPESP (2020/09835-1),src_bv_fapesp_auxilios_andamento,confirmed
 iasmin,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/09850-0),src_bv_fapesp_auxilios_andamento,confirmed
 inovahc,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11905-0),src_bv_fapesp_auxilios_andamento,confirmed
+integrasanca,3548906,dados,"[Dados da Prefeitura de São Carlos] O portal oficial descreve a integração e interoperabilidade de dados entre setores da Prefeitura de São Carlos, listada como parceira.",src_ccd_territorios_lote3,confirmed
 integrasanca,3548906,sede,Cidade-sede oficial na BV FAPESP (2025/07160-0),src_bv_fapesp_auxilios_andamento,confirmed
 mam,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06984-6),src_bv_fapesp_auxilios_andamento,confirmed
 neutropec,3512001,parceria,"[APTA Regional de Colina, instituição parceira.] Anúncio oficial do IZ identifica a APTA Regional como parceira.",src_ccd_territorios_lote2,confirmed

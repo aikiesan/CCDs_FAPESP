@@ -3186,6 +3186,420 @@
       "sp_ppa_program": "",
       "source_id": "src_ccd_enrichment_49",
       "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_radioligantes_psma",
+      "label": "Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA)",
+      "domain": "",
+      "sdg": "3;9",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_mam",
+      "label": "Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva",
+      "domain": "",
+      "sdg": "9",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_nutera",
+      "label": "Acesso limitado a terapia celular e imunoterapias avançadas (CAR-T) para pacientes com neoplasias",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_pbis",
+      "label": "Baixa tecnificação da indústria alimentícia e oferta limitada de ingredientes saudáveis, com efeito sobre doenças crônicas",
+      "domain": "",
+      "sdg": "2;3;9",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_pescado_para_saude",
+      "label": "Baixo consumo de peixes e alimentos de origem aquática pela população",
+      "domain": "",
+      "sdg": "2;3;14",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_aro_hcfmusp",
+      "label": "Capacidade limitada de pesquisa clínica acadêmica no SUS paulista",
+      "domain": "",
+      "sdg": "3;9",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_biodiversidade_agricola",
+      "label": "Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+      "domain": "",
+      "sdg": "2;15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_captura_de_co2",
+      "label": "Descarbonização da bioenergia por captura e armazenamento do CO2 da produção de etanol (BECCS)",
+      "domain": "",
+      "sdg": "7;9;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_cidades_resilientes",
+      "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+      "domain": "",
+      "sdg": "11;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_hidrovias_urbanas",
+      "label": "Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos",
+      "domain": "",
+      "sdg": "9;11;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_iamai",
+      "label": "Inovação na educação matemática com apoio de inteligência artificial",
+      "domain": "",
+      "sdg": "4",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+      "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+      "domain": "",
+      "sdg": "9;12",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_resiliencia_agricola",
+      "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+      "domain": "",
+      "sdg": "2;13",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_saude_mental_musica",
+      "label": "Saúde mental de adolescentes e jovens estudantes de música e avaliação de programas de formação musical",
+      "domain": "",
+      "sdg": "3;4",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_iaedu",
+      "label": "Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",
+      "domain": "",
+      "sdg": "4",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cempas",
+      "label": "Destinação e reabilitação de animais silvestres apreendidos ou resgatados no Estado",
+      "domain": "",
+      "sdg": "15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cepa",
+      "label": "Conservação de abelhas e polinizadores e fortalecimento da meliponicultura",
+      "domain": "",
+      "sdg": "2;15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cia_gp",
+      "label": "Complexidade crescente da gestão normativa do Estado",
+      "domain": "",
+      "sdg": "16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ciatec",
+      "label": "Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",
+      "domain": "",
+      "sdg": "4;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cmepp",
+      "label": "Desenvolvimento do esporte paralímpico e do paradesporto",
+      "domain": "",
+      "sdg": "3;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cpodv",
+      "label": "Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+      "domain": "",
+      "sdg": "4;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ctaie",
+      "label": "Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino",
+      "domain": "",
+      "sdg": "4;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_cacau_360",
+      "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+      "domain": "",
+      "sdg": "2;8",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_dats",
+      "label": "Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica",
+      "domain": "",
+      "sdg": "3;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ia4gov",
+      "label": "Transformação digital da gestão governamental com aprendizado de máquina e IA",
+      "domain": "",
+      "sdg": "9;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "confirmed"
+    },
+    {
+      "problem_id": "prob_ccd_agricultura_tropical",
+      "label": "Sustentabilidade da agricultura tropical: ciência, biodiversidade e inovação",
+      "domain": "",
+      "sdg": "2;15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_saude_unica_agropecuaria",
+      "label": "Inovação agropecuária integrada à abordagem de Saúde Única",
+      "domain": "",
+      "sdg": "2;3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_solos_arenosos",
+      "label": "Baixa resiliência de solos arenosos aos impactos das mudanças climáticas",
+      "domain": "",
+      "sdg": "2;13;15",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_comunicacao_publica",
+      "label": "Comunicação pública diante da transformação digital (IA, TV 3.0 e inovação cidadã)",
+      "domain": "",
+      "sdg": "9;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_citsmart",
+      "label": "Integração entre ambientes promotores de inovação e ecossistemas locais de inovação",
+      "domain": "",
+      "sdg": "9;11",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccdiccs",
+      "label": "Desenvolvimento das indústrias culturais e criativas",
+      "domain": "",
+      "sdg": "8",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_ia_generativa_na_avaliacao",
+      "label": "Uso de IA generativa no processo de avaliação educacional",
+      "domain": "",
+      "sdg": "4",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_cepopi",
+      "label": "Evidências e governança para políticas públicas de inovação",
+      "domain": "",
+      "sdg": "9;16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_nf_e",
+      "label": "Auditoria e compliance fiscal com inteligência analítica sobre notas fiscais eletrônicas",
+      "domain": "",
+      "sdg": "16;17",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_converge",
+      "label": "Convergência de documentação com soluções digitais colaborativas",
+      "domain": "",
+      "sdg": "",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_orientacoes_pge",
+      "label": "Aplicação das orientações da PGE-SP pela gestão pública paulista",
+      "domain": "",
+      "sdg": "16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccdip_pcd",
+      "label": "Inclusão produtiva da pessoa com deficiência",
+      "domain": "",
+      "sdg": "8;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_sustenta_saude",
+      "label": "Modernização tecnológica e econômica do SUS",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccif_sus",
+      "label": "Cuidados em fonoaudiologia no SUS",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_politicas_para_o_alcool",
+      "label": "Políticas públicas para o consumo de álcool",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_criar",
+      "label": "Inclusão, autonomia e reabilitação de pessoas com deficiência por meio da robótica",
+      "domain": "",
+      "sdg": "3;10",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_ccd_genero_e_substancias_psicoativas",
+      "label": "Vulnerabilidade de mulheres e uso de substâncias psicoativas",
+      "domain": "",
+      "sdg": "3;5",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_cf_med",
+      "label": "Detecção de resistência antimicrobiana com biossensores point-of-care",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_integra_cd",
+      "label": "Integração do cuidado em câncer digestivo",
+      "domain": "",
+      "sdg": "3",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_fgv_analytics_2",
+      "label": "Inteligência territorial para políticas de segurança pública",
+      "domain": "",
+      "sdg": "16",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
+    },
+    {
+      "problem_id": "prob_lappi_gove",
+      "label": "Governança energética municipal",
+      "domain": "",
+      "sdg": "7;11",
+      "sp_ppa_program": "",
+      "source_id": "src_ccd_problemas_lote3",
+      "confidence": "to_verify"
     }
   ],
   "cells": [
@@ -3433,7 +3847,14 @@
       "role": "demandante",
       "evidence": "pesquisa clínica — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_aro_hcfmusp",
+          "label": "Capacidade limitada de pesquisa clínica acadêmica no SUS paulista",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "bfs",
@@ -3971,7 +4392,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"APTA Regional-DDD/APTADDD/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cacau_360",
+          "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+          "domain": "",
+          "sdg": "2;8"
+        }
+      ]
     },
     {
       "center_id": "cacau_360",
@@ -3988,7 +4416,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Coordenadoria de Assistência Técnica Integral/CATI/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cacau_360",
+          "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+          "domain": "",
+          "sdg": "2;8"
+        }
+      ]
     },
     {
       "center_id": "cacau_360",
@@ -4005,7 +4440,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Agronômico de Campinas/IAC/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cacau_360",
+          "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+          "domain": "",
+          "sdg": "2;8"
+        }
+      ]
     },
     {
       "center_id": "cacau_360",
@@ -4022,7 +4464,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Biológico de São Paulo/IB/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cacau_360",
+          "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+          "domain": "",
+          "sdg": "2;8"
+        }
+      ]
     },
     {
       "center_id": "cacau_360",
@@ -4039,7 +4488,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Comissão Executiva do Plano da Lavoura Cacaueira/CEPLAC/MAPA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cacau_360",
+          "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+          "domain": "",
+          "sdg": "2;8"
+        }
+      ]
     },
     {
       "center_id": "cacau_360",
@@ -4056,7 +4512,14 @@
       "role": "demandante",
       "evidence": "cadeia do cacau — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cacau_360",
+          "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+          "domain": "",
+          "sdg": "2;8"
+        }
+      ]
     },
     {
       "center_id": "ccas_fgv",
@@ -4145,7 +4608,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SAA\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_agricultura_tropical",
+          "label": "Sustentabilidade da agricultura tropical: ciência, biodiversidade e inovação",
+          "domain": "",
+          "sdg": "2;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_biodiversidade_agricola",
@@ -4162,7 +4632,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"APTA Regional/Secretaria da Agricultura e Abastecimento do Estado de São Paulo (SAASP)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biodiversidade_agricola",
+          "label": "Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+          "domain": "",
+          "sdg": "2;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_biodiversidade_agricola",
@@ -4179,7 +4656,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Coordenadoria de Assistência Técnica Integral (CATI/SAASP)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biodiversidade_agricola",
+          "label": "Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+          "domain": "",
+          "sdg": "2;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_biodiversidade_agricola",
@@ -4196,7 +4680,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biodiversidade_agricola",
+          "label": "Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+          "domain": "",
+          "sdg": "2;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_biodiversidade_agricola",
@@ -4213,7 +4704,14 @@
       "role": "demandante",
       "evidence": "biodiversidade agrícola — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_biodiversidade_agricola",
+          "label": "Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+          "domain": "",
+          "sdg": "2;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_biofarmacos",
@@ -4350,7 +4848,14 @@
       "role": "demandante",
       "evidence": "captura e armazenamento de carbono — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_captura_de_co2",
+          "label": "Descarbonização da bioenergia por captura e armazenamento do CO2 da produção de etanol (BECCS)",
+          "domain": "",
+          "sdg": "7;9;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_carbono_neutro",
@@ -4511,7 +5016,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo/CDHU/SDUH\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4528,7 +5040,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Companhia Ambiental do Estado de São Paulo/CETESB/SIMA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4545,7 +5064,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Companhia Paulista de Trens Metropolitanos/CPTM/STM\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4562,7 +5088,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Departamento de Águas e Energia Elétrica/DAEE/SIMA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4579,7 +5112,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Companhia do Metropolitano de São Paulo - Metrô/METRO/STM\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4596,7 +5136,14 @@
       "role": "demandante",
       "evidence": "cidades resilientes — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4613,7 +5160,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Estadual de Desenvolvimento Urbano e Habitação de São Paulo/SDUH\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4630,7 +5184,14 @@
       "role": "demandante",
       "evidence": "resiliência climática — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4647,7 +5208,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Estadual da Saúde de São Paulo/SSSP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_cidades_resilientes",
@@ -4664,7 +5232,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Tribunal de Contas do Município de São Paulo/TCMSP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_cidades_resilientes",
+          "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+          "domain": "",
+          "sdg": "11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_circula",
@@ -4753,7 +5328,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SCTI\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_citsmart",
+          "label": "Integração entre ambientes promotores de inovação e ecossistemas locais de inovação",
+          "domain": "",
+          "sdg": "9;11"
+        }
+      ]
     },
     {
       "center_id": "ccd_comunicacao_publica",
@@ -4770,7 +5352,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"Fundação Padre Anchieta\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_comunicacao_publica",
+          "label": "Comunicação pública diante da transformação digital (IA, TV 3.0 e inovação cidadã)",
+          "domain": "",
+          "sdg": "9;16"
+        }
+      ]
     },
     {
       "center_id": "ccd_conhecimento_ao_vivo",
@@ -5219,7 +5808,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"Gabinete do Vice-Governador\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_genero_e_substancias_psicoativas",
+          "label": "Vulnerabilidade de mulheres e uso de substâncias psicoativas",
+          "domain": "",
+          "sdg": "3;5"
+        }
+      ]
     },
     {
       "center_id": "ccd_giep",
@@ -5284,7 +5880,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"São Paulo Urbanismo/SPURBANISMO\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_hidrovias_urbanas",
+          "label": "Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos",
+          "domain": "",
+          "sdg": "9;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_hidrovias_urbanas",
@@ -5301,7 +5904,14 @@
       "role": "demandante",
       "evidence": "redes hidroviárias — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_hidrovias_urbanas",
+          "label": "Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos",
+          "domain": "",
+          "sdg": "9;11;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_his_sp",
@@ -5390,7 +6000,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"Univesp\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_ia_generativa_na_avaliacao",
+          "label": "Uso de IA generativa no processo de avaliação educacional",
+          "domain": "",
+          "sdg": "4"
+        }
+      ]
     },
     {
       "center_id": "ccd_iaedu",
@@ -5407,7 +6024,14 @@
       "role": "demandante",
       "evidence": "IA na educação básica — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_iaedu",
+          "label": "Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",
+          "domain": "",
+          "sdg": "4"
+        }
+      ]
     },
     {
       "center_id": "ccd_iaedu",
@@ -5424,7 +6048,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Secretaria Estadual de Governo de São Paulo/SGSP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_iaedu",
+          "label": "Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",
+          "domain": "",
+          "sdg": "4"
+        }
+      ]
     },
     {
       "center_id": "ccd_iamai",
@@ -5441,7 +6072,14 @@
       "role": "demandante",
       "evidence": "IA e aprendizagem — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_iamai",
+          "label": "Inovação na educação matemática com apoio de inteligência artificial",
+          "domain": "",
+          "sdg": "4"
+        }
+      ]
     },
     {
       "center_id": "ccd_infraestrutura_rodoviaria",
@@ -5458,7 +6096,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Agência Nacional de Transportes Terrestres\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+          "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+          "domain": "",
+          "sdg": "9;12"
+        }
+      ]
     },
     {
       "center_id": "ccd_infraestrutura_rodoviaria",
@@ -5475,7 +6120,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Agência Reguladora de Serviços Públicos Delegados de Transporte do Estado de São Paulo\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+          "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+          "domain": "",
+          "sdg": "9;12"
+        }
+      ]
     },
     {
       "center_id": "ccd_infraestrutura_rodoviaria",
@@ -5492,7 +6144,14 @@
       "role": "demandante",
       "evidence": "pavimentos e descarbonização — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+          "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+          "domain": "",
+          "sdg": "9;12"
+        }
+      ]
     },
     {
       "center_id": "ccd_infraestrutura_rodoviaria",
@@ -5509,7 +6168,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Departamento Nacional de Infraestrutura de Transportes\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+          "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+          "domain": "",
+          "sdg": "9;12"
+        }
+      ]
     },
     {
       "center_id": "ccd_manejo_de_pragas",
@@ -5718,7 +6384,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"CGE\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_nf_e",
+          "label": "Auditoria e compliance fiscal com inteligência analítica sobre notas fiscais eletrônicas",
+          "domain": "",
+          "sdg": "16;17"
+        }
+      ]
     },
     {
       "center_id": "ccd_orientacoes_pge",
@@ -5735,7 +6408,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"PGE\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_orientacoes_pge",
+          "label": "Aplicação das orientações da PGE-SP pela gestão pública paulista",
+          "domain": "",
+          "sdg": "16"
+        }
+      ]
     },
     {
       "center_id": "ccd_politicas_educacionais",
@@ -5776,7 +6456,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"Gabinete do Vice-Governador\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_politicas_para_o_alcool",
+          "label": "Políticas públicas para o consumo de álcool",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "ccd_radioligantes_psma",
@@ -5793,7 +6480,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Hospital das Clínicas (Icesp/HC/FMUSP)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_radioligantes_psma",
+          "label": "Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA)",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "ccd_radioligantes_psma",
@@ -5810,7 +6504,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Pesquisas Energéticas e Nucleares (Ipen)\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_radioligantes_psma",
+          "label": "Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA)",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "ccd_radioligantes_psma",
@@ -5827,7 +6528,14 @@
       "role": "demandante",
       "evidence": "4 terapias avançadas — associação temática; papel jurídico não separado",
       "confidence": "to_verify",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_radioligantes_psma",
+          "label": "Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA)",
+          "domain": "",
+          "sdg": "3;9"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_agricola",
@@ -5844,7 +6552,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Coordenadoria de Assistência Técnica Integral/CATI/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_agricola",
+          "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+          "domain": "",
+          "sdg": "2;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_agricola",
@@ -5861,7 +6576,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Embrapa Agricultura Digital/CNPTIA/EMBRAPA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_agricola",
+          "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+          "domain": "",
+          "sdg": "2;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_agricola",
@@ -5878,7 +6600,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Pesquisas Ambientais/IPA/SIMA\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_agricola",
+          "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+          "domain": "",
+          "sdg": "2;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_agricola",
@@ -5895,7 +6624,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto de Zootecnia/IZ/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_agricola",
+          "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+          "domain": "",
+          "sdg": "2;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_agricola",
@@ -5912,7 +6648,14 @@
       "role": "demandante",
       "evidence": "resiliência agrícola — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_resiliencia_agricola",
+          "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+          "domain": "",
+          "sdg": "2;13"
+        }
+      ]
     },
     {
       "center_id": "ccd_resiliencia_urbana",
@@ -6217,7 +6960,14 @@
       "role": "demandante",
       "evidence": "formação artística e musical — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_saude_mental_musica",
+          "label": "Saúde mental de adolescentes e jovens estudantes de música e avaliação de programas de formação musical",
+          "domain": "",
+          "sdg": "3;4"
+        }
+      ]
     },
     {
       "center_id": "ccd_saude_unica_agropecuaria",
@@ -6234,7 +6984,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SAA\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_saude_unica_agropecuaria",
+          "label": "Inovação agropecuária integrada à abordagem de Saúde Única",
+          "domain": "",
+          "sdg": "2;3"
+        }
+      ]
     },
     {
       "center_id": "ccd_sb100",
@@ -6515,7 +7272,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"Semil\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_solos_arenosos",
+          "label": "Baixa resiliência de solos arenosos aos impactos das mudanças climáticas",
+          "domain": "",
+          "sdg": "2;13;15"
+        }
+      ]
     },
     {
       "center_id": "ccd_sustenta_saude",
@@ -6532,7 +7296,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SES\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccd_sustenta_saude",
+          "label": "Modernização tecnológica e econômica do SUS",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "ccd_taal",
@@ -6693,7 +7464,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SCEIC\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccdiccs",
+          "label": "Desenvolvimento das indústrias culturais e criativas",
+          "domain": "",
+          "sdg": "8"
+        }
+      ]
     },
     {
       "center_id": "ccdip_pcd",
@@ -6710,7 +7488,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SDPD\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccdip_pcd",
+          "label": "Inclusão produtiva da pessoa com deficiência",
+          "domain": "",
+          "sdg": "8;10"
+        }
+      ]
     },
     {
       "center_id": "ccif_sus",
@@ -6727,7 +7512,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SES\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ccif_sus",
+          "label": "Cuidados em fonoaudiologia no SUS",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "cdt",
@@ -7038,7 +7830,14 @@
       "role": "demandante",
       "evidence": "biodiversidade — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cempas",
+          "label": "Destinação e reabilitação de animais silvestres apreendidos ou resgatados no Estado",
+          "domain": "",
+          "sdg": "15"
+        }
+      ]
     },
     {
       "center_id": "cenas_abertas",
@@ -7264,7 +8063,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Instituto Biológico de São Paulo/IB/SAASP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cepa",
+          "label": "Conservação de abelhas e polinizadores e fortalecimento da meliponicultura",
+          "domain": "",
+          "sdg": "2;15"
+        }
+      ]
     },
     {
       "center_id": "cepa",
@@ -7281,7 +8087,14 @@
       "role": "demandante",
       "evidence": "abelhas e biodiversidade — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cepa",
+          "label": "Conservação de abelhas e polinizadores e fortalecimento da meliponicultura",
+          "domain": "",
+          "sdg": "2;15"
+        }
+      ]
     },
     {
       "center_id": "cepex",
@@ -7586,7 +8399,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SCTI\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cepopi",
+          "label": "Evidências e governança para políticas públicas de inovação",
+          "domain": "",
+          "sdg": "9;16"
+        }
+      ]
     },
     {
       "center_id": "cepopi",
@@ -7603,7 +8423,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SDUH\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cepopi",
+          "label": "Evidências e governança para políticas públicas de inovação",
+          "domain": "",
+          "sdg": "9;16"
+        }
+      ]
     },
     {
       "center_id": "cerdi",
@@ -7836,7 +8663,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SES\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cf_med",
+          "label": "Detecção de resistência antimicrobiana com biossensores point-of-care",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "cia_gp",
@@ -7853,7 +8687,14 @@
       "role": "demandante",
       "evidence": "atos normativos e gestão pública — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cia_gp",
+          "label": "Complexidade crescente da gestão normativa do Estado",
+          "domain": "",
+          "sdg": "16"
+        }
+      ]
     },
     {
       "center_id": "ciatec",
@@ -7870,7 +8711,14 @@
       "role": "demandante",
       "evidence": "TEA e inclusão — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ciatec",
+          "label": "Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",
+          "domain": "",
+          "sdg": "4;10"
+        }
+      ]
     },
     {
       "center_id": "ciatec",
@@ -7887,7 +8735,14 @@
       "role": "demandante",
       "evidence": "IA e educação inclusiva — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ciatec",
+          "label": "Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",
+          "domain": "",
+          "sdg": "4;10"
+        }
+      ]
     },
     {
       "center_id": "cid_sp_emergencias",
@@ -8147,7 +9002,14 @@
       "role": "demandante",
       "evidence": "paradesporto — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cmepp",
+          "label": "Desenvolvimento do esporte paralímpico e do paradesporto",
+          "domain": "",
+          "sdg": "3;10"
+        }
+      ]
     },
     {
       "center_id": "conecta_sp",
@@ -8188,7 +9050,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SCEIC\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_converge",
+          "label": "Convergência de documentação com soluções digitais colaborativas",
+          "domain": "",
+          "sdg": ""
+        }
+      ]
     },
     {
       "center_id": "converge",
@@ -8205,7 +9074,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SDPD\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_converge",
+          "label": "Convergência de documentação com soluções digitais colaborativas",
+          "domain": "",
+          "sdg": ""
+        }
+      ]
     },
     {
       "center_id": "core_hi",
@@ -8486,7 +9362,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Centro de Tecnologia da Informação Renato Archer/CTI/MCTI\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cpodv",
+          "label": "Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+          "domain": "",
+          "sdg": "4;10"
+        }
+      ]
     },
     {
       "center_id": "cpodv",
@@ -8503,7 +9386,14 @@
       "role": "demandante",
       "evidence": "deficiência visual — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cpodv",
+          "label": "Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+          "domain": "",
+          "sdg": "4;10"
+        }
+      ]
     },
     {
       "center_id": "cpodv",
@@ -8520,7 +9410,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Diretoria de Ensino - Sorocaba/DESO/SESP\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_cpodv",
+          "label": "Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+          "domain": "",
+          "sdg": "4;10"
+        }
+      ]
     },
     {
       "center_id": "cpplei",
@@ -8681,7 +9578,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SDPD\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_criar",
+          "label": "Inclusão, autonomia e reabilitação de pessoas com deficiência por meio da robótica",
+          "domain": "",
+          "sdg": "3;10"
+        }
+      ]
     },
     {
       "center_id": "crisquam",
@@ -8811,7 +9715,14 @@
       "role": "a classificar",
       "evidence": "Portal CCD: \"Centro de Tecnologia da Informação Renato Archer/CTI/MCTI\"",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ctaie",
+          "label": "Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino",
+          "domain": "",
+          "sdg": "4;10"
+        }
+      ]
     },
     {
       "center_id": "ctaie",
@@ -8828,7 +9739,14 @@
       "role": "demandante",
       "evidence": "tecnologia assistiva — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ctaie",
+          "label": "Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino",
+          "domain": "",
+          "sdg": "4;10"
+        }
+      ]
     },
     {
       "center_id": "dats",
@@ -8845,7 +9763,14 @@
       "role": "demandante",
       "evidence": "saúde pública e judicialização — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_dats",
+          "label": "Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica",
+          "domain": "",
+          "sdg": "3;16"
+        }
+      ]
     },
     {
       "center_id": "dats",
@@ -8862,7 +9787,14 @@
       "role": "demandante",
       "evidence": "saúde pública e judicialização — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_dats",
+          "label": "Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica",
+          "domain": "",
+          "sdg": "3;16"
+        }
+      ]
     },
     {
       "center_id": "epic",
@@ -8896,7 +9828,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SSP\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_fgv_analytics_2",
+          "label": "Inteligência territorial para políticas de segurança pública",
+          "domain": "",
+          "sdg": "16"
+        }
+      ]
     },
     {
       "center_id": "fgv_cidades",
@@ -9098,7 +10037,14 @@
       "role": "demandante",
       "evidence": "IA e interoperabilidade — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_ia4gov",
+          "label": "Transformação digital da gestão governamental com aprendizado de máquina e IA",
+          "domain": "",
+          "sdg": "9;16"
+        }
+      ]
     },
     {
       "center_id": "integra_cd",
@@ -9115,7 +10061,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SES\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_integra_cd",
+          "label": "Integração do cuidado em câncer digestivo",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "integrasanca",
@@ -9156,7 +10109,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SDUH\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_lappi_gove",
+          "label": "Governança energética municipal",
+          "domain": "",
+          "sdg": "7;11"
+        }
+      ]
     },
     {
       "center_id": "lappi_gove",
@@ -9173,7 +10133,14 @@
       "role": "demandante",
       "evidence": "Portal CCD: \"SEMIL\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_lappi_gove",
+          "label": "Governança energética municipal",
+          "domain": "",
+          "sdg": "7;11"
+        }
+      ]
     },
     {
       "center_id": "mam",
@@ -9190,7 +10157,14 @@
       "role": "parceiro",
       "evidence": "sede e rede tecnológica — pesquisa especial: relação explicitamente descrita na fonte",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_mam",
+          "label": "Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva",
+          "domain": "",
+          "sdg": "9"
+        }
+      ]
     },
     {
       "center_id": "mam",
@@ -9207,7 +10181,14 @@
       "role": "demandante",
       "evidence": "9-10 materiais e manufatura — BV FAPESP afirma estruturação conforme temas SDE",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_mam",
+          "label": "Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva",
+          "domain": "",
+          "sdg": "9"
+        }
+      ]
     },
     {
       "center_id": "neutropec",
@@ -9296,7 +10277,14 @@
       "role": "parceiro",
       "evidence": "terapia celular e CAR-T — pesquisa especial: relação explicitamente descrita na fonte",
       "confidence": "confirmed",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_nutera",
+          "label": "Acesso limitado a terapia celular e imunoterapias avançadas (CAR-T) para pacientes com neoplasias",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "nutera",
@@ -9313,7 +10301,14 @@
       "role": "demandante",
       "evidence": "4 terapias avançadas — resultado identifica sede FUNDHERP/SSSP",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_nutera",
+          "label": "Acesso limitado a terapia celular e imunoterapias avançadas (CAR-T) para pacientes com neoplasias",
+          "domain": "",
+          "sdg": "3"
+        }
+      ]
     },
     {
       "center_id": "otic",
@@ -9364,7 +10359,14 @@
       "role": "demandante",
       "evidence": "7-8 agropecuária e biotecnologia — sede ITAL/SAASP; papel jurídico não explícito",
       "confidence": "probable",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_pbis",
+          "label": "Baixa tecnificação da indústria alimentícia e oferta limitada de ingredientes saudáveis, com efeito sobre doenças crônicas",
+          "domain": "",
+          "sdg": "2;3;9"
+        }
+      ]
     },
     {
       "center_id": "pescado_para_saude",
@@ -9381,7 +10383,14 @@
       "role": "demandante",
       "evidence": "7 aquicultura e agroindústria — tema de pescado; papel jurídico não comprovado",
       "confidence": "to_verify",
-      "problems": []
+      "problems": [
+        {
+          "problem_id": "prob_pescado_para_saude",
+          "label": "Baixo consumo de peixes e alimentos de origem aquática pela população",
+          "domain": "",
+          "sdg": "2;3;14"
+        }
+      ]
     },
     {
       "center_id": "pites",
@@ -10699,7 +11708,14 @@
         "role": "demandante",
         "evidence": "pesquisa clínica — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_aro_hcfmusp",
+            "label": "Capacidade limitada de pesquisa clínica acadêmica no SUS paulista",
+            "domain": "",
+            "sdg": "3;9"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -11044,7 +12060,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"APTA Regional-DDD/APTADDD/SAASP\" | Portal CCD: \"Coordenadoria de Assistência Técnica Integral/CATI/SAASP\" | Portal CCD: \"Instituto Agronômico de Campinas/IAC/SAASP\" | Portal CCD: \"Instituto Biológico de São Paulo/IB/SAASP\" | cadeia do cacau — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cacau_360",
+            "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+            "domain": "",
+            "sdg": "2;8"
+          }
+        ],
         "sub_partners": [
           "APTA",
           "CDRS/CATI",
@@ -11066,7 +12089,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Comissão Executiva do Plano da Lavoura Cacaueira/CEPLAC/MAPA\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cacau_360",
+            "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+            "domain": "",
+            "sdg": "2;8"
+          }
+        ],
         "sub_partners": [
           "MAPA"
         ]
@@ -11159,7 +12189,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SAA\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_agricultura_tropical",
+            "label": "Sustentabilidade da agricultura tropical: ciência, biodiversidade e inovação",
+            "domain": "",
+            "sdg": "2;15"
+          }
+        ],
         "sub_partners": [
           "SAA"
         ]
@@ -11177,7 +12214,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"APTA Regional/Secretaria da Agricultura e Abastecimento do Estado de São Paulo (SAASP)\" | Portal CCD: \"Coordenadoria de Assistência Técnica Integral (CATI/SAASP)\" | biodiversidade agrícola — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_biodiversidade_agricola",
+            "label": "Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+            "domain": "",
+            "sdg": "2;15"
+          }
+        ],
         "sub_partners": [
           "APTA",
           "CDRS/CATI",
@@ -11197,7 +12241,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_biodiversidade_agricola",
+            "label": "Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+            "domain": "",
+            "sdg": "2;15"
+          }
+        ],
         "sub_partners": [
           "Embrapa"
         ]
@@ -11268,7 +12319,14 @@
         "role": "demandante",
         "evidence": "captura e armazenamento de carbono — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_captura_de_co2",
+            "label": "Descarbonização da bioenergia por captura e armazenamento do CO2 da produção de etanol (BECCS)",
+            "domain": "",
+            "sdg": "7;9;13"
+          }
+        ],
         "sub_partners": [
           "SEMIL"
         ]
@@ -11436,7 +12494,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo/CDHU/SDUH\" | Portal CCD: \"Secretaria Estadual de Desenvolvimento Urbano e Habitação de São Paulo/SDUH\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_cidades_resilientes",
+            "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+            "domain": "",
+            "sdg": "11;13"
+          }
+        ],
         "sub_partners": [
           "CDHU",
           "SDUH"
@@ -11455,7 +12520,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Companhia Ambiental do Estado de São Paulo/CETESB/SIMA\" | Portal CCD: \"Departamento de Águas e Energia Elétrica/DAEE/SIMA\" | resiliência climática — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_cidades_resilientes",
+            "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+            "domain": "",
+            "sdg": "11;13"
+          }
+        ],
         "sub_partners": [
           "CETESB",
           "DAEE",
@@ -11475,7 +12547,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Companhia Paulista de Trens Metropolitanos/CPTM/STM\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_cidades_resilientes",
+            "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+            "domain": "",
+            "sdg": "11;13"
+          }
+        ],
         "sub_partners": [
           "CPTM"
         ]
@@ -11493,7 +12572,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Companhia do Metropolitano de São Paulo - Metrô/METRO/STM\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_cidades_resilientes",
+            "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+            "domain": "",
+            "sdg": "11;13"
+          }
+        ],
         "sub_partners": [
           "Metrô"
         ]
@@ -11511,7 +12597,14 @@
         "role": "demandante",
         "evidence": "cidades resilientes — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_cidades_resilientes",
+            "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+            "domain": "",
+            "sdg": "11;13"
+          }
+        ],
         "sub_partners": [
           "SCTI"
         ]
@@ -11529,7 +12622,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria Estadual da Saúde de São Paulo/SSSP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_cidades_resilientes",
+            "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+            "domain": "",
+            "sdg": "11;13"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -11547,7 +12647,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Tribunal de Contas do Município de São Paulo/TCMSP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_cidades_resilientes",
+            "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+            "domain": "",
+            "sdg": "11;13"
+          }
+        ],
         "sub_partners": [
           "TCMSP"
         ]
@@ -11616,7 +12723,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SCTI\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_citsmart",
+            "label": "Integração entre ambientes promotores de inovação e ecossistemas locais de inovação",
+            "domain": "",
+            "sdg": "9;11"
+          }
+        ],
         "sub_partners": [
           "SCTI"
         ]
@@ -11634,7 +12748,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Fundação Padre Anchieta\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_comunicacao_publica",
+            "label": "Comunicação pública diante da transformação digital (IA, TV 3.0 e inovação cidadã)",
+            "domain": "",
+            "sdg": "9;16"
+          }
+        ],
         "sub_partners": [
           "FPA"
         ]
@@ -12030,7 +13151,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Gabinete do Vice-Governador\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_genero_e_substancias_psicoativas",
+            "label": "Vulnerabilidade de mulheres e uso de substâncias psicoativas",
+            "domain": "",
+            "sdg": "3;5"
+          }
+        ],
         "sub_partners": [
           "Vice-Governadoria"
         ]
@@ -12098,7 +13226,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"São Paulo Urbanismo/SPURBANISMO\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_hidrovias_urbanas",
+            "label": "Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos",
+            "domain": "",
+            "sdg": "9;11;13"
+          }
+        ],
         "sub_partners": [
           "PMSP"
         ]
@@ -12116,7 +13251,14 @@
         "role": "demandante",
         "evidence": "redes hidroviárias — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_hidrovias_urbanas",
+            "label": "Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos",
+            "domain": "",
+            "sdg": "9;11;13"
+          }
+        ],
         "sub_partners": [
           "SEMIL"
         ]
@@ -12209,7 +13351,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Univesp\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_ia_generativa_na_avaliacao",
+            "label": "Uso de IA generativa no processo de avaliação educacional",
+            "domain": "",
+            "sdg": "4"
+          }
+        ],
         "sub_partners": [
           "Univesp"
         ]
@@ -12227,7 +13376,14 @@
         "role": "demandante",
         "evidence": "IA na educação básica — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_iaedu",
+            "label": "Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",
+            "domain": "",
+            "sdg": "4"
+          }
+        ],
         "sub_partners": [
           "SEDUC"
         ]
@@ -12245,7 +13401,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Secretaria Estadual de Governo de São Paulo/SGSP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_iaedu",
+            "label": "Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",
+            "domain": "",
+            "sdg": "4"
+          }
+        ],
         "sub_partners": [
           "SG"
         ]
@@ -12263,7 +13426,14 @@
         "role": "demandante",
         "evidence": "IA e aprendizagem — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_iamai",
+            "label": "Inovação na educação matemática com apoio de inteligência artificial",
+            "domain": "",
+            "sdg": "4"
+          }
+        ],
         "sub_partners": [
           "SEDUC"
         ]
@@ -12281,7 +13451,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Agência Nacional de Transportes Terrestres\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+            "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+            "domain": "",
+            "sdg": "9;12"
+          }
+        ],
         "sub_partners": [
           "ANTT"
         ]
@@ -12299,7 +13476,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Agência Reguladora de Serviços Públicos Delegados de Transporte do Estado de São Paulo\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+            "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+            "domain": "",
+            "sdg": "9;12"
+          }
+        ],
         "sub_partners": [
           "ARTESP"
         ]
@@ -12317,7 +13501,14 @@
         "role": "demandante",
         "evidence": "pavimentos e descarbonização — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+            "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+            "domain": "",
+            "sdg": "9;12"
+          }
+        ],
         "sub_partners": [
           "DER"
         ]
@@ -12335,7 +13526,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Departamento Nacional de Infraestrutura de Transportes\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+            "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+            "domain": "",
+            "sdg": "9;12"
+          }
+        ],
         "sub_partners": [
           "DNIT"
         ]
@@ -12457,7 +13655,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"CGE\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_nf_e",
+            "label": "Auditoria e compliance fiscal com inteligência analítica sobre notas fiscais eletrônicas",
+            "domain": "",
+            "sdg": "16;17"
+          }
+        ],
         "sub_partners": [
           "CGE"
         ]
@@ -12475,7 +13680,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"PGE\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_orientacoes_pge",
+            "label": "Aplicação das orientações da PGE-SP pela gestão pública paulista",
+            "domain": "",
+            "sdg": "16"
+          }
+        ],
         "sub_partners": [
           "PGE"
         ]
@@ -12518,7 +13730,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Gabinete do Vice-Governador\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_politicas_para_o_alcool",
+            "label": "Políticas públicas para o consumo de álcool",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "Vice-Governadoria"
         ]
@@ -12536,7 +13755,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Hospital das Clínicas (Icesp/HC/FMUSP)\" | 4 terapias avançadas — associação temática; papel jurídico não separado",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_radioligantes_psma",
+            "label": "Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA)",
+            "domain": "",
+            "sdg": "3;9"
+          }
+        ],
         "sub_partners": [
           "HCFMUSP",
           "SES"
@@ -12555,7 +13781,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto de Pesquisas Energéticas e Nucleares (Ipen)\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_radioligantes_psma",
+            "label": "Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA)",
+            "domain": "",
+            "sdg": "3;9"
+          }
+        ],
         "sub_partners": [
           "IPEN"
         ]
@@ -12573,7 +13806,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Coordenadoria de Assistência Técnica Integral/CATI/SAASP\" | Portal CCD: \"Instituto de Zootecnia/IZ/SAASP\" | resiliência agrícola — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_resiliencia_agricola",
+            "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+            "domain": "",
+            "sdg": "2;13"
+          }
+        ],
         "sub_partners": [
           "CDRS/CATI",
           "IZ",
@@ -12593,7 +13833,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Embrapa Agricultura Digital/CNPTIA/EMBRAPA\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_resiliencia_agricola",
+            "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+            "domain": "",
+            "sdg": "2;13"
+          }
+        ],
         "sub_partners": [
           "Embrapa"
         ]
@@ -12611,7 +13858,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Instituto de Pesquisas Ambientais/IPA/SIMA\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_resiliencia_agricola",
+            "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+            "domain": "",
+            "sdg": "2;13"
+          }
+        ],
         "sub_partners": [
           "IPA"
         ]
@@ -12833,7 +14087,14 @@
         "role": "demandante",
         "evidence": "formação artística e musical — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_saude_mental_musica",
+            "label": "Saúde mental de adolescentes e jovens estudantes de música e avaliação de programas de formação musical",
+            "domain": "",
+            "sdg": "3;4"
+          }
+        ],
         "sub_partners": [
           "SCEIC"
         ]
@@ -12851,7 +14112,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SAA\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_saude_unica_agropecuaria",
+            "label": "Inovação agropecuária integrada à abordagem de Saúde Única",
+            "domain": "",
+            "sdg": "2;3"
+          }
+        ],
         "sub_partners": [
           "SAA"
         ]
@@ -13120,7 +14388,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Semil\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_solos_arenosos",
+            "label": "Baixa resiliência de solos arenosos aos impactos das mudanças climáticas",
+            "domain": "",
+            "sdg": "2;13;15"
+          }
+        ],
         "sub_partners": [
           "SEMIL"
         ]
@@ -13138,7 +14413,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SES\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccd_sustenta_saude",
+            "label": "Modernização tecnológica e econômica do SUS",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -13306,7 +14588,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SCEIC\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccdiccs",
+            "label": "Desenvolvimento das indústrias culturais e criativas",
+            "domain": "",
+            "sdg": "8"
+          }
+        ],
         "sub_partners": [
           "SCEIC"
         ]
@@ -13324,7 +14613,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SDPD\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccdip_pcd",
+            "label": "Inclusão produtiva da pessoa com deficiência",
+            "domain": "",
+            "sdg": "8;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -13342,7 +14638,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SES\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ccif_sus",
+            "label": "Cuidados em fonoaudiologia no SUS",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -13620,7 +14923,14 @@
         "role": "demandante",
         "evidence": "biodiversidade — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cempas",
+            "label": "Destinação e reabilitação de animais silvestres apreendidos ou resgatados no Estado",
+            "domain": "",
+            "sdg": "15"
+          }
+        ],
         "sub_partners": [
           "SEMIL"
         ]
@@ -13856,7 +15166,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"Instituto Biológico de São Paulo/IB/SAASP\" | abelhas e biodiversidade — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cepa",
+            "label": "Conservação de abelhas e polinizadores e fortalecimento da meliponicultura",
+            "domain": "",
+            "sdg": "2;15"
+          }
+        ],
         "sub_partners": [
           "IB",
           "SAA"
@@ -14175,7 +15492,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SCTI\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cepopi",
+            "label": "Evidências e governança para políticas públicas de inovação",
+            "domain": "",
+            "sdg": "9;16"
+          }
+        ],
         "sub_partners": [
           "SCTI"
         ]
@@ -14193,7 +15517,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SDUH\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cepopi",
+            "label": "Evidências e governança para políticas públicas de inovação",
+            "domain": "",
+            "sdg": "9;16"
+          }
+        ],
         "sub_partners": [
           "SDUH"
         ]
@@ -14364,7 +15695,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SES\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cf_med",
+            "label": "Detecção de resistência antimicrobiana com biossensores point-of-care",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -14382,7 +15720,14 @@
         "role": "demandante",
         "evidence": "atos normativos e gestão pública — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cia_gp",
+            "label": "Complexidade crescente da gestão normativa do Estado",
+            "domain": "",
+            "sdg": "16"
+          }
+        ],
         "sub_partners": [
           "Casa Civil"
         ]
@@ -14400,7 +15745,14 @@
         "role": "demandante",
         "evidence": "TEA e inclusão — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ciatec",
+            "label": "Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",
+            "domain": "",
+            "sdg": "4;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -14418,7 +15770,14 @@
         "role": "demandante",
         "evidence": "IA e educação inclusiva — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ciatec",
+            "label": "Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",
+            "domain": "",
+            "sdg": "4;10"
+          }
+        ],
         "sub_partners": [
           "SEDUC"
         ]
@@ -14673,7 +16032,14 @@
         "role": "demandante",
         "evidence": "paradesporto — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cmepp",
+            "label": "Desenvolvimento do esporte paralímpico e do paradesporto",
+            "domain": "",
+            "sdg": "3;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -14716,7 +16082,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SCEIC\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_converge",
+            "label": "Convergência de documentação com soluções digitais colaborativas",
+            "domain": "",
+            "sdg": ""
+          }
+        ],
         "sub_partners": [
           "SCEIC"
         ]
@@ -14734,7 +16107,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SDPD\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_converge",
+            "label": "Convergência de documentação com soluções digitais colaborativas",
+            "domain": "",
+            "sdg": ""
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -15027,7 +16407,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Centro de Tecnologia da Informação Renato Archer/CTI/MCTI\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cpodv",
+            "label": "Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+            "domain": "",
+            "sdg": "4;10"
+          }
+        ],
         "sub_partners": [
           "CTI"
         ]
@@ -15045,7 +16432,14 @@
         "role": "demandante",
         "evidence": "deficiência visual — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cpodv",
+            "label": "Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+            "domain": "",
+            "sdg": "4;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -15063,7 +16457,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Diretoria de Ensino - Sorocaba/DESO/SESP\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_cpodv",
+            "label": "Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+            "domain": "",
+            "sdg": "4;10"
+          }
+        ],
         "sub_partners": [
           "SEDUC"
         ]
@@ -15231,7 +16632,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SDPD\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_criar",
+            "label": "Inclusão, autonomia e reabilitação de pessoas com deficiência por meio da robótica",
+            "domain": "",
+            "sdg": "3;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -15319,7 +16727,14 @@
         "role": "a classificar",
         "evidence": "Portal CCD: \"Centro de Tecnologia da Informação Renato Archer/CTI/MCTI\"",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ctaie",
+            "label": "Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino",
+            "domain": "",
+            "sdg": "4;10"
+          }
+        ],
         "sub_partners": [
           "CTI"
         ]
@@ -15337,7 +16752,14 @@
         "role": "demandante",
         "evidence": "tecnologia assistiva — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ctaie",
+            "label": "Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino",
+            "domain": "",
+            "sdg": "4;10"
+          }
+        ],
         "sub_partners": [
           "SEDPcD"
         ]
@@ -15355,7 +16777,14 @@
         "role": "demandante",
         "evidence": "saúde pública e judicialização — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_dats",
+            "label": "Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica",
+            "domain": "",
+            "sdg": "3;16"
+          }
+        ],
         "sub_partners": [
           "PGE"
         ]
@@ -15373,7 +16802,14 @@
         "role": "demandante",
         "evidence": "saúde pública e judicialização — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_dats",
+            "label": "Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica",
+            "domain": "",
+            "sdg": "3;16"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -15409,7 +16845,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SSP\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_fgv_analytics_2",
+            "label": "Inteligência territorial para políticas de segurança pública",
+            "domain": "",
+            "sdg": "16"
+          }
+        ],
         "sub_partners": [
           "SSP"
         ]
@@ -15620,7 +17063,14 @@
         "role": "demandante",
         "evidence": "IA e interoperabilidade — resultado oficial e Anexo 1; correspondência direta ou temática conforme confiança",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_ia4gov",
+            "label": "Transformação digital da gestão governamental com aprendizado de máquina e IA",
+            "domain": "",
+            "sdg": "9;16"
+          }
+        ],
         "sub_partners": [
           "Prodesp"
         ]
@@ -15638,7 +17088,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SES\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_integra_cd",
+            "label": "Integração do cuidado em câncer digestivo",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "SES"
         ]
@@ -15681,7 +17138,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SDUH\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_lappi_gove",
+            "label": "Governança energética municipal",
+            "domain": "",
+            "sdg": "7;11"
+          }
+        ],
         "sub_partners": [
           "SDUH"
         ]
@@ -15699,7 +17163,14 @@
         "role": "demandante",
         "evidence": "Portal CCD: \"SEMIL\" (formato 'Instituição parceira' da chamada 2025: órgão proponente)",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_lappi_gove",
+            "label": "Governança energética municipal",
+            "domain": "",
+            "sdg": "7;11"
+          }
+        ],
         "sub_partners": [
           "SEMIL"
         ]
@@ -15717,7 +17188,14 @@
         "role": "parceiro",
         "evidence": "sede e rede tecnológica — pesquisa especial: relação explicitamente descrita na fonte",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_mam",
+            "label": "Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva",
+            "domain": "",
+            "sdg": "9"
+          }
+        ],
         "sub_partners": [
           "IPT"
         ]
@@ -15735,7 +17213,14 @@
         "role": "demandante",
         "evidence": "9-10 materiais e manufatura — BV FAPESP afirma estruturação conforme temas SDE",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_mam",
+            "label": "Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva",
+            "domain": "",
+            "sdg": "9"
+          }
+        ],
         "sub_partners": [
           "SDE"
         ]
@@ -15780,7 +17265,14 @@
         "role": "demandante",
         "evidence": "terapia celular e CAR-T — pesquisa especial: relação explicitamente descrita na fonte | 4 terapias avançadas — resultado identifica sede FUNDHERP/SSSP",
         "confidence": "confirmed",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_nutera",
+            "label": "Acesso limitado a terapia celular e imunoterapias avançadas (CAR-T) para pacientes com neoplasias",
+            "domain": "",
+            "sdg": "3"
+          }
+        ],
         "sub_partners": [
           "Butantan",
           "SES"
@@ -15835,7 +17327,14 @@
         "role": "demandante",
         "evidence": "7-8 agropecuária e biotecnologia — sede ITAL/SAASP; papel jurídico não explícito",
         "confidence": "probable",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_pbis",
+            "label": "Baixa tecnificação da indústria alimentícia e oferta limitada de ingredientes saudáveis, com efeito sobre doenças crônicas",
+            "domain": "",
+            "sdg": "2;3;9"
+          }
+        ],
         "sub_partners": [
           "SAA"
         ]
@@ -15853,7 +17352,14 @@
         "role": "demandante",
         "evidence": "7 aquicultura e agroindústria — tema de pescado; papel jurídico não comprovado",
         "confidence": "to_verify",
-        "problems": [],
+        "problems": [
+          {
+            "problem_id": "prob_pescado_para_saude",
+            "label": "Baixo consumo de peixes e alimentos de origem aquática pela população",
+            "domain": "",
+            "sdg": "2;3;14"
+          }
+        ],
         "sub_partners": [
           "SAA"
         ]

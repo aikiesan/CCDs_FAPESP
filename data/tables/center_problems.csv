@@ -69,3 +69,49 @@ ccd_resiliencia_urbana,prob_ccd_resiliencia_urbana,"Problema público consolidad
 cirue,prob_cirue,"Problema público consolidado (lote 2): Mudanças climáticas intensificam tempestades, inundações e ondas de calor, afetando infraestrutura e serviços essenciais; o centro busca segurança energética e resiliência urbana em Santo André.",src_ccd_enrichment_49,to_verify
 integrasanca,prob_integrasanca,Problema público consolidado (lote 2): Integração de dados para gestão municipal,src_ccd_enrichment_49,confirmed
 saneaclima,prob_saneaclima,Problema público consolidado (lote 2): Universalização do saneamento e resiliência climática,src_ccd_enrichment_49,confirmed
+ccd_radioligantes_psma,prob_ccd_radioligantes_psma,Problema público consolidado (lote 3): Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA),src_ccd_problemas_lote3,confirmed
+mam,prob_mam,Problema público consolidado (lote 3): Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva,src_ccd_problemas_lote3,confirmed
+nutera,prob_nutera,Problema público consolidado (lote 3): Acesso limitado a terapia celular e imunoterapias avançadas (CAR-T) para pacientes com neoplasias,src_ccd_problemas_lote3,confirmed
+pbis,prob_pbis,"Problema público consolidado (lote 3): Baixa tecnificação da indústria alimentícia e oferta limitada de ingredientes saudáveis, com efeito sobre doenças crônicas",src_ccd_problemas_lote3,confirmed
+pescado_para_saude,prob_pescado_para_saude,Problema público consolidado (lote 3): Baixo consumo de peixes e alimentos de origem aquática pela população,src_ccd_problemas_lote3,confirmed
+aro_hcfmusp,prob_aro_hcfmusp,Problema público consolidado (lote 3): Capacidade limitada de pesquisa clínica acadêmica no SUS paulista,src_ccd_problemas_lote3,confirmed
+ccd_biodiversidade_agricola,prob_ccd_biodiversidade_agricola,Problema público consolidado (lote 3): Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ),src_ccd_problemas_lote3,confirmed
+ccd_captura_de_co2,prob_ccd_captura_de_co2,Problema público consolidado (lote 3): Descarbonização da bioenergia por captura e armazenamento do CO2 da produção de etanol (BECCS),src_ccd_problemas_lote3,confirmed
+ccd_cidades_resilientes,prob_ccd_cidades_resilientes,"Problema público consolidado (lote 3): Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",src_ccd_problemas_lote3,confirmed
+ccd_hidrovias_urbanas,prob_ccd_hidrovias_urbanas,Problema público consolidado (lote 3): Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos,src_ccd_problemas_lote3,confirmed
+ccd_iamai,prob_ccd_iamai,Problema público consolidado (lote 3): Inovação na educação matemática com apoio de inteligência artificial,src_ccd_problemas_lote3,confirmed
+ccd_infraestrutura_rodoviaria,prob_ccd_infraestrutura_rodoviaria,Problema público consolidado (lote 3): Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias,src_ccd_problemas_lote3,confirmed
+ccd_resiliencia_agricola,prob_ccd_resiliencia_agricola,Problema público consolidado (lote 3): Produção de alimentos em qualidade e quantidade diante das adversidades climáticas,src_ccd_problemas_lote3,confirmed
+ccd_saude_mental_musica,prob_ccd_saude_mental_musica,Problema público consolidado (lote 3): Saúde mental de adolescentes e jovens estudantes de música e avaliação de programas de formação musical,src_ccd_problemas_lote3,confirmed
+ccd_iaedu,prob_ccd_iaedu,"Problema público consolidado (lote 3): Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",src_ccd_problemas_lote3,confirmed
+cempas,prob_cempas,Problema público consolidado (lote 3): Destinação e reabilitação de animais silvestres apreendidos ou resgatados no Estado,src_ccd_problemas_lote3,confirmed
+cepa,prob_cepa,Problema público consolidado (lote 3): Conservação de abelhas e polinizadores e fortalecimento da meliponicultura,src_ccd_problemas_lote3,confirmed
+cia_gp,prob_cia_gp,Problema público consolidado (lote 3): Complexidade crescente da gestão normativa do Estado,src_ccd_problemas_lote3,confirmed
+ciatec,prob_ciatec,"Problema público consolidado (lote 3): Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",src_ccd_problemas_lote3,confirmed
+cmepp,prob_cmepp,Problema público consolidado (lote 3): Desenvolvimento do esporte paralímpico e do paradesporto,src_ccd_problemas_lote3,confirmed
+cpodv,prob_cpodv,"Problema público consolidado (lote 3): Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",src_ccd_problemas_lote3,confirmed
+ctaie,prob_ctaie,Problema público consolidado (lote 3): Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino,src_ccd_problemas_lote3,confirmed
+cacau_360,prob_cacau_360,"Problema público consolidado (lote 3): Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",src_ccd_problemas_lote3,confirmed
+dats,prob_dats,Problema público consolidado (lote 3): Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica,src_ccd_problemas_lote3,confirmed
+ia4gov,prob_ia4gov,Problema público consolidado (lote 3): Transformação digital da gestão governamental com aprendizado de máquina e IA,src_ccd_problemas_lote3,confirmed
+ccd_agricultura_tropical,prob_ccd_agricultura_tropical,"Problema público consolidado (lote 3): Sustentabilidade da agricultura tropical: ciência, biodiversidade e inovação",src_ccd_problemas_lote3,to_verify
+ccd_saude_unica_agropecuaria,prob_ccd_saude_unica_agropecuaria,Problema público consolidado (lote 3): Inovação agropecuária integrada à abordagem de Saúde Única,src_ccd_problemas_lote3,to_verify
+ccd_solos_arenosos,prob_ccd_solos_arenosos,Problema público consolidado (lote 3): Baixa resiliência de solos arenosos aos impactos das mudanças climáticas,src_ccd_problemas_lote3,to_verify
+ccd_comunicacao_publica,prob_ccd_comunicacao_publica,"Problema público consolidado (lote 3): Comunicação pública diante da transformação digital (IA, TV 3.0 e inovação cidadã)",src_ccd_problemas_lote3,to_verify
+ccd_citsmart,prob_ccd_citsmart,Problema público consolidado (lote 3): Integração entre ambientes promotores de inovação e ecossistemas locais de inovação,src_ccd_problemas_lote3,to_verify
+ccdiccs,prob_ccdiccs,Problema público consolidado (lote 3): Desenvolvimento das indústrias culturais e criativas,src_ccd_problemas_lote3,to_verify
+ccd_ia_generativa_na_avaliacao,prob_ccd_ia_generativa_na_avaliacao,Problema público consolidado (lote 3): Uso de IA generativa no processo de avaliação educacional,src_ccd_problemas_lote3,to_verify
+cepopi,prob_cepopi,Problema público consolidado (lote 3): Evidências e governança para políticas públicas de inovação,src_ccd_problemas_lote3,to_verify
+ccd_nf_e,prob_ccd_nf_e,Problema público consolidado (lote 3): Auditoria e compliance fiscal com inteligência analítica sobre notas fiscais eletrônicas,src_ccd_problemas_lote3,to_verify
+converge,prob_converge,Problema público consolidado (lote 3): Convergência de documentação com soluções digitais colaborativas,src_ccd_problemas_lote3,to_verify
+ccd_orientacoes_pge,prob_ccd_orientacoes_pge,Problema público consolidado (lote 3): Aplicação das orientações da PGE-SP pela gestão pública paulista,src_ccd_problemas_lote3,to_verify
+ccdip_pcd,prob_ccdip_pcd,Problema público consolidado (lote 3): Inclusão produtiva da pessoa com deficiência,src_ccd_problemas_lote3,to_verify
+ccd_sustenta_saude,prob_ccd_sustenta_saude,Problema público consolidado (lote 3): Modernização tecnológica e econômica do SUS,src_ccd_problemas_lote3,to_verify
+ccif_sus,prob_ccif_sus,Problema público consolidado (lote 3): Cuidados em fonoaudiologia no SUS,src_ccd_problemas_lote3,to_verify
+ccd_politicas_para_o_alcool,prob_ccd_politicas_para_o_alcool,Problema público consolidado (lote 3): Políticas públicas para o consumo de álcool,src_ccd_problemas_lote3,to_verify
+criar,prob_criar,"Problema público consolidado (lote 3): Inclusão, autonomia e reabilitação de pessoas com deficiência por meio da robótica",src_ccd_problemas_lote3,to_verify
+ccd_genero_e_substancias_psicoativas,prob_ccd_genero_e_substancias_psicoativas,Problema público consolidado (lote 3): Vulnerabilidade de mulheres e uso de substâncias psicoativas,src_ccd_problemas_lote3,to_verify
+cf_med,prob_cf_med,Problema público consolidado (lote 3): Detecção de resistência antimicrobiana com biossensores point-of-care,src_ccd_problemas_lote3,to_verify
+integra_cd,prob_integra_cd,Problema público consolidado (lote 3): Integração do cuidado em câncer digestivo,src_ccd_problemas_lote3,to_verify
+fgv_analytics_2,prob_fgv_analytics_2,Problema público consolidado (lote 3): Inteligência territorial para políticas de segurança pública,src_ccd_problemas_lote3,to_verify
+lappi_gove,prob_lappi_gove,Problema público consolidado (lote 3): Governança energética municipal,src_ccd_problemas_lote3,to_verify

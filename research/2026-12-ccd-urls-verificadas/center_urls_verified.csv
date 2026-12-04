@@ -1,0 +1,45 @@
+center_id,acronym,fapesp_process,call_year,official_url,url_kind,verification_method,verified_at
+crop,CROP,2020/07045-3,2019,https://ccd.fapesp.br/crop,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_manejo_de_pragas,CCD Manejo de Pragas,2021/11965-3,2021,https://ccd.fapesp.br/pragas,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+neutropec,NeuTroPec,2021/11922-2,2021,https://clusters.fapesp.br/programs/scd/neutropec,fapesp_cluster_page,HTTP 200 + search_web FAPESP verificado,2026-12-04
+ccd_sb100,CCD-SB100,2024/00985-1,2023,https://sb100.org.br/,site_proprio,HTTP 200 + title verificado,2026-12-04
+c_liga,C-Liga,2024/01069-9,2023,https://www.ccs.unicamp.br/c-liga/,instituicao_sede,HTTP 200 + title/h1 verificado,2026-12-04
+ccd_taebs,CCD-TAEBS,2024/01130-0,2023,https://ccd.fapesp.br/taebs,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+prointe_sp,PROINTE-SP,2024/01027-4,2023,https://ccd.fapesp.br/prointe,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+cemepi_pge,CeMEPI-PGE,2024/01122-7,2023,https://cemepi.fearp.usp.br/,instituicao_sede,HTTP 200 + title verificado,2026-12-04
+ccd_taal,CCD-TAAL,2024/00914-7,2023,https://site.fee.unicamp.br/ccdtaal/,instituicao_sede,HTTP 200 + title verificado,2026-12-04
+tecvida,Tecvida,2024/01120-4,2023,https://ccd.fapesp.br/tecvida,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+ccd_carbono_neutro,CCD Carbono Neutro,2024/01115-0,2023,https://ccd.fapesp.br/carbono-neutro,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+cepi_raiva,CePI-Raiva,2024/01094-3,2023,https://ccd.fapesp.br/cepi-raiva,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+ccd_cuidados_paliativos,CCD Cuidados Paliativos,2024/01468-0,2023,https://ccd.fapesp.br/paliativos,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_ercf,CCD-ERCF,2024/01059-3,2023,https://ccd.fapesp.br/ccd-ercf,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+cenas_abertas,Cenas Abertas,2025/07172-9,2024,https://ccd.fapesp.br/uso-drogas,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+hidrosis,HIDROSIS,2025/07367-4,2024,https://sites.usp.br/hidrosis/,instituicao_sede,search_web usp.br verificado,2026-12-04
+cistem,CISTEM,2025/06850-3,2024,https://ccd.fapesp.br/cistem,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+bfs,BFS,2025/07109-5,2024,https://ccd.fapesp.br/bioforti,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+ccd_shqv,CCD-SHQV,2025/07196-5,2024,https://ccd-shqv.iqsc.usp.br/,instituicao_sede,HTTP 200 + title verificado,2026-12-04
+cehigera,CEHIGERA,2025/06965-5,2024,https://www.cehigera.com.br/,site_proprio,HTTP 200 + title verificado,2026-12-04
+aquaintegra,AQUAINTEGRA,2025/06843-7,2024,https://ccd.fapesp.br/aquaintegra,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+cepex,CePEX,2025/07171-2,2024,https://ccd.fapesp.br/eventos-extremos,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+cacau_360,Cacau 360°,2025/06909-8,2024,https://cacau360.fundepag.br/,site_proprio,HTTP 200 + search_web verificado,2026-12-04
+ccd_biodiversidade_agricola,CCD Biodiversidade Agrícola,2025/07018-0,2024,https://ccd.fapesp.br/biodiversidade-agricola,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_infraestrutura_rodoviaria,CCD Infraestrutura Rodoviária,2025/07146-8,2024,https://ccd.fapesp.br/infraestrutura-rodoviaria,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_cidades_resilientes,CCD Cidades Resilientes,2025/07114-9,2024,https://ccd.fapesp.br/cidades-resilientes,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_hidrovias_urbanas,CCD Hidrovias Urbanas,2025/07142-2,2024,https://ccd.fapesp.br/hidrovias-urbanas,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_resiliencia_urbana,CCD Resiliência Urbana,2025/07159-2,2024,https://ccd.fapesp.br/resiliencia-urbana,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+saneaclima,SANEACLIMA,2025/07394-1,2024,https://ccd.fapesp.br/saneaclima,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+ccd_iaedu,CCD-IAEdu,2025/07162-3,2024,https://ccd.fapesp.br/ia-educacao-basica,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_iamai,CCD IAMAI,2025/07028-5,2024,https://ccd.fapesp.br/ia-matematica,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ciatec,CIATec,2025/07104-3,2024,https://ccd.fapesp.br/ciatec,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+cpodv,CPODV,2025/07173-5,2024,https://cpodv.fflch.usp.br/,instituicao_sede,HTTP 200 + title/texto verificado,2026-12-04
+ctaie,CTAIE,2025/07166-9,2024,https://ccd.fapesp.br/inclusao-escolar,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+cia_gp,CIA-GP,2025/07136-2,2024,https://ccd.fapesp.br/ia-gestao,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+dats,DATS,2025/07183-0,2024,https://ccd.fapesp.br/tecnologias-saude,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+integrasanca,IntegraSanca,2025/07160-0,2024,https://ccd.fapesp.br/integrasanca,fapesp_ccd_page,HTTP 200 + h1 verificado,2026-12-04
+ccd_esporte_paralimpico,CCD Esporte Paralímpico,2025/07078-2,2024,https://ccd.fapesp.br/educacao-fisica-inclusiva,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+cempas,CEMPAS,2025/07151-1,2024,https://www.fmvz.unesp.br/#!/ensino/cempas/,instituicao_sede,HTTP 200 FMVZ-Unesp verificado,2026-12-04
+cepa,CEPA,2025/07156-3,2024,https://ccd.fapesp.br/abelhas,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+aro_hcfmusp,ARO-HCFMUSP,2025/07154-0,2024,https://ccd.fapesp.br/pesquisas-clinicas,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_saude_mental_musica,CCD Saúde Mental Música,2025/07092-5,2024,https://ccd.fapesp.br/estudantes-musica,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_captura_de_co2,CCD Captura de CO2,2025/07179-3,2024,https://ccd.fapesp.br/armazenamento-co2,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04
+ccd_etanol,CCD Etanol,2025/07150-5,2024,https://ccd.fapesp.br/desenvolvimento-etanol,fapesp_ccd_page,HTTP 200 + h1/processo verificado,2026-12-04

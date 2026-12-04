@@ -15,6 +15,7 @@ from nexus.collect.ccd_enrichment import (
     import_ccd_outputs,
     import_ccd_roles,
     import_ccd_territories,
+    import_ccd_urls,
 )
 from nexus.collect.ccd_portal import import_ccd_portal
 from nexus.collect.center_sites import collect_center_sites
@@ -106,11 +107,17 @@ def build_parser() -> argparse.ArgumentParser:
         help="Importa problemas públicos, ODS, URLs e papéis validados (ADR 0004).",
     )
     enr_p.add_argument("--csv", default=None, help="CSV de enriquecimento (opcional).")
+    enr_p.add_argument("--source-id", default=None, help="source_id explícito do lote (opcional).")
     out_p = imp_sub.add_parser(
         "ccd-outputs",
         help="Importa entregas de políticas públicas para outputs/output_centers.",
     )
     out_p.add_argument("--csv", default=None, help="CSV de entregas (opcional).")
+    urls_p = imp_sub.add_parser(
+        "ccd-urls",
+        help="Preenche URLs oficiais verificadas em data/tables/centers.csv.",
+    )
+    urls_p.add_argument("--csv", default=None, help="CSV de URLs verificadas (opcional).")
     load_p = sub.add_parser("load", help="Carrega as tabelas num banco externo.")
     load_sub = load_p.add_subparsers(dest="target", required=True)
     pg_p = load_sub.add_parser(
@@ -203,7 +210,9 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     if args.command == "import" and args.source == "ccd-enrichment":
         counts = import_ccd_enrichment(
-            paths=paths, csv_path=Path(args.csv) if args.csv else None
+            paths=paths,
+            csv_path=Path(args.csv) if args.csv else None,
+            source_id=args.source_id,
         )
         print(json.dumps(counts, ensure_ascii=False, indent=2))
         return 0
@@ -212,6 +221,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         counts = import_ccd_outputs(
             paths=paths, csv_path=Path(args.csv) if args.csv else None
         )
+        print(json.dumps(counts, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.command == "import" and args.source == "ccd-urls":
+        counts = import_ccd_urls(paths=paths, csv_path=Path(args.csv) if args.csv else None)
         print(json.dumps(counts, ensure_ascii=False, indent=2))
         return 0
 

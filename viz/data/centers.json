@@ -1298,6 +1298,26 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "ccd_his_sp",
+        "acronym": "CCD HIS SP",
+        "program": "CCD",
+        "gap_score": 0.1775,
+        "potential_weight": 0.1775,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_cidades_sustentaveis",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "ctaie",
+        "acronym": "CTAIE",
+        "program": "CCD",
+        "gap_score": 0.15,
+        "potential_weight": 0.15,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "cpplei",
         "acronym": "CPPLEI",
         "program": "CCD",
@@ -1356,26 +1376,6 @@
         "real_weight": 0.0,
         "shared_themes": "ccd_cidades_sustentaveis;ccd_transicao_energetica",
         "shared_partners": "semil"
-      },
-      {
-        "center_id": "ccd_ercf",
-        "acronym": "CCD-ERCF",
-        "program": "CCD",
-        "gap_score": 0.0761,
-        "potential_weight": 0.1062,
-        "real_weight": 0.2835,
-        "shared_themes": "bv_eficiencia_energetica;ccd_transicao_energetica",
-        "shared_partners": "ipt;semil"
-      },
-      {
-        "center_id": "cirue",
-        "acronym": "CIRUE",
-        "program": "CCD",
-        "gap_score": 0.0758,
-        "potential_weight": 0.0758,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis;ccd_transicao_energetica",
-        "shared_partners": ""
       }
     ]
   },
@@ -2139,7 +2139,7 @@
     "call_year": "2019",
     "status": "ended",
     "fapesp_process": "2020/07045-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/crop",
     "coordinator": "Mariângela Cristofani-Yaly",
     "summary": "Temas: HLB; CRISPR; melhoramento genético; cana; café. Problema público declarado: Doenças, produtividade e sustentabilidade agrícola. Duração prevista: até 5 anos.",
     "territorial_scope": "São Paulo",
@@ -3762,6 +3762,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "ctaie",
+        "acronym": "CTAIE",
+        "program": "CCD",
+        "gap_score": 0.2,
+        "potential_weight": 0.2,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": "cti_ra"
+      },
+      {
         "center_id": "cistem",
         "acronym": "CISTEM",
         "program": "CCD",
@@ -3780,6 +3790,16 @@
         "real_weight": 0.0,
         "shared_themes": "bv_eficiencia_energetica;bv_energia;ccd_transicao_energetica",
         "shared_partners": "semil"
+      },
+      {
+        "center_id": "ccd_his_sp",
+        "acronym": "CCD HIS SP",
+        "program": "CCD",
+        "gap_score": 0.1075,
+        "potential_weight": 0.15,
+        "real_weight": 0.2835,
+        "shared_themes": "",
+        "shared_partners": ""
       },
       {
         "center_id": "saneaclima",
@@ -3820,26 +3840,6 @@
         "real_weight": 0.2835,
         "shared_themes": "bv_politicas_publicas;ccd_gestao_publica",
         "shared_partners": "semil"
-      },
-      {
-        "center_id": "hidrosis",
-        "acronym": "HIDROSIS",
-        "program": "CCD",
-        "gap_score": 0.0961,
-        "potential_weight": 0.0961,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_transicao_energetica",
-        "shared_partners": "semil"
-      },
-      {
-        "center_id": "ia4gov",
-        "acronym": "IA4GOV",
-        "program": "CCD",
-        "gap_score": 0.0938,
-        "potential_weight": 0.0938,
-        "real_weight": 0.0,
-        "shared_themes": "bv_ciencia_de_dados;bv_inteligencia_artificial;ccd_gestao_publica",
-        "shared_partners": ""
       }
     ]
   },
@@ -3858,7 +3858,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07172-9",
-    "url": "",
+    "url": "https://ccd.fapesp.br/uso-drogas",
     "coordinator": "Amâncio Jorge Silva Nunes de Oliveira",
     "summary": "Temas: políticas sobre drogas; avaliação longitudinal. Problema público declarado: Avaliação de políticas sobre cenas abertas de uso de drogas. Duração prevista: até 5 anos.",
     "territorial_scope": "Município de São Paulo",
@@ -4120,7 +4120,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07367-4",
-    "url": "",
+    "url": "https://sites.usp.br/hidrosis/",
     "coordinator": "André Bergsten Mendes",
     "summary": "Temas: logística hidroviária; eclusas; embarcações sustentáveis. Problema público declarado: Revalorização do transporte hidroviário. Duração prevista: até 5 anos.",
     "territorial_scope": "Sistema Tietê-Paraná; cidades paulistas",
@@ -4321,7 +4321,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/06850-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/cistem",
     "coordinator": "Andre Luiz Veiga Gimenes",
     "summary": "Temas: iluminação; net zero; IoT; IA; solar. Problema público declarado: Transição energética municipal e resiliência climática. Duração prevista: até 5 anos.",
     "territorial_scope": "Municípios paulistas; Birigui",
@@ -4558,7 +4558,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07109-5",
-    "url": "",
+    "url": "https://ccd.fapesp.br/bioforti",
     "coordinator": "André Rodrigues dos Reis",
     "summary": "Temas: biofortificação; alimentos funcionais; estudo clínico. Problema público declarado: Deficiência de selênio e doenças crônicas. Duração prevista: até 5 anos.",
     "territorial_scope": "São Paulo; Pompéia/Tupã",
@@ -4875,7 +4875,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07196-5",
-    "url": "",
+    "url": "https://ccd-shqv.iqsc.usp.br/",
     "coordinator": "Emanuel Carrilho",
     "summary": "Temas: biossensores; esgoto; IA; saúde pública. Problema público declarado: Contaminação de água/esgoto e vigilância. Duração prevista: até 5 anos.",
     "territorial_scope": "São Carlos",
@@ -5041,6 +5041,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "integrasanca",
+        "acronym": "IntegraSanca",
+        "program": "CCD",
+        "gap_score": 0.4909,
+        "potential_weight": 0.4909,
+        "real_weight": 0.0,
+        "shared_themes": "bv_inteligencia_artificial;ccd_gestao_publica",
+        "shared_partners": "pm_sao_carlos"
+      },
+      {
         "center_id": "ceuci",
         "acronym": "CEUCI",
         "program": "CCD",
@@ -5058,16 +5068,6 @@
         "potential_weight": 0.1969,
         "real_weight": 0.0,
         "shared_themes": "bv_politicas_publicas;ccd_gestao_publica",
-        "shared_partners": "pm_sao_carlos"
-      },
-      {
-        "center_id": "integrasanca",
-        "acronym": "IntegraSanca",
-        "program": "CCD",
-        "gap_score": 0.1909,
-        "potential_weight": 0.1909,
-        "real_weight": 0.0,
-        "shared_themes": "bv_inteligencia_artificial;ccd_gestao_publica",
         "shared_partners": "pm_sao_carlos"
       },
       {
@@ -5137,7 +5137,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/06965-5",
-    "url": "",
+    "url": "https://www.cehigera.com.br/",
     "coordinator": "Ernane José Xavier Costa",
     "summary": "Temas: sustentabilidade hídrica; gestão ambiental. Problema público declarado: Gestão de recursos hídricos e ambientais. Duração prevista: até 5 anos.",
     "territorial_scope": "Pirassununga e região",
@@ -5349,7 +5349,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/06843-7",
-    "url": "",
+    "url": "https://ccd.fapesp.br/aquaintegra",
     "coordinator": "Fabiana Garcia Scaloppi",
     "summary": "Temas: aquaponia; biofertilizantes; aquicultura. Problema público declarado: Efluentes da aquicultura e biofertilizantes. Duração prevista: até 5 anos.",
     "territorial_scope": "São Paulo",
@@ -5472,6 +5472,11 @@
         "ibge_code": "3550308",
         "name": "São Paulo",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3557105",
+        "name": "Votuporanga",
+        "activity_type": "campo"
       }
     ],
     "portfolio": {
@@ -5645,7 +5650,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07171-2",
-    "url": "",
+    "url": "https://ccd.fapesp.br/eventos-extremos",
     "coordinator": "João Paulo Papa",
     "summary": "Temas: eventos extremos; IA; radares; deslizamentos. Problema público declarado: Monitoramento e decisão para desastres. Duração prevista: até 5 anos.",
     "territorial_scope": "São Paulo",
@@ -5733,7 +5738,13 @@
         "weight": 1.0
       }
     ],
-    "territories": [],
+    "territories": [
+      {
+        "ibge_code": "3506003",
+        "name": "Bauru",
+        "activity_type": "sede"
+      }
+    ],
     "portfolio": {
       "total_researchers": 51,
       "linked_fellowships_active": 4,
@@ -13616,7 +13627,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/06909-8",
-    "url": "",
+    "url": "https://cacau360.fundepag.br/",
     "coordinator": "Valdecir Luccas",
     "summary": "A baixa oferta de cacau proveniente do Oeste Africano, sobretudo Costa do Marfim e Gana, responsáveis por mais de 70% da produção mundial, vem provocando altas históricas da commodity na bolsa, com valores superiores a 10 mil dólares a tonelada. Fatores como mudanças climáticas, incidência de pragas e doenças e envelhecimento dos cacaueiros, causaram quedas consecutivas de produtividade, impactando fortemente o fornecimento de cacau para o setor industrial, tanto alimentício como de cosméticos. Em 2025 será o quarto ano consecutivo de queda na oferta de cacau, que apresentou déficit próximo …",
     "territorial_scope": "",
@@ -13696,7 +13707,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cacau_360",
+        "label": "Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+        "domain": "",
+        "sdg": "2;8",
+        "evidence": "Problema público consolidado (lote 3): Queda da oferta mundial de cacau e baixa produtividade dos cacaueiros diante do clima, pragas e doenças",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -13892,7 +13912,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/00985-1",
-    "url": "",
+    "url": "https://sb100.org.br/",
     "coordinator": "Dirceu de Mattos Junior",
     "summary": "O Sistema Boletim 100 é um programa institucional do governo do Estado de São Paulo que disponibiliza, aos produtores rurais, ferramentas para decisões de manejo da fertilidade do solo há mais de 40 anos. Compõem esse sistema uma rede com cerca de 170 laboratórios de análise de solos e uma publicação organizada pelo Instituto Agronômico (IAC): o Boletim 100: recomendações de adubação e calagem para o Estado de São Paulo (B100), cuja edição impressa de 2022 traz recomendações para mais de 130 culturas, consolidadas a partir do trabalho de uma centena de especialistas. O objetivo do Centro é …",
     "territorial_scope": "",
@@ -14177,7 +14197,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_saude_unica_agropecuaria",
+        "label": "Inovação agropecuária integrada à abordagem de Saúde Única",
+        "domain": "",
+        "sdg": "2;3",
+        "evidence": "Problema público consolidado (lote 3): Inovação agropecuária integrada à abordagem de Saúde Única",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -14294,7 +14323,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07018-0",
-    "url": "",
+    "url": "https://ccd.fapesp.br/biodiversidade-agricola",
     "coordinator": "Alisson Fernando Chiorato",
     "summary": "O Centro busca estabelecer uma rede de pesquisa e desenvolvimento voltada à conservação e caracterização da biodiversidade agrícola do Instituto Agronômico (IAC) e de leguminosas forrageiras do Instituto de Zootecnia (IZ). O projeto se estrutura em três frentes: a preservação do patrimônio genético, por meio da expansão e modernização do Banco de Germoplasma de Sementes do IAC e da criação de coleções de campo e coleções nucleares em cultivo protegido; a caracterização do patrimônio genético, com a identificação e catalogação de características fenotípicas, genéticas, fitoquímicas e …",
     "territorial_scope": "",
@@ -14354,7 +14383,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_biodiversidade_agricola",
+        "label": "Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+        "domain": "",
+        "sdg": "2;15",
+        "evidence": "Problema público consolidado (lote 3): Conservação e caracterização da biodiversidade agrícola (germoplasma do IAC e forrageiras do IZ)",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -14635,7 +14673,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_resiliencia_agricola",
+        "label": "Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+        "domain": "",
+        "sdg": "2;13",
+        "evidence": "Problema público consolidado (lote 3): Produção de alimentos em qualidade e quantidade diante das adversidades climáticas",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -14856,7 +14903,7 @@
     "call_year": "2021",
     "status": "active",
     "fapesp_process": "2021/11965-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/pragas",
     "coordinator": "Mário Eidi Sato",
     "summary": "O objetivo do Centro é estabelecer novas estratégias para o manejo sustentável de algumas pragas e doenças de grande relevância para a agricultura, com ênfase no uso de agentes de controle biológico e variedades resistentes. O Centro quer favorecer o desenvolvimento e o registro de novos biopesticidas para uso na agricultura no Brasil e a criação de diversas startups por alunos de graduação e pós-graduação envolvidos nas pesquisas. Para atender a ação multidisciplinar, o Centro desenvolverá atividades em três plataformas: 1. Novas estratégias de manejo de pragas, doenças e plantas daninhas …",
     "territorial_scope": "",
@@ -15501,7 +15548,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01069-9",
-    "url": "",
+    "url": "https://www.ccs.unicamp.br/c-liga/",
     "coordinator": "Stanislav Moshkalev",
     "summary": "O objetivo principal do Centro é o desenvolvimento de novas tecnologias de conversão de lignina – subproduto do processo de fabricação de papel e celulose – em um material grafitizado para transformação de solos agrícolas e ambientais, por meio de processamento com micro-ondas. A lignina grafitizada será utilizada como aditivo para condicionamento de solo, criando um análogo de \"terra preta\", encontrada na Amazônia, de alta produtividade e ampla disponibilidade de nutrientes minerais e orgânicos. Os efeitos de transformação do solo com aditivos baseados em lignina grafitizada e outros …",
     "territorial_scope": "",
@@ -15787,7 +15834,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_solos_arenosos",
+        "label": "Baixa resiliência de solos arenosos aos impactos das mudanças climáticas",
+        "domain": "",
+        "sdg": "2;13;15",
+        "evidence": "Problema público consolidado (lote 3): Baixa resiliência de solos arenosos aos impactos das mudanças climáticas",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -15904,7 +15960,7 @@
     "call_year": "2021",
     "status": "active",
     "fapesp_process": "2021/11922-2",
-    "url": "",
+    "url": "https://clusters.fapesp.br/programs/scd/neutropec",
     "coordinator": "Renata Helena Branco Arnandes",
     "summary": "O NeuTroPec tem como missão atingir a neutralidade do carbono nos sistemas de criação de bovinos de corte. A expectativa é ampliar a área de produção com sistemas sustentáveis para a consolidação do plano ABC+ “Plano Setorial para Adaptação à Mudança do Clima e Baixa Emissão de Carbono na Agropecuária, com vistas ao Desenvolvimento Sustentável (2020-2030)\". As pesquisas têm foco em diferentes parâmetros relacionados à pecuária de baixo carbono, acompanhando todo o ciclo de vida do animal e sua relação com o ambiente. Serão abordados desde aspectos relacionados à reprodução, melhoramento …",
     "territorial_scope": "",
@@ -16478,7 +16534,16 @@
         "name": "Fundação Padre Anchieta"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_comunicacao_publica",
+        "label": "Comunicação pública diante da transformação digital (IA, TV 3.0 e inovação cidadã)",
+        "domain": "",
+        "sdg": "9;16",
+        "evidence": "Problema público consolidado (lote 3): Comunicação pública diante da transformação digital (IA, TV 3.0 e inovação cidadã)",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -16595,7 +16660,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07146-8",
-    "url": "",
+    "url": "https://ccd.fapesp.br/infraestrutura-rodoviaria",
     "coordinator": "Kamilla Vasconcelos Savasini",
     "summary": "A incorporação de material asfáltico fresado (RAP - Reclaimed Asphalt Pavement) na produção de novas misturas asfálticas para compor camadas de pavimentos representa uma alternativa significativa ao uso de materiais virgens, proporcionando benefícios econômicos, sociais e ambientais. A reciclagem de misturas asfálticas visa estabelecer um ciclo sustentável de reutilização de recursos naturais não-renováveis, reduzindo a demanda por novos agregados minerais e ligantes asfálticos. O uso de RAP na construção de novas camadas de pavimento é uma prática consolidada em diversos países. No entanto …",
     "territorial_scope": "",
@@ -16665,7 +16730,16 @@
         "name": "Departamento Nacional de Infraestrutura de Transportes"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_infraestrutura_rodoviaria",
+        "label": "Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+        "domain": "",
+        "sdg": "9;12",
+        "evidence": "Problema público consolidado (lote 3): Reciclagem de pavimento asfáltico fresado (RAP) para reduzir o uso de materiais virgens nas rodovias",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -16898,7 +16972,16 @@
         "name": "Secretaria de Ciência, Tecnologia e Inovação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_citsmart",
+        "label": "Integração entre ambientes promotores de inovação e ecossistemas locais de inovação",
+        "domain": "",
+        "sdg": "9;11",
+        "evidence": "Problema público consolidado (lote 3): Integração entre ambientes promotores de inovação e ecossistemas locais de inovação",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -17015,7 +17098,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07114-9",
-    "url": "",
+    "url": "https://ccd.fapesp.br/cidades-resilientes",
     "coordinator": "Filipe Antonio Marques Falcetta",
     "summary": "O Centro de Ciência para o Desenvolvimento (CCD) - Cidades Resilientes a Inundações tem como missão desenvolver soluções científicas, tecnológicas e urbanísticas para mitigar os impactos socioambientais e econômicos das inundações urbanas no estado de São Paulo, com foco inicial na Região Metropolitana de São Paulo (RMSP). Os problemas enfrentados - como aumento da frequência de eventos extremos, vulnerabilidades territoriais, ausência de ferramentas preditivas eficazes e desarticulação entre dados e políticas públicas - exigem uma abordagem transdisciplinar e inovadora. O projeto propõe a …",
     "territorial_scope": "",
@@ -17160,7 +17243,16 @@
         "name": "Tribunal de Contas do Município de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_cidades_resilientes",
+        "label": "Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+        "domain": "",
+        "sdg": "11;13",
+        "evidence": "Problema público consolidado (lote 3): Impactos socioambientais e econômicos das inundações urbanas, com foco inicial na RMSP",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -17484,6 +17576,11 @@
     ],
     "territories": [
       {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "parceria"
+      },
+      {
         "ibge_code": "3552205",
         "name": "Sorocaba",
         "activity_type": "sede"
@@ -17528,83 +17625,83 @@
     ],
     "top_gap_neighbors": [
       {
-        "center_id": "hidrosis",
-        "acronym": "HIDROSIS",
+        "center_id": "ctaie",
+        "acronym": "CTAIE",
         "program": "CCD",
-        "gap_score": 0.0909,
-        "potential_weight": 0.0909,
-        "real_weight": 0.0,
-        "shared_themes": "bv_desenvolvimento_regional;ccd_cidades_sustentaveis",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_crescimento_urbano",
-        "acronym": "CCD Crescimento Urbano",
-        "program": "CCD",
-        "gap_score": 0.0734,
-        "potential_weight": 0.1024,
-        "real_weight": 0.2835,
-        "shared_themes": "ccd_cidades_sustentaveis",
-        "shared_partners": "sduh"
-      },
-      {
-        "center_id": "ccd_cidades_resilientes",
-        "acronym": "CCD Cidades Resilientes",
-        "program": "CCD",
-        "gap_score": 0.0722,
-        "potential_weight": 0.0722,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis",
-        "shared_partners": "sduh"
-      },
-      {
-        "center_id": "ceuci",
-        "acronym": "CEUCI",
-        "program": "CCD",
-        "gap_score": 0.0667,
-        "potential_weight": 0.0667,
-        "real_weight": 0.0,
-        "shared_themes": "bv_desenvolvimento_urbano;ccd_cidades_sustentaveis",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_comunicacao_publica",
-        "acronym": "CCD Comunicação Pública",
-        "program": "CCD",
-        "gap_score": 0.0625,
-        "potential_weight": 0.0625,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_citsmart",
-        "acronym": "CCD-CITSmart",
-        "program": "CCD",
-        "gap_score": 0.0625,
-        "potential_weight": 0.0625,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccdip_pcd",
-        "acronym": "CCDIP-PcD",
-        "program": "CCD",
-        "gap_score": 0.0625,
-        "potential_weight": 0.0625,
+        "gap_score": 0.3357,
+        "potential_weight": 0.3357,
         "real_weight": 0.0,
         "shared_themes": "ccd_inclusao",
         "shared_partners": ""
       },
       {
-        "center_id": "fgv_cidades",
-        "acronym": "FGV Cidades",
+        "center_id": "ceuci",
+        "acronym": "CEUCI",
         "program": "CCD",
-        "gap_score": 0.0625,
-        "potential_weight": 0.0625,
+        "gap_score": 0.2167,
+        "potential_weight": 0.2167,
         "real_weight": 0.0,
-        "shared_themes": "ccd_cidades_sustentaveis;ccd_inclusao",
+        "shared_themes": "bv_desenvolvimento_urbano;ccd_cidades_sustentaveis",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
+        "program": "CCD",
+        "gap_score": 0.1833,
+        "potential_weight": 0.1833,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_inclusao",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "cepil",
+        "acronym": "CePIL/CePISIP",
+        "program": "CCD",
+        "gap_score": 0.1775,
+        "potential_weight": 0.1775,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_cidades_sustentaveis",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "cpten",
+        "acronym": "CPTEn",
+        "program": "CCD",
+        "gap_score": 0.1075,
+        "potential_weight": 0.15,
+        "real_weight": 0.2835,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "biota_sintese",
+        "acronym": "BIOTA Síntese",
+        "program": "CCD",
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "nutera",
+        "acronym": "Nutera",
+        "program": "CCD",
+        "gap_score": 0.1,
+        "potential_weight": 0.1,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "ccd_esporte_paralimpico",
+        "acronym": "CCD Esporte Paralímpico",
+        "program": "CCD",
+        "gap_score": 0.0985,
+        "potential_weight": 0.0985,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_inclusao",
         "shared_partners": ""
       }
     ]
@@ -17974,7 +18071,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07142-2",
-    "url": "",
+    "url": "https://ccd.fapesp.br/hidrovias-urbanas",
     "coordinator": "Alexandre Carlos Penha Delijaicov",
     "summary": "As mudanças climáticas e a variação dos regimes hídricos representam um importante desafio para o transporte hidroviário no Estado de São Paulo. A promoção da navegação fluvial urbana - que se caracteriza por ser realizada em canais e lagos navegáveis estreitos e rasos em águas restritas confinadas entre barragens - pode significar uma relevante contribuição social, econômica e ambiental para adaptação das cidades paulistas aos impactos das mudanças do clima.",
     "territorial_scope": "",
@@ -18014,7 +18111,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_hidrovias_urbanas",
+        "label": "Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos",
+        "domain": "",
+        "sdg": "9;11;13",
+        "evidence": "Problema público consolidado (lote 3): Navegação fluvial urbana diante das mudanças climáticas e da variação dos regimes hídricos",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -18382,6 +18488,26 @@
         "shared_partners": "embrapa"
       },
       {
+        "center_id": "ccd_his_sp",
+        "acronym": "CCD HIS SP",
+        "program": "CCD",
+        "gap_score": 0.2167,
+        "potential_weight": 0.2167,
+        "real_weight": 0.0,
+        "shared_themes": "bv_desenvolvimento_urbano;ccd_cidades_sustentaveis",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "integrasanca",
+        "acronym": "IntegraSanca",
+        "program": "CCD",
+        "gap_score": 0.1857,
+        "potential_weight": 0.1857,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
+        "shared_partners": ""
+      },
+      {
         "center_id": "ccd_taebs",
         "acronym": "CCD-TAEBS",
         "program": "CCD",
@@ -18390,6 +18516,16 @@
         "real_weight": 0.0,
         "shared_themes": "",
         "shared_partners": "pm_campinas"
+      },
+      {
+        "center_id": "ctaie",
+        "acronym": "CTAIE",
+        "program": "CCD",
+        "gap_score": 0.15,
+        "potential_weight": 0.15,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
       },
       {
         "center_id": "saneaclima",
@@ -18420,36 +18556,6 @@
         "real_weight": 0.2835,
         "shared_themes": "ccd_cidades_sustentaveis",
         "shared_partners": "pm_campinas"
-      },
-      {
-        "center_id": "fgv_cidades",
-        "acronym": "FGV Cidades",
-        "program": "CCD",
-        "gap_score": 0.0938,
-        "potential_weight": 0.0938,
-        "real_weight": 0.0,
-        "shared_themes": "bv_inovacao;ccd_cidades_sustentaveis;ccd_gestao_publica",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "nutera",
-        "acronym": "Nutera",
-        "program": "CCD",
-        "gap_score": 0.075,
-        "potential_weight": 0.075,
-        "real_weight": 0.0,
-        "shared_themes": "",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_manejo_de_pragas",
-        "acronym": "CCD Manejo de Pragas",
-        "program": "CCD",
-        "gap_score": 0.0722,
-        "potential_weight": 0.0722,
-        "real_weight": 0.0,
-        "shared_themes": "",
-        "shared_partners": "embrapa"
       }
     ]
   },
@@ -18718,7 +18824,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07159-2",
-    "url": "",
+    "url": "https://ccd.fapesp.br/resiliencia-urbana",
     "coordinator": "Ana Paula Margarido Menegazzo",
     "summary": "O Centro visa desenvolver soluções sustentáveis para os desafios ambientais associados à indústria cerâmica e de materiais de construção em São Paulo, com foco no Polo Cerâmico de Santa Gertrudes (PCSG). O estudo abordará a emissão e determinação das fontes de materiais particulados (MP10), a gestão de rejeitos minerais e resíduos da construção civil (RCC/RCD), além de propor sistemas construtivos resilientes. A metodologia integra três eixos: 1) Identificação das fontes de emissão de material particulado (MP10) e rateio de contribuição destas para a concentração de MP10, com campanhas de …",
     "territorial_scope": "",
@@ -19347,7 +19453,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07394-1",
-    "url": "",
+    "url": "https://ccd.fapesp.br/saneaclima",
     "coordinator": "Marcelo Antunes Nolasco",
     "summary": "O CCD SANEACLIMA busca resposta estratégica ao problema da universalização dos serviços de saneamento no Estado de São Paulo, agravada pelos impactos da crise climática. O centro busca tornar os serviços de saneamento das cidades paulistas mais resilientes e alinhados aos Objetivos de Desenvolvimento Sustentável da ONU, atuando em quatro eixos interdependentes. Eixo 1 (Planejamento e Articulação): fortalecer os instrumentos de planejamento municipal e regional, integrando a resiliência climática para impulsionar a universalização dos serviços. Eixo 2 (Resiliência Hídrica com Fontes …",
     "territorial_scope": "",
@@ -19671,6 +19777,16 @@
         "shared_partners": "pm_sao_carlos"
       },
       {
+        "center_id": "integrasanca",
+        "acronym": "IntegraSanca",
+        "program": "CCD",
+        "gap_score": 0.1607,
+        "potential_weight": 0.1607,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
+        "shared_partners": "pm_sao_carlos"
+      },
+      {
         "center_id": "ceuci",
         "acronym": "CEUCI",
         "program": "CCD",
@@ -19709,16 +19825,6 @@
         "real_weight": 0.0,
         "shared_themes": "bv_politicas_publicas;ccd_gestao_publica;ccd_transicao_energetica",
         "shared_partners": "semil"
-      },
-      {
-        "center_id": "ccas_fgv",
-        "acronym": "CCAS-FGV",
-        "program": "CCD",
-        "gap_score": 0.1,
-        "potential_weight": 0.1,
-        "real_weight": 0.0,
-        "shared_themes": "",
-        "shared_partners": ""
       }
     ]
   },
@@ -19959,7 +20065,16 @@
         "name": "Secretaria da Cultura, Economia e Indústria Criativas do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccdiccs",
+        "label": "Desenvolvimento das indústrias culturais e criativas",
+        "domain": "",
+        "sdg": "8",
+        "evidence": "Problema público consolidado (lote 3): Desenvolvimento das indústrias culturais e criativas",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -20076,7 +20191,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07162-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/ia-educacao-basica",
     "coordinator": "Seiji Isotani",
     "summary": "O CCD-IAEdu vai desenvolver, implementar e avaliar soluções baseadas em Inteligência Artificial (IA) para enfrentar os principais desafios da educação básica do Estado de São Paulo. O projeto estrutura-se em quatro metas complementares: (1) IA aplicada à sustentabilidade e recomposição das aprendizagens, desenvolvendo sistemas tutores inteligentes adaptativos e plataformas gamificadas para identificação e tratamento personalizado de lacunas educacionais; (2) IA aplicada à formação docente e planejamento de aulas, criando ambientes de simulação imersivos para capacitação de professores e …",
     "territorial_scope": "",
@@ -20116,7 +20231,16 @@
         "name": "Secretaria de Governo do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_iaedu",
+        "label": "Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",
+        "domain": "",
+        "sdg": "4",
+        "evidence": "Problema público consolidado (lote 3): Desafios da educação básica paulista, como a recomposição das aprendizagens, com inteligência artificial",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -20258,7 +20382,16 @@
         "name": "Universidade Virtual do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_ia_generativa_na_avaliacao",
+        "label": "Uso de IA generativa no processo de avaliação educacional",
+        "domain": "",
+        "sdg": "4",
+        "evidence": "Problema público consolidado (lote 3): Uso de IA generativa no processo de avaliação educacional",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -20375,7 +20508,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07028-5",
-    "url": "",
+    "url": "https://ccd.fapesp.br/ia-matematica",
     "coordinator": "Roberto Marcondes Cesar Junior",
     "summary": "O CCD-IAMAI tem como missão realizar pesquisa para fortalecer e promover a inovação na educação matemática com suporte da inteligência artificial, criando, aplicando e disseminando tecnologias inovadoras para a aprendizagem e o ensino dessa área do conhecimento. O IAMAI está estruturado em seis subprojetos interconectados, garantindo que diferentes linhas de pesquisa e desenvolvimento avancem simultaneamente e de forma coordenada. O subprojeto Datasets e Ferramentas de IA para Educação Matemática fornece a base tecnológica para o IAMAI. A partir dessa base, três subprojetos exploram …",
     "territorial_scope": "",
@@ -20400,7 +20533,16 @@
         "name": "Secretaria da Educação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_iamai",
+        "label": "Inovação na educação matemática com apoio de inteligência artificial",
+        "domain": "",
+        "sdg": "4",
+        "evidence": "Problema público consolidado (lote 3): Inovação na educação matemática com apoio de inteligência artificial",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -20821,7 +20963,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07104-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/ciatec",
     "coordinator": "Carlos Bandeira de Mello Monteiro",
     "summary": "O CIATec tem foco no desenvolvimento de uma plataforma digital de jogos educacionais adaptativos guiados por Inteligência Artificial voltada à promoção da educação inclusiva. A iniciativa visa atender estudantes do 1º ao 5º ano do ensino fundamental da rede pública do Estado de São Paulo, com especial atenção aos estudantes com Transtorno do Espectro Autista (TEA). A plataforma será composta por jogos colaborativos acessíveis, baseados nos princípios do Desenho Universal para a Aprendizagem e nos Quatro Pilares da Educação da UNESCO (aprender a conhecer, a fazer, a conviver e a ser). Por meio …",
     "territorial_scope": "",
@@ -20861,7 +21003,16 @@
         "name": "Secretaria da Educação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ciatec",
+        "label": "Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",
+        "domain": "",
+        "sdg": "4;10",
+        "evidence": "Problema público consolidado (lote 3): Educação inclusiva nos anos iniciais da rede pública, com atenção a estudantes com TEA",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -21041,7 +21192,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07173-5",
-    "url": "",
+    "url": "https://cpodv.fflch.usp.br/",
     "coordinator": "Maria Célia Pereira Lima Hernandes",
     "summary": "O Centro congrega projetos em andamento e estimula novas iniciativas focadas na deficiência visual e está estruturado em quatro eixos interconectados: (1) Mapeamento e Observatório da Deficiência Visual (MOb) (2) Abordagens Didático-Pedagógicas e Desenvolvimento de Soluções Estratégicas (ADPD) (3) Recursos para Atividades de Vida Autônoma (RAVA) (4) Acessibilidade Cultural (AC)",
     "territorial_scope": "",
@@ -21096,7 +21247,16 @@
         "name": "Secretaria da Educação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cpodv",
+        "label": "Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+        "domain": "",
+        "sdg": "4;10",
+        "evidence": "Problema público consolidado (lote 3): Inclusão e autonomia de pessoas com deficiência visual na educação, na vida diária e na cultura",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -21130,6 +21290,11 @@
         "ibge_code": "3550308",
         "name": "São Paulo",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3552205",
+        "name": "Sorocaba",
+        "activity_type": "parceria"
       }
     ],
     "portfolio": {
@@ -21285,7 +21450,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07166-9",
-    "url": "",
+    "url": "https://ccd.fapesp.br/inclusao-escolar",
     "coordinator": "Maria Cecilia Martinelli",
     "summary": "O Centro vai identificar e mapear as necessidades de acessibilidade de estudantes com deficiência ou com dificuldades de comunicação e/ou aprendizagem na rede pública de ensino do Estado de São Paulo. A partir do mapeamento anual, serão desenvolvidas soluções em tecnologia assistiva e ações de formação continuada para educadores, visando promover práticas pedagógicas inclusivas e o uso apropriado de recursos tecnológicos. O projeto pretende avaliar aproximadamente 200 estudantes por ano e oferecer programas de capacitação para os professores desses estudantes, especialmente quando houver …",
     "territorial_scope": "",
@@ -21325,7 +21490,16 @@
         "name": "Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ctaie",
+        "label": "Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino",
+        "domain": "",
+        "sdg": "4;10",
+        "evidence": "Problema público consolidado (lote 3): Necessidades de acessibilidade de estudantes com deficiência na rede pública de ensino",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -21365,6 +21539,11 @@
       }
     ],
     "territories": [
+      {
+        "ibge_code": "3509502",
+        "name": "Campinas",
+        "activity_type": "parceria"
+      },
       {
         "ibge_code": "3550308",
         "name": "São Paulo",
@@ -21410,6 +21589,26 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "ccd_his_sp",
+        "acronym": "CCD HIS SP",
+        "program": "CCD",
+        "gap_score": 0.3357,
+        "potential_weight": 0.3357,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_inclusao",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
+        "program": "CCD",
+        "gap_score": 0.3318,
+        "potential_weight": 0.3318,
+        "real_weight": 0.0,
+        "shared_themes": "bv_formacao_de_professores;bv_tecnologia_assistiva;ccd_educacao;ccd_inclusao",
+        "shared_partners": ""
+      },
+      {
         "center_id": "cpodv",
         "acronym": "CPODV",
         "program": "CCD",
@@ -21430,14 +21629,14 @@
         "shared_partners": "sedpcd"
       },
       {
-        "center_id": "ccd_taebs",
-        "acronym": "CCD-TAEBS",
+        "center_id": "cpten",
+        "acronym": "CPTEn",
         "program": "CCD",
-        "gap_score": 0.1818,
-        "potential_weight": 0.1818,
+        "gap_score": 0.2,
+        "potential_weight": 0.2,
         "real_weight": 0.0,
-        "shared_themes": "bv_formacao_de_professores;bv_tecnologia_assistiva;ccd_educacao;ccd_inclusao",
-        "shared_partners": ""
+        "shared_themes": "",
+        "shared_partners": "cti_ra"
       },
       {
         "center_id": "ccdip_pcd",
@@ -21450,41 +21649,21 @@
         "shared_partners": "sedpcd"
       },
       {
+        "center_id": "ceuci",
+        "acronym": "CEUCI",
+        "program": "CCD",
+        "gap_score": 0.15,
+        "potential_weight": 0.15,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "cmdta",
         "acronym": "CMDTA",
         "program": "CCD",
         "gap_score": 0.15,
         "potential_weight": 0.15,
-        "real_weight": 0.0,
-        "shared_themes": "bv_tecnologia_assistiva;ccd_inclusao",
-        "shared_partners": "sedpcd"
-      },
-      {
-        "center_id": "cmepp",
-        "acronym": "CMEPP",
-        "program": "CCD",
-        "gap_score": 0.1455,
-        "potential_weight": 0.1455,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_inclusao",
-        "shared_partners": "sedpcd"
-      },
-      {
-        "center_id": "tecvida",
-        "acronym": "Tecvida",
-        "program": "CCD",
-        "gap_score": 0.1409,
-        "potential_weight": 0.1409,
-        "real_weight": 0.0,
-        "shared_themes": "bv_tecnologia_assistiva;ccd_inclusao",
-        "shared_partners": "sedpcd"
-      },
-      {
-        "center_id": "ccd_taal",
-        "acronym": "CCD-TAAL",
-        "program": "CCD",
-        "gap_score": 0.1381,
-        "potential_weight": 0.1381,
         "real_weight": 0.0,
         "shared_themes": "bv_tecnologia_assistiva;ccd_inclusao",
         "shared_partners": "sedpcd"
@@ -21506,7 +21685,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01130-0",
-    "url": "",
+    "url": "https://ccd.fapesp.br/taebs",
     "coordinator": "Ivani Rodrigues Silva",
     "summary": "O CCD-TAEBS tem como missão desenvolver pesquisa aplicada a políticas linguísticas para a educação de surdos, com foco na produção de materiais didáticos bilíngues elaborados com tecnologias digitais. O objetivo é a construção de materiais didáticos acessíveis de ensino da língua portuguesa que atendam às necessidades linguísticas dos surdos sob a perspectiva bi/multilíngue, na qual se considera o português escrito como a segunda língua do estudante surdo e a Libras como língua de interação e instrução. As ações serão desenvolvidas com apoio das secretarias de educação dos municípios de …",
     "territorial_scope": "",
@@ -21649,6 +21828,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "ctaie",
+        "acronym": "CTAIE",
+        "program": "CCD",
+        "gap_score": 0.3318,
+        "potential_weight": 0.3318,
+        "real_weight": 0.0,
+        "shared_themes": "bv_formacao_de_professores;bv_tecnologia_assistiva;ccd_educacao;ccd_inclusao",
+        "shared_partners": ""
+      },
+      {
         "center_id": "biota_sintese",
         "acronym": "BIOTA Síntese",
         "program": "CCD",
@@ -21669,13 +21858,13 @@
         "shared_partners": ""
       },
       {
-        "center_id": "ctaie",
-        "acronym": "CTAIE",
+        "center_id": "ccd_his_sp",
+        "acronym": "CCD HIS SP",
         "program": "CCD",
-        "gap_score": 0.1818,
-        "potential_weight": 0.1818,
+        "gap_score": 0.1833,
+        "potential_weight": 0.1833,
         "real_weight": 0.0,
-        "shared_themes": "bv_formacao_de_professores;bv_tecnologia_assistiva;ccd_educacao;ccd_inclusao",
+        "shared_themes": "ccd_inclusao",
         "shared_partners": ""
       },
       {
@@ -21717,16 +21906,6 @@
         "real_weight": 0.0,
         "shared_themes": "",
         "shared_partners": ""
-      },
-      {
-        "center_id": "cepil",
-        "acronym": "CePIL/CePISIP",
-        "program": "CCD",
-        "gap_score": 0.1222,
-        "potential_weight": 0.1222,
-        "real_weight": 0.0,
-        "shared_themes": "",
-        "shared_partners": "pm_campinas"
       }
     ]
   },
@@ -22020,7 +22199,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01027-4",
-    "url": "",
+    "url": "https://ccd.fapesp.br/prointe",
     "coordinator": "Paulo Furquim de Azevedo",
     "summary": "O Centro PROINTE-SP é resultado de parceria entre a Procuradoria Geral do Estado de São Paulo (PGE-SP) e o Insper com o propósito de desenvolver tecnologias para gestão e análise de dados capazes de auxiliar a gestão dos processos judiciais, a tomada de decisões para avaliação de custos e a conveniência de mudanças em procedimentos administrativos. O objetivo é evitar os custos da judicialização excessiva e desnecessária, com efeitos positivos para a Administração Pública e o Judiciário, reduzindo o seu impacto sobre as contas públicas financiadas por toda a sociedade. Temas relacionados às …",
     "territorial_scope": "",
@@ -22270,7 +22449,16 @@
         "name": "Secretaria de Desenvolvimento Urbano e Habitação do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cepopi",
+        "label": "Evidências e governança para políticas públicas de inovação",
+        "domain": "",
+        "sdg": "9;16",
+        "evidence": "Problema público consolidado (lote 3): Evidências e governança para políticas públicas de inovação",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -22412,7 +22600,16 @@
         "name": "Companhia de Processamento de Dados do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ia4gov",
+        "label": "Transformação digital da gestão governamental com aprendizado de máquina e IA",
+        "domain": "",
+        "sdg": "9;16",
+        "evidence": "Problema público consolidado (lote 3): Transformação digital da gestão governamental com aprendizado de máquina e IA",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -22633,7 +22830,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07136-2",
-    "url": "",
+    "url": "https://ccd.fapesp.br/ia-gestao",
     "coordinator": "Marcelo Fantinato",
     "summary": "O Centro de IA e Gestão Pública (CIA-GP), proposto pela Universidade de São Paulo em parceria com a Secretaria da Casa Civil do Governo do Estado de São Paulo, busca enfrentar a complexidade crescente na gestão normativa através do desenvolvimento e aplicação de técnicas avançadas de Inteligência Artificial (IA), mineração de processos e direito computacional. Esta iniciativa visa aprimorar significativamente a análise, tramitação e acompanhamento de propostas de atos normativos no âmbito governamental. O Estado de São Paulo enfrenta um elevado volume de atos normativos que exigem precisão …",
     "territorial_scope": "",
@@ -22658,7 +22855,16 @@
         "name": "Casa Civil do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cia_gp",
+        "label": "Complexidade crescente da gestão normativa do Estado",
+        "domain": "",
+        "sdg": "16",
+        "evidence": "Problema público consolidado (lote 3): Complexidade crescente da gestão normativa do Estado",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -22889,7 +23095,16 @@
         "name": "Controladoria Geral do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_nf_e",
+        "label": "Auditoria e compliance fiscal com inteligência analítica sobre notas fiscais eletrônicas",
+        "domain": "",
+        "sdg": "16;17",
+        "evidence": "Problema público consolidado (lote 3): Auditoria e compliance fiscal com inteligência analítica sobre notas fiscais eletrônicas",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -23006,7 +23221,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07183-0",
-    "url": "",
+    "url": "https://ccd.fapesp.br/tecnologias-saude",
     "coordinator": "Daniel Wei Liang Wang",
     "summary": "A judicialização da saúde tem se tornado cada vez mais relevante para os sistemas de Saúde e de Justiça. Embora a judicialização permita o acesso rápido a novas tecnologias, as decisões judiciais que ignoram a política de saúde e a evidência científica levam a uma alocação de recursos injusta e ineficiente do ponto de vista populacional. Em 2024, o Supremo Tribunal Federal (STF) estabeleceu parâmetros por meio de teses de repercussão geral para a concessão de medicamentos fora da política de saúde (Temas 6 e 1234). Tais parâmetros buscam reverter o padrão decisório então predominante para …",
     "territorial_scope": "",
@@ -23046,7 +23261,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_dats",
+        "label": "Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica",
+        "domain": "",
+        "sdg": "3;16",
+        "evidence": "Problema público consolidado (lote 3): Judicialização da saúde com decisões que ignoram a política de saúde e a evidência científica",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -23222,7 +23446,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01122-7",
-    "url": "",
+    "url": "https://cemepi.fearp.usp.br/",
     "coordinator": "Luciana Romano Morilas",
     "summary": "O Centro vai identificar e analisar os processos organizacionais e judiciais/administrativos envolvendo a Fazenda Pública, criar um banco de dados para fornecer evidências baseadas em dados para Políticas Públicas, aprimorar a eficiência na Administração da PGE-SP, por meio da colaboração multidisciplinar de pesquisadores, e promover o acesso à justiça de forma sustentável. Os resultados serão usados para orientar ações internas na PGE-SP e determinar as relações de causalidade em relação aos incentivos para o litígio, visando à eficiência e ao uso mais eficaz dos recursos públicos. O Centro …",
     "territorial_scope": "",
@@ -23450,7 +23674,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07160-0",
-    "url": "",
+    "url": "https://ccd.fapesp.br/integrasanca",
     "coordinator": "Kalinka Regina Lucas Jaquie Castelo Branco",
     "summary": "O IntegraSanca tem como objetivo investigar a integração e a interoperabilidade de dados do município de São Carlos, possibilitando a comunicação segura, inteligente e eficiente entre diferentes setores da prefeitura, no âmbito não só municipal mas também estadual. O projeto visa modernizar a gestão pública são-carlense, promover a transparência e melhorar a prestação de serviços à população. O IntegraSanca engloba 4 áreas de ação: banco de dados, inteligência artificial, segurança da informação e engenharia de software.",
     "territorial_scope": "",
@@ -23519,6 +23743,11 @@
       }
     ],
     "territories": [
+      {
+        "ibge_code": "3548906",
+        "name": "São Carlos",
+        "activity_type": "dados"
+      },
       {
         "ibge_code": "3548906",
         "name": "São Carlos",
@@ -23612,10 +23841,30 @@
         "center_id": "ccd_shqv",
         "acronym": "CCD-SHQV",
         "program": "CCD",
-        "gap_score": 0.1909,
-        "potential_weight": 0.1909,
+        "gap_score": 0.4909,
+        "potential_weight": 0.4909,
         "real_weight": 0.0,
         "shared_themes": "bv_inteligencia_artificial;ccd_gestao_publica",
+        "shared_partners": "pm_sao_carlos"
+      },
+      {
+        "center_id": "ceuci",
+        "acronym": "CEUCI",
+        "program": "CCD",
+        "gap_score": 0.1857,
+        "potential_weight": 0.1857,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "saneaclima",
+        "acronym": "SANEACLIMA",
+        "program": "CCD",
+        "gap_score": 0.1607,
+        "potential_weight": 0.1607,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_gestao_publica",
         "shared_partners": "pm_sao_carlos"
       },
       {
@@ -23661,26 +23910,6 @@
       {
         "center_id": "ccd_orientacoes_pge",
         "acronym": "CCD Orientações PGE",
-        "program": "CCD",
-        "gap_score": 0.0833,
-        "potential_weight": 0.0833,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_gestao_publica",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_giep",
-        "acronym": "CCD-GIEP",
-        "program": "CCD",
-        "gap_score": 0.0833,
-        "potential_weight": 0.0833,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_gestao_publica",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "cepopi",
-        "acronym": "CEPoPI",
         "program": "CCD",
         "gap_score": 0.0833,
         "potential_weight": 0.0833,
@@ -23745,7 +23974,16 @@
         "name": "Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_converge",
+        "label": "Convergência de documentação com soluções digitais colaborativas",
+        "domain": "",
+        "sdg": "",
+        "evidence": "Problema público consolidado (lote 3): Convergência de documentação com soluções digitais colaborativas",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -23887,7 +24125,16 @@
         "name": "Procuradoria Geral do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_orientacoes_pge",
+        "label": "Aplicação das orientações da PGE-SP pela gestão pública paulista",
+        "domain": "",
+        "sdg": "16",
+        "evidence": "Problema público consolidado (lote 3): Aplicação das orientações da PGE-SP pela gestão pública paulista",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -24256,7 +24503,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/00914-7",
-    "url": "",
+    "url": "https://site.fee.unicamp.br/ccdtaal/",
     "coordinator": "José Mario de Martino",
     "summary": "O CCD-TAAL busca avançar no desenvolvimento de soluções que reduzam as barreiras de comunicação entre a comunidade surda e a ouvinte, por meio do desenvolvimento de abordagens para a tradução automática da Língua Brasileira de Sinais (Libras) para português, e vice-versa, explorando modernas técnicas de aprendizado de máquina baseadas em redes neurais profundas.",
     "territorial_scope": "",
@@ -24523,7 +24770,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07078-2",
-    "url": "",
+    "url": "https://ccd.fapesp.br/educacao-fisica-inclusiva",
     "coordinator": "Maria Luíza Tanure Alves",
     "summary": "O Centro tem o objetivo de promover o acesso de pessoas com deficiência à atividade física e ao esporte em diversos contextos, como escolar, de lazer, saúde e alto rendimento. A proposta está estruturada em duas linhas principais: Equidade e Educação Física Inclusiva, que visa a inserção do paradesporto no currículo escolar e a formação de professores para atuação inclusiva, e Iniciação e Alto Rendimento no Esporte Paralímpico, que foca em estratégias para ampliar o acesso, permanência e desempenho de jovens com deficiência no esporte paralímpico. A infraestrutura do centro contará com apoio …",
     "territorial_scope": "",
@@ -24655,7 +24902,32 @@
       {
         "ibge_code": "3509502",
         "name": "Campinas",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3509502",
+        "name": "Campinas",
         "activity_type": "sede"
+      },
+      {
+        "ibge_code": "3523404",
+        "name": "Itatiba",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3526704",
+        "name": "Leme",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3556206",
+        "name": "Valinhos",
+        "activity_type": "parceria"
+      },
+      {
+        "ibge_code": "3556701",
+        "name": "Vinhedo",
+        "activity_type": "parceria"
       }
     ],
     "portfolio": {
@@ -24697,6 +24969,16 @@
     ],
     "top_gap_neighbors": [
       {
+        "center_id": "ccd_taebs",
+        "acronym": "CCD-TAEBS",
+        "program": "CCD",
+        "gap_score": 0.1285,
+        "potential_weight": 0.1285,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_inclusao",
+        "shared_partners": "pm_campinas"
+      },
+      {
         "center_id": "ciatec",
         "acronym": "CIATec",
         "program": "CCD",
@@ -24704,6 +24986,26 @@
         "potential_weight": 0.1111,
         "real_weight": 0.0,
         "shared_themes": "bv_educacao_inclusiva;ccd_inclusao",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "ctaie",
+        "acronym": "CTAIE",
+        "program": "CCD",
+        "gap_score": 0.1017,
+        "potential_weight": 0.1017,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_inclusao",
+        "shared_partners": ""
+      },
+      {
+        "center_id": "ccd_his_sp",
+        "acronym": "CCD HIS SP",
+        "program": "CCD",
+        "gap_score": 0.0985,
+        "potential_weight": 0.0985,
+        "real_weight": 0.0,
+        "shared_themes": "ccd_inclusao",
         "shared_partners": ""
       },
       {
@@ -24717,64 +25019,34 @@
         "shared_partners": ""
       },
       {
-        "center_id": "ccd_taebs",
-        "acronym": "CCD-TAEBS",
+        "center_id": "ceuci",
+        "acronym": "CEUCI",
         "program": "CCD",
-        "gap_score": 0.0785,
-        "potential_weight": 0.0785,
+        "gap_score": 0.0786,
+        "potential_weight": 0.0786,
         "real_weight": 0.0,
-        "shared_themes": "ccd_inclusao",
+        "shared_themes": "",
         "shared_partners": "pm_campinas"
       },
       {
-        "center_id": "cmepp",
-        "acronym": "CMEPP",
+        "center_id": "cepil",
+        "acronym": "CePIL/CePISIP",
         "program": "CCD",
-        "gap_score": 0.05,
-        "potential_weight": 0.05,
+        "gap_score": 0.0654,
+        "potential_weight": 0.0654,
         "real_weight": 0.0,
-        "shared_themes": "ccd_inclusao",
-        "shared_partners": ""
+        "shared_themes": "",
+        "shared_partners": "pm_campinas"
       },
       {
-        "center_id": "tecvida",
-        "acronym": "Tecvida",
+        "center_id": "biota_sintese",
+        "acronym": "BIOTA Síntese",
         "program": "CCD",
-        "gap_score": 0.0455,
-        "potential_weight": 0.0455,
+        "gap_score": 0.0546,
+        "potential_weight": 0.0546,
         "real_weight": 0.0,
-        "shared_themes": "ccd_inclusao",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ctaie",
-        "acronym": "CTAIE",
-        "program": "CCD",
-        "gap_score": 0.0417,
-        "potential_weight": 0.0417,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_inclusao",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "ccd_his_sp",
-        "acronym": "CCD HIS SP",
-        "program": "CCD",
-        "gap_score": 0.0385,
-        "potential_weight": 0.0385,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_inclusao",
-        "shared_partners": ""
-      },
-      {
-        "center_id": "cpodv",
-        "acronym": "CPODV",
-        "program": "CCD",
-        "gap_score": 0.0358,
-        "potential_weight": 0.05,
-        "real_weight": 0.2835,
-        "shared_themes": "ccd_inclusao",
-        "shared_partners": ""
+        "shared_themes": "",
+        "shared_partners": "pm_campinas"
       }
     ]
   },
@@ -24793,7 +25065,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01120-4",
-    "url": "",
+    "url": "https://ccd.fapesp.br/tecvida",
     "coordinator": "Arturo Forner Cordero",
     "summary": "O Centro tem como objetivo prover soluções para restaurar ou manter a mobilidade das pessoas com deficiências ou limitações motoras causadas por problemas como lesão medular, acidente vascular cerebral, doenças como Parkinson ou envelhecimento. O projeto visa o desenvolvimento de soluções baseadas em cadeiras de rodas e em exoesqueletos de membros inferiores, que possam ser personalizados e ajustados conforme as demandas dos usuários. Também contempla a criação de uma rede de sensores que permita monitorar a postura, o movimento e a interação do usuário com o ambiente e fornecer informações …",
     "territorial_scope": "",
@@ -25396,7 +25668,16 @@
         "name": "Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cmepp",
+        "label": "Desenvolvimento do esporte paralímpico e do paradesporto",
+        "domain": "",
+        "sdg": "3;10",
+        "evidence": "Problema público consolidado (lote 3): Desenvolvimento do esporte paralímpico e do paradesporto",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -25619,7 +25900,16 @@
         "name": "Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccdip_pcd",
+        "label": "Inclusão produtiva da pessoa com deficiência",
+        "domain": "",
+        "sdg": "8;10",
+        "evidence": "Problema público consolidado (lote 3): Inclusão produtiva da pessoa com deficiência",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -25776,7 +26066,16 @@
         "name": "Secretaria de Desenvolvimento Econômico do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_mam",
+        "label": "Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva",
+        "domain": "",
+        "sdg": "9",
+        "evidence": "Problema público consolidado (lote 3): Gargalos tecnológicos na cadeia produtiva de componentes metálicos por manufatura aditiva",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -25961,7 +26260,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01115-0",
-    "url": "",
+    "url": "https://ccd.fapesp.br/carbono-neutro",
     "coordinator": "Liedi Legi Bariani Bernucci",
     "summary": "O CCD Carbono Neutro irá apoiar as cidades no combate às mudanças climáticas, propondo soluções para aumentar a resiliência das infraestruturas urbanas e das pessoas, incorporar tecnologias baseadas na natureza e trazer soluções para o mercado que possam contribuir para a redução das emissões nas cidades. O Centro terá três linhas de ação: 1. Descarbonização do ambiente urbano, tecnologias de redução de emissões de gases de efeito estuda (GEE) e resiliência climática; 2. Transformação digital e monitoramento dos serviços e operações para mitigação de emissões de GEE e resiliência climática em …",
     "territorial_scope": "",
@@ -26280,6 +26579,16 @@
         "shared_partners": ""
       },
       {
+        "center_id": "cpodv",
+        "acronym": "CPODV",
+        "program": "CCD",
+        "gap_score": 0.075,
+        "potential_weight": 0.075,
+        "real_weight": 0.0,
+        "shared_themes": "",
+        "shared_partners": ""
+      },
+      {
         "center_id": "ccarbon_2021_10573_4",
         "acronym": "CCARBON",
         "program": "CEPID",
@@ -26298,16 +26607,6 @@
         "real_weight": 0.2835,
         "shared_themes": "ccd_meio_ambiente",
         "shared_partners": "pm_santos"
-      },
-      {
-        "center_id": "cepex",
-        "acronym": "CePEX",
-        "program": "CCD",
-        "gap_score": 0.0643,
-        "potential_weight": 0.0643,
-        "real_weight": 0.0,
-        "shared_themes": "ccd_meio_ambiente",
-        "shared_partners": "cemaden"
       }
     ]
   },
@@ -26326,7 +26625,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07151-1",
-    "url": "",
+    "url": "https://www.fmvz.unesp.br/#!/ensino/cempas/",
     "coordinator": "Sheila Canevese Rahal",
     "summary": "O Centro de Ciência para o Desenvolvimento \"Cetras Universitário: CEMPAS (Centro de Medicina e Pesquisa em Animais Selvagens)\" constitui ambiente adequado de parceria colaborativa entre a Universidade e a Secretaria de Meio Ambiente, Infraestrutura e Logística (Semil) do Estado de São Paulo, contribuindo diretamente para a resolução da problemática dos animais silvestres no Estado, além de impulsionar o desenvolvimento de pesquisas na área. No ano de 2024, o CEMPAS recebeu autorização para operar como um empreendimento de fauna silvestre do estado de São Paulo, sendo classificado como Centro …",
     "territorial_scope": "",
@@ -26351,7 +26650,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cempas",
+        "label": "Destinação e reabilitação de animais silvestres apreendidos ou resgatados no Estado",
+        "domain": "",
+        "sdg": "15",
+        "evidence": "Problema público consolidado (lote 3): Destinação e reabilitação de animais silvestres apreendidos ou resgatados no Estado",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -26499,7 +26807,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07156-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/abelhas",
     "coordinator": "Tiago Mauricio Francoy",
     "summary": "O CEPA é uma iniciativa voltada à conservação e uso sustentável das abelhas no Brasil, com o objetivo de transformar conhecimento técnico-científico em ações concretas que promovam impacto ambiental, social e econômico, contribuindo com a formulação de políticas públicas para a conservação dos polinizadores e o fortalecimento da meliponicultura. A proposta estrutura-se em três frentes de trabalho interligadas: 1. Educação ambiental para o desenvolvimento de cidades sustentáveis; 2. Mapeamento participativo da biodiversidade e paisagismo funcional; e 3. Caracterização e bioprospecção dos …",
     "territorial_scope": "",
@@ -26534,7 +26842,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cepa",
+        "label": "Conservação de abelhas e polinizadores e fortalecimento da meliponicultura",
+        "domain": "",
+        "sdg": "2;15",
+        "evidence": "Problema público consolidado (lote 3): Conservação de abelhas e polinizadores e fortalecimento da meliponicultura",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -27156,7 +27473,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_sustenta_saude",
+        "label": "Modernização tecnológica e econômica do SUS",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 3): Modernização tecnológica e econômica do SUS",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -27273,7 +27599,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07154-0",
-    "url": "",
+    "url": "https://ccd.fapesp.br/pesquisas-clinicas",
     "coordinator": "Rossana Pulcineli Vieira Francisco",
     "summary": "A presente proposta visa à criação do Centro Avançado para o Desenvolvimento de Pesquisas Clínicas - ARO-HCFMUSP, uma iniciativa estratégica sediada no Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo (HC-FMUSP), em parceria com a Secretaria de Estado da Saúde de São Paulo (SES-SP) e a Faculdade de Medicina da USP. O Centro será estruturado como uma Organização Acadêmica de Pesquisa (Academic Research Organization - ARO), dedicada à produção de evidências científicas para subsidiar políticas públicas de saúde baseadas em dados robustos e contextualizados à realidade …",
     "territorial_scope": "",
@@ -27298,7 +27624,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_aro_hcfmusp",
+        "label": "Capacidade limitada de pesquisa clínica acadêmica no SUS paulista",
+        "domain": "",
+        "sdg": "3;9",
+        "evidence": "Problema público consolidado (lote 3): Capacidade limitada de pesquisa clínica acadêmica no SUS paulista",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -27512,7 +27847,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccif_sus",
+        "label": "Cuidados em fonoaudiologia no SUS",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 3): Cuidados em fonoaudiologia no SUS",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -27887,7 +28231,16 @@
         "name": "Gabinete do Vice-Governador do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_politicas_para_o_alcool",
+        "label": "Políticas públicas para o consumo de álcool",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 3): Políticas públicas para o consumo de álcool",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -28837,7 +29190,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01094-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/cepi-raiva",
     "coordinator": "Esper Georges Kallás",
     "summary": "O Centro de Produção e Imunobiológicos - Vacina da Raiva (CePI - Raiva) tem como objetivo a produção, o melhoramento e a autossuficiência de vacinas da raiva em condições de Boas Práticas de Produção para uso humano, visando o futuro abastecimento e fornecimento ao PNI para distribuição e uso na população brasileira pelo SUS. Duas principais atividades: 1. Retomada da produção do IFA da vacina da raiva e melhoria da vacina de vírus inativado. O Centro irá retomar e atualizar o processo produtivo da vacina de vírus inativado, frente às novas tecnologias existentes, como o uso de sistemas …",
     "territorial_scope": "",
@@ -29118,7 +29471,16 @@
         "name": "Secretaria dos Direitos da Pessoa com Deficiência do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_criar",
+        "label": "Inclusão, autonomia e reabilitação de pessoas com deficiência por meio da robótica",
+        "domain": "",
+        "sdg": "3;10",
+        "evidence": "Problema público consolidado (lote 3): Inclusão, autonomia e reabilitação de pessoas com deficiência por meio da robótica",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -29260,7 +29622,16 @@
         "name": "Gabinete do Vice-Governador do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_genero_e_substancias_psicoativas",
+        "label": "Vulnerabilidade de mulheres e uso de substâncias psicoativas",
+        "domain": "",
+        "sdg": "3;5",
+        "evidence": "Problema público consolidado (lote 3): Vulnerabilidade de mulheres e uso de substâncias psicoativas",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -29697,7 +30068,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_cf_med",
+        "label": "Detecção de resistência antimicrobiana com biossensores point-of-care",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 3): Detecção de resistência antimicrobiana com biossensores point-of-care",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -30314,7 +30694,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_integra_cd",
+        "label": "Integração do cuidado em câncer digestivo",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 3): Integração do cuidado em câncer digestivo",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -30466,7 +30855,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_nutera",
+        "label": "Acesso limitado a terapia celular e imunoterapias avançadas (CAR-T) para pacientes com neoplasias",
+        "domain": "",
+        "sdg": "3",
+        "evidence": "Problema público consolidado (lote 3): Acesso limitado a terapia celular e imunoterapias avançadas (CAR-T) para pacientes com neoplasias",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [
       {
         "output_id": "out_nutera_fabrica_de_produtos_celulares",
@@ -30706,7 +31104,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01468-0",
-    "url": "",
+    "url": "https://ccd.fapesp.br/paliativos",
     "coordinator": "Ricardo Tavares de Carvalho",
     "summary": "O Observatório Regional de Saúde em doenças de evolução avançada e cuidados paliativos se alinha à Política Pública de Cuidados Paliativos do Brasil, que propõe uma mudança de paradigma na Assistência à Saúde, com organização de ações que vão do diagnóstico da prevalência destas condições em todos os níveis de atenção à saúde, recursos humanos, sua capacitação atual e treinamento específico, incluindo gestores, para a construção de uma rede assistencial efetiva. O CCD será um polo de pesquisas integradas pela Faculdade de Medicina da USP, Fundação Getúlio Vargas, Instituto de Reabilitação do …",
     "territorial_scope": "",
@@ -31232,7 +31630,16 @@
         "name": "Secretaria de Estado da Saúde de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_radioligantes_psma",
+        "label": "Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA)",
+        "domain": "",
+        "sdg": "3;9",
+        "evidence": "Problema público consolidado (lote 3): Falta de alternativas terapêuticas no SUS para pacientes com câncer não responsivos aos tratamentos disponíveis (radiofármacos PSMA)",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -31426,7 +31833,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07092-5",
-    "url": "",
+    "url": "https://ccd.fapesp.br/estudantes-musica",
     "coordinator": "Graziela Bortz",
     "summary": "Este projeto de pesquisa busca investigar a saúde mental de adolescentes e jovens estudantes de música, utilizando uma abordagem mista que combina pesquisa quantitativa e qualitativa. A proposta está alinhada aos desafios elencados no CCD 2024, abordando indicadores para diagnóstico e tomada de decisão em políticas públicas na cultura, bem como metodologias de avaliação de programas de formação musical. O estudo será sediado no Instituto de Artes da UNESP, com colaborações internacionais e interdisciplinares em áreas como psicologia da música, cognição, neurobiologia e estatística. Os …",
     "territorial_scope": "",
@@ -31451,7 +31858,16 @@
         "name": "Secretaria da Cultura, Economia e Indústria Criativas do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_saude_mental_musica",
+        "label": "Saúde mental de adolescentes e jovens estudantes de música e avaliação de programas de formação musical",
+        "domain": "",
+        "sdg": "3;4",
+        "evidence": "Problema público consolidado (lote 3): Saúde mental de adolescentes e jovens estudantes de música e avaliação de programas de formação musical",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -31647,7 +32063,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_agricultura_tropical",
+        "label": "Sustentabilidade da agricultura tropical: ciência, biodiversidade e inovação",
+        "domain": "",
+        "sdg": "2;15",
+        "evidence": "Problema público consolidado (lote 3): Sustentabilidade da agricultura tropical: ciência, biodiversidade e inovação",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -32046,7 +32471,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_pescado_para_saude",
+        "label": "Baixo consumo de peixes e alimentos de origem aquática pela população",
+        "domain": "",
+        "sdg": "2;3;14",
+        "evidence": "Problema público consolidado (lote 3): Baixo consumo de peixes e alimentos de origem aquática pela população",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [
       {
         "output_id": "out_pescado_para_saude_cartilha_resumo_sobre_consumo",
@@ -32301,7 +32735,16 @@
         "name": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_pbis",
+        "label": "Baixa tecnificação da indústria alimentícia e oferta limitada de ingredientes saudáveis, com efeito sobre doenças crônicas",
+        "domain": "",
+        "sdg": "2;3;9",
+        "evidence": "Problema público consolidado (lote 3): Baixa tecnificação da indústria alimentícia e oferta limitada de ingredientes saudáveis, com efeito sobre doenças crônicas",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -32622,7 +33065,16 @@
         "name": "Secretaria da Segurança Pública do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_fgv_analytics_2",
+        "label": "Inteligência territorial para políticas de segurança pública",
+        "domain": "",
+        "sdg": "16",
+        "evidence": "Problema público consolidado (lote 3): Inteligência territorial para políticas de segurança pública",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -32926,7 +33378,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07179-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/armazenamento-co2",
     "coordinator": "Bruno Souza Carmo",
     "summary": "O CCD em Captura e Armazenamento de CO2 (CCS) está integrado à produção de etanol pela indústria sucroenergética paulista. O CCS vinculado à produção de bioenergia é denominado de BECCS (Bioenergy with Carbon Capture and Storage) e se caracteriza como tecnologia emergente em escala internacional para a promoção de uma rota de descarbonização sustentável para o segmento de bioenergia, fundamental para a indústria energética brasileira e paulista. A iniciativa prevê o desenvolvimento e implementação do primeiro projeto piloto de BECCS no Estado de São Paulo (SP), a partir do qual se espera …",
     "territorial_scope": "",
@@ -32951,7 +33403,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_ccd_captura_de_co2",
+        "label": "Descarbonização da bioenergia por captura e armazenamento do CO2 da produção de etanol (BECCS)",
+        "domain": "",
+        "sdg": "7;9;13",
+        "evidence": "Problema público consolidado (lote 3): Descarbonização da bioenergia por captura e armazenamento do CO2 da produção de etanol (BECCS)",
+        "confidence": "confirmed"
+      }
+    ],
     "outputs": [],
     "themes": [
       {
@@ -33144,7 +33605,7 @@
     "call_year": "2024",
     "status": "active",
     "fapesp_process": "2025/07150-5",
-    "url": "",
+    "url": "https://ccd.fapesp.br/desenvolvimento-etanol",
     "coordinator": "Luis Augusto Barbosa Cortez",
     "summary": "O CCD Etanol vai atuar nos seguintes eixos: Etanol 1G e 2G , Produção de Etanol de Milho, Uso do DDG do Etanol de Milho, Mudança do Uso do Solo, Análise de Ciclo de Vida do Etanol, Emissões Veículos Etanol Híbrido vs. Elétrico, Novos Produtos a partir do Etanol e Derivados, e Mais Empregos e Mais Desenvolvimento. Entre os produtos a serem gerados pelo CCD Etanol estão a criação de novos modelos de produção integrando energia e pecuária, a geração de estudos e metodologias visando aumentar os benefícios econômicos, e políticas públicas que ofereçam mais clareza possibilitando maior …",
     "territorial_scope": "",
@@ -33444,7 +33905,7 @@
     "call_year": "2023",
     "status": "active",
     "fapesp_process": "2024/01059-3",
-    "url": "",
+    "url": "https://ccd.fapesp.br/ccd-ercf",
     "coordinator": "Adriano Marim de Oliveira",
     "summary": "O Centro de Ciências para o Desenvolvimento em Energias Renováveis e Combustíveis do Futuro foi criado para enfrentar os desafios relacionados à descarbonização da indústria e do setor de transporte paulista de forma economicamente viável e ambientalmente adequada. O CCD buscará soluções para implementação do hidrogênio de baixa intensidade de carbono com as seguintes verticais de pesquisa: Produção, Armazenamento e Transporte, Usos e Aplicações e Regulamentação, de modo a buscar o protagonismo do Estado de São Paulo no desenvolvimento de tecnologias avançadas e na promoção da indústria …",
     "territorial_scope": "",
@@ -33759,7 +34220,16 @@
         "name": "Secretaria de Meio Ambiente, Infraestrutura e Logística do Estado de São Paulo"
       }
     ],
-    "problems": [],
+    "problems": [
+      {
+        "problem_id": "prob_lappi_gove",
+        "label": "Governança energética municipal",
+        "domain": "",
+        "sdg": "7;11",
+        "evidence": "Problema público consolidado (lote 3): Governança energética municipal",
+        "confidence": "to_verify"
+      }
+    ],
     "outputs": [],
     "themes": [
       {

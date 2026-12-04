@@ -39,6 +39,7 @@ ibge_code,name,source_id,confidence
 3519055,Holambra,src_ibge_codigos,confirmed
 3519071,Hortolândia,src_ibge_codigos,confirmed
 3520509,Indaiatuba,src_ibge_codigos,confirmed
+3523404,Itatiba,src_ibge_codigos,confirmed
 3524303,Jaboticabal,src_ibge_codigos,confirmed
 3524600,Jacupiranga,src_ibge_codigos,confirmed
 3524709,Jaguariúna,src_ibge_codigos,confirmed
@@ -46,6 +47,7 @@ ibge_code,name,source_id,confidence
 3525904,Jundiaí,src_ibge_codigos,confirmed
 3526308,Lagoinha,src_ibge_codigos,confirmed
 3526407,Laranjal Paulista,src_ibge_codigos,confirmed
+3526704,Leme,src_ibge_codigos,confirmed
 3526902,Limeira,src_ibge_codigos,confirmed
 3527207,Lorena,src_ibge_codigos,confirmed
 3527603,Luís Antônio,src_ibge_codigos,confirmed
@@ -108,3 +110,4 @@ ibge_code,name,source_id,confidence
 3555000,Tupã,src_ibge_codigos,confirmed
 3556206,Valinhos,src_ibge_codigos,confirmed
 3556701,Vinhedo,src_ibge_codigos,confirmed
+3557105,Votuporanga,src_ibge_codigos,confirmed

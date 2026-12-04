@@ -918,6 +918,9 @@ PROTECTED_SOURCES = {
     "src_ccd_territorios_lote2",
     "src_ccd_enrichment_49",
     "src_ccd_policy_outputs",
+    "src_ccd_problemas_lote3",
+    "src_ccd_territorios_lote3",
+    "src_ccd_urls_verificadas",
 }
 
 

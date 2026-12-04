@@ -2,12 +2,18 @@
 
 from __future__ import annotations
 
+import csv
 import json
 import shutil
 from pathlib import Path
 
 from nexus.config import Paths
 from nexus.export import export_all
+
+
+def _count_rows(path: Path) -> int:
+    with path.open(encoding="utf-8", newline="") as handle:
+        return sum(1 for _ in csv.DictReader(handle))
 
 
 def test_export_all_writes_seven_enriched_json_files(tmp_path: Path) -> None:
@@ -37,8 +43,10 @@ def test_export_all_writes_seven_enriched_json_files(tmp_path: Path) -> None:
     assert cp2b["portfolio"]["total_researchers"] > 0
     assert len(cp2b["top_real_neighbors"]) > 0
 
-    assert summary["counts"]["outputs"] == 16
-    assert summary["counts"]["public_problems"] == 70
+    assert summary["counts"]["outputs"] == _count_rows(src.tables_dir / "outputs.csv") == 16
+    assert summary["counts"]["public_problems"] == _count_rows(
+        src.tables_dir / "public_problems.csv"
+    )
     assert cp2b["outputs"] == []
     pescado = next(c for c in centers if c["center_id"] == "pescado_para_saude")
     assert [o["title"][:6] for o in pescado["outputs"]] == ["Cartil", "Manual", "Turma "]

@@ -8,10 +8,12 @@ from pathlib import Path
 
 from nexus.collect.ccd_enrichment import (
     OUTPUTS_SOURCE_ID,
+    PROBLEMS_LOTE3_SOURCE_ID,
     import_ccd_enrichment,
     import_ccd_outputs,
     import_ccd_roles,
     import_ccd_territories,
+    import_ccd_urls,
 )
 from nexus.config import SP_MUNICIPALITY_COORDS, SP_MUNICIPALITY_NAMES, Paths
 
@@ -610,3 +612,136 @@ def test_import_ccd_outputs_normalizes_year_resolves_and_is_idempotent(tmp_path:
     )
     for name, content in snapshot.items():
         assert (cfg.tables_dir / name).read_bytes() == content
+
+
+def test_import_ccd_urls_fills_empty_and_preserves_existing(tmp_path: Path) -> None:
+    cfg = _tmp_paths(tmp_path)
+    centers_path = cfg.tables_dir / "centers.csv"
+    rows = _read_csv(centers_path)
+    for r in rows:
+        if r["center_id"] == "ccd_sb100":
+            r["url"] = ""
+        if r["center_id"] == "cp2b":
+            r["url"] = "https://www.nipe.unicamp.br/cp2b/"
+    _write_csv(centers_path, list(rows[0].keys()), rows)
+
+    csv_file = _write_csv(
+        tmp_path / "urls.csv",
+        [
+            "center_id",
+            "acronym",
+            "fapesp_process",
+            "call_year",
+            "official_url",
+            "url_kind",
+            "verification_method",
+            "verified_at",
+        ],
+        [
+            {
+                "center_id": "ccd_sb100",
+                "acronym": "CCD-SB100",
+                "fapesp_process": "2024/00985-1",
+                "call_year": "2023",
+                "official_url": "https://sb100.org.br/",
+                "url_kind": "site_proprio",
+                "verification_method": "HTTP 200",
+                "verified_at": "2026-12-04",
+            },
+            {
+                "center_id": "cp2b",
+                "acronym": "CP2b",
+                "fapesp_process": "2024/01112-1",
+                "call_year": "2023",
+                "official_url": "https://cp2b.unicamp.br/",
+                "url_kind": "site_proprio",
+                "verification_method": "HTTP 200",
+                "verified_at": "2026-12-04",
+            },
+            {
+                "center_id": "ia4gov",
+                "acronym": "IA4GOV",
+                "fapesp_process": "2025/07198-8",
+                "call_year": "2024",
+                "official_url": "https://ccd.fapesp.br/",
+                "url_kind": "fapesp_root",
+                "verification_method": "generic",
+                "verified_at": "2026-12-04",
+            },
+        ],
+    )
+
+    stats1 = import_ccd_urls(cfg, csv_path=csv_file)
+    assert stats1["urls_filled"] == 1
+    assert stats1["skipped_existing"] == 1
+    assert stats1["skipped_invalid"] == 1
+
+    after = {r["center_id"]: r for r in _read_csv(centers_path)}
+    assert after["ccd_sb100"]["url"] == "https://sb100.org.br/"
+    assert after["cp2b"]["url"] == "https://www.nipe.unicamp.br/cp2b/"
+
+    # Idempotência
+    snap = centers_path.read_text(encoding="utf-8")
+    stats2 = import_ccd_urls(cfg, csv_path=csv_file)
+    assert stats2["urls_filled"] == 0
+    assert centers_path.read_text(encoding="utf-8") == snap
+
+
+def test_import_ccd_enrichment_lote3_uses_its_own_source_and_is_idempotent(
+    tmp_path: Path,
+) -> None:
+    cfg = _tmp_paths(tmp_path)
+    cp_path = cfg.tables_dir / "center_problems.csv"
+    links = [r for r in _read_csv(cp_path) if r["center_id"] != "lappi_gove"]
+    _write_csv(cp_path, list(links[0].keys()), links)
+    pp_path = cfg.tables_dir / "public_problems.csv"
+    problems = [r for r in _read_csv(pp_path) if r["problem_id"] != "prob_lappi_gove"]
+    _write_csv(pp_path, list(problems[0].keys()), problems)
+
+    src_dir = tmp_path / "research" / "2026-12-ccd-problemas-territorios-lote3"
+    src_dir.mkdir(parents=True)
+    fields = [
+        "center_acronym",
+        "fapesp_process",
+        "call_year",
+        "demandante_acronym",
+        "demandante_name",
+        "role",
+        "public_problem",
+        "sdg_codes",
+        "official_url",
+        "evidence",
+        "source_url",
+        "confidence",
+    ]
+    src = _write_csv(
+        src_dir / "center_problems_lote3.csv",
+        fields,
+        [
+            {
+                "center_acronym": "LAPPI-GOVE",
+                "fapesp_process": "2026/04948-9",
+                "call_year": "2025",
+                "public_problem": "Governança energética municipal",
+                "sdg_codes": "11;7",
+                "evidence": "Apenas título oficial no portal.",
+                "confidence": "to_verify",
+            }
+        ],
+    )
+
+    first = import_ccd_enrichment(cfg, csv_path=src)
+    assert first["problems_inserted"] == 1
+    assert first["roles_skipped_guard"] == 1
+
+    link = next(r for r in _read_csv(cp_path) if r["center_id"] == "lappi_gove")
+    assert link["source_id"] == PROBLEMS_LOTE3_SOURCE_ID
+    assert link["evidence"].startswith("Problema público consolidado (lote 3)")
+    problem = next(r for r in _read_csv(pp_path) if r["problem_id"] == link["problem_id"])
+    assert problem["sdg"] == "7;11"
+    assert problem["confidence"] == "to_verify"
+    sources = {r["source_id"] for r in _read_csv(cfg.tables_dir / "sources.csv")}
+    assert PROBLEMS_LOTE3_SOURCE_ID in sources
+
+    second = import_ccd_enrichment(cfg, csv_path=src)
+    assert second["problems_inserted"] == 0

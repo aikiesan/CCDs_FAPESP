@@ -369,12 +369,25 @@
       "properties": {
         "ibge_code": "3506003",
         "name": "Bauru",
-        "center_count": 1,
-        "sede_count": 1,
+        "center_count": 2,
+        "sede_count": 2,
         "atuacao_count": 0,
-        "researchers_sum": 49,
-        "fellowships_sum": 56,
+        "researchers_sum": 100,
+        "fellowships_sum": 62,
         "centers": [
+          {
+            "center_id": "cepex",
+            "acronym": "CePEX",
+            "name": "Centro Paulista de Integração de Dados para Monitoramento de Eventos Extremos (CePEX)",
+            "program": "CCD",
+            "activity_types": [
+              "sede"
+            ],
+            "coordinator": "João Paulo Papa",
+            "fapesp_process": "2025/07171-2",
+            "total_researchers": 51,
+            "confidence": "confirmed"
+          },
           {
             "center_id": "cmdta",
             "acronym": "CMDTA",
@@ -748,11 +761,11 @@
       "properties": {
         "ibge_code": "3509502",
         "name": "Campinas",
-        "center_count": 42,
+        "center_count": 44,
         "sede_count": 38,
-        "atuacao_count": 8,
-        "researchers_sum": 1708,
-        "fellowships_sum": 1602,
+        "atuacao_count": 11,
+        "researchers_sum": 1753,
+        "fellowships_sum": 1612,
         "centers": [
           {
             "center_id": "bios",
@@ -942,6 +955,7 @@
             "name": "Centro de Pesquisa e Inovação em Equidade, Educação Física Inclusiva e Esporte Paralímpico",
             "program": "CCD",
             "activity_types": [
+              "parceria",
               "sede"
             ],
             "coordinator": "Maria Luíza Tanure Alves",
@@ -960,6 +974,19 @@
             "coordinator": "Luis Augusto Barbosa Cortez",
             "fapesp_process": "2025/07150-5",
             "total_researchers": 21,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ccd_his_sp",
+            "acronym": "CCD HIS SP",
+            "name": "Centro de Ciência para o Desenvolvimento de Habitação de Interesse Social do Estado de São Paulo (CCD HIS SP)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "José Arnaldo Frutuoso Roveda",
+            "fapesp_process": "2024/01128-5",
+            "total_researchers": 22,
             "confidence": "confirmed"
           },
           {
@@ -1239,6 +1266,19 @@
             "coordinator": "Mariângela Cristofani-Yaly",
             "fapesp_process": "2020/07045-3",
             "total_researchers": 36,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "ctaie",
+            "acronym": "CTAIE",
+            "name": "Centro de Tecnologia Assistiva e Inclusão Escolar (CTAIE)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Cecilia Martinelli",
+            "fapesp_process": "2025/07166-9",
+            "total_researchers": 23,
             "confidence": "confirmed"
           },
           {
@@ -2052,6 +2092,41 @@
     {
       "type": "Feature",
       "properties": {
+        "ibge_code": "3523404",
+        "name": "Itatiba",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 26,
+        "fellowships_sum": 6,
+        "centers": [
+          {
+            "center_id": "ccd_esporte_paralimpico",
+            "acronym": "CCD Esporte Paralímpico",
+            "name": "Centro de Pesquisa e Inovação em Equidade, Educação Física Inclusiva e Esporte Paralímpico",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Luíza Tanure Alves",
+            "fapesp_process": "2025/07078-2",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.8464,
+          -23.0035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "ibge_code": "3524303",
         "name": "Jaboticabal",
         "center_count": 5,
@@ -2345,6 +2420,41 @@
         "coordinates": [
           -47.8375,
           -23.0506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3526704",
+        "name": "Leme",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 26,
+        "fellowships_sum": 6,
+        "centers": [
+          {
+            "center_id": "ccd_esporte_paralimpico",
+            "acronym": "CCD Esporte Paralímpico",
+            "name": "Centro de Pesquisa e Inovação em Equidade, Educação Física Inclusiva e Esporte Paralímpico",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Luíza Tanure Alves",
+            "fapesp_process": "2025/07078-2",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.3841,
+          -22.1809
         ]
       }
     },
@@ -4157,7 +4267,7 @@
         "name": "São Carlos",
         "center_count": 15,
         "sede_count": 12,
-        "atuacao_count": 4,
+        "atuacao_count": 5,
         "researchers_sum": 728,
         "fellowships_sum": 997,
         "centers": [
@@ -4324,6 +4434,7 @@
             "name": "Conectando Dados, Transformando São Carlos (IntegraSanca)",
             "program": "CCD",
             "activity_types": [
+              "dados",
               "sede"
             ],
             "coordinator": "Kalinka Regina Lucas Jaquie Castelo Branco",
@@ -5901,11 +6012,11 @@
       "properties": {
         "ibge_code": "3552205",
         "name": "Sorocaba",
-        "center_count": 2,
+        "center_count": 3,
         "sede_count": 1,
-        "atuacao_count": 1,
-        "researchers_sum": 119,
-        "fellowships_sum": 37,
+        "atuacao_count": 2,
+        "researchers_sum": 155,
+        "fellowships_sum": 50,
         "centers": [
           {
             "center_id": "ccd_carbono_neutro",
@@ -5931,6 +6042,19 @@
             "coordinator": "José Arnaldo Frutuoso Roveda",
             "fapesp_process": "2024/01128-5",
             "total_researchers": 22,
+            "confidence": "confirmed"
+          },
+          {
+            "center_id": "cpodv",
+            "acronym": "CPODV",
+            "name": "Centro de Pesquisa e Orientação sobre Deficiência Visual (CPODV)",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Célia Pereira Lima Hernandes",
+            "fapesp_process": "2025/07173-5",
+            "total_researchers": 36,
             "confidence": "confirmed"
           }
         ],
@@ -6055,12 +6179,25 @@
       "properties": {
         "ibge_code": "3556206",
         "name": "Valinhos",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 58,
-        "fellowships_sum": 15,
+        "atuacao_count": 2,
+        "researchers_sum": 84,
+        "fellowships_sum": 21,
         "centers": [
+          {
+            "center_id": "ccd_esporte_paralimpico",
+            "acronym": "CCD Esporte Paralímpico",
+            "name": "Centro de Pesquisa e Inovação em Equidade, Educação Física Inclusiva e Esporte Paralímpico",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Luíza Tanure Alves",
+            "fapesp_process": "2025/07078-2",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          },
           {
             "center_id": "cp2b",
             "acronym": "CP2b",
@@ -6090,12 +6227,25 @@
       "properties": {
         "ibge_code": "3556701",
         "name": "Vinhedo",
-        "center_count": 1,
+        "center_count": 2,
         "sede_count": 0,
-        "atuacao_count": 1,
-        "researchers_sum": 58,
-        "fellowships_sum": 15,
+        "atuacao_count": 2,
+        "researchers_sum": 84,
+        "fellowships_sum": 21,
         "centers": [
+          {
+            "center_id": "ccd_esporte_paralimpico",
+            "acronym": "CCD Esporte Paralímpico",
+            "name": "Centro de Pesquisa e Inovação em Equidade, Educação Física Inclusiva e Esporte Paralímpico",
+            "program": "CCD",
+            "activity_types": [
+              "parceria"
+            ],
+            "coordinator": "Maria Luíza Tanure Alves",
+            "fapesp_process": "2025/07078-2",
+            "total_researchers": 26,
+            "confidence": "confirmed"
+          },
           {
             "center_id": "cp2b",
             "acronym": "CP2b",
@@ -6117,6 +6267,41 @@
         "coordinates": [
           -46.9833,
           -23.0302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ibge_code": "3557105",
+        "name": "Votuporanga",
+        "center_count": 1,
+        "sede_count": 0,
+        "atuacao_count": 1,
+        "researchers_sum": 21,
+        "fellowships_sum": 3,
+        "centers": [
+          {
+            "center_id": "aquaintegra",
+            "acronym": "AQUAINTEGRA",
+            "name": "Centro de Ciência para o Desenvolvimento da Aquicultura Integrada para a Produção de Alimentos (AQUAINTEGRA)",
+            "program": "CCD",
+            "activity_types": [
+              "campo"
+            ],
+            "coordinator": "Fabiana Garcia Scaloppi",
+            "fapesp_process": "2025/06843-7",
+            "total_researchers": 21,
+            "confidence": "confirmed"
+          }
+        ],
+        "confidence": "confirmed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.9781,
+          -20.4237
         ]
       }
     }

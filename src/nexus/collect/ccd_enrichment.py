@@ -24,16 +24,57 @@ DEFAULT_ENRICHMENT_CSV = (
     Path("research") / "2026-12-ccd-demandantes-lote2" / "center_enrichment_49.csv"
 )
 
+DEFAULT_PROBLEMS_LOTE3_CSV = (
+    Path("research") / "2026-12-ccd-problemas-territorios-lote3" / "center_problems_lote3.csv"
+)
+DEFAULT_TERRITORIES_LOTE3_CSV = (
+    Path("research")
+    / "2026-12-ccd-problemas-territorios-lote3"
+    / "center_territories_lote3.csv"
+)
 DEFAULT_OUTPUTS_CSV = (
     Path("research") / "2026-12-ccd-colaboracoes-entregas" / "center_policy_outputs.csv"
 )
 DEFAULT_OUTPUTS_REPORT = Path("research") / "2026-12-ccd-colaboracoes-entregas.md"
+DEFAULT_URLS_CSV = (
+    Path("research") / "2026-12-ccd-urls-verificadas" / "center_urls_verified.csv"
+)
 
 ROLE_SOURCE_ID = "src_ccd_editais_roles"
 OUTPUTS_SOURCE_ID = "src_ccd_policy_outputs"
 TERRITORY_SOURCE_ID = "src_ccd_territorios_extra"
 TERRITORY_LOTE2_SOURCE_ID = "src_ccd_territorios_lote2"
 ENRICHMENT_SOURCE_ID = "src_ccd_enrichment_49"
+PROBLEMS_LOTE3_SOURCE_ID = "src_ccd_problemas_lote3"
+URLS_SOURCE_ID = "src_ccd_urls_verificadas"
+TERRITORY_LOTE3_SOURCE_ID = "src_ccd_territorios_lote3"
+
+# Metadados de cada lote de enriquecimento (problemas públicos, ODS, URLs e papéis).
+_ENRICHMENT_BATCHES: dict[str, dict[str, str]] = {
+    ENRICHMENT_SOURCE_ID: {
+        "label": "lote 2",
+        "title": "Enriquecimento temático, ODS, URLs e aprofundamento de demandantes (49 CCDs)",
+        "publisher": "Pesquisa documental oficial (portal CCD / BV FAPESP / Agência FAPESP)",
+        "raw_path": "research/2026-12-ccd-demandantes-lote2/center_enrichment_49.csv",
+        "notes": (
+            "Consolidação de problemas públicos, códigos ODS, URLs oficiais e papéis "
+            "governamentais confirmados sob salvaguarda ADR 0004."
+        ),
+    },
+    PROBLEMS_LOTE3_SOURCE_ID: {
+        "label": "lote 3",
+        "title": "Problemas públicos e ODS dos 46 CCDs ainda sem problema codificado (lote 3)",
+        "publisher": "Portal oficial ccd.fapesp.br (descrições e títulos, snapshot 2026-12-03)",
+        "raw_path": (
+            "research/2026-12-ccd-problemas-territorios-lote3/center_problems_lote3.csv"
+        ),
+        "notes": (
+            "25 problemas resumidos das descrições oficiais (confirmed) e 21 a partir apenas "
+            "do título oficial da 5ª chamada, ainda sem descrição publicada (to_verify). "
+            "ODS atribuídos por curadoria."
+        ),
+    },
+}
 
 _BOILERPLATE_ENRICHMENT_EVIDENCES = {
     "processo e descricao localizados no portal oficial ccd.",
@@ -525,6 +566,8 @@ def import_ccd_territories(
         active_source_id = source_id
     elif src_csv.name == DEFAULT_TERRITORIES_LOTE2_CSV.name:
         active_source_id = TERRITORY_LOTE2_SOURCE_ID
+    elif src_csv.name == DEFAULT_TERRITORIES_LOTE3_CSV.name:
+        active_source_id = TERRITORY_LOTE3_SOURCE_ID
     else:
         active_source_id = TERRITORY_SOURCE_ID
 
@@ -543,6 +586,20 @@ def import_ccd_territories(
             notes=(
                 "Cobertura territorial municipal lote 2 (campo, piloto, parceria, dados) "
                 "para 18 CCDs."
+            ),
+        )
+    elif active_source_id == TERRITORY_LOTE3_SOURCE_ID:
+        _ensure_source(
+            sources,
+            active_source_id,
+            title="Territórios municipais dos CCDs das chamadas 2023/2024 — lote 3",
+            publisher="Portal oficial ccd.fapesp.br (snapshot 2026-12-03) e Agência FAPESP",
+            raw_path=(
+                "research/2026-12-ccd-problemas-territorios-lote3/center_territories_lote3.csv"
+            ),
+            notes=(
+                "Prefeituras, secretarias municipais e unidades de campo citadas nas páginas "
+                "oficiais dos CCDs que só tinham a sede registrada."
             ),
         )
     else:
@@ -697,7 +754,11 @@ def _is_specific_center_url(url: str) -> bool:
     return cleaned.rstrip("/").lower() != "https://ccd.fapesp.br"
 
 
-def import_ccd_enrichment(paths: Paths, csv_path: Path | None = None) -> dict[str, int]:
+def import_ccd_enrichment(
+    paths: Paths,
+    csv_path: Path | None = None,
+    source_id: str | None = None,
+) -> dict[str, int]:
     """Importa problemas públicos, ODS, URLs oficiais e papéis validados (ADR 0004).
 
     Por salvaguarda da ADR 0004, linhas cujo `demandante_acronym` apenas repete a
@@ -717,16 +778,22 @@ def import_ccd_enrichment(paths: Paths, csv_path: Path | None = None) -> dict[st
     public_problems = _read_csv(paths.tables_dir / "public_problems.csv")
     center_problems = _read_csv(paths.tables_dir / "center_problems.csv")
 
+    if source_id:
+        active_source_id = source_id
+    elif src_csv.name == DEFAULT_PROBLEMS_LOTE3_CSV.name:
+        active_source_id = PROBLEMS_LOTE3_SOURCE_ID
+    else:
+        active_source_id = ENRICHMENT_SOURCE_ID
+    batch = _ENRICHMENT_BATCHES.get(active_source_id)
+    if batch is None:
+        raise ValueError(f"Lote de enriquecimento desconhecido: {active_source_id!r}")
     _ensure_source(
         sources,
-        ENRICHMENT_SOURCE_ID,
-        title="Enriquecimento temático, ODS, URLs e aprofundamento de demandantes (49 CCDs)",
-        publisher="Pesquisa documental oficial (portal CCD / BV FAPESP / Agência FAPESP)",
-        raw_path="research/2026-12-ccd-demandantes-lote2/center_enrichment_49.csv",
-        notes=(
-            "Consolidação de problemas públicos, códigos ODS, URLs oficiais e papéis "
-            "governamentais confirmados sob salvaguarda ADR 0004."
-        ),
+        active_source_id,
+        title=batch["title"],
+        publisher=batch["publisher"],
+        raw_path=batch["raw_path"],
+        notes=batch["notes"],
     )
 
     by_proc, by_acro, valid_cids = _build_center_index(centers)
@@ -815,7 +882,7 @@ def import_ccd_enrichment(paths: Paths, csv_path: Path | None = None) -> dict[st
                         "domain": "",
                         "sdg": sdg_codes,
                         "sp_ppa_program": "",
-                        "source_id": ENRICHMENT_SOURCE_ID,
+                        "source_id": active_source_id,
                         "confidence": conf,
                     }
                     prob_by_id[prob_id] = prob_rec
@@ -823,8 +890,8 @@ def import_ccd_enrichment(paths: Paths, csv_path: Path | None = None) -> dict[st
                 link_rec = {
                     "center_id": cid,
                     "problem_id": prob_id,
-                    "evidence": f"Problema público consolidado (lote 2): {problem_label}",
-                    "source_id": ENRICHMENT_SOURCE_ID,
+                    "evidence": f"Problema público consolidado ({batch['label']}): {problem_label}",
+                    "source_id": active_source_id,
                     "confidence": conf,
                 }
                 cprob_by_cid[cid].append(link_rec)
@@ -865,7 +932,7 @@ def import_ccd_enrichment(paths: Paths, csv_path: Path | None = None) -> dict[st
                         "partner_id": pid,
                         "role": new_role,
                         "evidence": evidence,
-                        "source_id": ENRICHMENT_SOURCE_ID,
+                        "source_id": active_source_id,
                         "confidence": conf,
                     }
                 )
@@ -888,7 +955,7 @@ def import_ccd_enrichment(paths: Paths, csv_path: Path | None = None) -> dict[st
                         "partner_id": pid,
                         "role": new_role,
                         "evidence": evidence,
-                        "source_id": ENRICHMENT_SOURCE_ID,
+                        "source_id": active_source_id,
                         "confidence": conf,
                     }
                 )
@@ -901,7 +968,7 @@ def import_ccd_enrichment(paths: Paths, csv_path: Path | None = None) -> dict[st
                     can_refresh
                     and (
                         exact.get("evidence") != evidence
-                        or exact.get("source_id") != ENRICHMENT_SOURCE_ID
+                        or exact.get("source_id") != active_source_id
                     )
                 )
                 if changed:
@@ -909,7 +976,7 @@ def import_ccd_enrichment(paths: Paths, csv_path: Path | None = None) -> dict[st
                     if can_refresh:
                         if evidence:
                             exact["evidence"] = evidence
-                        exact["source_id"] = ENRICHMENT_SOURCE_ID
+                        exact["source_id"] = active_source_id
                     stats["roles_updated"] += 1
 
     flat_cp = [rec for rows in by_pair.values() for rec in rows]
@@ -1117,4 +1184,73 @@ def import_ccd_outputs(
     stats["total_outputs"] = len(all_outputs)
     stats["total_output_centers"] = len(all_links)
     stats["centers_with_outputs"] = len({r["center_id"] for r in new_links})
+    return stats
+
+
+def import_ccd_urls(paths: Paths, csv_path: Path | None = None) -> dict[str, int]:
+    """Preenche `centers.csv["url"]` vazio com URLs oficiais verificadas (idempotente)."""
+    src_csv = csv_path or (paths.root / DEFAULT_URLS_CSV)
+    input_rows = _read_csv(src_csv)
+    if not input_rows:
+        raise FileNotFoundError(f"CSV de URLs verificadas não encontrado ou vazio: {src_csv}")
+
+    sources = _read_csv(paths.tables_dir / "sources.csv")
+    centers = _read_csv(paths.tables_dir / "centers.csv")
+
+    _ensure_source(
+        sources,
+        URLS_SOURCE_ID,
+        title="URLs oficiais verificadas de CCDs (portais próprios, sedes e ccd.fapesp.br)",
+        publisher="Verificação HTTP ao vivo + busca oficial (FAPESP / USP / Unicamp / Unesp)",
+        raw_path="research/2026-12-ccd-urls-verificadas/center_urls_verified.csv",
+        notes=(
+            "Lote de URLs oficiais específicas verificadas ao vivo para preencher lacunas "
+            "em centers.csv sem sobrescrever links já curados."
+        ),
+    )
+
+    by_proc, by_acro, valid_cids = _build_center_index(centers)
+    center_by_id = {row["center_id"].strip(): row for row in centers}
+
+    stats = {
+        "rows_read": len(input_rows),
+        "urls_filled": 0,
+        "skipped_existing": 0,
+        "skipped_invalid": 0,
+    }
+
+    for row in input_rows:
+        explicit_cid = (row.get("center_id") or "").strip()
+        cid = (
+            explicit_cid
+            if explicit_cid in valid_cids
+            else _resolve_center_id(
+                row.get("acronym", ""),
+                row.get("fapesp_process", ""),
+                by_proc,
+                by_acro,
+                valid_cids,
+            )
+        )
+        if not cid:
+            raise ValueError(
+                f"Centro não encontrado para URL verificada: "
+                f"{row.get('center_id')!r} / {row.get('acronym')!r}"
+            )
+        url = (row.get("official_url") or "").strip()
+        if not _is_specific_center_url(url):
+            stats["skipped_invalid"] += 1
+            continue
+        cur = center_by_id[cid].get("url", "").strip()
+        if cur:
+            stats["skipped_existing"] += 1
+            continue
+        center_by_id[cid]["url"] = url
+        stats["urls_filled"] += 1
+
+    _write_csv(paths.tables_dir / "sources.csv", _schema_fields(paths, "sources"), sources)
+    _write_csv(paths.tables_dir / "centers.csv", _schema_fields(paths, "centers"), centers)
+    stats["total_ccd_with_url"] = sum(
+        1 for row in centers if row.get("program") == "CCD" and row.get("url", "").strip()
+    )
     return stats

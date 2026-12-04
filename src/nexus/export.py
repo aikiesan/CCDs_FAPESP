@@ -79,7 +79,7 @@ def _trim_edges(
     )
     if len(filtered) > limit:
         top = filtered.head(limit)
-        nipe_extra = filtered[is_nipe]
+        nipe_extra = filtered[is_nipe.loc[filtered.index]]
         filtered = pd.concat([top, nipe_extra]).drop_duplicates(subset=["source", "target"])
     return filtered.drop(columns=["_score"]).to_dict("records")
 

@@ -56,6 +56,20 @@ Duas pesquisas documentais baseadas em fontes oficiais foram consolidadas e vers
    - URLs específicas da seção “URLs oficiais” do relatório (e páginas próprias citadas no CSV) só preenchem `centers.url` vazio; a raiz `https://ccd.fapesp.br/`, notícias da Agência FAPESP e perfis em redes sociais são ignorados.
    - **Evidência negativa:** `center_joint_projects.csv` tem apenas o cabeçalho. A busca em 5 clusters (40 CCDs) não localizou projeto, evento, plataforma ou convênio conjunto CCD–CCD; parceiro, sede ou tema em comum não contam como colaboração. `joint_projects.csv` continua vazio e a ausência é tratada como `to_verify`, não como inexistência.
 
+8. **Problemas públicos, ODS e territórios — lote 3 (`research/2026-12-ccd-problemas-territorios-lote3`):**
+   - `center_problems_lote3.csv` completa os 46 CCDs sem problema codificado pelo mesmo `import ccd-enrichment`, com `source_id = src_ccd_problemas_lote3` (detectado pelo nome do arquivo ou por `--source-id`).
+     - 25 problemas resumem a descrição oficial do portal (`confirmed`).
+     - 21 centros da 5ª chamada só têm título e demandante publicados: o problema é inferido do título e fica `to_verify` até haver descrição.
+     - Os códigos ODS deste lote são atribuição curatorial, registrada nas notas da fonte.
+   - `center_territories_lote3.csv` (`src_ccd_territorios_lote3`) acrescenta 11 registros em 7 CCDs das chamadas 2023/2024:
+     - Contam apenas prefeituras, secretarias municipais, órgãos públicos regionais e unidades de campo explicitamente citados.
+     - Não contam campi universitários parceiros, empresas, associações ou coincidências de nome.
+     - Acertos causados por sobreposição de blocos no HTML do portal são descartados.
+
+9. **URLs oficiais verificadas e redes sociais (`research/2026-12-ccd-urls-verificadas`, `research/2026-12-ccd-redes-sociais`):**
+   - `import ccd-urls` (`src_ccd_urls_verificadas`) preenche `centers.url` apenas quando vazio, com páginas verificadas por HTTP (portal `ccd.fapesp.br/<centro>` ou site próprio). Nunca sobrescreve um link já curado.
+   - `center_social_links.csv` inventaria 24 perfis institucionais em 13 CCDs e marca com `account_scope` as contas da unidade-sede. Por ora fica só em `research/`, sem tabela no `datapackage.json`.
+
 ## Consequências
 
 - Os comandos `uv run nexus import ccd-roles`, `ccd-territories`, `ccd-enrichment` e `ccd-outputs` podem ser executados repetidamente de forma idempotente antes de `uv run nexus build` e `uv run nexus networks`.
