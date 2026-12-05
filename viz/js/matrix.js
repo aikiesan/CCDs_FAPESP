@@ -1,338 +1,54 @@
-import {
-  COLORS,
-  CONFIDENCE_LABELS,
-  escapeHTML,
-  fetchJSON,
-  getProgramStyle,
-  getTooltip,
-  openCenterDossier,
-  renderProgramLegend,
-  renderUnverifiedBanner,
-} from "./common.js";
-
-/*
- * Células: rampa de luminosidade de um só matiz (do papel do painel ao azul frio), pela força
- * do papel do órgão. Âmbar (COLORS.person) marca apenas a célula selecionada.
- */
-
-const SYMBOL_MAP = {
-  circle: d3.symbolCircle,
-  square: d3.symbolSquare,
-  triangle: d3.symbolTriangle,
-  diamond: d3.symbolDiamond,
-};
-
-/** Posição de cada papel na rampa (1 = mais forte). */
-const ROLE_RAMP = {
-  demandante: 1,
-  "co-financiador": 0.72,
-  parceiro: 0.5,
-  "a classificar": 0.28,
-};
-
-let matrixData = null;
-let groupMode = "grouped";
-let selectedKey = "";
-
-const cellKey = (c) => `${c.partner_id}|${c.center_id}`;
-
-function roleColor(role) {
-  const t = ROLE_RAMP[role] ?? ROLE_RAMP["a classificar"];
-  // Os tokens são oklch: a mistura fica a cargo do CSS (d3.interpolate não lê oklch)
-  return `color-mix(in oklab, ${COLORS.instrument} ${Math.round(t * 100)}%, ${COLORS.paper2})`;
-}
-
-function renderLegend() {
-  const el = document.getElementById("matrix-legend");
-  const roles = Object.keys(ROLE_RAMP)
-    .map(
-      (role) =>
-        `<span class="legend-item"><span class="legend-swatch" style="background: ${roleColor(role)}"></span><span>${escapeHTML(role)}</span></span>`
-    )
-    .join("");
-  const dashed = `repeating-linear-gradient(90deg, ${COLORS.ink2} 0 3px, ${COLORS.paper2} 3px 5px)`;
-  el.innerHTML = `${roles}<span class="legend-item"><span class="legend-swatch" style="background: ${dashed}"></span><span>Tracejado: a confirmar</span></span><span class="legend-item"><span class="legend-swatch" style="background: ${COLORS.person}"></span><span>Seleção atual</span></span>`;
-}
-
-function updateDetail(cell) {
-  const detail = document.getElementById("matrix-detail");
-  if (!cell) return;
-  const probs = (cell.problems || [])
-    .map(
-      (p) =>
-        `<li><strong>${escapeHTML(p.label)}</strong>${p.sdg ? ` <span class="detail-meta">(ODS ${escapeHTML(String(p.sdg).replace(/;/g, ", "))})</span>` : ""}</li>`
-    )
-    .join("");
-  const sub = (cell.sub_partners || []).length
-    ? `<p><strong>Órgãos vinculados:</strong> ${escapeHTML(cell.sub_partners.join(", "))}</p>`
-    : "";
-
-  detail.innerHTML = `
-    <h2>${escapeHTML(cell.partner_acronym)} e ${escapeHTML(cell.center_acronym)}</h2>
-    <p class="detail-meta">${escapeHTML(cell.center_name)}</p>
-    <p><strong>Papel:</strong> <span class="tag">${escapeHTML(cell.role)}</span></p>
-    <p><strong>Programa:</strong> ${escapeHTML(cell.program)}${cell.call_year ? `, chamada <span class="mono">${escapeHTML(cell.call_year)}</span>` : ""}</p>
-    ${sub}
-    <p><strong>Confiança:</strong> ${escapeHTML(CONFIDENCE_LABELS[cell.confidence] || cell.confidence)}</p>
-    <h3>Problemas públicos declarados</h3>
-    <ul>${probs || "<li>Nenhum problema público associado separadamente.</li>"}</ul>
-    <h3>Evidência</h3>
-    <p class="detail-meta">${escapeHTML(cell.evidence || "Sem evidência registrada.")}</p>
-    <div class="inline-list">
-      <button type="button" class="btn-link" id="matrix-open-dossier">Abrir dossiê de ${escapeHTML(cell.center_acronym)}</button>
-    </div>
-  `;
-  document
-    .getElementById("matrix-open-dossier")
-    .addEventListener("click", () => openCenterDossier(cell.center_id));
-}
-
-function drawMatrix() {
-  const container = document.getElementById("matrix-chart");
-  container.innerHTML = "";
-  const tip = getTooltip();
-
-  const progFilter = document.getElementById("matrix-program").value;
-  const callFilter = document.getElementById("matrix-call").value;
-  const minCenters = Number(document.getElementById("matrix-min-centers").value || 1);
-
-  const rawCells =
-    groupMode === "grouped" && matrixData.secretariat_groups
-      ? matrixData.secretariat_groups.grouped_cells
-      : matrixData.cells || [];
-
-  const filteredCells = rawCells.filter((cell) => {
-    if (progFilter) {
-      if (progFilter === "CPA") {
-        if (cell.program !== "CPA" && cell.program !== "CPE") return false;
-      } else if (cell.program !== progFilter) {
-        return false;
-      }
-    }
-    if (callFilter && String(cell.call_year || "") !== callFilter) return false;
-    return true;
-  });
-
-  // Contar centros por parceiro para filtrar e ordenar linhas
-  const partnerCenters = new Map();
-  for (const c of filteredCells) {
-    if (!partnerCenters.has(c.partner_id)) partnerCenters.set(c.partner_id, new Set());
-    partnerCenters.get(c.partner_id).add(c.center_id);
-  }
-
-  const partnerLookup = new Map();
-  const basePartners =
-    groupMode === "grouped" && matrixData.secretariat_groups
-      ? matrixData.secretariat_groups.root_partners
-      : matrixData.partners || [];
-  for (const p of basePartners) partnerLookup.set(p.partner_id, p);
-
-  const partners = [...partnerCenters.entries()]
-    .filter(([, set]) => set.size >= minCenters)
-    .sort((a, b) => b[1].size - a[1].size || a[0].localeCompare(b[0]))
-    .map(([pid, set]) => {
-      const info = partnerLookup.get(pid) || {};
-      return {
-        partner_id: pid,
-        acronym: info.acronym || info.name || pid,
-        name: info.name || pid,
-        count: set.size,
-      };
-    });
-
-  const visiblePartnerIds = new Set(partners.map((p) => p.partner_id));
-  const cells = filteredCells.filter((c) => visiblePartnerIds.has(c.partner_id));
-
-  // Ordenar centros por programa e sigla
-  const centerLookup = new Map((matrixData.centers || []).map((c) => [c.center_id, c]));
-  const visibleCenterIds = [...new Set(cells.map((c) => c.center_id))].sort((a, b) => {
-    const ca = centerLookup.get(a) || {};
-    const cb = centerLookup.get(b) || {};
-    const pa = ca.program || "";
-    const pb = cb.program || "";
-    if (pa !== pb) return pa.localeCompare(pb);
-    return (ca.acronym || a).localeCompare(cb.acronym || b);
-  });
-  const centers = visibleCenterIds.map((id) => centerLookup.get(id) || { center_id: id, acronym: id, program: "other" });
-
-  document.getElementById("matrix-caption").textContent =
-    `${partners.length} órgãos, ${centers.length} centros e ${cells.length} vínculos`;
-
-  if (!partners.length || !centers.length) {
-    container.innerHTML = `<p class="state-empty" role="status">Nenhum vínculo encontrado para os filtros selecionados. Tente outra chamada ou inclua órgãos com 1 centro.</p>`;
-    return;
-  }
-
-  const cellW = Math.max(22, Math.min(40, Math.floor(820 / Math.max(centers.length, 1))));
-  const cellH = 26;
-  const margin = { top: 120, right: 20, bottom: 12, left: 176 };
-  const width = margin.left + centers.length * cellW + margin.right;
-  const height = margin.top + partners.length * cellH + margin.bottom;
-
-  const svg = d3
-    .select(container)
-    .append("svg")
-    .attr("width", width)
-    .attr("height", height)
-    .attr("viewBox", `0 0 ${width} ${height}`)
-    .attr("role", "img")
-    .attr("aria-label", `Matriz de ${partners.length} órgãos por ${centers.length} centros`);
-
-  const x = d3
-    .scaleBand()
-    .domain(centers.map((c) => c.center_id))
-    .range([margin.left, width - margin.right])
-    .padding(0.1);
-
-  const y = d3
-    .scaleBand()
-    .domain(partners.map((p) => p.partner_id))
-    .range([margin.top, height - margin.bottom])
-    .padding(0.14);
-
-  // Faixas alternadas, discretas
-  svg
-    .append("g")
-    .selectAll("rect")
-    .data(partners)
-    .join("rect")
-    .attr("x", margin.left)
-    .attr("y", (d) => y(d.partner_id) - (y.step() - y.bandwidth()) / 2)
-    .attr("width", width - margin.left - margin.right)
-    .attr("height", y.step())
-    .attr("fill", (_, i) => (i % 2 === 0 ? COLORS.paper3 : COLORS.paper2));
-
-  // Cabeçalhos rotacionados dos centros (clicáveis para dossiê), com a forma do programa
-  const colG = svg
-    .append("g")
-    .selectAll("g")
-    .data(centers)
-    .join("g")
-    .attr("transform", (d) => `translate(${x(d.center_id) + x.bandwidth() / 2}, ${margin.top - 10})`)
-    .attr("tabindex", 0)
-    .attr("role", "button")
-    .attr("aria-label", (d) => `Abrir dossiê de ${d.acronym}`)
-    .style("cursor", "pointer")
-    .on("click", (_, d) => openCenterDossier(d.center_id))
-    .on("keydown", (event, d) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        openCenterDossier(d.center_id);
-      }
-    });
-
-  colG
-    .append("path")
-    .attr("transform", "translate(0,2)")
-    .attr("d", (d) => d3.symbol().type(SYMBOL_MAP[getProgramStyle(d.program).shape] || d3.symbolCircle).size(36)())
-    .attr("fill", (d) => getProgramStyle(d.program).color);
-
-  colG
-    .append("text")
-    .attr("transform", "translate(3,-6) rotate(-52)")
-    .attr("text-anchor", "start")
-    .attr("font-size", 11)
-    .attr("fill", COLORS.ink2)
-    .text((d) => (d.acronym.length > 18 ? `${d.acronym.slice(0, 17)}…` : d.acronym));
-
-  // Rótulos das secretarias e órgãos, com a contagem em algarismos tabulares
-  const rowLabel = svg
-    .append("g")
-    .selectAll("text")
-    .data(partners)
-    .join("text")
-    .attr("x", margin.left - 10)
-    .attr("y", (d) => y(d.partner_id) + y.bandwidth() / 2)
-    .attr("dy", "0.35em")
-    .attr("text-anchor", "end")
-    .attr("font-size", 12)
-    .attr("fill", COLORS.ink2);
-  rowLabel.append("title").text((d) => d.name);
-  rowLabel.append("tspan").text((d) => (d.acronym.length > 16 ? `${d.acronym.slice(0, 15)}…` : d.acronym));
-  rowLabel
-    .append("tspan")
-    .attr("class", "value-label")
-    .attr("dx", 6)
-    .attr("fill", COLORS.muted)
-    .text((d) => d.count);
-
-  // Células preenchidas
-  const restStroke = (d) => (d.confidence === "confirmed" ? "none" : COLORS.ink2);
-  const cellRects = svg
-    .append("g")
-    .selectAll("rect")
-    .data(cells)
-    .join("rect")
-    .attr("x", (d) => x(d.center_id))
-    .attr("y", (d) => y(d.partner_id))
-    .attr("width", x.bandwidth())
-    .attr("height", y.bandwidth())
-    .attr("rx", 2)
-    .style("fill", (d) => roleColor(d.role))
-    .attr("tabindex", 0)
-    .attr("role", "button")
-    .attr("aria-label", (d) => `${d.partner_acronym} e ${d.center_acronym}, papel ${d.role}`)
-    .style("cursor", "pointer")
-    .on("mousemove", (event, d) => {
-      tip.show(
-        `<strong>${escapeHTML(d.partner_acronym)} e ${escapeHTML(d.center_acronym)}</strong><br/>Papel: ${escapeHTML(d.role)}`,
-        event
-      );
-    })
-    .on("mouseleave", () => tip.hide())
-    .on("click", (_, d) => select(d))
-    .on("keydown", (event, d) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        select(d);
-      }
-    });
-
-  function paintSelection() {
-    cellRects
-      .attr("stroke", (d) => (cellKey(d) === selectedKey ? COLORS.person : restStroke(d)))
-      .attr("stroke-width", (d) => (cellKey(d) === selectedKey ? 2.5 : 1))
-      .attr("stroke-dasharray", (d) => (cellKey(d) === selectedKey || d.confidence === "confirmed" ? null : "2 2"));
-  }
-
-  function select(d) {
-    selectedKey = cellKey(d);
-    paintSelection();
-    updateDetail(d);
-  }
-
-  const keep = cells.find((c) => cellKey(c) === selectedKey);
-  if (keep || cells.length) select(keep || cells[0]);
-}
-
-async function init() {
-  renderLegend();
-  renderProgramLegend(document.getElementById("program-legend"));
-  const [summary, matrix] = await Promise.all([
-    fetchJSON("data/summary.json"),
-    fetchJSON("data/matrix.json"),
-  ]);
-  matrixData = matrix;
-  renderUnverifiedBanner(document.getElementById("seed-banner"), summary);
-
-  document.querySelectorAll(".segmented button").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      groupMode = btn.dataset.group;
-      document.querySelectorAll(".segmented button").forEach((b) => {
-        b.setAttribute("aria-pressed", String(b === btn));
-      });
-      drawMatrix();
-    });
-  });
-
-  for (const id of ["matrix-program", "matrix-call", "matrix-min-centers"]) {
-    document.getElementById(id).addEventListener("change", drawMatrix);
-  }
-  drawMatrix();
-}
-
-init().catch((err) => {
-  console.error(err);
-  document.getElementById("matrix-chart").innerHTML =
-    `<p class="state-error" role="alert">Não foi possível carregar a matriz (${escapeHTML(err.message || err)}). Recarregue a página ou confira se data/matrix.json foi gerado.</p>`;
-});
+import{A as B,a as I,c as Z,i as ee,k as x,l as d,n as a,o as N,p as P,q as te,r as ne,s as w,t as z,w as se,z as ae}from"./chunks/chunk-WWF6GW5U.js";var v={demandante:0,"co-financiador":1,parceiro:2,"a classificar":3},he={estadual:"SP",federal:"FED",municipal:"MUN",privado:"PRIV","sociedade civil":"OSC"},$e={ccd_saude:"Sa\xFAde",ccd_gestao_publica:"Gest\xE3o p\xFAblica",ccd_meio_ambiente:"Meio ambiente",ccd_cidades_sustentaveis:"Cidades",ccd_agropecuaria:"Agro",ccd_transicao_energetica:"Energia",ccd_inclusao:"Inclus\xE3o",ccd_educacao:"Educa\xE7\xE3o",ccd_seguranca_alimentar:"Alimentos",ccd_seguranca_publica:"Seguran\xE7a",ccd_industria_4_0:"Ind\xFAstria 4.0"},le=[{id:"2019",label:"Chamada 2019",shortLabel:"2019"},{id:"2021",label:"Chamada 2021",shortLabel:"2021"},{id:"2023",label:"Chamada 2023",shortLabel:"2023"},{id:"2024",label:"Chamada 2024",shortLabel:"2024"},{id:"2025",label:"Chamada 2025",shortLabel:"2025"},{id:"other",label:"CEPID, CPA e outros",shortLabel:"CEPID / CPA"}],b=ae(),re=ne(),f=w("matrix-chart"),F=w("matrix-role"),V=w("matrix-level"),G=w("matrix-limit"),q=w("matrix-search"),T=null,ce=[],j=new Map,E="axis",m=null;function oe(n){return n.replace(/\s*\(eixo do portal CCD\)\s*$/i,"").trim()}function be(n){return n<=0?"cm-0":n===1?"cm-1":n<=3?"cm-2":n<=7?"cm-3":"cm-4"}function Ce(){let n=document.getElementById("matrix-legend");if(!n)return;let r=t=>`color-mix(in oklab, ${I.instrument} ${t}%, ${I.sheet})`;n.innerHTML=[x(r(14),"1 centro",{bar:!0}),x(r(30),"2 a 3",{bar:!0}),x(r(54),"4 a 7",{bar:!0}),x(r(82),"8 ou mais",{bar:!0}),`<span class="legend-item"><span class="legend-swatch dot" style="background:${I.person}"></span><span>Inclui demandante</span></span>`,x(I.accent,"Sele\xE7\xE3o atual",{outline:!0})].join("")}function ve(n,r){let t=(n||"").toLowerCase();return r?r==="publico"?t==="estadual"||t==="municipal"||t==="federal":t===r:!0}function _e(n){if(E==="call"){let t=String(n.call_year||"").trim();return le.some(c=>c.id===t)?[t]:["other"]}let r=j.get(n.center_id);return r&&r.length?r:["non_ccd"]}function U(n){return`<ul class="cm-inspector-list">${[...n].sort((t,c)=>{let l=v[t.role]??9,i=v[c.role]??9;return l!==i?l-i:t.center_acronym.localeCompare(c.center_acronym,"pt-BR")}).map(t=>{let c=Z[t.confidence]??t.confidence,l=t.confidence==="confirmed"?"tag tag-confirmed":t.confidence==="to_verify"?"tag tag-verify":"tag",i=t.sub_partners?.length?`<p class="detail-meta">Via ${a(t.sub_partners.join(", "))}</p>`:"",u=t.problems?.length?`<p class="detail-meta">Problema: ${a(t.problems.map(p=>p.label).join("; "))}</p>`:"",A=t.evidence?`<p class="detail-meta">${a(N(t.evidence,150))}</p>`:"";return`<li class="cm-inspector-item">
+        <div class="cm-inspector-item-head">
+          <button type="button" class="clickable-chip" data-dossier="${a(t.center_id)}" title="${a(t.center_name)}">
+            ${ee(t.program,11)} <strong>${a(t.center_acronym)}</strong>
+          </button>
+          <span class="inline-list">
+            <span class="tag">${a(t.role)}</span>
+            <span class="${l}">${a(c)}</span>
+          </span>
+        </div>
+        ${i}${u}${A}
+      </li>`}).join("")}</ul>`}function W(n){let r=new Map;for(let t of n)r.set(t.role,(r.get(t.role)??0)+1);return[...r.entries()].sort((t,c)=>(v[t[0]]??9)-(v[c[0]]??9)).map(([t,c])=>`${d(c)} ${t}`).join(", ")}function ye(n,r,t){let c=b.openInspector(`
+    <p class="detail-meta">${a(n.name)}</p>
+    <h2>${a(n.acronym)} \xB7 ${a(r.label)}</h2>
+    <dl class="kv">
+      <dt>Centros distintos</dt><dd>${d(t.length)}</dd>
+      <dt>Pap\xE9is</dt><dd>${a(W(t))}</dd>
+    </dl>
+    <h3>Centros nesta interse\xE7\xE3o</h3>
+    ${U(t)}`);B(c)}function Le(n,r){let t=new Map;for(let i of r){let u=t.get(i.center_id);(!u||(v[i.role]??9)<(v[u.role]??9))&&t.set(i.center_id,i)}let c=[...t.values()],l=b.openInspector(`
+    <p class="detail-meta">Esfera ${a(n.level||"n\xE3o informada")}</p>
+    <h2>${a(n.acronym)}</h2>
+    <p>${a(n.name)}</p>
+    <dl class="kv">
+      <dt>Centros vinculados</dt><dd>${d(c.length)}</dd>
+      <dt>Pap\xE9is</dt><dd>${a(W(c))}</dd>
+    </dl>
+    <h3>Todos os centros no recorte</h3>
+    ${U(c)}`);B(l)}function Me(n,r,t){let c=new Map,l=[];for(let p of r){let _=t.get(`${p.partner_id}|${n.id}`)??[];if(_.length){l.push({acronym:p.acronym,count:_.length});for(let L of _){let h=c.get(L.center_id);(!h||(v[L.role]??9)<(v[h.role]??9))&&c.set(L.center_id,L)}}}l.sort((p,_)=>_.count-p.count);let i=l.map(p=>`<span class="tag">${a(p.acronym)}&nbsp;<span class="mono">${d(p.count)}</span></span>`).join(""),u=[...c.values()],A=b.openInspector(`
+    <p class="detail-meta">${E==="axis"?"Eixo tem\xE1tico do portal CCD":"Chamada / modalidade"}</p>
+    <h2>${a(n.label)}</h2>
+    <dl class="kv">
+      <dt>Centros distintos</dt><dd>${d(u.length)}</dd>
+      <dt>\xD3rg\xE3os presentes</dt><dd>${d(l.length)}</dd>
+    </dl>
+    <h3>\xD3rg\xE3os nesta coluna</h3>
+    <div class="inline-list">${i}</div>
+    <h3>Centros vinculados</h3>
+    ${U(u)}`);B(A)}function R(){f.querySelectorAll(".is-selected").forEach(n=>n.classList.remove("is-selected")),m&&(m.kind==="cell"?f.querySelector(`.cm-cell[data-key="${CSS.escape(m.id)}"]`)?.classList.add("is-selected"):m.kind==="row"?f.querySelector(`.cm-row-btn[data-row="${CSS.escape(m.id)}"]`)?.classList.add("is-selected"):f.querySelector(`.cm-col-btn[data-col="${CSS.escape(m.id)}"]`)?.classList.add("is-selected"))}function k(){if(!T)return;let n=F.value,r=V.value,t=G.value,c=q.value.trim().toLowerCase(),l=T.secretariat_groups,i=l?.root_partners??T.partners,u=new Map(i.map(e=>[e.partner_id,e])),p=(l?.grouped_cells??T.cells).filter(e=>{let s=e.root_partner_id||e.partner_id,o=u.get(s);return!(!o||!ve(o.level,r)||n&&e.role!==n||c&&!`${o.acronym} ${o.name} ${e.center_acronym} ${e.center_name} ${(e.sub_partners??[]).join(" ")}`.toLowerCase().includes(c))});if(!p.length){b.setCounter("0 \xF3rg\xE3os \xB7 0 centros"),f.innerHTML=z("empty","Nenhum v\xEDnculo corresponde aos filtros atuais."),b.closeInspector();return}let _=new Map,L=new Map;for(let e of p){let s=e.root_partner_id||e.partner_id,o=_.get(s)??[];o.push(e),_.set(s,o);let g=L.get(s)??new Set;g.add(e.center_id),L.set(s,g)}let h=[...L.entries()].map(([e,s])=>{let o=u.get(e);return{partner_id:e,acronym:o?.acronym||o?.name||e,name:o?.name||e,level:o?.level||"",totalCenters:s.size}}).sort((e,s)=>s.totalCenters-e.totalCenters||e.acronym.localeCompare(s.acronym,"pt-BR")),J=h.length;if(t!=="all"){let e=Number(t)||14;h=h.slice(0,e)}let ie=new Set(h.map(e=>e.partner_id)),O=new Map,D=new Map,K=new Set;for(let e of p){let s=e.root_partner_id||e.partner_id;if(ie.has(s)){K.add(e.center_id);for(let o of _e(e)){let g=`${s}|${o}`,C=O.get(g)??new Map,y=C.get(e.center_id);(!y||(v[e.role]??9)<(v[y.role]??9))&&C.set(e.center_id,e),O.set(g,C);let $=D.get(o)??new Set;$.add(e.center_id),D.set(o,$)}}}let M;E==="call"?M=le.filter(e=>e.id!=="other"||(D.get("other")?.size??0)>0):(M=[...ce],(D.get("non_ccd")?.size??0)>0&&M.push({id:"non_ccd",label:"CEPID, CPA e sem eixo CCD",shortLabel:"CEPID / CPA"}));let H=new Map;for(let[e,s]of O)H.set(e,[...s.values()]);let de=E==="axis"?"eixos":"colunas",me=J>h.length?` (de ${d(J)})`:"";b.setCounter(`${d(h.length)} \xF3rg\xE3os${me} \xD7 ${d(M.length)} ${de} \xB7 ${d(K.size)} centros`);let ue=M.map(e=>{let s=D.get(e.id)?.size??0;return`<th><button type="button" class="cm-col-btn" data-col="${a(e.id)}" title="${a(e.label)}: ${d(s)} centros"><span>${a(e.shortLabel)}</span><span class="cm-col-n">${d(s)}</span></button></th>`}).join(""),pe=h.map(e=>{let s=he[e.level.toLowerCase()]??"",o=M.map(g=>{let C=`${e.partner_id}|${g.id}`,y=H.get(C)??[],$=y.length;if(!$)return'<td><span class="cm-cell cm-0" aria-hidden="true">\xB7</span></td>';let ge=y.some(fe=>fe.role==="demandante")?'<span class="cm-demand-dot" aria-hidden="true"></span>':"";return`<td><button type="button" class="cm-cell ${be($)}" data-key="${a(C)}" data-row="${a(e.partner_id)}" data-col="${a(g.id)}" aria-label="${a(e.acronym)} em ${a(g.label)}: ${d($)} centros">${d($)}${ge}</button></td>`}).join("");return`<tr data-row="${a(e.partner_id)}">
+        <th><button type="button" class="cm-row-btn" data-row="${a(e.partner_id)}" title="${a(e.name)}"><span class="cm-row-label">${a(N(e.acronym,22))}</span>${s?`<span class="cm-row-level">${a(s)}</span>`:""}</button></th>
+        ${o}
+        <td class="cm-total-cell">${d(e.totalCenters)}</td>
+      </tr>`}).join("");f.innerHTML=`<div class="cmatrix-sheet">
+    <table class="cmatrix" role="grid" aria-label="Matriz condensada de secretarias por ${E==="axis"?"eixo tem\xE1tico":"chamada"}">
+      <thead>
+        <tr>
+          <th class="cm-corner">Secretaria / \xF3rg\xE3o</th>
+          ${ue}
+          <th class="cm-total-col">Total</th>
+        </tr>
+      </thead>
+      <tbody>${pe}</tbody>
+    </table>
+  </div>`;let X=new Map(h.map(e=>[e.partner_id,e])),Q=new Map(M.map(e=>[e.id,e])),S=(e,s)=>{f.querySelectorAll(".is-hot").forEach(o=>o.classList.remove("is-hot")),e&&f.querySelector(`tr[data-row="${CSS.escape(e)}"]`)?.classList.add("is-hot"),s&&f.querySelector(`.cm-col-btn[data-col="${CSS.escape(s)}"]`)?.classList.add("is-hot")};f.querySelectorAll(".cm-cell[data-key]").forEach(e=>{let s=e.dataset.key??"",o=e.dataset.row??"",g=e.dataset.col??"",C=X.get(o),y=Q.get(g),$=H.get(s)??[];!C||!y||(e.addEventListener("pointerenter",()=>S(o,g)),e.addEventListener("pointermove",Y=>{re.show(`<strong>${a(C.acronym)} \xB7 ${a(y.label)}</strong><br/><span class="mono">${d($.length)}</span> ${$.length===1?"centro":"centros"} (${a(W($))})`,Y)}),e.addEventListener("pointerleave",()=>{S(null,null),re.hide()}),e.addEventListener("click",()=>{m={kind:"cell",id:s},R(),ye(C,y,$)}))}),f.querySelectorAll(".cm-row-btn").forEach(e=>{let s=e.dataset.row??"",o=X.get(s);o&&(e.addEventListener("pointerenter",()=>S(s,null)),e.addEventListener("pointerleave",()=>S(null,null)),e.addEventListener("click",()=>{m={kind:"row",id:s},R(),Le(o,_.get(s)??[])}))}),f.querySelectorAll(".cm-col-btn").forEach(e=>{let s=e.dataset.col??"",o=Q.get(s);o&&(e.addEventListener("pointerenter",()=>S(null,s)),e.addEventListener("pointerleave",()=>S(null,null)),e.addEventListener("click",()=>{m={kind:"col",id:s},R(),Me(o,h,H)}))}),R()}b.onInspectorClose(()=>{m=null,R()});async function we(){Ce();let[n,r,t]=await Promise.all([P("data/summary.json"),P("data/matrix.json"),P("data/themes.json")]);T=r,te(document.getElementById("seed-banner"),n),ce=(t.portal_axes??[]).map(l=>({id:l.theme_id,label:oe(l.label),shortLabel:$e[l.theme_id]??oe(l.label)})),j=new Map;for(let l of t.portal_axes??[])for(let i of l.center_ids??[]){let u=j.get(i)??[];u.push(l.theme_id),j.set(i,u)}let c=se();c.center&&(q.value=c.center),document.querySelectorAll("[data-axis]").forEach(l=>{l.addEventListener("click",()=>{E=l.dataset.axis==="call"?"call":"axis",document.querySelectorAll("[data-axis]").forEach(i=>i.setAttribute("aria-pressed",String(i===l))),m=null,b.closeInspector(),k()})}),[F,V,G].forEach(l=>l.addEventListener("change",()=>{m=null,b.closeInspector(),k()})),q.addEventListener("input",()=>{m=null,b.closeInspector(),k()}),w("matrix-reset").addEventListener("click",()=>{F.value="",V.value="publico",G.value="14",q.value="",m=null,b.closeInspector(),k()}),k()}we().catch(n=>{let r=n instanceof Error?n.message:String(n);f.innerHTML=z("error",`N\xE3o foi poss\xEDvel carregar os dados da matriz: ${r}`)});

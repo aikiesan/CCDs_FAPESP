@@ -79,7 +79,7 @@ def _trim_edges(
     )
     if len(filtered) > limit:
         top = filtered.head(limit)
-        nipe_extra = filtered[is_nipe]
+        nipe_extra = filtered[is_nipe.loc[filtered.index]]
         filtered = pd.concat([top, nipe_extra]).drop_duplicates(subset=["source", "target"])
     return filtered.drop(columns=["_score"]).to_dict("records")
 
@@ -146,6 +146,34 @@ def _build_neighbor_maps(
             gap_neighbors[cid] = gap_neighbors[cid][:8]
 
     return real_neighbors, gap_neighbors
+
+
+def _build_outputs_by_center(
+    outputs_df: pd.DataFrame, output_centers_df: pd.DataFrame
+) -> dict[str, list[dict[str, Any]]]:
+    """Entregas de cada centro, do ano mais recente ao mais antigo e por título."""
+    by_center: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    if outputs_df.empty or output_centers_df.empty:
+        return by_center
+    lookup = outputs_df.set_index("output_id").to_dict("index")
+    for _, link in output_centers_df.iterrows():
+        out = lookup.get(link["output_id"])
+        if out is None:
+            continue
+        year = _safe_int(out.get("year", ""), default=0)
+        entry = {
+            "output_id": link["output_id"],
+            "title": out.get("title", ""),
+            "type": out.get("type", ""),
+            "year": year or None,
+            "confidence": out.get("confidence", ""),
+        }
+        items = by_center[str(link["center_id"])]
+        if not any(item["output_id"] == entry["output_id"] for item in items):
+            items.append(entry)
+    for items in by_center.values():
+        items.sort(key=lambda item: (-(item["year"] or 0), item["title"]))
+    return by_center
 
 
 def export_all(paths: Paths | None = None) -> dict[str, Path]:
@@ -219,6 +247,8 @@ def export_all(paths: Paths | None = None) -> dict[str, Path]:
     if not tables["center_people"].empty:
         for _, row in tables["center_people"].iterrows():
             people_by_center[str(row["center_id"])].add(str(row["person_id"]))
+
+    outputs_by_center = _build_outputs_by_center(tables["outputs"], tables["output_centers"])
 
     real_neighbors, gap_neighbors = _build_neighbor_maps(edges_real, edges_gap, centers_lookup)
     real_degree: Counter[str] = Counter()
@@ -295,6 +325,7 @@ def export_all(paths: Paths | None = None) -> dict[str, Path]:
             }
             for _, pr in c_problems.iterrows()
         ]
+        record["outputs"] = outputs_by_center.get(cid, [])
         record["themes"] = [
             {
                 "theme_id": th["theme_id"],

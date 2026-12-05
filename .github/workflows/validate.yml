@@ -39,3 +39,29 @@ jobs:
 
       - name: Run linter
         run: uv run ruff check src tests
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: viz/package-lock.json
+
+      - name: Type-check and bundle the visualization (TypeScript)
+        working-directory: viz
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
+
+      - name: Check that committed viz/js matches the TypeScript sources
+        run: |
+          if ! git diff --exit-code --stat -- viz/js; then
+            echo "Erro: viz/js está desatualizado. Rode 'npm run build' em viz/ e versione o resultado."
+            exit 1
+          fi
+          if git status --porcelain -- viz/js | grep -q .; then
+            git status --porcelain -- viz/js
+            echo "Erro: arquivos gerados em viz/js não versionados. Rode 'npm run build' em viz/ e versione o resultado."
+            exit 1
+          fi

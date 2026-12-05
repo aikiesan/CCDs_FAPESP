@@ -1,0 +1,25 @@
+center_id,acronym,call_year,platform,handle,url,account_scope,source_url,verification,confidence
+cp2b,CP2b,2023,instagram,@centro_biogas_cp2b,https://www.instagram.com/centro_biogas_cp2b/,centro,https://cp2b.unicamp.br/,extraido_site_oficial,confirmed
+cp2b,CP2b,2023,youtube,@CP2B_Biogás,https://www.youtube.com/@CP2B_Biog%C3%A1s,centro,https://cp2b.unicamp.br/,extraido_site_oficial_http200,confirmed
+cepil,CePIL/CePISIP,2023,instagram,@cepil_unicamp,https://www.instagram.com/cepil_unicamp/,centro,https://www.nipe.unicamp.br/cepil/sobre/,extraido_site_oficial,confirmed
+cepil,CePIL/CePISIP,2023,linkedin,cepil-unicamp,https://www.linkedin.com/company/cepil-unicamp/,centro,https://www.nipe.unicamp.br/cepil/sobre/,extraido_site_oficial,confirmed
+cepil,CePIL/CePISIP,2023,youtube,@cepilunicamp,https://www.youtube.com/@cepilunicamp,centro,https://www.nipe.unicamp.br/cepil/sobre/,extraido_site_oficial_http200,confirmed
+cepil,CePIL/CePISIP,2023,facebook,Cepil-unicamp,https://www.facebook.com/people/Cepil-unicamp/61573565612160/,centro,https://www.nipe.unicamp.br/cepil/sobre/,extraido_site_oficial,confirmed
+cpten,CPTEn,2021,instagram,@cpten.unicamp,https://www.instagram.com/cpten.unicamp/,centro,https://cpten.unicamp.br/sobre-o-cpten/,extraido_site_oficial,confirmed
+cpten,CPTEn,2021,linkedin,cpten,https://www.linkedin.com/company/cpten/,centro,https://cpten.unicamp.br/sobre-o-cpten/,extraido_site_oficial,confirmed
+cpten,CPTEn,2021,facebook,100090449616727,https://www.facebook.com/profile.php?id=100090449616727,centro,https://cpten.unicamp.br/sobre-o-cpten/,extraido_site_oficial,confirmed
+ccd_circula,CCD Circula,2021,instagram,@ccd.circula,https://www.instagram.com/ccd.circula/,centro,https://ccdcircula.org.br/,extraido_site_oficial,confirmed
+ccd_circula,CCD Circula,2021,linkedin,ccd-circula,https://www.linkedin.com/company/ccd-circula/,centro,https://ccdcircula.org.br/,extraido_site_oficial,confirmed
+ccd_circula,CCD Circula,2021,youtube,@CCDCircula,https://www.youtube.com/@CCDCircula,centro,https://ccdcircula.org.br/,extraido_site_oficial_http200,confirmed
+crop,CROP,2019,linkedin,ccd-crop-iac,https://www.linkedin.com/company/ccd-crop-iac/,centro,https://ccd.fapesp.br/crop,extraido_pagina_fapesp,confirmed
+fgv_cidades,FGV Cidades,2021,instagram,@fgvcidades,https://www.instagram.com/fgvcidades/,centro,https://fgvcidades.fgv.br/,extraido_site_oficial,confirmed
+fgv_cidades,FGV Cidades,2021,linkedin,fgvcidades,https://www.linkedin.com/company/fgvcidades/,centro,https://fgvcidades.fgv.br/,extraido_site_oficial,confirmed
+ceuci,CEUCI,2021,youtube,UCWAmi1O8nQJmv9lj-v2_Axw,https://www.youtube.com/channel/UCWAmi1O8nQJmv9lj-v2_Axw,centro,https://sites.google.com/unicamp.br/ceuci/,extraido_site_oficial_http200,confirmed
+conecta_sp,ConeCta-SP,2021,instagram,@controlecancersp,https://www.instagram.com/controlecancersp/,centro,https://fosp.saude.sp.gov.br/conecta-sp/,extraido_site_oficial,confirmed
+conecta_sp,ConeCta-SP,2021,youtube,playlist_conecta_sp,https://www.youtube.com/playlist?list=PLhqddiwkQPDC6n6vrjRhX0SGwWR1eNA7B,centro,https://fosp.saude.sp.gov.br/conecta-sp/,extraido_site_oficial,confirmed
+pescado_para_saude,Pescado para Saúde,2019,youtube,@PescadoparaSaúde,https://www.youtube.com/@PescadoparaSa%C3%BAde,centro,https://pescadoparasaude.org/,busca_oficial_http200,confirmed
+cehigera,CEHIGERA,2024,youtube,@cehigera,https://www.youtube.com/@cehigera,centro,https://www.cehigera.com.br/,busca_oficial_http200,confirmed
+cdt,CDT,2021,instagram,@lab.hemostasia,https://www.instagram.com/lab.hemostasia/,unidade_sede,https://hemostasia.hemocentro.unicamp.br/c-d-t/,extraido_site_oficial,probable
+cdt,CDT,2021,youtube,UC8VAweRdKHQqqdeD1rBOzDA,https://www.youtube.com/channel/UC8VAweRdKHQqqdeD1rBOzDA,unidade_sede,https://hemostasia.hemocentro.unicamp.br/c-d-t/,extraido_site_oficial_http200,probable
+nutera,Nutera,2019,linktree,terapiacelular,https://linktr.ee/terapiacelular,unidade_sede,http://www.hemocentro.fmrp.usp.br/nutera-rp-terapia-avancada-no-combate-ao-cancer,extraido_site_oficial,probable
+ccd_biofarmacos,CCD Biofármacos,2021,youtube,UCL_wegnarKv9rXEklROZRqQ,https://www.youtube.com/channel/UCL_wegnarKv9rXEklROZRqQ,unidade_sede,https://www.cevap.unesp.br/#!/centros-pd/ccd/unidades/,extraido_site_oficial_http200,probable

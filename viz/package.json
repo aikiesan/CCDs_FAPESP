@@ -1,0 +1,21 @@
+{
+  "name": "ccds-fapesp-atlas",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Atlas visual CCDs_FAPESP: bancada de exploração em TypeScript, compilada com esbuild para viz/js/.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch"
+  },
+  "devDependencies": {
+    "@types/d3": "7.4.3",
+    "esbuild": "0.28.2",
+    "maplibre-gl": "5.24.1",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "d3": "7.9.2"
+  }
+}

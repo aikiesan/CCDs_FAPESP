@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import csv
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -69,7 +70,7 @@ FAPESP_OPENALEX_FUNDER_ID = "F4320320997"
 REPO_URL = "https://github.com/aikiesan/CCDs_FAPESP"
 
 # Centróides de contingência (lon, lat em WGS84) para municípios paulistas sem polígono local.
-SP_MUNICIPALITY_COORDS: dict[str, tuple[float, float]] = {
+_FALLBACK_COORDS: dict[str, tuple[float, float]] = {
     "3509502": (-47.0608, -22.9056),  # Campinas
     "3550308": (-46.6333, -23.5505),  # São Paulo
     "3548906": (-47.8911, -22.0175),  # São Carlos
@@ -98,7 +99,7 @@ SP_MUNICIPALITY_COORDS: dict[str, tuple[float, float]] = {
     "3548807": (-46.5721, -23.6064),  # São Caetano do Sul
 }
 
-SP_MUNICIPALITY_NAMES: dict[str, str] = {
+_FALLBACK_NAMES: dict[str, str] = {
     "3509502": "Campinas",
     "3550308": "São Paulo",
     "3548906": "São Carlos",
@@ -124,3 +125,26 @@ SP_MUNICIPALITY_NAMES: dict[str, str] = {
     "3547809": "Santo André",
     "3548807": "São Caetano do Sul",
 }
+
+
+def _load_sp_municipalities() -> tuple[dict[str, tuple[float, float]], dict[str, str]]:
+    """Carrega os 645 municípios paulistas de `data/reference/sp_municipalities.csv`."""
+    coords = dict(_FALLBACK_COORDS)
+    names = dict(_FALLBACK_NAMES)
+    csv_path = find_repo_root() / "data" / "reference" / "sp_municipalities.csv"
+    if not csv_path.exists():
+        return coords, names
+    with csv_path.open(encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle):
+            code = (row.get("ibge_code") or "").strip()
+            name = (row.get("name") or "").strip()
+            lon_raw = (row.get("lon") or "").strip()
+            lat_raw = (row.get("lat") or "").strip()
+            if code and name:
+                names[code] = name
+                if lon_raw and lat_raw:
+                    coords[code] = (float(lon_raw), float(lat_raw))
+    return coords, names
+
+
+SP_MUNICIPALITY_COORDS, SP_MUNICIPALITY_NAMES = _load_sp_municipalities()

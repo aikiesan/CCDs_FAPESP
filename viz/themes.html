@@ -3,88 +3,139 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Atlas CCDs_FAPESP: Temas</title>
+    <title>Temas e secretarias | Atlas CCDs FAPESP</title>
     <meta
       name="description"
-      content="Temas e assuntos compartilhados pelos centros FAPESP e quantas secretarias estaduais distintas convergem em cada um."
+      content="Temas e eixos dos centros FAPESP e as secretarias de São Paulo que se sobrepõem em cada agenda pública."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-    <style>
-      #themes-detail .clickable-chip { gap: var(--space-2xs); }
-    </style>
+    <link rel="stylesheet" href="css/workbench.css" />
   </head>
-  <body>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="index.html">
-          <span class="brand-title">CCDs_FAPESP</span>
-          <span class="brand-sub">Atlas de centros e recortes setoriais</span>
+  <body class="atlas-view">
+    <a class="skip-link" href="#wb-canvas">Ir para os temas</a>
+
+    <header class="site-nav">
+      <div class="container site-nav-inner">
+        <a class="logo" href="index.html" data-carry-state aria-label="Atlas CCDs FAPESP, página inicial">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path class="logo-wire" d="M8 21 L16 9 L24 19 M8 21 H24" />
+            <circle class="logo-node-accent" cx="16" cy="9" r="3.4" />
+            <circle class="logo-node-ink" cx="8" cy="21" r="2.7" />
+            <circle class="logo-node-ink" cx="24" cy="19" r="2.7" />
+            <path class="logo-base" d="M3 27 H29" />
+          </svg>
+          <span class="logo-word">Atlas CCDs</span>
         </a>
-        <nav class="site-nav" aria-label="Navegação principal">
-          <a href="index.html">Visão geral</a>
-          <a href="matrix.html">Matriz</a>
-          <a href="network.html">Redes</a>
-          <a href="timeline.html">Linha do tempo</a>
-          <a href="map.html">Mapa</a>
-          <a href="themes.html" aria-current="page">Temas</a>
+        <nav aria-label="Navegação principal">
+          <ul>
+            <li><a class="ul-grow" href="index.html" data-carry-state>Caderno</a></li>
+            <li><a class="ul-grow" href="matrix.html" data-carry-state>Matriz</a></li>
+            <li><a class="ul-grow" href="network.html" data-carry-state>Redes</a></li>
+            <li><a class="ul-grow" href="timeline.html" data-carry-state>Linha do tempo</a></li>
+            <li><a class="ul-grow" href="map.html" data-carry-state>Mapa</a></li>
+            <li><a class="ul-grow" href="themes.html" data-carry-state aria-current="page">Temas</a></li>
+          </ul>
         </nav>
+        <form class="global-search" role="search">
+          <label class="visually-hidden" for="global-search">Buscar centro e abrir o dossiê</label>
+          <input id="global-search" type="search" list="global-search-list" placeholder="Buscar centro" autocomplete="off" />
+          <kbd aria-hidden="true">/</kbd>
+          <datalist id="global-search-list"></datalist>
+        </form>
       </div>
     </header>
 
-    <main class="container">
-      <section class="page-intro">
-        <h1 id="themes-headline">Mesmos temas atacados por secretarias diferentes</h1>
-        <p>
-          Os 11 eixos oficiais do portal CCD, os assuntos mais frequentes na Biblioteca Virtual da
-          FAPESP e o índice completo de 596 temas, para ver onde secretarias diferentes se sobrepõem.
+    <main class="container wb-shell" id="wb-shell" data-wb-mode="flow">
+      <div class="screen-head">
+        <h1 id="wb-title">Mesmos temas atacados por secretarias diferentes</h1>
+        <p class="lead">
+          Os 11 eixos oficiais do portal CCD, os 45 assuntos mais frequentes na Biblioteca Virtual da FAPESP e o índice completo de temas.
         </p>
-      </section>
+        <p class="screen-source">A barra azul conta os centros no tema; o traço escuro marca quantas secretarias-mãe distintas atuam nele. Clique em uma barra para ver os centros envolvidos.</p>
+      </div>
 
       <div id="seed-banner" class="notice-banner" hidden></div>
 
-      <div class="controls-bar">
-        <div class="segmented" role="group" aria-label="Conjunto de temas">
-          <button type="button" data-view="portal" aria-pressed="true">Eixos (11)</button>
-          <button type="button" data-view="bv" aria-pressed="false">Assuntos BV (45)</button>
-          <button type="button" data-view="all" aria-pressed="false">Todos (596)</button>
+      <div class="tools-bar" role="region" aria-label="Controles e filtros de temas">
+        <div class="control-group">
+          <span class="control-label">Taxonomia</span>
+          <div class="segmented wb-modes" role="group" aria-label="Conjunto de temas">
+            <button type="button" data-view="portal" aria-pressed="true">Eixos (11)</button>
+            <button type="button" data-view="bv" aria-pressed="false">Assuntos BV (45)</button>
+            <button type="button" data-view="all" aria-pressed="false">Todos (596)</button>
+          </div>
         </div>
-        <div class="control-group" id="theme-search-group" hidden>
+        <div class="control-group">
           <label for="theme-search">Filtrar tema</label>
-          <input id="theme-search" type="search" placeholder="Ex.: energia, água, IA, resíduos…" />
+          <input id="theme-search" type="search" placeholder="Ex.: energia, água, IA" autocomplete="off" />
+        </div>
+        <div class="control-group">
+          <label for="theme-sort">Ordenar</label>
+          <select id="theme-sort">
+            <option value="centers">Por nº de centros</option>
+            <option value="secretariats">Por nº de secretarias distintas</option>
+            <option value="alpha">Alfabética</option>
+          </select>
+        </div>
+        <button type="button" class="btn-secondary" id="theme-reset">Limpar</button>
+        <div class="tools-bar-end">
+          <span class="wb-counter" aria-live="polite"></span>
         </div>
       </div>
 
-      <div class="figure-layout">
-        <div class="figure-panel">
-          <div class="figure-header">
-            <h2 class="figure-title" id="themes-chart-title">Centros e secretarias distintas por eixo do portal</h2>
-            <div class="legend-row" id="themes-legend"></div>
+      <div class="wb-stage" id="wb-stage">
+        <section class="sheet stage-sheet wb-canvas" id="wb-canvas" aria-label="Temas por número de centros e secretarias">
+          <div class="sheet-head">
+            <h2 class="sheet-title">Centros e secretarias por tema</h2>
+            <div class="sheet-legend">
+              <div class="legend-row" id="themes-legend"></div>
+            </div>
           </div>
-          <p class="figure-subtitle" id="themes-chart-sub">
-            A barra conta os centros no tema; o traço claro marca quantas secretarias-mãe distintas
-            aparecem no mesmo tema. O tema selecionado fica em âmbar.
-          </p>
-          <div id="themes-chart"><p class="state-loading">Carregando temas…</p></div>
-        </div>
-        <aside class="detail-panel" id="themes-detail">
-          <h2>Inspeção do tema</h2>
-          <p class="detail-meta">
-            Clique em uma barra para ver quais secretarias e centros convergem no tema.
-          </p>
+          <div class="wb-figure themes-viewport" id="themes-chart" tabindex="0" aria-label="Lista de temas">
+            <p class="state-loading" role="status">Carregando temas.</p>
+          </div>
+          <figcaption>Fonte: taxonomia combinada do portal CCD, assuntos da BV FAPESP e fichas técnicas.</figcaption>
+        </section>
+
+        <aside class="wb-inspector" id="wb-inspector" aria-label="Inspetor da seleção">
+          <div class="wb-drawer-head">
+            <h2>Tema selecionado</h2>
+            <button type="button" class="wb-close" data-wb-close="inspector" aria-label="Fechar inspetor (Esc)">Fechar</button>
+          </div>
+          <div class="wb-inspector-body" aria-live="polite"></div>
         </aside>
       </div>
     </main>
 
-    <footer class="site-footer">
-      <span>Taxonomia combinada: portal CCD, assuntos BV FAPESP e NIPE</span>
-      <span id="themes-caption"></span>
+    <footer class="colophon">
+      <div class="container colophon-inner">
+        <div>
+          <a class="logo" href="index.html" data-carry-state>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path class="logo-wire" d="M8 21 L16 9 L24 19 M8 21 H24" />
+              <circle class="logo-node-accent" cx="16" cy="9" r="3.4" />
+              <circle class="logo-node-ink" cx="8" cy="21" r="2.7" />
+              <circle class="logo-node-ink" cx="24" cy="19" r="2.7" />
+              <path class="logo-base" d="M3 27 H29" />
+            </svg>
+            <span class="logo-word">Atlas CCDs</span>
+          </a>
+          <p>CCDs_FAPESP: base aberta sobre centros de ciência para o desenvolvimento e políticas públicas em São Paulo.</p>
+        </div>
+        <ul class="colophon-links">
+          <li><a class="ul-grow" href="index.html" data-carry-state>Caderno</a></li>
+          <li><a class="ul-grow" href="matrix.html" data-carry-state>Matriz de vínculos</a></li>
+          <li><a class="ul-grow" href="network.html" data-carry-state>Redes e lacunas</a></li>
+          <li><a class="ul-grow" href="timeline.html" data-carry-state>Linha do tempo</a></li>
+          <li><a class="ul-grow" href="map.html" data-carry-state>Mapa territorial</a></li>
+        </ul>
+      </div>
     </footer>
 
     <script type="module" src="js/themes.js"></script>

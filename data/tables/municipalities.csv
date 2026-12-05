@@ -1,22 +1,113 @@
 ibge_code,name,source_id,confidence
-3509502,Campinas,src_ibge_codigos,confirmed
+3500600,Águas de São Pedro,src_ibge_codigos,confirmed
+3501004,Altinópolis,src_ibge_codigos,confirmed
+3501103,Alto Alegre,src_ibge_codigos,confirmed
+3501608,Americana,src_ibge_codigos,confirmed
+3503208,Araraquara,src_ibge_codigos,confirmed
+3503802,Artur Nogueira,src_ibge_codigos,confirmed
+3504008,Assis,src_ibge_codigos,confirmed
+3505500,Barretos,src_ibge_codigos,confirmed
+3505609,Barrinha,src_ibge_codigos,confirmed
+3505906,Batatais,src_ibge_codigos,confirmed
+3506003,Bauru,src_ibge_codigos,confirmed
+3506359,Bertioga,src_ibge_codigos,confirmed
 3506508,Birigui,src_ibge_codigos,confirmed
+3507506,Botucatu,src_ibge_codigos,confirmed
+3507803,Brodowski,src_ibge_codigos,confirmed
+3508009,Buri,src_ibge_codigos,confirmed
+3508108,Buritama,src_ibge_codigos,confirmed
+3508702,Caconde,src_ibge_codigos,confirmed
+3509205,Cajamar,src_ibge_codigos,confirmed
+3509403,Cajuru,src_ibge_codigos,confirmed
+3509502,Campinas,src_ibge_codigos,confirmed
+3510401,Capivari,src_ibge_codigos,confirmed
+3510807,Casa Branca,src_ibge_codigos,confirmed
+3510906,Cássia dos Coqueiros,src_ibge_codigos,confirmed
+3511102,Catanduva,src_ibge_codigos,confirmed
+3511706,Charqueada,src_ibge_codigos,confirmed
+3512001,Colina,src_ibge_codigos,confirmed
+3512209,Conchal,src_ibge_codigos,confirmed
+3512407,Cordeirópolis,src_ibge_codigos,confirmed
+3512803,Cosmópolis,src_ibge_codigos,confirmed
+3513108,Cravinhos,src_ibge_codigos,confirmed
+3513504,Cubatão,src_ibge_codigos,confirmed
+3513801,Diadema,src_ibge_codigos,confirmed
+3514601,Dumont,src_ibge_codigos,confirmed
+3514908,Elias Fausto,src_ibge_codigos,confirmed
+3518602,Guariba,src_ibge_codigos,confirmed
+3518859,Guatapará,src_ibge_codigos,confirmed
+3519055,Holambra,src_ibge_codigos,confirmed
+3519071,Hortolândia,src_ibge_codigos,confirmed
+3520509,Indaiatuba,src_ibge_codigos,confirmed
+3523404,Itatiba,src_ibge_codigos,confirmed
+3524303,Jaboticabal,src_ibge_codigos,confirmed
+3524600,Jacupiranga,src_ibge_codigos,confirmed
+3524709,Jaguariúna,src_ibge_codigos,confirmed
+3525102,Jardinópolis,src_ibge_codigos,confirmed
+3525904,Jundiaí,src_ibge_codigos,confirmed
+3526308,Lagoinha,src_ibge_codigos,confirmed
+3526407,Laranjal Paulista,src_ibge_codigos,confirmed
+3526704,Leme,src_ibge_codigos,confirmed
+3526902,Limeira,src_ibge_codigos,confirmed
+3527207,Lorena,src_ibge_codigos,confirmed
+3527603,Luís Antônio,src_ibge_codigos,confirmed
+3529005,Marília,src_ibge_codigos,confirmed
+3529401,Mauá,src_ibge_codigos,confirmed
+3530300,Mirassol,src_ibge_codigos,confirmed
+3530508,Mococa,src_ibge_codigos,confirmed
+3530607,Mogi das Cruzes,src_ibge_codigos,confirmed
+3530706,Mogi Guaçu,src_ibge_codigos,confirmed
+3530904,Mombuca,src_ibge_codigos,confirmed
+3531308,Monte Alto,src_ibge_codigos,confirmed
+3531407,Monte Aprazível,src_ibge_codigos,confirmed
+3531803,Monte Mor,src_ibge_codigos,confirmed
+3533403,Nova Odessa,src_ibge_codigos,confirmed
+3534708,Ourinhos,src_ibge_codigos,confirmed
+3536505,Paulínia,src_ibge_codigos,confirmed
+3537107,Pedreira,src_ibge_codigos,confirmed
 3538709,Piracicaba,src_ibge_codigos,confirmed
 3539301,Pirassununga,src_ibge_codigos,confirmed
+3539509,Pitangueiras,src_ibge_codigos,confirmed
 3540002,Pompéia,src_ibge_codigos,confirmed
-3543907,Rio Claro,src_ibge_codigos,confirmed
-3548906,São Carlos,src_ibge_codigos,confirmed
-3550308,São Paulo,src_ibge_codigos,confirmed
-3555000,Tupã,src_ibge_codigos,confirmed
-3546702,Santa Gertrudes,src_ibge_codigos,confirmed
-3547809,Santo André,src_ibge_codigos,confirmed
-3507506,Botucatu,src_ibge_codigos,confirmed
+3540200,Pontal,src_ibge_codigos,confirmed
+3540903,Pradópolis,src_ibge_codigos,confirmed
+3541406,Presidente Prudente,src_ibge_codigos,confirmed
+3541505,Presidente Venceslau,src_ibge_codigos,confirmed
+3542107,Rafard,src_ibge_codigos,confirmed
+3542602,Registro,src_ibge_codigos,confirmed
 3543402,Ribeirão Preto,src_ibge_codigos,confirmed
-3552205,Sorocaba,src_ibge_codigos,confirmed
-3506003,Bauru,src_ibge_codigos,confirmed
-3533403,Nova Odessa,src_ibge_codigos,confirmed
-3508009,Buri,src_ibge_codigos,confirmed
-3549904,São José dos Campos,src_ibge_codigos,confirmed
-3526902,Limeira,src_ibge_codigos,confirmed
-3524303,Jaboticabal,src_ibge_codigos,confirmed
+3543907,Rio Claro,src_ibge_codigos,confirmed
+3544004,Rio das Pedras,src_ibge_codigos,confirmed
+3545159,Saltinho,src_ibge_codigos,confirmed
+3545803,Santa Bárbara d'Oeste,src_ibge_codigos,confirmed
+3546256,Santa Cruz da Esperança,src_ibge_codigos,confirmed
+3546504,Santa Ernestina,src_ibge_codigos,confirmed
+3546702,Santa Gertrudes,src_ibge_codigos,confirmed
+3547007,Santa Maria da Serra,src_ibge_codigos,confirmed
+3547601,Santa Rosa de Viterbo,src_ibge_codigos,confirmed
+3547809,Santo André,src_ibge_codigos,confirmed
+3547908,Santo Antônio da Alegria,src_ibge_codigos,confirmed
+3548005,Santo Antônio de Posse,src_ibge_codigos,confirmed
+3548500,Santos,src_ibge_codigos,confirmed
 3548807,São Caetano do Sul,src_ibge_codigos,confirmed
+3548906,São Carlos,src_ibge_codigos,confirmed
+3549102,São João da Boa Vista,src_ibge_codigos,confirmed
+3549805,São José do Rio Preto,src_ibge_codigos,confirmed
+3549904,São José dos Campos,src_ibge_codigos,confirmed
+3550209,São Miguel Arcanjo,src_ibge_codigos,confirmed
+3550308,São Paulo,src_ibge_codigos,confirmed
+3550407,São Pedro,src_ibge_codigos,confirmed
+3550902,São Simão,src_ibge_codigos,confirmed
+3551009,São Vicente,src_ibge_codigos,confirmed
+3551405,Serra Azul,src_ibge_codigos,confirmed
+3551504,Serrana,src_ibge_codigos,confirmed
+3551702,Sertãozinho,src_ibge_codigos,confirmed
+3551801,Sete Barras,src_ibge_codigos,confirmed
+3552106,Socorro,src_ibge_codigos,confirmed
+3552205,Sorocaba,src_ibge_codigos,confirmed
+3552403,Sumaré,src_ibge_codigos,confirmed
+3553708,Taquaritinga,src_ibge_codigos,confirmed
+3555000,Tupã,src_ibge_codigos,confirmed
+3556206,Valinhos,src_ibge_codigos,confirmed
+3556701,Vinhedo,src_ibge_codigos,confirmed
+3557105,Votuporanga,src_ibge_codigos,confirmed

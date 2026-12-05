@@ -1,158 +1,325 @@
 center_id,ibge_code,activity_type,evidence,source_id,confidence
-cpplei,3509502,sede,Sede institucional prevista no NIPE/Unicamp em Campinas; abrangência territorial a confirmar após definição oficial,src_project_brief,to_verify
-cenas_abertas,3550308,campo,Escopo declarado: Município de São Paulo,src_ccd_portal,confirmed
-cistem,3506508,piloto,Escopo declarado: municípios paulistas; Birigui,src_ccd_portal,confirmed
+aquaintegra,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/06843-7),src_bv_fapesp_auxilios_andamento,confirmed
+aquaintegra,3557105,campo,"[Instituto de Pesca, unidade de Votuporanga] A Agência FAPESP informa que o Aquaintegra é sediado no Instituto de Pesca em Votuporanga, com foco em efluentes da aquicultura e biofertilizantes.",src_ccd_territorios_lote3,probable
+aro_hcfmusp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07154-0),src_bv_fapesp_auxilios_andamento,confirmed
 bfs,3540002,campo,Escopo declarado: São Paulo; Pompéia/Tupã,src_ccd_portal,confirmed
 bfs,3555000,campo,Escopo declarado: São Paulo; Pompéia/Tupã,src_ccd_portal,confirmed
-ccd_shqv,3548906,campo,Escopo declarado: São Carlos,src_ccd_portal,confirmed
-cehigera,3539301,campo,Escopo declarado: Pirassununga e região,src_ccd_portal,confirmed
-cbg,3509502,sede,Escopo publicado: Campinas; redes,src_cepid_portal,confirmed
-cancerthera,3509502,sede,Escopo publicado: Campinas e SP,src_cepid_portal,confirmed
-ccarbon,3538709,sede,Escopo publicado: Piracicaba; Brasil,src_cepid_portal,confirmed
-crisquam,3509502,sede,Escopo publicado: Campinas; SP,src_cepid_portal,confirmed
-cbioclima,3543907,sede,Escopo publicado: Rio Claro; Brasil,src_cepid_portal,confirmed
-cemol,3509502,sede,Escopo publicado: Campinas; Brasil,src_cepid_portal,confirmed
-cirue,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
 bfs,3555000,sede,Cidade-sede oficial na BV FAPESP (2025/07109-5),src_bv_fapesp_auxilios_andamento,confirmed
-ia4gov,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07198-8),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2024_08371_2,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/08371-2),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_captura_de_co2,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07179-3),src_bv_fapesp_auxilios_andamento,confirmed
-aro_hcfmusp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07154-0),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2025_28129_4,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/28129-4),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_cidades_resilientes,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07114-9),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_resiliencia_urbana,3546702,sede,Cidade-sede oficial na BV FAPESP (2025/07159-2),src_bv_fapesp_auxilios_andamento,confirmed
-cistem,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/06850-3),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_saude_mental_musica,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07092-5),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_shqv,3548906,sede,Cidade-sede oficial na BV FAPESP (2025/07196-5),src_bv_fapesp_auxilios_andamento,confirmed
-dats,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07183-0),src_bv_fapesp_auxilios_andamento,confirmed
-cirue,3547809,sede,Cidade-sede oficial na BV FAPESP (2025/07022-7),src_bv_fapesp_auxilios_andamento,confirmed
-cenas_abertas,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07172-9),src_bv_fapesp_auxilios_andamento,confirmed
-aquaintegra,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/06843-7),src_bv_fapesp_auxilios_andamento,confirmed
-cacau_360,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/06909-8),src_bv_fapesp_auxilios_andamento,confirmed
-saneaclima,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07394-1),src_bv_fapesp_auxilios_andamento,confirmed
-cepa,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07156-3),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_esporte_paralimpico,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07078-2),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_etanol,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07150-5),src_bv_fapesp_auxilios_andamento,confirmed
-cia_gp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07136-2),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2025_20876_5,3538709,sede,Cidade-sede oficial na BV FAPESP (2025/20876-5),src_bv_fapesp_auxilios_andamento,confirmed
-cpa_citros,3538709,sede,Cidade-sede oficial na BV FAPESP (2024/10713-9),src_bv_fapesp_auxilios_andamento,confirmed
-hidrosis,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07367-4),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_biodiversidade_agricola,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07018-0),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_resiliencia_agricola,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07122-1),src_bv_fapesp_auxilios_andamento,confirmed
-cbg_2024_00923_6,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00923-6),src_bv_fapesp_auxilios_andamento,confirmed
-ctaie,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07166-9),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_iamai,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07028-5),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_hidrovias_urbanas,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
-cempas,3507506,sede,Cidade-sede oficial na BV FAPESP (2025/07151-1),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_infraestrutura_rodoviaria,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07146-8),src_bv_fapesp_auxilios_andamento,confirmed
-cmepp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07056-9),src_bv_fapesp_auxilios_andamento,confirmed
-cehigera,3539301,sede,Cidade-sede oficial na BV FAPESP (2025/06965-5),src_bv_fapesp_auxilios_andamento,confirmed
-ciatec,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07104-3),src_bv_fapesp_auxilios_andamento,confirmed
-cpodv,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07173-5),src_bv_fapesp_auxilios_andamento,confirmed
-integrasanca,3548906,sede,Cidade-sede oficial na BV FAPESP (2025/07160-0),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2024_21006_1,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/21006-1),src_bv_fapesp_auxilios_andamento,confirmed
-prointe_sp,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01027-4),src_bv_fapesp_auxilios_andamento,confirmed
-crisquam_2024_00998_6,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00998-6),src_bv_fapesp_auxilios_andamento,confirmed
-c_liga,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01069-9),src_bv_fapesp_auxilios_andamento,confirmed
-cemol_2024_00989_7,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00989-7),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2024_00949_5,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/00949-5),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2024_08485_8,3548906,sede,Cidade-sede oficial na BV FAPESP (2024/08485-8),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_cuidados_paliativos,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01468-0),src_bv_fapesp_auxilios_andamento,confirmed
-usp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/01171-0),src_bv_fapesp_auxilios_andamento,confirmed
-cem2p,3509502,sede,Cidade-sede oficial na BV FAPESP (2022/04006-2),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2022_14561_3,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/14561-3),src_bv_fapesp_auxilios_andamento,confirmed
-cp2b,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01112-1),src_bv_fapesp_auxilios_andamento,confirmed
-cdii,3548906,sede,Cidade-sede oficial na BV FAPESP (2023/14427-8),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_politicas_educacionais,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01101-0),src_bv_fapesp_auxilios_andamento,confirmed
-ccdep,3550308,sede,Cidade-sede oficial na BV FAPESP (2023/18026-8),src_bv_fapesp_auxilios_andamento,confirmed
-cemepi_pge,3543402,sede,Cidade-sede oficial na BV FAPESP (2024/01122-7),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_his_sp,3552205,sede,Cidade-sede oficial na BV FAPESP (2024/01128-5),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_carbono_neutro,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01115-0),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2022_12259_8,3547809,sede,Cidade-sede oficial na BV FAPESP (2022/12259-8),src_bv_fapesp_auxilios_andamento,confirmed
-cepil,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01110-9),src_bv_fapesp_auxilios_andamento,confirmed
-cid_sp_emergencias,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01114-4),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_educacao_basica,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01116-7),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2022_14558_2,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/14558-2),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_crescimento_urbano,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01097-2),src_bv_fapesp_auxilios_andamento,confirmed
-tecvida,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01120-4),src_bv_fapesp_auxilios_andamento,confirmed
-cmdta,3506003,sede,Cidade-sede oficial na BV FAPESP (2024/01132-2),src_bv_fapesp_auxilios_andamento,confirmed
-cepi_raiva,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01094-3),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_taal,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00914-7),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_taebs,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01130-0),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_sb100,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00985-1),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_ercf,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01059-3),src_bv_fapesp_auxilios_andamento,confirmed
-gda_zika,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/00880-5),src_bv_fapesp_auxilios_andamento,confirmed
-otic,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/03698-8),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_sanidade_animal,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11968-2),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_manejo_de_pragas,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11965-3),src_bv_fapesp_auxilios_andamento,confirmed
-ccarbon_2021_10573_4,3538709,sede,Cidade-sede oficial na BV FAPESP (2021/10573-4),src_bv_fapesp_auxilios_andamento,confirmed
 bios,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/09838-0),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_radioligantes_psma,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/07065-4),src_bv_fapesp_auxilios_andamento,confirmed
-iara,3548906,sede,Cidade-sede oficial na BV FAPESP (2020/09835-1),src_bv_fapesp_auxilios_andamento,confirmed
-cancerthera_2021_10265_8,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/10265-8),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2021_10639_5,3543907,sede,Cidade-sede oficial na BV FAPESP (2021/10639-5),src_bv_fapesp_auxilios_andamento,confirmed
+biota_sintese,3509502,parceria,[município de Campinas] Secretaria municipal de Campinas integra equipe que trabalha com pesquisadores do BIOTA Síntese.,src_ccd_territorios_extra,confirmed
+biota_sintese,3548500,parceria,[município de Santos] Secretaria Municipal de Meio Ambiente de Santos integra grupo de trabalho do BIOTA Síntese.,src_ccd_territorios_extra,confirmed
+biota_sintese,3550308,dados,[município de São Paulo] Estudo avaliou 211 propostas municipais para priorizar parques usando dados e estimativas ambientais.,src_ccd_territorios_extra,confirmed
+biota_sintese,3550308,parceria,[município de São Paulo] Equipe reúne técnicos de secretarias municipais e coproduz critérios e indicadores de Soluções Baseadas na Natureza.,src_ccd_territorios_extra,confirmed
+biota_sintese,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06694-8),src_bv_fapesp_auxilios_andamento,confirmed
+brainn,3509502,sede,Cidade-sede oficial na BV FAPESP (2013/07559-3),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2013_07699_0,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07699-0),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2013_07923_7,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07923-7),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2013_07937_8,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07937-8),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2013_50238_3,3548807,sede,Cidade-sede oficial na BV FAPESP (2013/50238-3),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2014_50249_8,3548906,sede,Cidade-sede oficial na BV FAPESP (2014/50249-8),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2014_50282_5,3550308,sede,Cidade-sede oficial na BV FAPESP (2014/50282-5),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2017_11937_4,3550308,sede,Cidade-sede oficial na BV FAPESP (2017/11937-4),src_bv_fapesp_auxilios_concluidos,confirmed
 bv_2021_10577_0,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/10577-0),src_bv_fapesp_auxilios_andamento,confirmed
 bv_2021_10599_3,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/10599-3),src_bv_fapesp_auxilios_andamento,confirmed
-smartness,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/00199-8),src_bv_fapesp_auxilios_andamento,confirmed
-neutropec,3533403,sede,Cidade-sede oficial na BV FAPESP (2021/11922-2),src_bv_fapesp_auxilios_andamento,confirmed
-iasmin,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/09850-0),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_ema,3508009,sede,Cidade-sede oficial na BV FAPESP (2021/11940-0),src_bv_fapesp_auxilios_andamento,confirmed
-cep,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/05251-8),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2021_10639_5,3543907,sede,Cidade-sede oficial na BV FAPESP (2021/10639-5),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2022_12259_8,3547809,sede,Cidade-sede oficial na BV FAPESP (2022/12259-8),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2022_14558_2,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/14558-2),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2022_14561_3,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/14561-3),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_00949_5,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/00949-5),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_08371_2,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/08371-2),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_08485_8,3548906,sede,Cidade-sede oficial na BV FAPESP (2024/08485-8),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2024_08934_7,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/08934-7),src_bv_fapesp_auxilios_concluidos,confirmed
+bv_2024_21006_1,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/21006-1),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2025_20876_5,3538709,sede,Cidade-sede oficial na BV FAPESP (2025/20876-5),src_bv_fapesp_auxilios_andamento,confirmed
+bv_2025_28129_4,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/28129-4),src_bv_fapesp_auxilios_andamento,confirmed
+c4ai,3550308,sede,Cidade-sede oficial na BV FAPESP (2019/07665-4),src_bv_fapesp_auxilios_concluidos,confirmed
+c_liga,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01069-9),src_bv_fapesp_auxilios_andamento,confirmed
+cacau_360,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/06909-8),src_bv_fapesp_auxilios_andamento,confirmed
+cancerthera,3509502,sede,Escopo publicado: Campinas e SP,src_cepid_portal,confirmed
+cancerthera_2021_10265_8,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/10265-8),src_bv_fapesp_auxilios_andamento,confirmed
+cbg,3509502,sede,Escopo publicado: Campinas; redes,src_cepid_portal,confirmed
+cbg_2024_00923_6,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00923-6),src_bv_fapesp_auxilios_andamento,confirmed
+cbioclima,3543907,sede,Escopo publicado: Rio Claro; Brasil,src_cepid_portal,confirmed
+ccarbon,3538709,sede,Escopo publicado: Piracicaba; Brasil,src_cepid_portal,confirmed
+ccarbon_2021_10573_4,3538709,sede,Cidade-sede oficial na BV FAPESP (2021/10573-4),src_bv_fapesp_auxilios_andamento,confirmed
+ccas_fgv,3550308,piloto,[Escolas municipais da DRE Santo Amaro; sete escolas na primeira fase.] O CCAS informa piloto do Programa Na Moral em escolas municipais de São Paulo.,src_ccd_territorios_lote2,confirmed
 ccas_fgv,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/07019-2),src_bv_fapesp_auxilios_andamento,confirmed
-flymov,3549904,sede,Cidade-sede oficial na BV FAPESP (2021/11258-5),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_biofarmacos,3507506,sede,Cidade-sede oficial na BV FAPESP (2021/11936-3),src_bv_fapesp_auxilios_andamento,confirmed
-mam,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06984-6),src_bv_fapesp_auxilios_andamento,confirmed
-ccd_seguranca_hidrica_e_alimentar,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11762-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_ad_semear,3501103,piloto,"[DAT municipal para teste, validação e demonstração de tecnologias.] A página oficial lista Alto Alegre entre os distritos agrotecnológicos.",src_ccd_territorios_lote2,confirmed
+ccd_ad_semear,3508702,piloto,[Distrito Agrotecnológico piloto em propriedades rurais.] O CCD informa piloto em Caconde.,src_ccd_territorios_lote2,confirmed
 ccd_ad_semear,3509502,sede,Cidade-sede oficial na BV FAPESP (2022/09319-9),src_bv_fapesp_auxilios_andamento,confirmed
-cism,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/12901-9),src_bv_fapesp_auxilios_andamento,confirmed
-cdt,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/11963-0),src_bv_fapesp_auxilios_andamento,confirmed
-fgv_cidades,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11959-3),src_bv_fapesp_auxilios_andamento,confirmed
-conecta_sp,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11794-4),src_bv_fapesp_auxilios_andamento,confirmed
-pescado_para_saude,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06830-9),src_bv_fapesp_auxilios_andamento,confirmed
-ceuci,3526902,sede,Cidade-sede oficial na BV FAPESP (2021/11962-4),src_bv_fapesp_auxilios_andamento,confirmed
-crio,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/00408-6),src_bv_fapesp_auxilios_andamento,confirmed
-inovahc,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11905-0),src_bv_fapesp_auxilios_andamento,confirmed
-cpten,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/11380-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_ad_semear,3524600,campo,[Visita a propriedades e palestra para produtores.] A Unicamp registra visita e palestra em Jacupiranga.,src_ccd_territorios_lote2,confirmed
+ccd_ad_semear,3526308,parceria,[Propriedades abrangidas por parceria de conservação e biodiversidade.] A Embrapa documenta parceria com propriedades em Lagoinha.,src_ccd_territorios_lote2,confirmed
+ccd_ad_semear,3542602,campo,[Visita a propriedades rurais.] A Unicamp informa visita em Registro.,src_ccd_territorios_lote2,confirmed
+ccd_ad_semear,3550209,piloto,[Distrito Agrotecnológico piloto em propriedades rurais.] O CCD informa piloto em São Miguel Arcanjo.,src_ccd_territorios_lote2,confirmed
+ccd_ad_semear,3551801,campo,[Visita a propriedades rurais.] A Unicamp informa visita em Sete Barras.,src_ccd_territorios_lote2,confirmed
+ccd_biodiversidade_agricola,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07018-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_biofarmacos,3507506,sede,Cidade-sede oficial na BV FAPESP (2021/11936-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_captura_de_co2,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07179-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_carbono_neutro,3513504,dados,[município de Cubatão] Convênio realizará diagnóstico ambiental de ativos e passivos de carbono e outros gases de Cubatão.,src_ccd_territorios_extra,confirmed
+ccd_carbono_neutro,3513504,parceria,[município de Cubatão] Prefeitura informa assinatura de termo de parceria do projeto.,src_ccd_territorios_extra,confirmed
+ccd_carbono_neutro,3548500,parceria,[município de Santos] Agência FAPESP afirma que Santos aderiu ao centro.,src_ccd_territorios_extra,confirmed
+ccd_carbono_neutro,3549904,parceria,[município de São José dos Campos] Município aderiu ao CCD Cidades Carbono Neutro; carta de anuência registra parceria.,src_ccd_territorios_extra,confirmed
+ccd_carbono_neutro,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01115-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_carbono_neutro,3552205,parceria,[município de Sorocaba] Agência FAPESP afirma que Sorocaba aderiu ao centro.,src_ccd_territorios_extra,confirmed
+ccd_cidades_resilientes,3550308,piloto,[RMSP; município de São Paulo explicitamente descrito como laboratório] Agência FAPESP descreve São Paulo como grande laboratório; CCD prevê aplicação em áreas-piloto da RMSP.,src_ccd_territorios_extra,confirmed
+ccd_cidades_resilientes,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07114-9),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_circula,3506359,campo,"[Experiência operacional em escala real, com dados de desempenho.] A fonte relata resíduos tratados e biogás produzido no local.",src_ccd_territorios_lote2,confirmed
+ccd_circula,3506359,parceria,"[Coleta seletiva em escolas e restaurantes com biodigestor, em parceria com IPT.] O CCD documenta a parceria e a coleta municipal.",src_ccd_territorios_lote2,confirmed
+ccd_circula,3506359,piloto,[Planta de biodigestão instalada no município e coleta em 32 escolas.] O CCD descreve a implementação do biodigestor local.,src_ccd_territorios_lote2,confirmed
+ccd_circula,3509205,campo,[Centro de distribuição de alimentação escolar analisado.] A reportagem descreve avaliação do centro de distribuição em Cajamar.,src_ccd_territorios_lote2,probable
 ccd_circula,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/11967-6),src_bv_fapesp_auxilios_andamento,confirmed
-cevivas,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11944-6),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_circula,3536505,campo,[Visita técnica ao Ecoparque e sistemas de tratamento e energia.] O CCD informa visita ao Ecoparque em Paulínia.,src_ccd_territorios_lote2,confirmed
+ccd_circula,3550308,campo,"[Fase inicial do estudo de alimentação escolar, com escolas analisadas.] A fonte informa foco inicial na capital e seleção de escolas.",src_ccd_territorios_lote2,confirmed
+ccd_conhecimento_ao_vivo,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06950-4),src_bv_fapesp_auxilios_concluidos,confirmed
+ccd_crescimento_urbano,3525904,dados,[município; estudo em quatro cidades do interior paulista] Projeto usa simuladores e métricas; Jundiaí colaborará com informações e dados. | [município; série 1991–2022] Caso analisado pelo CCD com crescimento populacional e expansão da área urbanizada.,src_ccd_territorios_extra,confirmed
+ccd_crescimento_urbano,3525904,parceria,[município; estudo em quatro cidades do interior paulista] Prefeitura relata cooperação com USP e Secretaria Estadual; troca de informações e dados.,src_ccd_territorios_extra,confirmed
+ccd_crescimento_urbano,3525904,piloto,[município; estudo em quatro cidades do interior paulista] Prefeitura identifica Jundiaí como uma das quatro cidades do projeto.,src_ccd_territorios_extra,confirmed
+ccd_crescimento_urbano,3529005,piloto,[município; estudo em quatro cidades do interior paulista] Prefeitura identifica Marília como uma das quatro cidades do projeto.,src_ccd_territorios_extra,confirmed
+ccd_crescimento_urbano,3534708,piloto,[município; estudo em quatro cidades do interior paulista] Prefeitura identifica Ourinhos como uma das quatro cidades do projeto.,src_ccd_territorios_extra,confirmed
+ccd_crescimento_urbano,3543402,campo,[município de Ribeirão Preto; estudos ambientais urbanos] Levantamentos em Ribeirão Preto mostraram impactos da urbanização sobre funções ecossistêmicas.,src_ccd_territorios_extra,confirmed
+ccd_crescimento_urbano,3543402,dados,[município; série 1991–2022] Caso analisado pelo CCD com dados de população e expansão da área urbanizada.,src_ccd_territorios_extra,confirmed
+ccd_crescimento_urbano,3543402,piloto,[município; estudo em quatro cidades do interior paulista] Prefeitura identifica Ribeirão Preto como uma das quatro cidades do projeto.,src_ccd_territorios_extra,confirmed
+ccd_crescimento_urbano,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01097-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_cuidados_paliativos,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01468-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_educacao_basica,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01116-7),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_ema,3508009,sede,Cidade-sede oficial na BV FAPESP (2021/11940-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_ema,3552106,campo,"[Trecho urbano do Rio do Peixe, município de Socorro (SP)] Estudo de campo no Rio do Peixe, Socorro, com agradecimento ao projeto CCD-EMA, processo 2021/11940-0.",src_ccd_territorios_extra,probable
+ccd_ercf,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01059-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_esporte_paralimpico,3509502,parceria,[Rede municipal de ensino de Campinas] O portal oficial lista a Secretaria Municipal de Educação de Campinas entre as parceiras.,src_ccd_territorios_lote3,confirmed
+ccd_esporte_paralimpico,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07078-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_esporte_paralimpico,3523404,parceria,"[Prefeitura de Itatiba] O portal oficial lista a Secretaria Municipal de Cultura, Esportes e Turismo de Itatiba entre as parceiras.",src_ccd_territorios_lote3,confirmed
+ccd_esporte_paralimpico,3526704,parceria,[Prefeitura de Leme] O portal oficial lista a Prefeitura Municipal de Leme entre as parceiras.,src_ccd_territorios_lote3,confirmed
+ccd_esporte_paralimpico,3556206,parceria,[Rede municipal de ensino de Valinhos] O portal oficial lista a Secretaria Municipal de Educação de Valinhos entre as parceiras.,src_ccd_territorios_lote3,confirmed
+ccd_esporte_paralimpico,3556701,parceria,[Prefeitura de Vinhedo] O portal oficial lista a Prefeitura Municipal de Vinhedo entre as parceiras.,src_ccd_territorios_lote3,confirmed
+ccd_etanol,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07150-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_hidrovias_urbanas,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_his_sp,3509502,parceria,[Região Metropolitana de Campinas] O portal oficial lista a Agência Metropolitana de Campinas entre as instituições parceiras do CCD HIS SP.,src_ccd_territorios_lote3,probable
+ccd_his_sp,3552205,sede,Cidade-sede oficial na BV FAPESP (2024/01128-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_iamai,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07028-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_infraestrutura_rodoviaria,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07146-8),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_manejo_de_pragas,3503208,parceria,[Parceria com a Uniara.] Página do CCD lista a Universidade de Araraquara.,src_ccd_territorios_lote2,confirmed
+ccd_manejo_de_pragas,3507506,parceria,[Parceria com a FCA Unesp/Botucatu.] Apresentação oficial lista a FCA Unesp/Botucatu.,src_ccd_territorios_lote2,confirmed
+ccd_manejo_de_pragas,3509502,campo,[Experimento em casa de vegetação com pimentão e ácaros predadores.] Apresentação oficial registra experimento em Campinas em 2022.,src_ccd_territorios_lote2,confirmed
+ccd_manejo_de_pragas,3524303,parceria,[Parceria com a Unesp de Jaboticabal.] Página do CCD lista a Unesp de Jaboticabal.,src_ccd_territorios_lote2,confirmed
+ccd_manejo_de_pragas,3540002,parceria,[Parceria com a FATEC Shunji Nishimura.] Página do CCD lista a Fatec Pompeia.,src_ccd_territorios_lote2,confirmed
+ccd_manejo_de_pragas,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11965-3),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_politicas_educacionais,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01101-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_radioligantes_psma,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/07065-4),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_resiliencia_agricola,3509502,sede,Cidade-sede oficial na BV FAPESP (2025/07122-1),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_resiliencia_urbana,3512407,parceria,"[Polo Cerâmico de Santa Gertrudes (PCSG), Estado de São Paulo] Página oficial do resultado da Chamada CCD 2024 lista a prefeitura municipal como instituição pública parceira; centro foca o PCSG.",src_ccd_territorios_extra,confirmed
+ccd_resiliencia_urbana,3543907,parceria,"[Polo Cerâmico de Santa Gertrudes (PCSG), Estado de São Paulo] Página oficial do resultado da Chamada CCD 2024 lista a prefeitura municipal como instituição pública parceira; centro foca o PCSG.",src_ccd_territorios_extra,confirmed
+ccd_resiliencia_urbana,3546702,parceria,"[Polo Cerâmico de Santa Gertrudes (PCSG), Estado de São Paulo] Página oficial do resultado da Chamada CCD 2024 lista a prefeitura municipal como instituição pública parceira; centro foca o PCSG.",src_ccd_territorios_extra,confirmed
+ccd_resiliencia_urbana,3546702,sede,Cidade-sede oficial na BV FAPESP (2025/07159-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_sanidade_animal,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11968-2),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_sanidade_na_piscicultura,3524303,campo,[Caunesp; testes controlados e seleção genética de tilápias.] A Agência FAPESP documenta testes conduzidos por pesquisadores do Caunesp.,src_ccd_territorios_lote2,confirmed
+ccd_sanidade_na_piscicultura,3549805,campo,"[Centro Avançado do Instituto de Pesca, com produção de reprodutores.] O Ital informa produção de famílias no Centro Avançado em São José do Rio Preto.",src_ccd_territorios_lote2,confirmed
 ccd_sanidade_na_piscicultura,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11955-8),src_bv_fapesp_auxilios_andamento,confirmed
-pites,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11946-9),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_saude_mental_musica,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07092-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_sb100,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00985-1),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_seguranca_hidrica_e_alimentar,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11762-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_shqv,3548906,campo,Escopo declarado: São Carlos,src_ccd_portal,confirmed
+ccd_shqv,3548906,sede,Cidade-sede oficial na BV FAPESP (2025/07196-5),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_taal,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00914-7),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_taebs,3509502,parceria,"[Rede municipal e Emefei Júlio de Mesquita Filho, escola bilíngue.] Termo da Prefeitura estabelece parceria com a rede municipal; Unicamp nomeia a escola.",src_ccd_territorios_lote2,confirmed
+ccd_taebs,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01130-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccd_taebs,3550308,campo,[Ações com a Secretaria Municipal de Educação e levantamento de demandas escolares.] A página do CCD informa apoio da secretaria municipal às ações.,src_ccd_territorios_lote2,confirmed
 ccd_xenotransplante,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11872-5),src_bv_fapesp_auxilios_andamento,confirmed
-biota_sintese,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06694-8),src_bv_fapesp_auxilios_andamento,confirmed
-pbis,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/07015-7),src_bv_fapesp_auxilios_andamento,confirmed
-cpapi,3550308,sede,Cidade-sede oficial na BV FAPESP (2019/12553-0),src_bv_fapesp_auxilios_andamento,confirmed
+ccdep,3550308,sede,Cidade-sede oficial na BV FAPESP (2023/18026-8),src_bv_fapesp_auxilios_andamento,confirmed
+cdii,3548906,sede,Cidade-sede oficial na BV FAPESP (2023/14427-8),src_bv_fapesp_auxilios_andamento,confirmed
+cdmf,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07296-2),src_bv_fapesp_auxilios_andamento,confirmed
+cdt,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/11963-0),src_bv_fapesp_auxilios_andamento,confirmed
+cecc,3509502,sede,Cidade-sede oficial na BV FAPESP (2013/08293-7),src_bv_fapesp_auxilios_concluidos,confirmed
+cegh_cel,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/08028-1),src_bv_fapesp_auxilios_concluidos,confirmed
+cehigera,3539301,campo,Escopo declarado: Pirassununga e região,src_ccd_portal,confirmed
+cehigera,3539301,sede,Cidade-sede oficial na BV FAPESP (2025/06965-5),src_bv_fapesp_auxilios_andamento,confirmed
+cem,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07616-7),src_bv_fapesp_auxilios_concluidos,confirmed
+cem2p,3509502,sede,Cidade-sede oficial na BV FAPESP (2022/04006-2),src_bv_fapesp_auxilios_andamento,confirmed
+cemeai,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07375-0),src_bv_fapesp_auxilios_concluidos,confirmed
+cemepi_pge,3543402,sede,Cidade-sede oficial na BV FAPESP (2024/01122-7),src_bv_fapesp_auxilios_andamento,confirmed
+cemol,3509502,sede,Escopo publicado: Campinas; Brasil,src_cepid_portal,confirmed
+cemol_2024_00989_7,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00989-7),src_bv_fapesp_auxilios_andamento,confirmed
+cempas,3507506,sede,Cidade-sede oficial na BV FAPESP (2025/07151-1),src_bv_fapesp_auxilios_andamento,confirmed
+cenas_abertas,3550308,campo,Escopo declarado: Município de São Paulo,src_ccd_portal,confirmed
+cenas_abertas,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07172-9),src_bv_fapesp_auxilios_andamento,confirmed
 centd,3550308,sede,Cidade-sede oficial na BV FAPESP (2015/50040-4),src_bv_fapesp_auxilios_concluidos,confirmed
+cep,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/05251-8),src_bv_fapesp_auxilios_andamento,confirmed
+cepa,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07156-3),src_bv_fapesp_auxilios_andamento,confirmed
 cepenfito,3524303,sede,Cidade-sede oficial na BV FAPESP (2017/25258-1),src_bv_fapesp_auxilios_andamento,confirmed
-nutera,3543402,sede,Cidade-sede oficial na BV FAPESP (2020/07055-9),src_bv_fapesp_auxilios_andamento,confirmed
+cepex,3506003,sede,"[Instituto de Pesquisas Meteorológicas (IPMet/Unesp)] A BV FAPESP registra o CePEX como centro de integração de dados para monitoramento de eventos extremos; a imprensa regional informa sede inicial no IPMet, em Bauru.",src_ccd_territorios_lote3,probable
+cepi_raiva,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01094-3),src_bv_fapesp_auxilios_andamento,confirmed
+cepil,3509502,parceria,[Estado de São Paulo (escopo estadual declarado)] FAPESP lista explicitamente a Secretaria Municipal de Campinas entre as instituições parceiras do CePISIP.,src_ccd_territorios_extra,confirmed
+cepil,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01110-9),src_bv_fapesp_auxilios_andamento,confirmed
+cepil,3512209,parceria,[Estado de São Paulo (escopo estadual declarado)] FAPESP lista explicitamente a Prefeitura Municipal de Conchal entre as instituições parceiras do CePISIP.,src_ccd_territorios_extra,confirmed
+cepiv,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07793-6),src_bv_fapesp_auxilios_concluidos,confirmed
+cepof,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07276-1),src_bv_fapesp_auxilios_concluidos,confirmed
+cerdi,3548807,parceria,[Parceria institucional com a Universidade Municipal de São Caetano do Sul.] A página oficial da FAPESP lista a Universidade Municipal de São Caetano do Sul entre as instituições e empresas parceiras do CeRDI.,src_ccd_territorios_lote2,confirmed
 cerdi,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/07040-1),src_bv_fapesp_auxilios_andamento,confirmed
-rcgi,3550308,sede,Cidade-sede oficial na BV FAPESP (2014/50279-4),src_bv_fapesp_auxilios_concluidos,confirmed
-sparcbio,3538709,sede,Cidade-sede oficial na BV FAPESP (2018/02317-5),src_bv_fapesp_auxilios_andamento,confirmed
-epic,3509502,sede,Cidade-sede oficial na BV FAPESP (2017/15736-3),src_bv_fapesp_auxilios_andamento,confirmed
-gccrc,3509502,sede,Cidade-sede oficial na BV FAPESP (2016/23218-0),src_bv_fapesp_auxilios_andamento,confirmed
+cetics,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07467-1),src_bv_fapesp_auxilios_concluidos,confirmed
+ceuci,3509502,piloto,"[Jardim Bassoli; diagnóstico de campo e plano de bairro como piloto.] A Unicamp documenta a ação com moradores, GIPP e poder público.",src_ccd_territorios_lote2,confirmed
+ceuci,3526902,sede,Cidade-sede oficial na BV FAPESP (2021/11962-4),src_bv_fapesp_auxilios_andamento,confirmed
+ceuci,3548906,campo,[Science Park/ParqTec e ONOVOLAB; entrevistas e encontros.] Página institucional do CEUCI registra atividade presencial em São Carlos.,src_ccd_territorios_lote2,confirmed
+cevivas,3543402,dados,[Amostra local usada para identificar CK.2.1.1.] O Butantan informa a detecção de CK.2.1.1 em amostra de Ribeirão Preto.,src_ccd_territorios_lote2,confirmed
+cevivas,3550308,dados,[Amostras de moradora da cidade usadas para identificar sublinhagens pelo CeVIVAS.] O Butantan informa detecção de variantes em amostras coletadas na cidade de São Paulo.,src_ccd_territorios_lote2,confirmed
+cevivas,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11944-6),src_bv_fapesp_auxilios_andamento,confirmed
+cevivas,3551504,piloto,"[Cidade-modelo do Projeto S, com vacinação em massa e acompanhamento epidemiológico.] O Butantan documenta o estudo em Serrana, com mais de 27 mil moradores imunizados e monitoramento genômico.",src_ccd_territorios_lote2,confirmed
+cia_gp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07136-2),src_bv_fapesp_auxilios_andamento,confirmed
+ciatec,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07104-3),src_bv_fapesp_auxilios_andamento,confirmed
+cibfar,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07600-3),src_bv_fapesp_auxilios_concluidos,confirmed
+cid_sp_emergencias,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01114-4),src_bv_fapesp_auxilios_andamento,confirmed
 cine,3509502,sede,Cidade-sede oficial na BV FAPESP (2017/11958-1),src_bv_fapesp_auxilios_concluidos,confirmed
 cine_2017_11631_2,3548906,sede,Cidade-sede oficial na BV FAPESP (2017/11631-2),src_bv_fapesp_auxilios_andamento,confirmed
-cdmf,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07296-2),src_bv_fapesp_auxilios_andamento,confirmed
-bv_2024_08934_7,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/08934-7),src_bv_fapesp_auxilios_concluidos,confirmed
-ccd_conhecimento_ao_vivo,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06950-4),src_bv_fapesp_auxilios_concluidos,confirmed
-crop,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/07045-3),src_bv_fapesp_auxilios_concluidos,confirmed
-c4ai,3550308,sede,Cidade-sede oficial na BV FAPESP (2019/07665-4),src_bv_fapesp_auxilios_concluidos,confirmed
-bv_2017_11937_4,3550308,sede,Cidade-sede oficial na BV FAPESP (2017/11937-4),src_bv_fapesp_auxilios_concluidos,confirmed
-bv_2014_50282_5,3550308,sede,Cidade-sede oficial na BV FAPESP (2014/50282-5),src_bv_fapesp_auxilios_concluidos,confirmed
-bv_2014_50249_8,3548906,sede,Cidade-sede oficial na BV FAPESP (2014/50249-8),src_bv_fapesp_auxilios_concluidos,confirmed
-bv_2013_50238_3,3548807,sede,Cidade-sede oficial na BV FAPESP (2013/50238-3),src_bv_fapesp_auxilios_concluidos,confirmed
-bv_2013_07937_8,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07937-8),src_bv_fapesp_auxilios_concluidos,confirmed
-bv_2013_07699_0,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07699-0),src_bv_fapesp_auxilios_concluidos,confirmed
-cpdi,3543402,sede,Cidade-sede oficial na BV FAPESP (2013/08216-2),src_bv_fapesp_auxilios_concluidos,confirmed
-brainn,3509502,sede,Cidade-sede oficial na BV FAPESP (2013/07559-3),src_bv_fapesp_auxilios_concluidos,confirmed
-cibfar,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07600-3),src_bv_fapesp_auxilios_concluidos,confirmed
-cemeai,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07375-0),src_bv_fapesp_auxilios_concluidos,confirmed
-forc,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07914-8),src_bv_fapesp_auxilios_concluidos,confirmed
-bv_2013_07923_7,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07923-7),src_bv_fapesp_auxilios_concluidos,confirmed
-cegh_cel,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/08028-1),src_bv_fapesp_auxilios_concluidos,confirmed
-cepof,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07276-1),src_bv_fapesp_auxilios_concluidos,confirmed
-cetics,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07467-1),src_bv_fapesp_auxilios_concluidos,confirmed
-cepiv,3548906,sede,Cidade-sede oficial na BV FAPESP (2013/07793-6),src_bv_fapesp_auxilios_concluidos,confirmed
+cirue,3547809,dados,"[município de Santo André] Projeto integra dados de repositórios municipais, fazendas solares e rede de iluminação pública.",src_ccd_territorios_extra,confirmed
+cirue,3547809,parceria,"[município de Santo André] Prefeitura, UFABC e FAPESP criaram o CIRUE; participação por Parque Tecnológico e secretarias municipais.",src_ccd_territorios_extra,confirmed
+cirue,3547809,sede,Cidade-sede oficial na BV FAPESP (2025/07022-7),src_bv_fapesp_auxilios_andamento,confirmed
+cirue,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07142-2),src_bv_fapesp_auxilios_andamento,confirmed
+cism,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/12901-9),src_bv_fapesp_auxilios_andamento,confirmed
+cistem,3506508,parceria,[municipal — Birigui (SP)] Registro FAPESP lista Prefeitura de Birigui; prefeitura confirma convênio com USP para o projeto de transição energética.,src_ccd_territorios_extra,confirmed
+cistem,3506508,piloto,"[municipal — Birigui (SP)] Registro FAPESP afirma estudo-piloto na iluminação pública de Birigui, seguido de modelagem da arborização e eficiência energética.",src_ccd_territorios_extra,confirmed
+cistem,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/06850-3),src_bv_fapesp_auxilios_andamento,confirmed
+cmdta,3506003,sede,Cidade-sede oficial na BV FAPESP (2024/01132-2),src_bv_fapesp_auxilios_andamento,confirmed
+cmdta,3543907,parceria,[Parceria com a Secretaria Municipal de Educação e Prefeitura.] A página do CCD lista a secretaria municipal; a Agência FAPESP informa a parceria.,src_ccd_territorios_lote2,confirmed
+cmepp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07056-9),src_bv_fapesp_auxilios_andamento,confirmed
 cmpo,3509502,sede,Cidade-sede oficial na BV FAPESP (2013/07607-8),src_bv_fapesp_auxilios_concluidos,confirmed
-cem,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07616-7),src_bv_fapesp_auxilios_concluidos,confirmed
+conecta_sp,3505500,parceria,[Sede inicial de oficina regional do DRS 5.] A linha do tempo informa o início das oficinas em Barretos.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3510807,parceria,[Município de início das oficinas do DRS 14.] A linha do tempo nomeia Casa Branca.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3530508,piloto,[Implementação-piloto municipal do SisConeCta-SP.] A linha do tempo informa a implementação do sistema em Mococa como experiência-piloto.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3530607,parceria,[Sede inicial de oficina regional do DRS 1.] A linha do tempo informa o início das oficinas em Mogi das Cruzes.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3530706,parceria,[Município de início das oficinas do DRS 14.] A linha do tempo nomeia Mogi-Guaçu.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3541406,parceria,[Município de início das oficinas do DRS 11.] A linha do tempo nomeia Presidente Prudente.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3541505,parceria,[Município de início das oficinas do DRS 11.] A linha do tempo nomeia Presidente Venceslau.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3542602,parceria,[Sede inicial de oficinas regionais do DRS 12.] A linha do tempo declara que as oficinas começaram em Registro.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3549102,parceria,[Município de início das oficinas do DRS 14.] A linha do tempo nomeia São João da Boa Vista.,src_ccd_territorios_lote2,confirmed
+conecta_sp,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11794-4),src_bv_fapesp_auxilios_andamento,confirmed
+cp2b,3500600,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3501004,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3501608,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3503802,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3505609,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3505906,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3507803,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3509403,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3509502,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/01112-1),src_bv_fapesp_auxilios_andamento,confirmed
+cp2b,3510401,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3510906,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3511706,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3512803,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3513108,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3514601,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3514908,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3518602,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3518859,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3519055,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3519071,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3520509,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3524303,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3524709,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3525102,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3526407,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3527603,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3530904,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3531308,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3531803,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3533403,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3536505,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3537107,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3538709,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3539509,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3540200,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3540903,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3542107,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3543402,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3544004,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3545159,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3545803,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3546256,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3546504,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3547007,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3547601,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3547908,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3548005,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3550407,dados,"[Região imediata de Piracicaba (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3550902,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3551405,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3551504,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3551702,dados,"[Região imediata de Ribeirão Preto (SP)] A página do PILAR-2b lista o município com dados municipais de população, potencial de metano N4 e ranking estadual.",src_ccd_territorios_extra,confirmed
+cp2b,3552403,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3556206,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cp2b,3556701,dados,"[Região imediata de Campinas (SP)] A página municipal/regional do PILAR-2b lista o município com dados de população, potencial de metano N4 e posição/ranking estadual; a plataforma é do CP2b.",src_ccd_territorios_extra,confirmed
+cpa_citros,3538709,sede,Cidade-sede oficial na BV FAPESP (2024/10713-9),src_bv_fapesp_auxilios_andamento,confirmed
+cpapi,3550308,sede,Cidade-sede oficial na BV FAPESP (2019/12553-0),src_bv_fapesp_auxilios_andamento,confirmed
+cpdi,3543402,sede,Cidade-sede oficial na BV FAPESP (2013/08216-2),src_bv_fapesp_auxilios_concluidos,confirmed
+cpodv,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07173-5),src_bv_fapesp_auxilios_andamento,confirmed
+cpodv,3552205,parceria,[Diretoria de Ensino de Sorocaba] O portal oficial lista a Diretoria de Ensino - Sorocaba (Seduc-SP) entre as instituições parceiras do CPODV.,src_ccd_territorios_lote3,probable
+cpplei,3509502,sede,Sede institucional prevista no NIPE/Unicamp em Campinas; abrangência territorial a confirmar após definição oficial,src_project_brief,to_verify
+cpten,3509502,dados,[Bairro Cidade Satélite Íris / município de Campinas] Dados coletados serão analisados qualitativa e quantitativamente para subsidiar decisões no contexto do piloto.,src_ccd_territorios_extra,confirmed
+cpten,3509502,parceria,[Município de Campinas] Trabalhos desenvolvidos em parceria com a Prefeitura de Campinas e PROGEN; há proposta de escritório de projetos para demandas municipais.,src_ccd_territorios_extra,confirmed
+cpten,3509502,piloto,"[Bairro Cidade Satélite Íris, município de Campinas] Projeto piloto de micro usina fotovoltaica no bairro Cidade Satélite Íris, descrito como Laboratório Urbano Vivo.",src_ccd_territorios_extra,confirmed
+cpten,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/11380-5),src_bv_fapesp_auxilios_andamento,confirmed
+cpten,3512209,parceria,"[Município de Conchal] Notícia oficial relata discussão de parcerias para planejamento energético municipal; confiança média, pois não documenta convênio instalado.",src_ccd_territorios_extra,probable
+crio,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/00408-6),src_bv_fapesp_auxilios_andamento,confirmed
+crisquam,3509502,sede,Escopo publicado: Campinas; SP,src_cepid_portal,confirmed
+crisquam_2024_00998_6,3509502,sede,Cidade-sede oficial na BV FAPESP (2024/00998-6),src_bv_fapesp_auxilios_andamento,confirmed
+crop,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/07045-3),src_bv_fapesp_auxilios_concluidos,confirmed
+crop,3512407,campo,"[Centro de Citricultura Sylvio Moreira do IAC, onde a atividade é desenvolvida.] A Agência FAPESP liga o projeto ao Centro de Citricultura instalado em Cordeirópolis; o auxílio descreve ensaios de campo.",src_ccd_territorios_lote2,probable
+ctaie,3509502,parceria,[Rede municipal de ensino de Campinas] O portal oficial informa que as ações serão desenvolvidas com apoio das secretarias de educação de Campinas e São Paulo e lista a Secretaria Municipal de Educação de Campinas como parceira.,src_ccd_territorios_lote3,confirmed
+ctaie,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07166-9),src_bv_fapesp_auxilios_andamento,confirmed
 ctc,3543402,sede,Cidade-sede oficial na BV FAPESP (2013/08135-2),src_bv_fapesp_auxilios_concluidos,confirmed
-cecc,3509502,sede,Cidade-sede oficial na BV FAPESP (2013/08293-7),src_bv_fapesp_auxilios_concluidos,confirmed
+dats,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07183-0),src_bv_fapesp_auxilios_andamento,confirmed
+epic,3509502,sede,Cidade-sede oficial na BV FAPESP (2017/15736-3),src_bv_fapesp_auxilios_andamento,confirmed
+fgv_cidades,3513801,dados,[Estudo de auxílio-aluguel com dados socioeconômicos e territoriais.] O Consórcio ABC identifica Diadema entre os municípios estudados.,src_ccd_territorios_lote2,confirmed
+fgv_cidades,3513801,piloto,[Piloto de política de habitação como serviço.] A FGV informa piloto com o município de Diadema.,src_ccd_territorios_lote2,confirmed
+fgv_cidades,3529401,dados,[Estudo de auxílio-aluguel com dados socioeconômicos e territoriais.] O Consórcio ABC registra a pesquisa aplicada sobre Mauá.,src_ccd_territorios_lote2,confirmed
+fgv_cidades,3547809,dados,[Estudo de auxílio-aluguel com dados socioeconômicos e territoriais.] O Consórcio ABC identifica Santo André entre os municípios estudados.,src_ccd_territorios_lote2,confirmed
+fgv_cidades,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11959-3),src_bv_fapesp_auxilios_andamento,confirmed
+flymov,3549904,sede,Cidade-sede oficial na BV FAPESP (2021/11258-5),src_bv_fapesp_auxilios_andamento,confirmed
+forc,3550308,sede,Cidade-sede oficial na BV FAPESP (2013/07914-8),src_bv_fapesp_auxilios_concluidos,confirmed
+gccrc,3509502,sede,Cidade-sede oficial na BV FAPESP (2016/23218-0),src_bv_fapesp_auxilios_andamento,confirmed
+gda_zika,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/00880-5),src_bv_fapesp_auxilios_andamento,confirmed
+hidrosis,3508108,parceria,"[estadual; Hidrovia Tietê-Paraná; região de Buritama] SEMIL, parceira do HIDROSIS, articula ações com prefeituras; fonte registra ampliação do canal de Nova Avanhandava na região de Buritama.",src_ccd_territorios_extra,probable
+hidrosis,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07367-4),src_bv_fapesp_auxilios_andamento,confirmed
+ia4gov,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07198-8),src_bv_fapesp_auxilios_andamento,confirmed
+iara,3548906,sede,Cidade-sede oficial na BV FAPESP (2020/09835-1),src_bv_fapesp_auxilios_andamento,confirmed
+iasmin,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/09850-0),src_bv_fapesp_auxilios_andamento,confirmed
+inovahc,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11905-0),src_bv_fapesp_auxilios_andamento,confirmed
+integrasanca,3548906,dados,"[Dados da Prefeitura de São Carlos] O portal oficial descreve a integração e interoperabilidade de dados entre setores da Prefeitura de São Carlos, listada como parceira.",src_ccd_territorios_lote3,confirmed
+integrasanca,3548906,sede,Cidade-sede oficial na BV FAPESP (2025/07160-0),src_bv_fapesp_auxilios_andamento,confirmed
+mam,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06984-6),src_bv_fapesp_auxilios_andamento,confirmed
+neutropec,3512001,parceria,"[APTA Regional de Colina, instituição parceira.] Anúncio oficial do IZ identifica a APTA Regional como parceira.",src_ccd_territorios_lote2,confirmed
+neutropec,3530300,piloto,[Fazenda-modelo na divisa com São José do Rio Preto.] A fonte do IZ situa a fazenda na divisa e descreve os experimentos.,src_ccd_territorios_lote2,probable
+neutropec,3533403,sede,Cidade-sede oficial na BV FAPESP (2021/11922-2),src_bv_fapesp_auxilios_andamento,confirmed
+neutropec,3549805,piloto,"[Fazenda-modelo e sede do NeuTroPec, com comparação de sistemas.] O IZ descreve a fazenda como laboratório e sede do NeuTroPec.",src_ccd_territorios_lote2,confirmed
+nutera,3509502,parceria,"[Hospital de Clínicas da Unicamp, centro parceiro que pode recrutar e tratar pacientes.] A página oficial identifica Campinas como centro médico participante.",src_ccd_territorios_lote2,confirmed
+nutera,3543402,piloto,[Centro clínico do projeto-piloto CARTHEDRALL; recruta e trata pacientes.] O Hemocentro RP documenta o projeto-piloto e o recrutamento no Hospital das Clínicas de Ribeirão Preto.,src_ccd_territorios_lote2,confirmed
+nutera,3543402,sede,Cidade-sede oficial na BV FAPESP (2020/07055-9),src_bv_fapesp_auxilios_andamento,confirmed
+nutera,3550308,parceria,[Unidade do Nutera no Instituto Butantan e centros hospitalares parceiros.] A página oficial nomeia centros parceiros sediados em São Paulo.,src_ccd_territorios_lote2,confirmed
+otic,3550308,sede,Cidade-sede oficial na BV FAPESP (2022/03698-8),src_bv_fapesp_auxilios_andamento,confirmed
+pbis,3504008,parceria,[Parceria com a Unesp Assis.] A notícia oficial do Ital lista a Unesp Assis.,src_ccd_territorios_lote2,confirmed
+pbis,3505906,parceria,[Filial da Coplana.] A notícia oficial do Ital informa filial da Coplana em Batatais.,src_ccd_territorios_lote2,probable
+pbis,3509502,sede,Cidade-sede oficial na BV FAPESP (2020/07015-7),src_bv_fapesp_auxilios_andamento,confirmed
+pbis,3511102,parceria,[Posto avançado da Coplana.] A notícia oficial do Ital informa posto avançado da Coplana em Catanduva.,src_ccd_territorios_lote2,probable
+pbis,3512001,parceria,[Filial da Coplana.] A notícia oficial do Ital informa filial da Coplana em Colina.,src_ccd_territorios_lote2,probable
+pbis,3514601,parceria,[Filial da Coplana.] A notícia oficial do Ital informa filial da Coplana em Dumont.,src_ccd_territorios_lote2,probable
+pbis,3518602,parceria,"[Parceria com a Coplana.] A notícia oficial do Ital lista a Coplana, sediada em Guariba.",src_ccd_territorios_lote2,confirmed
+pbis,3524303,parceria,[Filial da Coplana.] A notícia oficial do Ital informa filial da Coplana em Jaboticabal.,src_ccd_territorios_lote2,probable
+pbis,3527207,parceria,[Parceria com a Escola de Engenharia de Lorena da USP.] A notícia oficial do Ital lista a EEL-USP.,src_ccd_territorios_lote2,confirmed
+pbis,3529005,parceria,"[Parceria com a Dori Alimentos.] A notícia oficial do Ital lista a Dori Alimentos, sediada em Marília.",src_ccd_territorios_lote2,confirmed
+pbis,3531407,parceria,[Posto avançado da Coplana.] A notícia oficial do Ital informa posto avançado da Coplana em Monte Aprazível.,src_ccd_territorios_lote2,probable
+pbis,3540002,parceria,"[Parceria com a Jacto.] A notícia oficial do Ital lista a Jacto, sediada em Pompeia.",src_ccd_territorios_lote2,confirmed
+pbis,3540903,parceria,[Filial da Coplana.] A notícia oficial do Ital informa filial da Coplana em Pradópolis.,src_ccd_territorios_lote2,probable
+pbis,3548906,parceria,[Parceria com o IFSC-USP.] A notícia oficial do Ital lista o IFSC-USP.,src_ccd_territorios_lote2,confirmed
+pbis,3553708,parceria,[Filial da Coplana.] A notícia oficial do Ital informa filial da Coplana em Taquaritinga.,src_ccd_territorios_lote2,probable
+pescado_para_saude,3549805,campo,[Unidade do Instituto de Pesca usada para banco de germoplasma de tilápia.] A Agência FAPESP informa que mais de 2.600 exemplares foram reunidos na unidade local.,src_ccd_territorios_lote2,confirmed
+pescado_para_saude,3550308,sede,Cidade-sede oficial na BV FAPESP (2020/06830-9),src_bv_fapesp_auxilios_andamento,confirmed
+pites,3550308,sede,Cidade-sede oficial na BV FAPESP (2021/11946-9),src_bv_fapesp_auxilios_andamento,confirmed
+prointe_sp,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01027-4),src_bv_fapesp_auxilios_andamento,confirmed
+rcgi,3550308,sede,Cidade-sede oficial na BV FAPESP (2014/50279-4),src_bv_fapesp_auxilios_concluidos,confirmed
+saneaclima,3548906,parceria,[estadual (Estado de São Paulo); parceria municipal/autárquica explicitamente nomeada] Ficha oficial lista o SAAE/PMSC como parceiro.,src_ccd_territorios_extra,confirmed
+saneaclima,3550308,parceria,[estadual (Estado de São Paulo); parceria municipal/autárquica explicitamente nomeada] Ficha oficial lista SMVMA/PMSP como parceira.,src_ccd_territorios_extra,confirmed
+saneaclima,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/07394-1),src_bv_fapesp_auxilios_andamento,confirmed
+saneaclima,3551009,parceria,[estadual (Estado de São Paulo); parceria municipal/autárquica explicitamente nomeada] Ficha oficial lista a Prefeitura Municipal de São Vicente como parceira.,src_ccd_territorios_extra,confirmed
+smartness,3509502,sede,Cidade-sede oficial na BV FAPESP (2021/00199-8),src_bv_fapesp_auxilios_andamento,confirmed
+sparcbio,3538709,sede,Cidade-sede oficial na BV FAPESP (2018/02317-5),src_bv_fapesp_auxilios_andamento,confirmed
+tecvida,3549904,parceria,[Laboratório de Estruturas Leves do IPT; desenvolvimento de componentes de cadeira de rodas.] A oportunidade oficial localiza a atividade no campus de São José dos Campos.,src_ccd_territorios_lote2,confirmed
+tecvida,3550308,sede,Cidade-sede oficial na BV FAPESP (2024/01120-4),src_bv_fapesp_auxilios_andamento,confirmed
+usp,3550308,sede,Cidade-sede oficial na BV FAPESP (2025/01171-0),src_bv_fapesp_auxilios_andamento,confirmed

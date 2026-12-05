@@ -1,349 +1,39 @@
-import {
-  COLORS,
-  NIPE_CENTER_IDS,
-  STATUS_LABELS,
-  escapeHTML,
-  fetchJSON,
-  formatInt,
-  getProgramStyle,
-  getTooltip,
-  openCenterDossier,
-  renderUnverifiedBanner,
-} from "./common.js";
-
-let timelineData = null;
-let selectedCenterId = "";
-
-const YEAR_MARKERS = [
-  { year: 2026, label: "2026, levantamento" },
-  { year: 2027, label: "2027, FICA-SP" },
-];
-
-const STACK_KEYS = ["CEPID", "CPA", "CCD", "other"];
-const PROGRAM_LABELS = { CCD: "CCD", CEPID: "CEPID", CPA: "CPA e CPE", other: "Outro" };
-
-function legendItem(color, text, { bar = true, outline = false } = {}) {
-  const item = document.createElement("span");
-  item.className = "legend-item";
-  const sw = document.createElement("span");
-  sw.className = "legend-swatch";
-  if (bar) sw.style.height = "10px";
-  if (outline) {
-    sw.style.background = "transparent";
-    sw.style.boxShadow = `inset 0 0 0 1.5px ${color}`;
-  } else {
-    sw.style.background = color;
-  }
-  const label = document.createElement("span");
-  label.textContent = text;
-  item.append(sw, label);
-  return item;
-}
-
-function renderLegends() {
-  const yearly = document.getElementById("program-legend");
-  yearly.replaceChildren(
-    ...["CCD", "CEPID", "CPA", "other"].map((k) => legendItem(getProgramStyle(k).color, PROGRAM_LABELS[k]))
-  );
-
-  const gantt = document.getElementById("gantt-legend");
-  gantt.replaceChildren(
-    legendItem(COLORS.instrument, "Em andamento, tom do programa"),
-    legendItem(COLORS.markSoft, "Concluído, esmaecido"),
-    legendItem(COLORS.ink, "Caso NIPE", { outline: true }),
-    legendItem(COLORS.person, "Selecionado")
-  );
-}
-
-function drawYearlyChart(yearly) {
-  const container = document.getElementById("chart-yearly");
-  container.innerHTML = "";
-  if (!yearly.length) {
-    container.innerHTML = `<p class="state-empty">Sem contagem anual de vigências nos dados.</p>`;
-    return;
-  }
-  const tip = getTooltip();
-
-  const width = 1080;
-  const height = 240;
-  const margin = { top: 40, right: 24, bottom: 32, left: 46 };
-
-  const svg = d3
-    .select(container)
-    .append("svg")
-    .attr("viewBox", `0 0 ${width} ${height}`)
-    .attr("width", "100%")
-    .attr("role", "img")
-    .attr("aria-label", "Centros vigentes por ano, empilhados por modalidade");
-
-  const stacked = d3.stack().keys(STACK_KEYS)(yearly);
-
-  const x = d3
-    .scaleBand()
-    .domain(yearly.map((d) => d.year))
-    .range([margin.left, width - margin.right])
-    .padding(0.18);
-
-  const y = d3
-    .scaleLinear()
-    .domain([0, d3.max(yearly, (d) => d.total) || 1])
-    .nice()
-    .range([height - margin.bottom, margin.top]);
-
-  svg
-    .append("g")
-    .attr("transform", `translate(${margin.left},0)`)
-    .call(d3.axisLeft(y).ticks(5).tickSize(-(width - margin.left - margin.right)))
-    .call((g) => g.select(".domain").remove())
-    .call((g) => g.selectAll(".tick line").attr("stroke", COLORS.rule))
-    .selectAll("text")
-    .attr("font-size", 11);
-
-  svg
-    .append("g")
-    .attr("transform", `translate(0,${height - margin.bottom})`)
-    .call(d3.axisBottom(x).tickValues(yearly.filter((d) => d.year % 2 === 1).map((d) => d.year)))
-    .selectAll("text")
-    .attr("font-size", 11);
-
-  for (const layer of stacked) {
-    const color = getProgramStyle(layer.key).color;
-    svg
-      .append("g")
-      .selectAll("rect")
-      .data(layer)
-      .join("rect")
-      .attr("x", (d) => x(d.data.year))
-      .attr("y", (d) => y(d[1]))
-      .attr("width", x.bandwidth())
-      .attr("height", (d) => Math.max(0, y(d[0]) - y(d[1])))
-      .attr("fill", color)
-      .on("mousemove", (event, d) => {
-        const dt = d.data;
-        tip.show(
-          `<strong>${dt.year}: <span class="mono">${formatInt(dt.total)}</span> vigentes</strong><br/>` +
-            `CCD <span class="mono">${formatInt(dt.CCD)}</span>, CEPID <span class="mono">${formatInt(dt.CEPID)}</span>, ` +
-            `CPA <span class="mono">${formatInt(dt.CPA)}</span>, outro <span class="mono">${formatInt(dt.other)}</span>`,
-          event
-        );
-      })
-      .on("mouseleave", () => tip.hide());
-  }
-
-  // Marcadores de 2026 e 2027: rótulos em lados opostos e alturas diferentes para não colidirem.
-  YEAR_MARKERS.forEach(({ year, label }, i) => {
-    const xPos = x(year);
-    if (xPos === undefined) return;
-    const cx = xPos + x.bandwidth() / 2;
-    const labelY = i === 0 ? 14 : 30;
-    svg
-      .append("line")
-      .attr("x1", cx)
-      .attr("x2", cx)
-      .attr("y1", labelY + 4)
-      .attr("y2", height - margin.bottom)
-      .attr("stroke", COLORS.ink2)
-      .attr("stroke-dasharray", "3 3");
-    svg
-      .append("text")
-      .attr("x", i === 0 ? cx - 6 : cx + 6)
-      .attr("y", labelY)
-      .attr("text-anchor", i === 0 ? "end" : "start")
-      .attr("font-size", 11)
-      .style("fill", COLORS.ink2)
-      .text(label);
-  });
-}
-
-function drawGantt() {
-  const container = document.getElementById("chart-gantt");
-  container.innerHTML = "";
-  const tip = getTooltip();
-
-  const q = document.getElementById("tl-search").value.trim().toLowerCase();
-  const scope = document.getElementById("tl-scope").value;
-  const sortBy = document.getElementById("tl-sort").value;
-
-  const parseYearFrac = (dateStr, fallbackYear, isEnd = false) => {
-    if (dateStr && /^\d{4}-\d{2}-\d{2}$/.test(dateStr)) {
-      const [y, m] = dateStr.split("-").map(Number);
-      return y + (m - 1) / 12;
-    }
-    if (fallbackYear) return isEnd ? Number(fallbackYear) + 0.99 : Number(fallbackYear);
-    return null;
-  };
-
-  let items = (timelineData.centers || [])
-    .map((c) => {
-      const startVal = parseYearFrac(c.start_date, c.start_year || c.call_year, false);
-      const endVal = parseYearFrac(c.end_date, c.end_year, true) || (startVal ? startVal + 5 : null);
-      return { ...c, startVal, endVal };
-    })
-    .filter((c) => c.startVal !== null);
-
-  if (scope === "nipe") {
-    items = items.filter((c) => NIPE_CENTER_IDS.has(c.center_id));
-  } else if (scope === "CPA") {
-    items = items.filter((c) => c.program === "CPA" || c.program === "CPE");
-  } else if (scope !== "all") {
-    items = items.filter((c) => c.program === scope);
-  }
-
-  if (q) {
-    items = items.filter((c) =>
-      `${c.acronym} ${c.name} ${c.fapesp_process} ${c.coordinator}`.toLowerCase().includes(q)
-    );
-  }
-
-  items.sort((a, b) => {
-    if (sortBy === "end") return (a.endVal || 9999) - (b.endVal || 9999) || a.acronym.localeCompare(b.acronym);
-    if (sortBy === "researchers") return (b.total_researchers || 0) - (a.total_researchers || 0);
-    if (sortBy === "program") return a.program.localeCompare(b.program) || a.startVal - b.startVal;
-    return a.startVal - b.startVal || a.acronym.localeCompare(b.acronym);
-  });
-
-  document.getElementById("tl-count").textContent = formatInt(items.length);
-  document.getElementById("tl-caption").textContent = `${formatInt(items.length)} centros com janela temporal`;
-
-  if (!items.length) {
-    container.innerHTML = `<p class="state-empty">Nenhum centro com datas no recorte selecionado.</p>`;
-    return;
-  }
-
-  const rowH = 22;
-  const margin = { top: 28, right: 26, bottom: 18, left: 196 };
-  const width = 1080;
-  const height = margin.top + items.length * rowH + margin.bottom;
-
-  const svg = d3
-    .select(container)
-    .append("svg")
-    .attr("viewBox", `0 0 ${width} ${height}`)
-    .attr("width", "100%")
-    .attr("role", "img")
-    .attr("aria-label", "Cronograma contratual de cada centro");
-
-  const minX = Math.floor(d3.min(items, (d) => d.startVal));
-  const maxX = Math.ceil(d3.max(items, (d) => d.endVal));
-  const x = d3.scaleLinear().domain([minX, maxX]).range([margin.left, width - margin.right]);
-  const y = d3
-    .scaleBand()
-    .domain(items.map((d) => d.center_id))
-    .range([margin.top, height - margin.bottom])
-    .padding(0.24);
-
-  svg
-    .append("g")
-    .attr("transform", `translate(0,${margin.top - 4})`)
-    .call(d3.axisTop(x).tickFormat(d3.format("d")).ticks(10))
-    .selectAll("text")
-    .attr("font-size", 11);
-
-  // Grade vertical a cada dois anos
-  for (let yr = minX; yr <= maxX; yr += 2) {
-    svg
-      .append("line")
-      .attr("x1", x(yr))
-      .attr("x2", x(yr))
-      .attr("y1", margin.top)
-      .attr("y2", height - margin.bottom)
-      .attr("stroke", COLORS.rule);
-  }
-
-  for (const { year } of YEAR_MARKERS) {
-    if (year >= minX && year <= maxX) {
-      svg
-        .append("line")
-        .attr("x1", x(year))
-        .attr("x2", x(year))
-        .attr("y1", margin.top)
-        .attr("y2", height - margin.bottom)
-        .attr("stroke", COLORS.ink2)
-        .attr("stroke-dasharray", "3 3");
-    }
-  }
-
-  const isNipe = (d) => NIPE_CENTER_IDS.has(d.center_id);
-  const barFill = (d) => (d.center_id === selectedCenterId ? COLORS.person : getProgramStyle(d.program).color);
-  const barOpacity = (d) => (d.center_id === selectedCenterId ? 1 : d.status === "ended" ? 0.4 : 1);
-  const labelFill = (d) => (d.center_id === selectedCenterId ? COLORS.personText : isNipe(d) ? COLORS.ink : COLORS.ink2);
-
-  const select = (d) => {
-    selectedCenterId = d.center_id;
-    bars.attr("fill", barFill).attr("fill-opacity", barOpacity);
-    labels.style("fill", labelFill);
-    openCenterDossier(d.center_id);
-  };
-
-  const labels = svg
-    .append("g")
-    .selectAll("text")
-    .data(items)
-    .join("text")
-    .attr("x", margin.left - 8)
-    .attr("y", (d) => y(d.center_id) + y.bandwidth() / 2)
-    .attr("dy", "0.35em")
-    .attr("text-anchor", "end")
-    .attr("font-size", 11.5)
-    .attr("font-weight", (d) => (isNipe(d) ? 500 : 400))
-    .style("fill", labelFill)
-    .style("cursor", "pointer")
-    .text((d) => (d.acronym.length > 22 ? `${d.acronym.slice(0, 21)}…` : d.acronym))
-    .on("click", (_, d) => select(d));
-
-  const bars = svg
-    .append("g")
-    .selectAll("rect")
-    .data(items)
-    .join("rect")
-    .attr("x", (d) => x(d.startVal))
-    .attr("y", (d) => y(d.center_id))
-    .attr("width", (d) => Math.max(4, x(d.endVal) - x(d.startVal)))
-    .attr("height", y.bandwidth())
-    .attr("rx", 2)
-    .attr("fill", barFill)
-    .attr("fill-opacity", barOpacity)
-    .attr("stroke", (d) => (isNipe(d) ? COLORS.ink : "none"))
-    .attr("stroke-width", 1.2)
-    .style("cursor", "pointer")
-    .on("mouseenter", function () {
-      d3.select(this).attr("fill", COLORS.person).attr("fill-opacity", 1);
-    })
-    .on("mousemove", (event, d) => {
-      const span = `${d.start_date || d.start_year || d.call_year} a ${d.end_date || d.end_year || "?"}`;
-      tip.show(
-        `<strong>${escapeHTML(d.acronym)}</strong> (${escapeHTML(d.program)})<br/>` +
-          `<span class="mono">${escapeHTML(span)}</span>, ${escapeHTML(STATUS_LABELS[d.status] || d.status)}<br/>` +
-          `<span class="mono">${formatInt(d.total_researchers)}</span> pesquisadores, <span class="mono">${formatInt(d.linked_fellowships)}</span> bolsas`,
-        event
-      );
-    })
-    .on("mouseleave", function (_, d) {
-      d3.select(this).attr("fill", barFill(d)).attr("fill-opacity", barOpacity(d));
-      tip.hide();
-    })
-    .on("click", (_, d) => select(d));
-}
-
-async function init() {
-  renderLegends();
-  const [summary, tl] = await Promise.all([
-    fetchJSON("data/summary.json"),
-    fetchJSON("data/timeline.json"),
-  ]);
-  timelineData = tl;
-  renderUnverifiedBanner(document.getElementById("seed-banner"), summary);
-  drawYearlyChart(tl.yearly_active || []);
-  drawGantt();
-
-  document.getElementById("tl-search").addEventListener("input", drawGantt);
-  document.getElementById("tl-scope").addEventListener("change", drawGantt);
-  document.getElementById("tl-sort").addEventListener("change", drawGantt);
-}
-
-init().catch((err) => {
-  console.error(err);
-  const msg = `<p class="state-error">Não foi possível carregar a linha do tempo (${escapeHTML(err.message)}).</p>`;
-  document.getElementById("chart-yearly").innerHTML = msg;
-  document.getElementById("chart-gantt").innerHTML = msg;
-});
+import{f as q}from"./chunks/chunk-YQROYZYB.js";import{a as A,b as G}from"./chunks/chunk-N6QJR6D5.js";import{a as j,b as _,c as nt,d as R,e as F,l as k,v as I,w as N}from"./chunks/chunk-VZL5V7N6.js";import{A as O,a as h,b as M,d as z,g as ot,h as st,k as it,l as y,n as g,p as K,q as lt,r as ct,s as v,t as P,w as dt,x as mt,z as pt}from"./chunks/chunk-WWF6GW5U.js";var E=2013,w=2035,tt=[{year:2026,label:"2026"},{year:2027,label:"2027 (FICA-SP)"}],et=["CEPID","CPA","CCD","other"],vt={CCD:"CCD",CEPID:"CEPID",CPA:"CPA e CPE",other:"Outro"},$t=["cp2b","cepil","cep","cpplei","cpten"],D=pt(),$=ct(),kt=v("tl-kpis"),B=v("chart-yearly"),J=v("chart-cohorts"),U=v("chart-endings"),W=v("chart-nipe"),T=v("tl-scope"),X=v("tl-search"),Et=v("tl-centers-list"),H=null,gt=[],C="";function V(r,i,f){let m=/^(\d{4})-(\d{2})-\d{2}$/.exec(r||"");return m?Number(m[1])+(Number(m[2])-1)/12:i?f?Number(i)+.92:Number(i):null}function ht(r){return r==="CCD"?"CCD":r==="CEPID"?"CEPID":r==="CPA"||r==="CPE"?"CPA":"other"}function Q(r,i){let f=Math.floor(r.startVal),m=Math.floor(r.endVal);return f<=i&&m>=i}function ft(r){return r.start_date||r.end_date?`${r.start_date||"?"} a ${r.end_date||"?"}`:r.start_year||r.end_year?`${r.start_year||"?"} a ${r.end_year||"?"}`:"Vig\xEAncia n\xE3o informada"}function wt(){let r=document.getElementById("program-legend");r&&(r.innerHTML=et.map(i=>it(M(i).color,vt[i]??i,{bar:!0})).join(""))}function rt(r,i,f){let m=[...f].sort((p,o)=>{let d=Number(p.end_year||9999),a=Number(o.end_year||9999);return d!==a?d-a:p.acronym.localeCompare(o.acronym,"pt-BR")}),s=new Map;for(let p of m)s.set(p.program,(s.get(p.program)??0)+1);let n=[...s.entries()].map(([p,o])=>`<span class="tag">${g(p)}&nbsp;<span class="mono">${y(o)}</span></span>`).join(""),l=m.map(p=>{let o=z[p.status]??(p.status||"n/d");return`<li class="cm-inspector-item">
+        <div class="cm-inspector-item-head">
+          <button type="button" class="clickable-chip" data-dossier="${g(p.center_id)}" title="${g(p.name)}">
+            <strong>${g(p.acronym)}</strong>
+          </button>
+          <span class="inline-list">
+            <span class="tag">${g(p.program)}</span>
+            <span class="tag mono">${g(String(p.start_year||"?"))}\u2013${g(String(p.end_year||"?"))}</span>
+          </span>
+        </div>
+        <p class="detail-meta">${g(p.host_institution||"Sede n/d")} \xB7 ${g(o)}</p>
+      </li>`}).join(""),c=D.openInspector(`
+    <p class="detail-meta">${g(i)}</p>
+    <h2>${g(r)}</h2>
+    <dl class="kv">
+      <dt>Centros no grupo</dt><dd>${y(m.length)}</dd>
+    </dl>
+    <div class="inline-list">${n}</div>
+    <h3>Centros (ordenados por t\xE9rmino)</h3>
+    <ul class="cm-inspector-list">${l}</ul>`);O(c)}function Z(r){let i=D.openInspector(`
+    <p class="detail-meta">${g(r.program)}${r.call_year?` \xB7 Chamada ${g(String(r.call_year))}`:""}</p>
+    <h2>${g(r.acronym)}</h2>
+    <p>${g(r.name)}</p>
+    <dl class="kv">
+      <dt>Vig\xEAncia</dt><dd>${g(ft(r))}</dd>
+      <dt>Status</dt><dd>${g(z[r.status]??r.status)}</dd>
+      <dt>Sede</dt><dd>${g(r.host_institution||"n/d")}</dd>
+      <dt>Processo FAPESP</dt><dd>${g(r.fapesp_process||"n/d")}</dd>
+      <dt>Pesquisadores</dt><dd>${y(r.total_researchers)}</dd>
+      <dt>Bolsas</dt><dd>${y(r.linked_fellowships)}</dd>
+    </dl>
+    <div class="wb-actions">
+      <button type="button" class="btn-secondary" data-dossier="${g(r.center_id)}">Abrir dossi\xEA completo</button>
+    </div>`);O(i)}function _t(){let r=T.value;return gt.filter(i=>r==="nipe"?ot.has(i.center_id):r!=="all"?st(i.program,r):!0)}function Mt(r){let i=r.filter(o=>Q(o,2026)),f=i.filter(o=>o.program==="CCD").length,m=2026,s=0;for(let o=E;o<=w;o+=1){let d=r.filter(a=>Q(a,o)).length;d>s&&(s=d,m=o)}let n=r.filter(o=>o.endYearNum===2026||o.endYearNum===2027).length,l=r.filter(o=>o.endYearNum>=2030).length,c=_(r,o=>o.endYearNum)??2030,p=[{cls:"kpi-infra",label:"Vigentes em 2026",value:y(i.length),note:`${y(f)} CCDs ativos neste ano`},{cls:"kpi-biomass",label:`Pico simult\xE2neo (${m})`,value:y(s),note:"M\xE1ximo de centros operando no mesmo ano"},{cls:"kpi-gap",label:"Encerram em 2026\u20132027",value:y(n),note:"Janela cr\xEDtica de transi\xE7\xE3o e renova\xE7\xE3o"},{cls:"",label:"Com vig\xEAncia at\xE9 2030+",value:y(l),note:`Horizonte contratual vai at\xE9 ${c}`}];kt.innerHTML=p.map(o=>`
+      <div class="kpi-card ${o.cls}">
+        <div class="kpi-label">${g(o.label)}</div>
+        <div class="kpi-value">${o.value}</div>
+        <div class="kpi-note">${g(o.note)}</div>
+      </div>`).join("")}function ut(r){if(B.innerHTML="",!r.length){B.innerHTML=P("empty","Sem centros com vig\xEAncia neste recorte.");return}let i=F(E,w+1),f=i.map(t=>{let e=r.filter(b=>Q(b,t)),u={year:t,total:e.length,CCD:0,CEPID:0,CPA:0,other:0};for(let b of e){let x=ht(b.program);u[x]=(u[x]??0)+1}return{year:t,active:e,rec:u}}),m=1120,s=250,n={top:26,right:20,bottom:32,left:42},l=k(B).append("svg").attr("viewBox",`0 0 ${m} ${s}`).attr("role","img").attr("aria-label","Centros vigentes por ano de 2013 a 2035"),c=I().domain(i).range([n.left,m-n.right]).padding(.2),p=Math.max(1,_(f,t=>t.rec.total??0)??1),o=N().domain([0,p]).nice().range([s-n.bottom,n.top]);l.append("g").selectAll("line").data(o.ticks(4)).join("line").attr("x1",n.left).attr("x2",m-n.right).attr("y1",t=>o(t)).attr("y2",t=>o(t)).attr("stroke",h.rule);let a=q().keys([...et])(f.map(t=>t.rec));l.append("g").selectAll("g").data(a).join("g").attr("fill",t=>M(t.key).color).selectAll("rect").data(t=>t).join("rect").attr("x",t=>c(t.data.year??E)??0).attr("y",t=>o(t[1])).attr("width",c.bandwidth()).attr("height",t=>Math.max(0,o(t[0])-o(t[1])));for(let t of tt){let e=(c(t.year)??0)+c.bandwidth()/2;l.append("line").attr("x1",e).attr("x2",e).attr("y1",n.top-8).attr("y2",s-n.bottom).attr("stroke",h.ink).attr("stroke-dasharray","3 3").attr("stroke-width",1.2),l.append("text").attr("x",t.year===2026?e-4:e+4).attr("y",n.top-12).attr("text-anchor",t.year===2026?"end":"start").attr("font-size",11).style("fill",h.ink).text(t.label)}l.append("g").selectAll("text").data(f.filter(t=>(t.rec.total??0)>0)).join("text").attr("class","value-label").attr("x",t=>(c(t.year)??0)+c.bandwidth()/2).attr("y",t=>o(t.rec.total??0)-5).attr("text-anchor","middle").attr("font-size",10.5).style("fill",t=>C===`year:${t.year}`?h.accent:h.ink2).text(t=>y(t.rec.total??0)),l.append("g").selectAll("rect").data(f).join("rect").attr("class","tl-bar").attr("x",t=>c(t.year)??0).attr("y",n.top).attr("width",c.bandwidth()).attr("height",s-n.top-n.bottom).attr("fill",t=>C===`year:${t.year}`?h.accent:"transparent").attr("fill-opacity",t=>C===`year:${t.year}`?.14:0).attr("stroke",t=>C===`year:${t.year}`?h.accent:"none").attr("stroke-width",1.5).on("pointermove",(t,e)=>{$.show(`<strong>${e.year}</strong><br/><span class="mono">${y(e.active.length)}</span> centros vigentes (CCD: ${y(e.rec.CCD)}, CEPID: ${y(e.rec.CEPID)}, CPA: ${y(e.rec.CPA)})`,t)}).on("pointerleave",()=>$.hide()).on("click",(t,e)=>{e.active.length&&(C=`year:${e.year}`,ut(r),rt(`Vigentes em ${e.year}`,"S\xE9rie anual de centros ativos",e.active))}),l.append("g").attr("transform",`translate(0,${s-n.bottom})`).call(A(c).tickValues(i.filter(t=>t%2===1||t===2026||t===2035)).tickFormat(String)),l.append("g").attr("transform",`translate(${n.left},0)`).call(G(o).ticks(4).tickFormat(t=>y(t)))}function Pt(r){let i=[],f=r.filter(s=>s.program==="CEPID");f.length&&i.push({id:"CEPID",label:"CEPID",program:"CEPID",centers:f});let m=r.filter(s=>s.program==="CPA"||s.program==="CPE");m.length&&i.push({id:"CPA",label:"CPA e CPE",program:"CPA",centers:m});for(let s of[2019,2021,2023,2024,2025]){let n=r.filter(l=>l.program==="CCD"&&Number(l.call_year)===s);n.length&&i.push({id:`CCD-${s}`,label:`CCD \xB7 Chamada ${s}`,program:"CCD",centers:n})}return i}function yt(r){J.innerHTML="";let i=Pt(r);if(!i.length){J.innerHTML=P("empty","Sem ondas de contrata\xE7\xE3o neste recorte.");return}let f=1120,m=38,s={top:22,right:170,bottom:28,left:156},n=s.top+s.bottom+i.length*m,l=k(J).append("svg").attr("viewBox",`0 0 ${f} ${n}`).attr("role","img").attr("aria-label","Janelas de vig\xEAncia por modalidade e chamada CCD"),c=N().domain([E,w+1]).range([s.left,f-s.right]),p=I().domain(i.map(a=>a.id)).range([s.top,n-s.bottom]).padding(.26);for(let a=E;a<=w;a+=2)l.append("line").attr("x1",c(a)).attr("x2",c(a)).attr("y1",s.top).attr("y2",n-s.bottom).attr("stroke",h.rule);for(let a of tt)l.append("line").attr("x1",c(a.year)).attr("x2",c(a.year)).attr("y1",s.top-6).attr("y2",n-s.bottom).attr("stroke",h.ink).attr("stroke-dasharray","3 3").attr("stroke-width",1.2);let o=l.append("g").selectAll("g").data(i).join("g").attr("class","tl-cohort-row").attr("transform",a=>`translate(0,${p(a.id)??0})`),d=p.bandwidth();o.append("rect").attr("x",0).attr("y",-4).attr("width",f).attr("height",d+8).attr("fill",a=>C===`cohort:${a.id}`?h.accentSoft:"transparent"),o.append("text").attr("x",s.left-12).attr("y",d/2).attr("dy","0.35em").attr("text-anchor","end").style("fill",a=>C===`cohort:${a.id}`?h.accent:h.ink).style("font-family","var(--font-display)").style("font-weight","500").text(a=>a.label),o.each(function(a){let t=k(this),e=a.centers.map(L=>L.startVal).sort(j),u=a.centers.map(L=>L.endVal).sort(j),b=e[0]??E,x=u[u.length-1]??w,S=R(e,.25)??b,xt=R(u,.75)??x,at=C===`cohort:${a.id}`?h.accent:M(a.program).color;t.append("line").attr("x1",c(b)).attr("x2",c(x)).attr("y1",d/2).attr("y2",d/2).attr("stroke",at).attr("stroke-width",2).attr("stroke-opacity",.45),t.append("rect").attr("x",c(S)).attr("y",3).attr("width",Math.max(6,c(xt)-c(S))).attr("height",Math.max(8,d-6)).attr("fill",at).attr("fill-opacity",.85),t.selectAll("circle.end-dot").data(u).join("circle").attr("class","end-dot").attr("cx",L=>c(L)).attr("cy",d/2).attr("r",2.2).attr("fill",h.ink).attr("fill-opacity",.35),t.append("text").attr("class","value-label").attr("x",f-s.right+12).attr("y",d/2).attr("dy","0.35em").attr("font-size",11).style("fill",h.ink2).text(`${y(a.centers.length)} \xB7 ${Math.floor(b)}\u2013${Math.floor(x)}`)}),o.on("pointermove",(a,t)=>{let e=Math.floor(nt(t.centers,b=>b.startVal)??E),u=Math.floor(_(t.centers,b=>b.endVal)??w);$.show(`<strong>${g(t.label)}</strong><br/><span class="mono">${y(t.centers.length)}</span> centros \xB7 faixa <span class="mono">${e}\u2013${u}</span><br/>Clique para listar todos`,a)}).on("pointerleave",()=>$.hide()).on("click",(a,t)=>{C=`cohort:${t.id}`,yt(r),rt(t.label,"Onda de contrata\xE7\xE3o",t.centers)}),l.append("g").attr("transform",`translate(0,${n-s.bottom})`).call(A(c).ticks(10).tickFormat(a=>String(Math.round(Number(a)))))}function Ct(r){U.innerHTML="";let i=r.filter(e=>e.endYearNum>=2025&&e.endYearNum<=w);if(!i.length){U.innerHTML=P("empty","Sem encerramentos previstos a partir de 2025 neste recorte.");return}let f=Math.max(2031,_(i,e=>e.endYearNum)??2031),m=F(2025,f+1),s=m.map(e=>{let u=i.filter(x=>x.endYearNum===e),b={year:e,total:u.length,CCD:0,CEPID:0,CPA:0,other:0};for(let x of u){let S=ht(x.program);b[S]=(b[S]??0)+1}return{year:e,ending:u,rec:b}}),n=560,l=240,c={top:24,right:16,bottom:30,left:36},p=k(U).append("svg").attr("viewBox",`0 0 ${n} ${l}`).attr("role","img").attr("aria-label","N\xFAmero de centros com t\xE9rmino de vig\xEAncia por ano"),o=I().domain(m).range([c.left,n-c.right]).padding(.24),d=Math.max(1,_(s,e=>e.rec.total??0)??1),a=N().domain([0,d]).nice().range([l-c.bottom,c.top]);p.append("g").selectAll("line").data(a.ticks(4)).join("line").attr("x1",c.left).attr("x2",n-c.right).attr("y1",e=>a(e)).attr("y2",e=>a(e)).attr("stroke",h.rule);let t=q().keys([...et]);p.append("g").selectAll("g").data(t(s.map(e=>e.rec))).join("g").attr("fill",e=>M(e.key).color).selectAll("rect").data(e=>e).join("rect").attr("x",e=>o(e.data.year??2025)??0).attr("y",e=>a(e[1])).attr("width",o.bandwidth()).attr("height",e=>Math.max(0,a(e[0])-a(e[1]))),p.append("g").selectAll("text").data(s.filter(e=>(e.rec.total??0)>0)).join("text").attr("class","value-label").attr("x",e=>(o(e.year)??0)+o.bandwidth()/2).attr("y",e=>a(e.rec.total??0)-5).attr("text-anchor","middle").attr("font-size",11).style("fill",e=>C===`end:${e.year}`?h.accent:h.ink).text(e=>y(e.rec.total??0)),p.append("g").selectAll("rect").data(s).join("rect").attr("class","tl-bar").attr("x",e=>o(e.year)??0).attr("y",c.top).attr("width",o.bandwidth()).attr("height",l-c.top-c.bottom).attr("fill",e=>C===`end:${e.year}`?h.accent:"transparent").attr("fill-opacity",e=>C===`end:${e.year}`?.14:0).attr("stroke",e=>C===`end:${e.year}`?h.accent:"none").attr("stroke-width",1.5).on("pointermove",(e,u)=>{$.show(`<strong>T\xE9rmino em ${u.year}</strong><br/><span class="mono">${y(u.ending.length)}</span> centros encerram`,e)}).on("pointerleave",()=>$.hide()).on("click",(e,u)=>{u.ending.length&&(C=`end:${u.year}`,Ct(r),rt(`Encerram em ${u.year}`,"Calend\xE1rio de vencimentos contratuais",u.ending))}),p.append("g").attr("transform",`translate(0,${l-c.bottom})`).call(A(o).tickFormat(String)),p.append("g").attr("transform",`translate(${c.left},0)`).call(G(a).ticks(4).tickFormat(e=>y(e)))}function bt(){W.innerHTML="";let r=H?.centers??[],i=$t.flatMap(d=>r.filter(a=>a.center_id===d));if(!i.length){W.innerHTML=P("empty","Centros do NIPE n\xE3o encontrados nesta exporta\xE7\xE3o.");return}let f=560,m=240,s={top:24,right:86,bottom:30,left:108},n=k(W).append("svg").attr("viewBox",`0 0 ${f} ${m}`).attr("role","img").attr("aria-label","Vig\xEAncias dos cinco centros do caso NIPE Unicamp"),l=N().domain([2021,2032]).range([s.left,f-s.right]),c=I().domain(i.map(d=>d.center_id)).range([s.top,m-s.bottom]).padding(.32);for(let d=2021;d<=2032;d+=2)n.append("line").attr("x1",l(d)).attr("x2",l(d)).attr("y1",s.top).attr("y2",m-s.bottom).attr("stroke",h.rule);for(let d of tt)n.append("line").attr("x1",l(d.year)).attr("x2",l(d.year)).attr("y1",s.top-6).attr("y2",m-s.bottom).attr("stroke",h.ink).attr("stroke-dasharray","3 3").attr("stroke-width",1.2);let p=n.append("g").selectAll("g").data(i).join("g").attr("class","tl-nipe-row").attr("transform",d=>`translate(0,${c(d.center_id)??0})`),o=c.bandwidth();p.append("text").attr("x",s.left-10).attr("y",o/2).attr("dy","0.35em").attr("text-anchor","end").style("fill",d=>C===`center:${d.center_id}`?h.accent:h.ink).style("font-family","var(--font-display)").style("font-weight","600").text(d=>d.acronym),p.each(function(d){let a=k(this),t=V(d.start_date,d.start_year,!1),e=V(d.end_date,d.end_year,!0),u=C===`center:${d.center_id}`?h.accent:M(d.program).color;t!==null&&e!==null?(a.append("rect").attr("x",l(Math.max(2021,t))).attr("y",2).attr("width",Math.max(8,l(Math.min(2032,e))-l(Math.max(2021,t)))).attr("height",Math.max(10,o-4)).attr("fill",u),a.append("text").attr("class","value-label").attr("x",l(Math.min(2032,e))+8).attr("y",o/2).attr("dy","0.35em").attr("font-size",10.5).style("fill",h.ink2).text(`${d.start_year||"?"}\u2013${d.end_year||"?"}`)):t!==null&&(a.append("rect").attr("x",l(Math.max(2021,t))).attr("y",2).attr("width",Math.max(24,l(Math.min(2032,t+5))-l(Math.max(2021,t)))).attr("height",Math.max(10,o-4)).attr("fill","transparent").attr("stroke",u).attr("stroke-width",1.8).attr("stroke-dasharray","4 3"),a.append("text").attr("class","value-label").attr("x",l(Math.min(2032,t+5))+8).attr("y",o/2).attr("dy","0.35em").attr("font-size",10.5).style("fill",h.muted).text(`${d.start_year} (prev.)`))}),p.on("pointermove",(d,a)=>{$.show(`<strong>${g(a.acronym)}</strong><br/>${g(ft(a))}<br/>${g(a.host_unit||a.host_institution)}`,d)}).on("pointerleave",()=>$.hide()).on("click",(d,a)=>{C=`center:${a.center_id}`,bt(),Z(a)}),n.append("g").attr("transform",`translate(0,${m-s.bottom})`).call(A(l).ticks(6).tickFormat(d=>String(Math.round(Number(d)))))}function Y(){let r=_t(),i=T.value;mt({program:["CCD","CEPID","CPA"].includes(i)?i:"",focus:i==="nipe"?"nipe":""}),D.setCounter(`${y(r.length)} centros com vig\xEAncia`),Mt(r),ut(r),yt(r),Ct(r),bt()}D.onInspectorClose(()=>{C="",Y()});async function Tt(){wt();let[r,i]=await Promise.all([K("data/summary.json"),K("data/timeline.json")]);H=i,lt(document.getElementById("seed-banner"),r),gt=i.centers.flatMap(n=>{let l=V(n.start_date,n.start_year,!1),c=V(n.end_date,n.end_year,!0);if(l===null||c===null)return[];let p=Number(n.end_year||Math.floor(c));return[{...n,startVal:l,endVal:Math.max(l+.25,c),endYearNum:p}]});let f=[...i.centers].sort((n,l)=>n.acronym.localeCompare(l.acronym,"pt-BR"));Et.innerHTML=f.map(n=>`<option value="${g(n.acronym)}">${g(n.name)}</option>`).join("");let m=dt();m.focus==="nipe"?T.value="nipe":m.program&&["CCD","CEPID","CPA"].includes(m.program)&&(T.value=m.program),T.addEventListener("change",()=>{C="",D.closeInspector(),Y()});let s=()=>{let n=X.value.trim().toLowerCase();if(!n||!H)return;let l=H.centers.find(c=>c.acronym.toLowerCase()===n||c.center_id.toLowerCase()===n)??H.centers.find(c=>c.acronym.toLowerCase().includes(n)||c.fapesp_process.toLowerCase().includes(n));l&&(C=`center:${l.center_id}`,Z(l))};if(X.addEventListener("change",s),v("tl-reset").addEventListener("click",()=>{T.value="all",X.value="",C="",D.closeInspector(),Y()}),Y(),m.center){let n=i.centers.find(l=>l.center_id===m.center);n&&(C=`center:${n.center_id}`,Z(n))}}Tt().catch(r=>{let i=r instanceof Error?r.message:String(r);B.innerHTML=P("error",`N\xE3o foi poss\xEDvel carregar a linha do tempo: ${i}`)});

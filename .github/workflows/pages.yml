@@ -34,13 +34,32 @@ jobs:
           uv run nexus build
           uv run nexus networks
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: viz/package-lock.json
+
+      - name: Type-check and bundle the visualization (TypeScript)
+        working-directory: viz
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
+
+      - name: Assemble the published site (no node_modules or TypeScript sources)
+        run: |
+          mkdir -p _site
+          rsync -a --exclude node_modules --exclude src --exclude "package*.json" --exclude tsconfig.json --exclude build.mjs viz/ _site/
+
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
       - name: Upload viz artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: viz
+          path: _site
 
   # Job separado: deploy-pages no mesmo job do upload listava 0 artefatos.
   deploy:
